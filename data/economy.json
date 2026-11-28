@@ -1,9 +1,328 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-11-28T11:27:44Z",
-  "count": 37,
+  "updated_at_utc": "2026-11-28T19:41:02Z",
+  "count": 36,
   "articles": [
+    {
+      "id": "c4899f20c65796c2631d11c22c3ebf5116a5d9e8",
+      "fingerprint": "c57a75a35b0010f38ab3c6d1d35a51a74629016c",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-trendy-analyzy-tabakove-firmy-se-snazi-setrit-na-danich-ale-dira-v-rozpoctu-je-neuprosna-320378",
+      "published_utc": "2026-11-28T15:05:16Z",
+      "collected_at_utc": "2026-11-28T19:40:57Z",
+      "title_raw": "Tabákové firmy se snaží šetřit na daních, Schillerové ale stejně neuniknou",
+      "lead_raw": "Tabák vydatně krmí státní rozpočet, ale současná vláda stále hledá, kde vzít další peníze. Tabákové firmy sice posilují ve výrobcích s nižším daněním, ale v rámci hledání peněz zřejmě změně daňových sazeb neuniknou ani ty.",
+      "title_en": "Tobacco companies are trying to save on taxes, but the Schillers still won't escape",
+      "lead_en": "Tobacco is generously feeding the state budget, but the current government is still looking for where to find more money. Tobacco companies are strengthening in lower-taxed products, but in the search for funds, even those will likely not escape changes in tax rates.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 14,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "taxation",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:01Z"
+    },
+    {
+      "id": "5fd3b7050a4012309685ebb559598dc7d0ebe72b",
+      "fingerprint": "bda08f21f6bd50e4e7c3852db54ed80b71b19b98",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/havlicek-veri-ze-rozpocet-nakonec-schvali-vsichni-poslanci-za-strany-koalice/2908005",
+      "published_utc": "2026-11-28T12:39:00Z",
+      "collected_at_utc": "2026-11-28T19:40:53Z",
+      "title_raw": "Havlíček věří, že rozpočet nakonec schválí všichni poslanci za strany koalice",
+      "lead_raw": "Praha - Vicepremiér a místopředseda ANO Karel Havlíček věří, že státní rozpočet na příští rok nakonec schválí všech 108 poslanců zvolených za vládní uskupení ANO, SPD a Motoristy. Počítá s hlasy jak bývalého...",
+      "title_en": "Havlíček believes that the budget will ultimately be approved by all MPs from the coalition parties",
+      "lead_en": "Prague - Deputy Prime Minister and Deputy Chairman of ANO Karel Havlíček believes that the state budget for next year will ultimately be approved by all 108 MPs elected by the ruling coalition ANO, SPD, and Motorists. He counts on votes from both the former...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 28,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "government",
+          "coalition",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:02Z"
+    },
+    {
+      "id": "20050349e124e27e767b77514a4990bbbd5f5762",
+      "fingerprint": "2662257473e2e2c5be98823d08f390446e483ed7",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kdyz-se-priblizime-k-vyprazdneni-zasobniku-plynu-obchodnici-zacnou-dovazet-i-s_2611281323_adn",
+      "published_utc": "2026-11-28T12:23:00Z",
+      "collected_at_utc": "2026-11-28T19:40:52Z",
+      "title_raw": "Když se přiblížíme k vyprázdnění zásobníků, obchodníci začnou dovážet plyn i s přirážkou, míní expert",
+      "lead_raw": "Lidé v Česku otáčejí v současném počasí ventily plynového topení víc než obvykle. Nejvíce plynu se přitom těží ze zásobníků, naopak klesá podíl dovezeného plynu. Naplněnost zdejších zásobníků klesla pod 67 procent. „Cena obchodníky nemotivuje k tomu, aby nákupy realizovali importem, spíše čerpají plyn, který dříve za nižší ceny uskladnili,“ říká pro Radiožurnál odborník na trh s plynem z firmy EGÚ Brno Michal Kocůrek.",
+      "title_en": "As we approach emptying the storage facilities, traders will start importing gas with a markup, says the expert",
+      "lead_en": "People in the Czech Republic are turning gas heating valves more than usual in the current weather. Most gas is extracted from storage facilities, while the share of imported gas is decreasing. The fill level of local storage facilities has fallen below 67 percent. \"Prices do not motivate retailers to make purchases by import; rather, they draw gas that they previously stored at lower prices,\" says Michal Kocůrek, a gas market expert from EGÚ Brno, in an interview with Radiožurnál.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:02Z"
+    },
+    {
+      "id": "7a7052f98230f578ddc20b1e4d75e025444d0065",
+      "fingerprint": "5d8a5ecca2b8417f9206e2c0f506684cd3a29ec5",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-jezisek-muze-byt-letos-stedrejsi-a-sladsi-cesi-na-cukrovi-usetri-za-darky-utrati-vic-40608022",
+      "published_utc": "2026-11-28T11:53:47Z",
+      "collected_at_utc": "2026-11-28T19:40:56Z",
+      "title_raw": "Ježíšek může být letos štědřejší a sladší. Češi na cukroví ušetří, za dárky utratí víc",
+      "lead_raw": "Kdo letos peče vanilkové rohlíčky, může mít z nákupu surovin radost. Máslo výrazně zlevnilo a celý nákup na cukroví vyjde zhruba o pětinu levněji než před rokem. U dárků je situace složitější, například za elektroniku lidé v průměru platí více. Obchodníci přesto očekávají štědřejší Vánoce. Domácnostem totiž v posledních letech rostou výdělky a po období vysoké inflace si mohou znovu dovolit více utrácet.",
+      "title_en": "Santa can be more generous and sweet this year. Czechs save on Christmas cookies but spend more on gifts",
+      "lead_en": "Those baking vanilla crescents this year can be happy about buying ingredients. Butter has become significantly cheaper, and the entire purchase for cookies will be about a fifth cheaper than a year ago. The situation is more complicated with gifts; for example, people pay more on average for electronics. Retailers still expect a more generous Christmas. Households have been earning in recent years, and after a period of high inflation, they can afford to spend more again.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:02Z"
+    },
     {
       "id": "9309a51e05d5d22b2ecc295566f2bf13d742ede7",
       "fingerprint": "3830f86f1ea5ab7d29d40d7ddb915507b9493fa4",
@@ -263,6 +582,93 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-11-28T11:27:43Z"
+    },
+    {
+      "id": "16c9f356c905436b6bdb04fe4c03a576605156bf",
+      "fingerprint": "2bd0153579ff05809cf9bce28678c3b839dd8bc9",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/tydenik-irozhlasu-ano-opousti-radnice-miliardova-zakazka-pro-gripeny-a-trumpovi_2611280800_nob",
+      "published_utc": "2026-11-28T07:00:00Z",
+      "collected_at_utc": "2026-11-28T19:40:52Z",
+      "title_raw": "Týdeník iROZHLASu: Dotace pro Penam na účet daňových poplatníků a přezbrojení gripenů",
+      "lead_raw": "Proměny politických spojenectví v Česku i v zahraničí, budoucnost českého vojenského letectva a perspektivy dalšího rozšiřování Evropské unie. To jsou některá z témat, kterým se tento týden věnovala redakce iROZHLAS.cz. V našem pravidelném sobotním přehledu vám nabízíme výběr z analýz, rozhovorů a původních zjištění našich redaktorů.",
+      "title_en": "iROZHLAS Weekly: Subsidies for Penam at the taxpayers' expense and Gripens rearmament",
+      "lead_en": "Transformations of political alliances in the Czech Republic and abroad, the future of the Czech Air Force, and the prospects for further European Union enlargement. These are some of the topics covered this week by the iROZHLAS.cz editorial team. In our regular Saturday overview, we offer you a selection of analyses, interviews, and original findings from our editors.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:02Z"
     },
     {
       "id": "cc91cd592a78b7b906dbb69a6f4bb054e493a7c2",
@@ -2620,512 +3026,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-11-27T03:32:12Z"
-    },
-    {
-      "id": "bc3e6c1e990efa0842622641750708d45d4239b4",
-      "fingerprint": "44db66aaa8141938d5c55c0fde808319771a1f7f",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/poslanci-se-utkaji-kvuli-svarcsystemu-a-podpore-v-nezamestnanosti-cekaji-je-interpelace.A261126_053326_domaci_kop",
-      "published_utc": "2026-11-26T17:40:00Z",
-      "collected_at_utc": "2026-11-26T18:52:32Z",
-      "title_raw": "Juchelka schytal kritiku za krok k legalizaci švarcsystému a vzal zpátečku",
-      "lead_raw": "Ministr práce a sociálních věcí Aleš Juchelka vzdal pokus změnit definici závislé práce. Jeho návrh vyvolal ostrou kritiku odborů i části opozice, že by jeho návrh mohl legalizovat švarcsystém. Juchelka s kolegyní z ANO, ministryní financí Alenou Schillerovou, poslankyní SPD Lucií Šafránkovou a ministrem Borisem Šťastným za Motoristy sobě navrhli příslušnou pasáž původního návrhu zcela vypustit.",
-      "title_en": "Juchelka faced criticism for the step towards legalizing the disguised employment system and backed down",
-      "lead_en": "Minister of Labour and Social Affairs Aleš Juchelka gave up trying to change the definition of dependent work. His proposal sparked sharp criticism from the unions and part of the opposition, claiming that his proposal could legalize the disguised employment system. Juchelka, together with his colleague from ANO, Finance Minister Alena Schillerová, SPD MP Lucie Šafránková, and Minister Boris Šťastný from Motoristy sobě proposed to completely remove the relevant passage of the original proposal.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "labor_market"
-        ],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "labor_market",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-26T18:52:34Z"
-    },
-    {
-      "id": "f0e5f7c05143efc225710cff8d0965d87252f7e5",
-      "fingerprint": "de4be172a34d192b914a91fba95f7b270582e300",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-posilila-darilo-se-vetsine-titulu-erste-ziskala-pres-dve-pct/2907277",
-      "published_utc": "2026-11-26T16:42:00Z",
-      "collected_at_utc": "2026-11-26T18:52:28Z",
-      "title_raw": "Pražská burza posílila, dařilo se většině titulů, Erste získala přes dvě pct",
-      "lead_raw": "Praha - Pražská burza dnes posílila, index PX stoupl o 0,54 procenta na 2563,35 bodu. Z předních emisí se dařilo zejména Erste Bank, jejíž cenné papíry si připsaly více než dvě procenta. Se ztrátou uzavřely...",
-      "title_en": "The Prague Stock Exchange strengthened, most stocks performed well, Erste gained over two PCT",
-      "lead_en": "Prague - The Prague Stock Exchange strengthened today, with the PX index rising by 0.54 percent to 2563.35 points. Among the leading issues, Erste Bank performed particularly well, with its shares gaining more than two percent. They closed with losses...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "capital_markets"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "capital_markets",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-26T18:52:34Z"
-    },
-    {
-      "id": "6f5d6e71075d26ecc63d7dc51cd9f19b3f1d8f5d",
-      "fingerprint": "cb7fee52ad48b85cdfa8513b62010da41615311d",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stahnete-navrh-na-zmenu-financovani-ct-a-cro-vzkazuje-v-dopise-poslancum-sef_2611261700_mst",
-      "published_utc": "2026-11-26T16:00:00Z",
-      "collected_at_utc": "2026-11-26T18:52:27Z",
-      "title_raw": "Stáhněte návrh na změnu financování ČT a ČRo, vzkazuje v dopise poslancům šéf rozhlasu Zavoral",
-      "lead_raw": "Generální ředitel Českého rozhlasu zaslal poslancům dopis se svým stanoviskem k návrhu zákona, který nahrazuje dosavadní financování České televize a Českého rozhlasu z koncesionářských poplatků platbou ze státního rozpočtu. „Český rozhlas žádá vládu o stažení předloženého návrhu zákona a zahájení seriózní odborné diskuse o řešení, které zajistí dlouhodobě stabilní, předvídatelné a nezávislé financování médií,“ píše Zavoral.",
-      "title_en": "Withdraw the proposal to change the financing of Czech Television and Czech Radio, says radio chief Zavoral in a letter to MPs",
-      "lead_en": "The Director General of Czech Radio sent a letter to MPs with his position on the draft law that replaces the current financing of Czech Television and Czech Radio from license fees with payments from the state budget. \"Czech Radio is asking the government to withdraw the submitted draft law and to start a serious expert discussion on a solution that will ensure long-term stable, predictable, and independent media financing,\" writes Zavoral.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 25,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "legislation",
-          "public_broadcasting_policy"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "public_broadcasting_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-26T18:52:34Z"
-    },
-    {
-      "id": "24fe8fc829a99ccfcce064a5126c7fa0f705b169",
-      "fingerprint": "c377e77c199a8c3dd597d0227573c1f11c1a34d4",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-euro-ma-hlidat-spanel-de-cos-v-cele-ecb-slibuje-ostrazitost-321613",
-      "published_utc": "2026-11-26T14:40:54Z",
-      "collected_at_utc": "2026-11-26T18:52:31Z",
-      "title_raw": "Euro má hlídat Španěl de Cos. V čele ECB slibuje ostražitost",
-      "lead_raw": "Novým prezidentem Evropské centrální banky se má stát Pablo Hernández de Cos, který stane v čele boje eurozóny proti inflaci i případným turbulencím na dluhopisových trzích.",
-      "title_en": "The euro is to be overseen by the Spaniard de Cos. He promises vigilance at the head of the ECB",
-      "lead_en": "The new president of the European Central Bank is set to be Pablo Hernández de Cos, who will lead the eurozone's fight against inflation and potential turbulence in bond markets.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 15,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "inflation",
-          "central_banking",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "inflation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-26T18:52:35Z"
-    },
-    {
-      "id": "d09126935ee8bf6120a3e52f565eb81de7617ae3",
-      "fingerprint": "15382d0f07a2ab05ce4be3f3ac8df58f69c87725",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/unijni-prezidenti-a-premieri-jsou-od-dohody-o-rozpoctu-daleko-uvedla-meloniova/2905530",
-      "published_utc": "2026-11-26T12:47:00Z",
-      "collected_at_utc": "2026-11-26T18:52:28Z",
-      "title_raw": "Unijní prezidenti a premiéři jsou od dohody o rozpočtu daleko, uvedla Meloniová",
-      "lead_raw": "Brusel - Prezidenti a premiéři zemí EU jsou stále velmi daleko od dosažení dohody o budoucím víceletém rozpočtu Evropské unie, uvedla dnes v Bruselu na summitu bloku italská premiérka Giorgia Meloniová....",
-      "title_en": "EU presidents and prime ministers are far from reaching a budget agreement, Meloni said",
-      "lead_en": "Brussels - The presidents and prime ministers of EU countries are still very far from reaching an agreement on the future multiannual budget of the European Union, Italian Prime Minister Giorgia Meloni said today at the bloc's summit in Brussels....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "eu_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "eu_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-26T18:53:36Z"
-    },
-    {
-      "id": "7f470f2aea0c673d75cd9ec4df4d73c4a2241e2e",
-      "fingerprint": "6ae550bc303dee62aecce4e5109aacb31cd78f6f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-pristi-demonstrace-muzou-byt-vetsi-co-chysta-milion-chvilek-321583",
-      "published_utc": "2026-11-26T12:19:26Z",
-      "collected_at_utc": "2026-11-26T18:52:31Z",
-      "title_raw": "V neděli večer řeknu výši své mzdy a majetku, říká Minář z Milionu chvilek",
-      "lead_raw": "Reakce vlády byla ignorace a výsměch, říká Mikuláš Minář z Milionu chvilek pro demokracii k demonstraci na Letné.",
-      "title_en": "On Sunday evening, I will announce the amount of my salary and assets, says Minář from Milion chvilek",
-      "lead_en": "The government's reaction was ignoring and mockery, says Mikuláš Minář from Million Moments for Democracy about the demonstration at Letná.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "wages"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "wages",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-26T18:53:36Z"
     }
   ],
   "topic": "economy"

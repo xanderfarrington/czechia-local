@@ -1,9 +1,236 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-11-28T11:27:44Z",
-  "count": 7,
+  "updated_at_utc": "2026-11-28T19:41:02Z",
+  "count": 10,
   "articles": [
+    {
+      "id": "4a4d07e015fb2e4da5a8f6bb1a5325d5a86d4095",
+      "fingerprint": "a7d8ca939f2599c959af4835a644c4133c5be30b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/media-chorvatsko-zvysuje-tlak-na-cernou-horu-s-blizicim-se-vstupem-do-eu.A261124_144631_zahranicni_rtn",
+      "published_utc": "2026-11-28T17:24:00Z",
+      "collected_at_utc": "2026-11-28T19:40:58Z",
+      "title_raw": "Černá Hora čelí před vstupem do EU tlaku Chorvatska kvůli klíčovému poloostrovu",
+      "lead_raw": "Chorvatsko stupňuje diplomatický tlak na Černou Horu kvůli vleklému hraničnímu sporu. Činí tak v době, kdy se Podgorica snaží uzavřít do konce roku přístupová jednání s Evropskou unií. Vzneslo seznam požadavků, jejichž kořeny sahají do válek doprovázejících rozpad Jugoslávie v 90. letech.",
+      "title_en": "Montenegro faces pressure from Croatia ahead of EU accession over a key peninsula",
+      "lead_en": "Croatia is increasing diplomatic pressure on Montenegro due to a protracted border dispute. It is doing so at a time when Podgorica is trying to conclude accession negotiations with the European Union by the end of the year. It has raised a list of demands rooted in the wars accompanying the breakup of Yugoslavia in the 1990s.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 2,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:01Z"
+    },
+    {
+      "id": "adfb2a321835a043bd4b2d0207f1d4b9985a353f",
+      "fingerprint": "74795df385385f23525969e89e62dec913b21c99",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-pri-saudskoarabskem-utoku-na-jemenske-sana-zahynulo-13-lidi-tvrdi-husiove-40611044",
+      "published_utc": "2026-11-28T16:34:07Z",
+      "collected_at_utc": "2026-11-28T19:40:56Z",
+      "title_raw": "Při saúdskoarabském útoku na jemenské Saná zahynulo 13 lidí, tvrdí Húsíové",
+      "lead_raw": "Při saúdskoarabském útoku na jemenské hlavní město Saná zahynulo 13 lidí. Uvedla to televizní stanice Al-Masíra, která má vazby na povstalecké Húsíe. Protivzdušná obrana Saúdské Arábie později zničila střelu s plochou dráhou letu mířící do oblasti metropole Rijádu a několik balistických střel letících na jih země.",
+      "title_en": "13 people were killed in a Saudi attack on Yemeni Sana'a, claim the Houthis",
+      "lead_en": "Thirteen people were killed in a Saudi attack on Yemen's capital Sana'a. This was reported by the Al-Masira TV station, which has ties to the Houthi rebels. Saudi air defense later destroyed a cruise missile aimed at the Riyadh metropolitan area and several ballistic missiles heading south of the country.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles",
+          "air_defense"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:01Z"
+    },
+    {
+      "id": "7b44d2bfd7edb7f5a767148c6e1ad328d59fca57",
+      "fingerprint": "4d7f1ac5429efeda7e73d262951cbbd51dd8a416",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/penam-a-dotace-mela-konat-minula-vlada-mini-havlicek-rakusan-vidi-tlak-na-urady.A261128_110411_domaci_meli",
+      "published_utc": "2026-11-28T12:16:00Z",
+      "collected_at_utc": "2026-11-28T19:40:58Z",
+      "title_raw": "Penam a dotace? Měla konat minulá vláda, míní Havlíček. Rakušan vidí tlak na úřady",
+      "lead_raw": "Ministerstvo průmyslu a obchodu v pátek zastavilo vymáhání stomilionové dotace od Pekárny Zelená louka ze skupiny Penam, která spadá pod Agrofert. Šéf resortu Karel Havlíček rozhodnutí odůvodnil tím, že už uplynula promlčecí lhůta. Tématu se věnoval i v sobotní debatě Za pět minut dvanáct na TV Nova, kde se kvůli tomu dostal do ostrého sporu s předsedou hnutí STAN Vítem Rakušanem.",
+      "title_en": "Penam and subsidies? The previous government should have acted, says Havlíček. Rakušan sees pressure on the authorities",
+      "lead_en": "On Friday, the Ministry of Industry and Trade halted the enforcement of a 100-million-euro subsidy from the Zelená louka Bakery within the Penam group, which falls under Agrofert. The head of the ministry, Karel Havlíček, justified the decision by saying that the statute of limitations had already expired. He also addressed the topic in Saturday's debate \"Five Minutes to Eleven\" on TV Nova, where he got into a sharp dispute with the chairman of the STAN movement, Vít Rakušan.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-28T19:41:02Z"
+    },
     {
       "id": "0e7bec0e4a038800fe735e7f236c54bc503c819f",
       "fingerprint": "cd2a67f2737a06fc100fcf6ffd868c7e333ca798",
