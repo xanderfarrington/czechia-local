@@ -1,9 +1,85 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-11-29T01:54:52Z",
+  "updated_at_utc": "2026-11-29T11:38:54Z",
   "count": 7,
   "articles": [
+    {
+      "id": "26356f03b2ff36eeec57eaf8a065954accd37259",
+      "fingerprint": "9bc962c51d5131b7408b71bb87ba3fe2302cfff7",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/plzen/zpravy/zcu-vedkyne-jaderna-energetika-vyzkum-oceneni-jana-jirickova-fakulta-rad.A260515_933150_plzen-zpravy_vb",
+      "published_utc": "2026-11-29T06:34:04Z",
+      "collected_at_utc": "2026-11-29T11:38:51Z",
+      "title_raw": "Plzeňská odbornice na jadernou energetiku získala prestižní francouzský řád",
+      "lead_raw": "Jana Jiřičková z Fakulty elektrotechnické Západočeské univerzity v Plzni (FEL ZČU) získala francouzský Řád akademických palem v hodnosti rytířky. Významné ocenění obdržela za výzkum jaderných technologií, přípravu budoucích odborníků i rozvoj česko-francouzské spolupráce. Vyznamenání jí v pondělí předal francouzský velvyslanec Stéphan Crouzata.",
+      "title_en": "The Plzeň expert in nuclear energy received the prestigious French order",
+      "lead_en": "Jana Jiřičková from the Faculty of Electrical Engineering at the University of West Bohemia in Pilsen (FEL ZČU) received the French Order of Academic Palms with the rank of Knight. She received a significant award for research on nuclear technologies, training future experts, and developing Czech-French cooperation. The award was presented to her on Monday by the French ambassador Stéphan Crouzata.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [],
+        "energy": [
+          "nuclear_energy"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [
+          {
+            "concept": "nuclear_energy",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
     {
       "id": "c9e52acb780095aeb902fe1d70f0dfb3bfe15f42",
       "fingerprint": "c5dbc5c7dfd0fbba20b92bca32c79e90746a675f",
@@ -467,136 +543,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-11-27T16:20:20Z"
-    },
-    {
-      "id": "1ec3ae5c088eb328cf8f447ce69d3112743cbfc2",
-      "fingerprint": "092918daf2b798d1912febeb962e78971401aea0",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-by-dle-soucasneho-navrhu-rozpoctu-eu-dostalo-o-32-miliardy-eur-mene-rekl-babis-380001",
-      "published_utc": "2026-11-27T09:11:10Z",
-      "collected_at_utc": "2026-11-27T16:20:14Z",
-      "title_raw": "Česko by dle současného návrhu rozpočtu EU dostalo o 3,2 miliardy eur méně, řekl Babiš",
-      "lead_raw": "Návrh víceletého rozpočtu Evropské unie je ve stávající podobě nepřijatelný, pro Česko by ve srovnání s nynějším stavem znamenal o 3,2 miliardy eur (78,2 miliardy korun) méně. V pátek to na tiskové konferenci v Bruselu po mimořádném summitu EU prohlásil český premiér Andrej Babiš (ANO).",
-      "title_en": "According to the current EU budget proposal, the Czech Republic would receive 3.2 billion euros less, said Babiš",
-      "lead_en": "The proposal for the European Union's multiannual budget in its current form is unacceptable; compared to the current state, it would mean 3.2 billion euros (78.2 billion crowns) less for the Czech Republic. This was stated on Friday by Czech Prime Minister Andrej Babiš (ANO) at a press conference in Brussels following the extraordinary EU summit.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 15,
-        "domestic_politics": 17,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "eu_budget",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "eu_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "economy",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-27T16:20:21Z"
     }
   ],
   "topic": "diplomacy"

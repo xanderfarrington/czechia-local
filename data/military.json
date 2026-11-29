@@ -1,9 +1,916 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-11-29T01:54:52Z",
-  "count": 37,
+  "updated_at_utc": "2026-11-29T11:38:54Z",
+  "count": 45,
   "articles": [
+    {
+      "id": "53552050795b8d7a427b3f1c364d65f00815f0d6",
+      "fingerprint": "f0e03597effa2c7e9dda89fb16a50ec16c42ae37",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pusobeni-zuny-v-cele-obrany-je-destruktivni-a-skodi-cesku-rekl-pavel-380052",
+      "published_utc": "2026-11-29T11:34:47Z",
+      "collected_at_utc": "2026-11-29T11:38:48Z",
+      "title_raw": "Působení Zůny v čele obrany je destruktivní a škodí Česku, řekl Pavel",
+      "lead_raw": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v Nedělní debatě ČT. Prezident za tím vidí vliv SPD.",
+      "title_en": "Zůna's role as the head of the defense is destructive and harms the Czech Republic, Pavel said.",
+      "lead_en": "President Petr Pavel perceives Jaromír Zůna's (SPD) recent tenure as head of the Ministry of Defense as destructive and harmful to the Czech Republic. He stated this on ČT's Sunday Debate. The president sees SPD's influence behind it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "7a2505740a1131d0a47aa84927477c1d2607f786",
+      "fingerprint": "136e0f9eb55aa5f4ca06464698c9a60ff0369fca",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-pavel-pusobeni-ministra-zuny-je-destruktivni-a-skodi-ceske-republice-40611073",
+      "published_utc": "2026-11-29T11:25:23Z",
+      "collected_at_utc": "2026-11-29T11:38:49Z",
+      "title_raw": "Pavel: Působení ministra Zůny je destruktivní a škodí České republice",
+      "lead_raw": "„Působení ministra obrany Jaromíra Zůny (za SPD) vnímám jako destruktivní a jako škodící České republice,“ uvedl prezident Petr Pavel v Nedělní debatě České televize. Vadí mu politika SPD a její odmítavý postoj k podpoře Ukrajiny.",
+      "title_en": "Pavel: Minister Zůna's actions are destructive and harm the Czech Republic",
+      "lead_en": "\"I perceive the actions of Defense Minister Jaromír Zůna (for SPD) as destructive and harmful to the Czech Republic,\" said President Petr Pavel in the Sunday debate on Czech Television. He objects to SPD's policy and its dismissive stance on supporting Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "dd77cd6859ec1f7b8da95d170434d9492306473d",
+      "fingerprint": "35715c178a1d7b3ead6004b96567037567004815",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-ukrajine-po-ruskych-utocich-zemreli-dva-lide-uderum-udajne-celil-podnik-v-toljatti-380050",
+      "published_utc": "2026-11-29T10:07:06Z",
+      "collected_at_utc": "2026-11-29T11:38:48Z",
+      "title_raw": "Na Ukrajině po ruských útocích zemřeli dva lidé, úderům údajně čelil podnik v Toljatti",
+      "lead_raw": "Ukrajinské úřady uvedly, že při ruských úderech na Záporoží a Oděsu zemřeli v noci na neděli dva lidé a další byli zraněni. Agresor vypustil na Ukrajinu celkem 140 bezpilotních letounů. Rusko tvrdí, že jeho protivzdušná obrana sestřelila přes tisíc ukrajinských dronů. Tamní úřady mluví o útoku na průmyslový podnik ve městě Toljatti v Samarské oblasti. Informace ruské strany nelze ověřit.",
+      "title_en": "Two people died in Ukraine after Russian attacks; a business in Toljatti reportedly faced the strikes",
+      "lead_en": "Ukrainian authorities stated that two people died and others were injured in Russian strikes on Zaporizhzhia and Odesa overnight into Sunday. The aggressor launched a total of 140 drones into Ukraine. Russia claims its air defense shot down over a thousand Ukrainian drones. Local authorities speak of an attack on an industrial enterprise in the city of Tolyatti in the Samara region. The information from the Russian side cannot be verified.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "air_defense",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "22b405a67079bd4b54886157e4bf423b1363c5fa",
+      "fingerprint": "402532b03786a147717fe01d9dff3d8840cada85",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajinske-drony-toljatti-samarska-oblast-utok-podnik.A261129_103651_zahranicni_dtt",
+      "published_utc": "2026-11-29T09:54:00Z",
+      "collected_at_utc": "2026-11-29T11:38:51Z",
+      "title_raw": "Masivní dronový úder na Rusko. Obrana hlásí přes tisíc sestřelů, hoří podniky",
+      "lead_raw": "Ruská protivzdušná obrana v noci na neděli sestřelila přes 1000 ukrajinských dronů, uvedlo ministerstvo obrany. Úřady hlásí útok na průmyslový podnik ve městě Toljatti v Samarské oblasti.",
+      "title_en": "Massive drone strike on Russia. Defense reports over a thousand shootdowns, businesses are burning",
+      "lead_en": "Russian air defense shot down over 1,000 Ukrainian drones overnight into Sunday, the Ministry of Defense reported. Authorities report an attack on an industrial enterprise in the city of Tolyatti in the Samara region.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry",
+          "air_defense",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "b07db12418b4bea2546c2d78a319b93cafef0148",
+      "fingerprint": "efcc6b03bed71dd8bbaea4a3d88d73e10f1a3e6c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-pakistan-oznamil-vyslani-vojaku-do-saudske-arabie-40611061",
+      "published_utc": "2026-11-29T08:56:57Z",
+      "collected_at_utc": "2026-11-29T11:38:49Z",
+      "title_raw": "Pákistán oznámil vyslání vojáků do Saúdské Arábie",
+      "lead_raw": "Pákistánská armáda oznámila, že vyšle vojáky do Saúdské Arábie, aby pomohli posílit její obranu. Krok přichází v době zesílených útoků jemenských Húsíů na saúdské království, informovala agentura AP.",
+      "title_en": "Pakistan announced the deployment of troops to Saudi Arabia",
+      "lead_en": "The Pakistani army announced it will send troops to Saudi Arabia to help strengthen its defense. The move comes amid intensified attacks by Yemeni Houthis on the Saudi kingdom, AP reported.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "15b2743bc3a9851ced05d0593e7e786e76b8fa79",
+      "fingerprint": "5cdebdb41eaf6810ac17a5a6f7e3a0e847436178",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-uderili-na-obri-prumyslovy-komplex-v-toljatti-40611058",
+      "published_utc": "2026-11-29T08:37:20Z",
+      "collected_at_utc": "2026-11-29T11:38:49Z",
+      "title_raw": "Ukrajinci udeřili na obří průmyslový komplex v Toljatti",
+      "lead_raw": "Ukrajinská armáda v noci na neděli zaútočila na petrochemický komplex ve městě Toljatti v Samarské oblasti, který vyrábí palivo pro ruské taktické a balistické rakety. Informovala o tom média. Gubernátor oblasti Vjačeslav Fedoriščev útok na region potvrdil.",
+      "title_en": "Ukrainians struck a huge industrial complex in Tolyatti",
+      "lead_en": "The Ukrainian army attacked a petrochemical complex in the city of Tolyatti in the Samara region overnight, which produces fuel for Russian tactical and ballistic missiles. This was reported by the media. Regional governor Vyacheslav Fedorishchev confirmed the attack on the region.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "951355d6b139a1d0e5f2966487fb34e211d5af7d",
+      "fingerprint": "78f017c4fb1d323c5c71679b0f2ec3b849311a7f",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-utoky-na-zaporozi-a-odesu-si-vyzadaly-dva-mrtve-321780",
+      "published_utc": "2026-11-29T08:05:05Z",
+      "collected_at_utc": "2026-11-29T11:38:50Z",
+      "title_raw": "Ruské útoky na Záporoží a Oděsu si vyžádaly dva mrtvé",
+      "lead_raw": "Při nočních ruských útocích na Záporoží a Oděsu zemřeli dva lidé a další utrpěli zranění. Rusko současně oznámilo, že jeho protivzdušná obrana sestřelila přes tisíc ukrajinských dronů.",
+      "title_en": "Russian attacks on Zaporizhzhia and Odesa have claimed two lives",
+      "lead_en": "Two people died and others were injured in night Russian attacks on Zaporizhzhia and Odesa. At the same time, Russia announced that its air defense shot down over a thousand Ukrainian drones.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "air_defense",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "0f542da7d8fc638e9682ec16b384c5d599c71bf8",
+      "fingerprint": "9da754ac1e8c8646b58838f3f0a615c67ba14c7d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-valka-radio-propaganda.A261125_145446_zahranicni_dtt",
+      "published_utc": "2026-11-29T08:00:00Z",
+      "collected_at_utc": "2026-11-29T11:38:51Z",
+      "title_raw": "Ruský rock proložený návodem, jak se vzdát. Ukrajinci vysílají do ruských zákopů",
+      "lead_raw": "Ukrajina se snaží podkopat morálku ruských vojáků neobvyklou zbraní: rádiem. Místo propagandy hraje známé ruské hity a protiválečné písně proložené výzvami ke kapitulaci. Vysílání má v okupovaných oblastech i blízko fronty nepřátele přesvědčit, že další boj nemá smysl.",
+      "title_en": "Russian rock interspersed with instructions on how to surrender. Ukrainians send into Russian trenches",
+      "lead_en": "Ukraine is trying to undermine the morale of Russian soldiers with an unusual weapon: radio. Instead of propaganda, it plays well-known Russian hits and anti-war songs interspersed with calls for surrender. The broadcast aims to convince the enemy in occupied areas and near the front lines that further fighting is pointless.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "5cb91c0f37b8eb86e4ddb1634397cf17aeb30a76",
+      "fingerprint": "5d6e5e66ae14df1d1349221b142c620cfeebd24c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iran-vyuzil-starlink-k-utokum-na-usa-40611056",
+      "published_utc": "2026-11-29T07:51:54Z",
+      "collected_at_utc": "2026-11-29T11:38:49Z",
+      "title_raw": "Írán využil Starlink k útokům na USA",
+      "lead_raw": "Írán na začátku války využil internetovou službu Starlink miliardáře Elona Muska k útokům na americkou armádu poté, co USA společně s Izraelem na konci února rozpoutaly proti Teheránu válku. Informoval o tom deník The Washington Post (WP), podle něhož Musk zuřil.",
+      "title_en": "Iran used Starlink to attack the USA",
+      "lead_en": "At the start of the war, Iran used billionaire Elon Musk's Starlink internet service to attack the US military after the US, together with Israel, launched a war against Tehran at the end of February. This was reported by The Washington Post (WP), which said Musk was furious.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "e8988dffa3783dc445be3d9891af7a9f8f0b7c0d",
+      "fingerprint": "643c61a281a479c704ecf8b8b8d6fa5a1fa8f4bd",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-iran-vyuzival-starlink-k-utokum-na-americke-sily-pise-the-washington-post-321777",
+      "published_utc": "2026-11-29T06:35:08Z",
+      "collected_at_utc": "2026-11-29T11:38:50Z",
+      "title_raw": "Írán využíval Starlink k útokům na americké síly, píše The Washington Post",
+      "lead_raw": "Satelitní internet společnosti SpaceX podle deníku The Washington Post využíval Írán při vojenských operacích proti Spojeným státům. Neoprávněné používání služby údajně rozhněvalo Elona Muska.",
+      "title_en": "Iran used Starlink to attack American forces, writes The Washington Post",
+      "lead_en": "According to The Washington Post, SpaceX's satellite internet was used by Iran in military operations against the United States. The unauthorized use of the service reportedly angered Elon Musk.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
+    {
+      "id": "2796266d131bf7e54bfa009ca87459e4ffbee6c4",
+      "fingerprint": "c0ada634ed51fd20860364cc51586af011a2173e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/iran-na-zacatku-valky-utocil-na-americke-cile-pomoci-starlinku.A261129_070510_zahranicni_meli",
+      "published_utc": "2026-11-29T06:05:00Z",
+      "collected_at_utc": "2026-11-29T11:38:51Z",
+      "title_raw": "Írán využil Muskův Starlink k útokům na americké cíle",
+      "lead_raw": "Írán využil satelitní internetovou službu Starlink společnosti SpaceX k útokům na ozbrojené síly USA poté, co Spojené státy a Izrael na konci února zahájily údery na Írán. S odvoláním na informované zdroje to v sobotu napsal zpravodajský web The Washington Post. Společnost SpaceX ani americké ministerstvo obrany na žádost agentury Reuters o komentář bezprostředně nereagovaly.",
+      "title_en": "Iran used Musk's Starlink to attack American targets",
+      "lead_en": "Iran used SpaceX's Starlink satellite internet service to attack U.S. armed forces after the United States and Israel launched strikes on Iran at the end of February. This was reported on Saturday by the news website The Washington Post, citing informed sources. Neither SpaceX nor the U.S. Department of Defense immediately responded to Reuters' request for comment.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-11-29T11:38:54Z"
+    },
     {
       "id": "79dfcdaaf4dc9352915eedbff21c25a27e63c0f5",
       "fingerprint": "81d7d506d308cd94472bbf446d77c334da393c91",
@@ -2818,273 +3725,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-11-27T16:20:20Z"
-    },
-    {
-      "id": "bb9eb1c8c991a75ecde5d8f6d10e97e7bbcecea6",
-      "fingerprint": "dedc174e0d02004a634fcf5f453823a918923184",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/fewer-czechs-consider-military-aid-ukraine-too-high-8903793",
-      "published_utc": "2026-11-27T11:30:00Z",
-      "collected_at_utc": "2026-11-27T16:20:18Z",
-      "title_raw": "Fewer Czechs consider military aid to Ukraine too high",
-      "lead_raw": "Fewer Czechs consider military aid to Ukraine too high",
-      "title_en": "Fewer Czechs consider military aid to Ukraine too high",
-      "lead_en": "Fewer Czechs consider military aid to Ukraine too high",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 18,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "foreign_aid"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_aid",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5
-    },
-    {
-      "id": "e890a9353b1f9a01108261a6e120052cc09cadd5",
-      "fingerprint": "82c76f46f8d965bd3cb46b75c078078c43095cab",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-ruskou-tulskou-oblast-utocily-drony-podle-medii-na-elektrarnu-a-tovarnu-379998",
-      "published_utc": "2026-11-27T06:54:01Z",
-      "collected_at_utc": "2026-11-28T01:14:28Z",
-      "title_raw": "Rusko zabíjelo na severu Ukrajiny, její drony zasáhly továrnu na palivo pro rakety",
-      "lead_raw": "Několik lidí zemřelo po ruských útocích na Černihivskou oblast na severu Ukrajiny. Nejméně tři mrtví jsou podle místního starosty po zásahu podniku v Nižynu, další oběť má útok na správní středisko Černihiv, uvedli záchranáři. Cílem ukrajinského dronového útoku se stala Tulská oblast jižně od Moskvy, Kyjev potvrdil zásah podniku ve městě Jefremov, který se podílí na výrobě paliva pro balistické střely. Ukrajina na Rusko útočí v odvetě za pátým rokem trvající plnohodnotnou ruskou invazi.",
-      "title_en": "Russia killed in northern Ukraine, its drones hit a rocket fuel factory",
-      "lead_en": "Several people died after Russian attacks on the Chernihiv region in northern Ukraine. At least three deaths are reportedly reported by the local mayor after a strike by a company in Nizhyn, and another victim is in an attack on the administrative center of Chernihiv, rescuers said. The target of the Ukrainian drone attack was the Tula region south of Moscow, and Kyiv confirmed the strike by a company in the city of Yefremov, which is involved in producing fuel for ballistic missiles. Ukraine is attacking Russia in retaliation for the fifth year of a full-scale Russian invasion.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 21,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-28T01:14:32Z"
-    },
-    {
-      "id": "6871c10cefa99a9c1dfbee2b939d7be6fa7f56fe",
-      "fingerprint": "2af68e99468c81e803585ce17d492c859c385604",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/maskovali-jsme-se-za-ruske-vojaky-a-projeli-jejich-stanovistem-vzpomina-ukrajinsky-obrance-379982",
-      "published_utc": "2026-11-27T05:00:00Z",
-      "collected_at_utc": "2026-11-27T16:20:14Z",
-      "title_raw": "Maskovali jsme se za ruské vojáky a projeli jejich stanovištěm, vzpomíná ukrajinský obránce",
-      "lead_raw": "Aby během obrany Mariupolu v roce 2022 projely ukrajinské jednotky ruským kontrolním stanovištěm, použily na svých vozidlech ruské vojenské označení a nasadily si pásky na rukávy ve stylu ruské armády. Konvoj projel bez jediného výstřelu. „Zdá se, že nad námi musel bdít Bůh,“ říká Bohdan, voják z Chmelnyckého. Později, po odchodu z oceláren Azovstal, padl do ruského zajetí. Na svobodu se dostal ještě téhož roku v rámci výměny zajatců mezi Ruskem a Ukrajinou.",
-      "title_en": "We disguised ourselves as Russian soldiers and drove through their position, recalls a Ukrainian defender",
-      "lead_en": "To pass through the Russian checkpoint during the defense of Mariupol in 2022, Ukrainian units used Russian military markings on their vehicles and wore armbands in the style of the Russian army. The convoy passed without firing a single shot. \"It seems God had to watch over us,\" says Bohdan, a soldier from Khmelnytskyi. Later, after leaving the Azovstal steelworks, he fell into Russian captivity. He was released later that year as part of a prisoner exchange between Russia and Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-27T16:20:21Z"
     }
   ],
   "topic": "military"
