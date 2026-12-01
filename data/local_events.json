@@ -1,9 +1,139 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-11-30T13:06:35Z",
-  "count": 12,
+  "updated_at_utc": "2026-12-01T05:36:21Z",
+  "count": 11,
   "articles": [
+    {
+      "id": "a44068d2796234bd8e6ed6926bcb6e228d202890",
+      "fingerprint": "2a8cc00d38fabcda19729c844487f1e0440d97e8",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/v-zus-litvinov-horela-divadelni-opona-evakuace-100-lidi/2909015",
+      "published_utc": "2026-11-30T22:59:00Z",
+      "collected_at_utc": "2026-12-01T05:36:13Z",
+      "title_raw": "V ZUŠ Litvínov hořela divadelní opona, evakuace 100 lidí",
+      "lead_raw": "Litvínov - V Základní umělecké škole Litvínov dnes odpoledne hořela divadelní opona. Objekt muselo opustit zhruba 100 lidí, mezi nimi děti i dospělí, nikomu se nic nestalo. Hasiči o tom dnes informovali...",
+      "title_en": "The theater curtain caught fire at the Litvínov Elementary Art School, evacuation of 100 people",
+      "lead_en": "Litvínov - This afternoon, the theater curtain caught fire at the Litvínov Elementary Art School. About 100 people, including children and adults, had to leave, and no one was injured. Firefighters reported this today...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 9
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "public_emergency"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "public_emergency",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-01T05:36:20Z"
+    },
+    {
+      "id": "aa85daf7365d7d679599a51acf69a6033849dd04",
+      "fingerprint": "dc13af0fbee54c1f46bca73b48d043f8f4bc4e9d",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pisarecky-tunel-je-znovu-otevreny-uzavirku-provazely-komplikace-trvala-49-dni_2611301805_eml",
+      "published_utc": "2026-11-30T17:05:00Z",
+      "collected_at_utc": "2026-12-01T05:36:12Z",
+      "title_raw": "Pisárecký tunel je znovu otevřený. Uzavírku provázely komplikace, trvala 49 dní",
+      "lead_raw": "Pisárecký tunel v Brně je opět otevřený, řidiči mohou využívat spojnici mezi Velkým městským okruhem u výstaviště a D1. Uzavírka kvůli opravě technologií měla trvat 40 dní, protáhla se ale na poslední chvíli o dalších 9 a působila velké dopravní komplikace.",
+      "title_en": "The Pisárecký tunnel is open again. The closure was accompanied by complications and lasted 49 days",
+      "lead_en": "The Pisárecký tunnel in Brno is open again, and drivers can use the connection between the Great City Ring Road near the exhibition grounds and the D1. The closure due to technology repairs was supposed to last 40 days, but it was extended by another 9 days at the last minute and caused major traffic complications.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 9
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "transport_disruption"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "transport_disruption",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-01T05:36:20Z"
+    },
     {
       "id": "1a1124b0a36ad62c6fd07f51d7291a625944e484",
       "fingerprint": "6c0e98c13ad435501961fce580acee3932af2c17",
@@ -588,223 +718,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "f893ff4a8f57bc33d235b62eb8842c04b1a60c4d",
-      "fingerprint": "2bdc7c5d789002500a40f26709841d47753cf716",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/hasici-pripravuji-opatreni-ktera-cesko-lepe-pripravi-na-krizove-situace-novou_2611290500_zfr",
-      "published_utc": "2026-11-29T04:00:00Z",
-      "collected_at_utc": "2026-11-29T11:38:46Z",
-      "title_raw": "Hasiči připravují opatření, která Česko lépe připraví na krizové situace. Novou koncepci doloží v prosinci",
-      "lead_raw": "Hasiči dokončují novou Koncepci ochrany obyvatelstva, která má Česko lépe připravit na mimořádné události. Počítá s dostupnějšími možnostmi ukrytí, účinnější evakuací a modernizací systému varování. První verzi dokumentu mají v nejbližších týdnech dostat poslanci sněmovního bezpečnostního výboru.",
-      "title_en": "Firefighters are preparing measures that will better prepare the Czech Republic for crisis situations. The new concept will be submitted in December",
-      "lead_en": "Firefighters are finalizing a new Civil Protection Concept, which aims to better prepare the Czech Republic for emergencies. It includes more accessible shelter options, more effective evacuation, and modernization of the warning system. The first version of the document is expected to be received by the deputies of the parliamentary security committee in the coming weeks.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [],
-        "local_events": [
-          "public_emergency"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "public_emergency",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "domestic_politics",
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "fe83e0725d7193fabb3f4c89489fd4ce4aceedb8",
-      "fingerprint": "c5ab17fdd88a47d73ef79f81b40759dd8078f863",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/praha/zpravy/dpp-slavnostni-rozsviceni-vanocni-flotily-tramvaje-mhd.A261128_183235_praha-zpravy_ikul",
-      "published_utc": "2026-11-28T17:57:00Z",
-      "collected_at_utc": "2026-11-28T19:40:58Z",
-      "title_raw": "Prahou projel průvod vánočních tramvají. V provozu budou až do Tří králů",
-      "lead_raw": "Pražský dopravní podnik (DPP) v sobotu představil na dvoře střešovické vozovny, v areálu Muzea MHD, svou vánoční flotilu. Návštěvníci se kromě prohlídky vánočně vyzdobených vozů mohli zúčastnit jízdy v průvodu, který jel od místa akce do centra Prahy. Všechna vozidla a soupravy zdobí dohromady 35 000 světýlek.",
-      "title_en": "A Christmas tram procession passed through Prague. They will operate until Epiphany",
-      "lead_en": "The Prague Public Transport Company (DPP) presented its Christmas fleet on Saturday in the courtyard of the Střešovice depot, within the premises of the Public Transport Museum. Besides viewing the Christmas-decorated vehicles, visitors could take part in a parade that traveled from the event site to the center of Prague. All vehicles and train sets are decorated with a total of 35,000 lights.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "public_transport"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "public_transport",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-28T19:41:01Z"
-    },
-    {
-      "id": "f487561870c2c9ee9053aea0f1f4315dd31e676d",
-      "fingerprint": "4dc8c446d7e34a279d9ab707207b213e89f25c20",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/pracujeme-na-podobne-misi-jako-v-oleskach-prozradil-ukrajinsky-ombudsman-380033",
-      "published_utc": "2026-11-28T14:13:29Z",
-      "collected_at_utc": "2026-11-28T19:40:55Z",
-      "title_raw": "Pracujeme na podobné misi jako v Oleškách, prozradil ukrajinský ombudsman",
-      "lead_raw": "Ukrajinský ombudsman Dmytro Lubinec České televizi řekl, že společně s ruskou ombudsmankou Janou Lantratovovou pracují na podobné humanitární misi, jako byla ta, která umožnila letos v říjnu evakuaci obyvatel z okupovaných Olešek. „Nebudu prozrazovat podrobnosti, ale chceme, aby další kroky přinesly oběma zemím ještě větší výsledky,“ uvedl v rozhovoru se zpravodajkou ČT Darjou Stomatovou. Dodal, že mnoho věcí nezávisí jen na ombudsmanech. Podotkl také, že dosavadní komunikace mezi ním a Lantratovovou ukazuje, že na rozdíl od „mnoha představitelů obou zemí“ je možné vytvořit komunikační kanál na humanitární lince.",
-      "title_en": "We are working on a mission similar to the one in Oleshky, revealed the Ukrainian ombudsman",
-      "lead_en": "Ukrainian Ombudsman Dmytro Lubinets told Czech Television that together with Russian Ombudswoman Jana Lantratov, they are working on a similar humanitarian mission as the one that enabled the evacuation of residents from occupied Oleshky this October. \"I will not reveal details, but we want the next steps to bring even greater results to both countries,\" he said in an interview with Czech Television correspondent Darja Stomatová. He added that many things do not depend solely on the ombudsmen. He also noted that the communication so far between him and Lantratova shows that, unlike \"many representatives of both countries,\" it is possible to create a communication channel on the humanitarian line.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": [
-          "public_emergency"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": [
-          {
-            "concept": "public_emergency",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "foreign_affairs",
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-28T19:41:01Z"
     }
   ],
   "topic": "local_events"
