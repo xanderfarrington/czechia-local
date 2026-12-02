@@ -1,9 +1,233 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-01T05:36:21Z",
-  "count": 11,
+  "updated_at_utc": "2026-12-02T01:36:14Z",
+  "count": 7,
   "articles": [
+    {
+      "id": "8a252e0df7153b0bd0827b0b55a181c872543c6f",
+      "fingerprint": "19ddc2f38ae5049bc46c1843ada5fd853cb960d4",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/usti/zpravy/nehoda-kamionu-dalnice-d8-zastaveny-provoz.A261201_150306_usti-zpravy_pakr",
+      "published_utc": "2026-12-01T18:33:00Z",
+      "collected_at_utc": "2026-12-02T01:35:09Z",
+      "title_raw": "Provoz na D8 před hranicemi stál. Mohla za to hromadná nehoda kamionů v Německu",
+      "lead_raw": "Nehoda čtyř kamionů v Německu zastavila v úterý odpoledne před hranicemi provoz na D8 směrem z České republiky. Ve směru do Německa byly uzavřené tunely Panenská a Libouchec, tvořily se kolony. O obnovení provozu informovala policie před půl osmou hodinou večerní. Řidiče varovala před sněhem a vyzvala k opatrnosti.",
+      "title_en": "Traffic on the D8 near the border was at a standstill. This was caused by a mass truck accident in Germany",
+      "lead_en": "An accident involving four trucks in Germany stopped traffic on the D8 road coming from the Czech Republic on Tuesday afternoon before the border. The Panenská and Libouchec tunnels were closed on the way to Germany, and traffic jams were forming. The police informed about the resumption of traffic before half past seven in the evening. They warned drivers about snow and urged caution.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "infrastructure_disruption"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "infrastructure_disruption",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "655dfaf505d00d8e1a9ae5502c7115d5dec6b89a",
+      "fingerprint": "b5fb08ff926ae6412b2806353adf5c0e2ffb1566",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-brno-bude-za-prodlouzenou-uzavirku-pisareckeho-tunelu-pozadovat-statisice-korun-321983",
+      "published_utc": "2026-12-01T17:50:33Z",
+      "collected_at_utc": "2026-12-02T01:35:08Z",
+      "title_raw": "Brno bude za prodlouženou uzavírku Pisáreckého tunelu požadovat statisíce korun",
+      "lead_raw": "Brno bude po ŘSD chtít stovky tisíc korun za devítidenní prodloužení uzavírky Pisáreckého tunelu, hlavně kvůli nákladům tamního dopravního podniku na náhradní dopravu. Přesnou částku podnik vyčíslí do dvou týdnů.",
+      "title_en": "Brno will demand hundreds of thousands of crowns for the extended closure of the Pisárecký tunnel",
+      "lead_en": "Brno will demand hundreds of thousands of crowns from ŘSD for the nine-day extension of the Pisárecký tunnel closure, mainly due to the local transport company's costs for replacement transport. The company will calculate the exact amount within two weeks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 9
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "transport_disruption"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "transport_disruption",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "4a901fa6e2c51a9256561e963a34225f27b7c2ad",
+      "fingerprint": "9bbece0e9f599dfda7ba24be2ef59ea3d2a50bd5",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/brno/zpravy/koncert-zluty-pes-ondrej-hejma-zruseni.A261201_173101_brno-zpravy_ba",
+      "published_utc": "2026-12-01T17:04:00Z",
+      "collected_at_utc": "2026-12-02T01:35:09Z",
+      "title_raw": "Brněnská radnice zrušila koncert Žlutého psa. Kvůli názorům Ondřeje Hejmy",
+      "lead_raw": "Brněnská radnice, která organizuje akci Vánoce Brno 2026, přeložila plánované vystoupení skupiny Žlutý pes. Důvod však mezi lidmi budí rozpaky. Koncert, který se měl konat 15. listopadu na Zelném trhu, se totiž termínově kryl s pražskou demonstrací na podporu veřejnoprávních médií na Letné. A vedoucí organizačního odboru Brna-střed Jana Plechlová kapele vzkázala, že je v tomto termínu vystoupení Žlutého psa nevhodné kvůli politickým postojům frontmana Ondřeje Hejmy.",
+      "title_en": "The Brno city hall canceled the Yellow Dog concert. Because of Ondřej Hejma's opinions",
+      "lead_en": "The Brno City Hall, which organizes the Christmas Brno 2026 event, has postponed the planned performance of the band Žlutý pes. However, the reason is causing confusion among people. The concert, which was supposed to take place on November 15 at Zelný trh, coincided with the Prague demonstration supporting public media at Letná. And Jana Plechlová, head of the Brno-Center organizational department, told the band that Žlutý pes's performance at this time is inappropriate due to the political views of frontman Ondřej Hejma.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "public_broadcasting_policy",
+          "municipal_government"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "public_broadcasting_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
     {
       "id": "a44068d2796234bd8e6ed6926bcb6e228d202890",
       "fingerprint": "2a8cc00d38fabcda19729c844487f1e0440d97e8",
@@ -263,461 +487,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "35d0fb39115b63834aff4b38fa40e8d6da6d5d4f",
-      "fingerprint": "1c439d5e1b2a393a63d00555c5ef6edaa245ab92",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/sever-cech-zasahne-silny-vitr-na-vysocine-hrozi-snehove-jazyky.A261129_110734_domaci_meli",
-      "published_utc": "2026-11-29T10:17:00Z",
-      "collected_at_utc": "2026-11-29T11:38:51Z",
-      "title_raw": "Sever Čech zasáhne silný vítr, na Vysočině hrozí sněhové jazyky",
-      "lead_raw": "Sever Čech v neděli zasáhne silný vítr. Ve Frýdlantském výběžku bude foukat vítr o rychlosti až 70 kilometrů v hodině, v Jizerských horách místy dosáhne rychlosti 90 kilometrů v hodině, informoval Český hydrometeorologický ústav (ČHMÚ). Na Českomoravské vrchovině se budou tvořit sněhové jazyky.",
-      "title_en": "Strong winds will hit northern Bohemia, snow drifts threaten in the Vysočina region",
-      "lead_en": "Strong winds will hit northern Bohemia on Sunday. In the Frýdlant Hook, winds will blow at speeds up to 70 kilometers per hour, and in the Jizera Mountains it will locally reach 90 kilometers per hour, reported the Czech Hydrometeorological Institute (ČHMÚ). Snow drifts will form in the Bohemian-Moravian Highlands.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "0e0af04c8cacf0b03810b0d710ba43de7ea2e1cd",
-      "fingerprint": "360ca34bda221d7333887940c21402ff48809fd5",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/chmu-sever-cech-zasahne-silny-vitr-na-vysocine-hrozi-snehove-jazyky/2908249",
-      "published_utc": "2026-11-29T10:03:00Z",
-      "collected_at_utc": "2026-11-29T11:38:47Z",
-      "title_raw": "ČHMÚ: Sever Čech zasáhne silný vítr, na Vysočině hrozí sněhové jazyky",
-      "lead_raw": "Praha - Sever Čech dnes zasáhne silný vítr. Ve Frýdlantském výběžku bude foukat vítr o rychlosti až 70 kilometrů v hodině, v Jizerských horách místy dosáhne rychlosti 90 kilometrů v hodině. Informoval...",
-      "title_en": "ČHMÚ: Strong winds will hit northern Bohemia, snow drifts threaten in Vysočina",
-      "lead_en": "Prague - Strong winds will hit northern Bohemia today. In the Frýdlant Hook, winds will blow at speeds of up to 70 kilometers per hour, and in the Jizera Mountains it will locally reach speeds of 90 kilometers per hour. He reported...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 9
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "a143b274419e7a93153c1af98590b8759b36800f",
-      "fingerprint": "e225697d5f1fad61462d953a2f51265c0f2efb35",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/pocasi-na-jizerce-rano-klesla-teplota-na-minus-242-stupne-celsia-padaly-rekordy-40611063",
-      "published_utc": "2026-11-29T09:12:13Z",
-      "collected_at_utc": "2026-11-29T11:38:49Z",
-      "title_raw": "Na Jizerce ráno klesla teplota na minus 24,2 stupně Celsia, padaly rekordy",
-      "lead_raw": "V Jizerských horách na stanici Jizerka - Horní Jizera v Libereckém kraji v neděli ráno klesla teplota na minus 24,2 stupně Celsia. Informoval o tom na Facebooku Český hydrometeorologický ústav (ČHMÚ). Mrazivé ráno zažila i další místa v zemi. Na 18 místech bylo překonáno teplotní minimum pro tento den. Na stanici Ropice v Moravskoslezském kraji padl i absolutní listopadový rekord.",
-      "title_en": "At Jizerka in the morning, the temperature dropped to minus 24.2 degrees Celsius, breaking records",
-      "lead_en": "In the Jizera Mountains, the temperature dropped to minus 24.2 degrees Celsius on Sunday morning at the Jizerka - Horní Jizera station in the Liberec Region. This was reported on Facebook by the Czech Hydrometeorological Institute (ČHMÚ). Other places in the country also experienced frosty mornings. The minimum temperature for this day was exceeded at 18 locations. At the Ropice station in the Moravian-Silesian Region, an absolute November record was also set.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "a56264d43dae4083e3ed80b5c8034d5bea4c920a",
-      "fingerprint": "c140113892ed4a3137c767b488548d0130e1fe67",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/temer-na-dvou-desitkach-mist-padla-teplotni-minima-380049",
-      "published_utc": "2026-11-29T08:54:49Z",
-      "collected_at_utc": "2026-11-29T20:05:26Z",
-      "title_raw": "Téměř na dvou desítkách míst padla teplotní minima, sever Čech zasáhne silný vítr",
-      "lead_raw": "V Jizerských horách na stanici Jizerka – Horní Jizera v Libereckém kraji v neděli ráno klesla teplota na minus 24,2 stupně Celsia, informoval Český hydrometeorologický ústav (ČHMÚ). Mrazivé ráno zažila i další místa v zemi. Na osmnácti místech bylo překonáno teplotní minimum pro tento den. Na stanici Ropice v Moravskoslezském kraji padl i absolutní listopadový rekord. Sever Čech v neděli zasáhne silný vítr, avizují meteorologové.",
-      "title_en": "Temperature lows have fallen in nearly twenty locations, and strong winds will hit northern Bohemia",
-      "lead_en": "In the Jizera Mountains, the temperature dropped to minus 24.2 degrees Celsius at the Jizerka – Horní Jizera station in the Liberec Region on Sunday morning, reported the Czech Hydrometeorological Institute (ČHMÚ). Other places in the country also experienced frosty mornings. The minimum temperature for this day was exceeded at eighteen locations. The absolute November record was also set at the Ropice station in the Moravian-Silesian Region. Meteorologists report that northern Bohemia will be hit by strong winds on Sunday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "6fbb13966ac83596f2fb174b9c032630cfffe1e9",
-      "fingerprint": "5dd21f3f49062bef9b25d776f01054c665dff1bd",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ze-soboty-na-nedeli-padaly-teplotni-rekordy-na-jizerce-rano-klesla-teplota-na_2611290928_vaa",
-      "published_utc": "2026-11-29T08:28:00Z",
-      "collected_at_utc": "2026-11-29T11:38:46Z",
-      "title_raw": "Sever Čech v neděli zasáhne silný vítr. V Jizerských horách ráno klesla teplota na minus 24,2 stupně",
-      "lead_raw": "V Jizerských horách na stanici Jizerka – Horní Jizera v Libereckém kraji v neděli ráno klesla teplota na minus 24,2 stupně Celsia. Mrazivé ráno zažila i další místa v zemi. Na 18 místech bylo překonáno teplotní minimum pro tento den. Sever Čech zároveň zasáhne silný vítr. V Jizerských horách místy dosáhne rychlosti 90 kilometrů v hodině. Informoval o tom Český hydrometeorologický ústav (ČHMÚ).",
-      "title_en": "Strong winds will hit northern Bohemia on Sunday. In the Jizera Mountains, the temperature dropped to minus 24.2 degrees in the morning",
-      "lead_en": "In the Jizera Mountains, the temperature dropped to minus 24.2 degrees Celsius at the Jizerka – Horní Jizera station in the Liberec Region on Sunday morning. Other places in the country also experienced frosty mornings. The temperature minimum for this day was exceeded in 18 locations. Strong winds will also hit northern Bohemia. In the Jizera Mountains, speeds will locally reach 90 kilometers per hour. This was reported by the Czech Hydrometeorological Institute (ČHMÚ).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "b9725589af2a1ff1eb1d5d858a9e640f2d99fe97",
-      "fingerprint": "454f84c9979c23e9881c7c764311c787154dcb28",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/na-jizerce-klesla-teplota-pod-minus-dvacet-stupnu-celsia.A261129_090245_domaci_meli",
-      "published_utc": "2026-11-29T08:25:00Z",
-      "collected_at_utc": "2026-11-29T11:38:51Z",
-      "title_raw": "Na Jizerce naměřili minus 24 stupňů, teplotní rekordy padaly napříč Českem",
-      "lead_raw": "V Jizerských horách na stanici Jizerka-Horní Jizera v Libereckém kraji v neděli ráno klesla teplota na minus 24,2 stupně Celsia, informoval Český hydrometeorologický ústav (ČHMÚ). Mrazivé ráno zažila i další místa v zemi.",
-      "title_en": "Minus 24 degrees were recorded on the Jizerka River, temperature records were broken across the Czech Republic",
-      "lead_en": "In the Jizera Mountains, the temperature dropped to minus 24.2 degrees Celsius at the Jizerka-Horní Jizera station in the Liberec Region on Sunday morning, reported the Czech Hydrometeorological Institute (ČHMÚ). Other places in the country also experienced frosty mornings.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "6f3982d2729660c1bc733b064d9be0286b56ad26",
-      "fingerprint": "b25e9756318f2d94ade409848e367f1ab4602695",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/na-jizerce-rano-klesla-teplota-na-242-stupnu-celsia-padaly-rekordy/2907613",
-      "published_utc": "2026-11-29T08:00:00Z",
-      "collected_at_utc": "2026-11-29T11:38:47Z",
-      "title_raw": "Na Jizerce ráno klesla teplota na -24,2 stupňů Celsia, padaly rekordy",
-      "lead_raw": "Praha - V Jizerských horách na stanici Jizerka - Horní Jizera v Libereckém kraji dnes ráno klesla teplota na minus 24,2 stupně Celsia. Informoval o tom na facebooku Český hydrometeorologický ústav (ČHMÚ)....",
-      "title_en": "Temperatures on the Jizerka River dropped to -24.2 degrees Celsius in the morning, breaking records",
-      "lead_en": "Prague - In the Jizera Mountains, the temperature dropped to minus 24.2 degrees Celsius this morning at the Jizerka - Horní Jizera station in the Liberec Region. This was reported on Facebook by the Czech Hydrometeorological Institute (ČHMÚ)....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
     }
   ],
   "topic": "local_events"

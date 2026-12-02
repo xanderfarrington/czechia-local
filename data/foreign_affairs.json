@@ -1,9 +1,2308 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-01T05:36:21Z",
-  "count": 50,
+  "updated_at_utc": "2026-12-02T01:36:14Z",
+  "count": 51,
   "articles": [
+    {
+      "id": "688d0336832b0804ba7ded95d8c4285e5dbd068b",
+      "fingerprint": "65fefa2a5e68e7149248fb4a994671ff55ed6df5",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-byl-to-drsny-den-rekapituloval-zelenskyj-a-varoval-pred-dalsimi-udery-40611570",
+      "published_utc": "2026-12-01T21:47:00Z",
+      "collected_at_utc": "2026-12-02T01:35:07Z",
+      "title_raw": "Byl to drsný den, rekapituloval Zelenskyj a varoval před dalšími údery",
+      "lead_raw": "Rusko připravilo střely a chystá nové útoky na ukrajinská města, vesnice, mosty a energetiku, uvedl ve svém tradičním večerním projevu ukrajinský prezident Volodymyr Zelenskyj. Jeho země v úterý čelila dalšímu rozsáhlému ruskému úderu, který podle ukrajinských činitelů v Kyjevě pět lidí zabil, desítky dalších zranil a poničil most u města Čerkasy ve střední části země.",
+      "title_en": "It was a tough day, Zelensky recapped, warning against further strikes",
+      "lead_en": "Russia has prepared missiles and is preparing new attacks on Ukrainian cities, villages, bridges, and energy, Ukrainian President Volodymyr Zelensky said in his traditional evening address. His country faced another large-scale Russian strike on Tuesday, which, according to Ukrainian officials in Kyiv, killed five people, injured dozens more, and damaged a bridge near the city of Cherkasy in the central part of the country.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:13Z"
+    },
+    {
+      "id": "f398d161fe63c4385932a49be86d6061f295cc26",
+      "fingerprint": "122c50d075ec500b0e0fd18a4c364e56902bbb50",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-v-bejrutu-propukly-nasilne-protesty-40611565",
+      "published_utc": "2026-12-01T19:19:12Z",
+      "collected_at_utc": "2026-12-02T01:35:07Z",
+      "title_raw": "V Bejrútu propukly násilné protesty",
+      "lead_raw": "V Bejrútu v úterý propukly násilné protesty stoupenců teroristického hnutí Hizballáh kvůli rozhodnutí libanonské vlády namířenému proti této skupině. Podle stanice Al-Hadas a dalších tamních médií zemřel voják libanonské armády, do kterého při protestech najelo vozidlo.",
+      "title_en": "Violent protests broke out in Beirut",
+      "lead_en": "Violent protests broke out in Beirut on Tuesday by supporters of the terrorist movement Hezbollah over a Lebanese government decision targeting this group. According to Al-Hadas and other local media, a Lebanese army soldier died after being hit by a vehicle during the protests.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:13Z"
+    },
+    {
+      "id": "4a551786e178665709a7cbbb84ae90cf135f1d9c",
+      "fingerprint": "930c12b91eaaf1be874b0338377616b559c3953a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/eu-zacala-omezovat-dovoz-hybridu-pociti-to-i-nektere-evropske-automobilky-380128",
+      "published_utc": "2026-12-01T19:13:28Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "EU začala omezovat dovoz hybridů. Pocítí to i některé evropské automobilky",
+      "lead_raw": "Evropská unie začala omezovat dovoz hybridních aut ze třetích zemí. Chce tak chránit domácí výrobce před rostoucí konkurencí, především z Číny. Nová pravidla se ale dotknou i některých tradičních evropských nebo japonských značek. Rozhodující totiž není, odkud automobilka pochází, ale kde své vozy vyrábí. Řada čínských firem už navíc vyrábí svá auta přímo v Unii a kvótám se tak vyhne.",
+      "title_en": "The EU has started restricting hybrid imports. Some European car manufacturers will feel this too",
+      "lead_en": "The European Union has started restricting the import of hybrid cars from third countries. It aims to protect domestic manufacturers from growing competition, especially from China. However, the new rules will also affect some traditional European or Japanese brands. What matters is not where the car manufacturer comes from, but where it manufactures its cars. Moreover, many Chinese companies already manufacture their cars directly in the Union, thus avoiding quotas.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:13Z"
+    },
+    {
+      "id": "39c2224c2bf2f8680d642ea2f7e5f596ff2981d0",
+      "fingerprint": "b2b68e45a602477ed97b4886f9c0a5dd5a00acc8",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-francie-naridila-blokaci-uctu-ruskych-medii-na-sitich-meta-telegram-a-x-321981",
+      "published_utc": "2026-12-01T18:05:51Z",
+      "collected_at_utc": "2026-12-02T01:35:08Z",
+      "title_raw": "Francie nařídila blokaci účtů ruských médií na sítích Meta, Telegram a X",
+      "lead_raw": "Společnosti Meta, Telegram a X mají ve Francii zablokovat účty ruských medií, která podléhají sankcím EU. Nařídil jim to francouzský regulační úřad Arcom. Pokud nevyhoví, hrozí těmto sítím v zemi celková blokace.",
+      "title_en": "France ordered the blocking of Russian media accounts on Meta, Telegram, and X",
+      "lead_en": "Meta, Telegram, and X are to block accounts of Russian media in France that are subject to EU sanctions. They were ordered to do so by the French regulatory authority Arcom. If they do not comply, these networks face a total blockage in the country.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "767f04f4d250ffe6f0eea838723e95c026a75db0",
+      "fingerprint": "f02870a7b8d1179517a8e8546739e796296afbee",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/cesi-se-boji-valky-a-krize-volici-spd-zminuji-uprchliky-ukazal-pruzkum.A261201_173724_domaci_jira",
+      "published_utc": "2026-12-01T17:55:00Z",
+      "collected_at_utc": "2026-12-02T01:35:09Z",
+      "title_raw": "Češi se bojí války a krize. Voliči SPD zmiňují uprchlíky, ukázal průzkum",
+      "lead_raw": "Za největší ohrožení pro Českou republiku lidé označují válečný konflikt. Uvedla to více než polovina dotázaných v podzimním průzkumu Centra pro výzkum veřejného mínění (CVVM). V této souvislosti považují Češi za největší hrozbu Rusko. Napříč společností také panují z ekonomických či surovinových krizí. Naopak méně často lidé uváděli strach z přírodních katastrof nebo epidemií.",
+      "title_en": "Czechs fear war and crisis. SPD voters mention refugees, survey shows",
+      "lead_en": "People identify the war conflict as the greatest threat to the Czech Republic. More than half of respondents stated this in the autumn survey by the Centre for Public Opinion Research (CVVM). In this context, Czechs consider Russia the greatest threat. There are also economic and raw material crises across society. On the other hand, people less often reported fear of natural disasters or epidemics.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties"
+        ],
+        "foreign_affairs": [
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "05d987845696d174e10807f92e6e9453ceee2d7f",
+      "fingerprint": "0404b8c840827e8a6656168694a8beb24ba89c1c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-pokud-zautoci-valka-bude-velmi-kratka-hrozi-opet-lavrov-40611272",
+      "published_utc": "2026-12-01T17:32:00Z",
+      "collected_at_utc": "2026-12-02T01:35:07Z",
+      "title_raw": "Pokud zaútočí, válka bude velmi krátká, hrozí opět Lavrov",
+      "lead_raw": "Ruský ministr zahraničí Sergej Lavrov opět obvinil evropské země z podílu na rozpoutání války na Ukrajině a varoval, že případný přímý konflikt mezi Ruskem a Evropou by byl „velmi krátký“. Podle něj evropské státy otevřeně počítají s takovou válkou v horizontu tří až pěti let. Lavrov přitom také zopakoval ruské pozvání evropských představitelů na jednání do Moskvy. EU už dříve bilaterální rozhovory odmítla.",
+      "title_en": "If they attack, the war will be very short, Lavrov threatens again",
+      "lead_en": "Russian Foreign Minister Sergey Lavrov again accused European countries of being involved in starting the war in Ukraine and warned that a possible direct conflict between Russia and Europe would be \"very short.\" According to him, European states openly expect such a war within three to five years. Lavrov also reiterated Russia's invitation to European officials to talks in Moscow. The EU had previously refused bilateral talks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 12,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "bilateral_relations",
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "bilateral_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "c752712adf5584f539a395c3c567c10d68ddc2dd",
+      "fingerprint": "919f54473aedfc02cfa0fde390066bd49f4fb9a9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/obrazem-spoluprace-dronu-obrazem-v-praze-se-pracovalo-na-technologiich-pro-ukrajinu-321858",
+      "published_utc": "2026-12-01T17:10:00Z",
+      "collected_at_utc": "2026-12-02T01:35:08Z",
+      "title_raw": "Spolupráce dronů obrazem. V Praze se pracovalo na technologiích pro Ukrajinu",
+      "lead_raw": "Desítky vývojářů, vědců, inženýrů a dalších specialistů se o víkendu zapojily do hackathonu Aerorozvědky. Snažily se nabídnout ekonomicky a technologicky přijatelná řešení například pro válku na Ukrajině.",
+      "title_en": "Drone collaboration through images. In Prague, work was done on technologies for Ukraine",
+      "lead_en": "Dozens of developers, scientists, engineers, and other specialists participated in the Aerointelligence hackathon over the weekend. They tried to offer economically and technologically acceptable solutions, for example, for the war in Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 3,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "68ae55c591615d5e305ad8aaeadbfce304a041c6",
+      "fingerprint": "0cc2e0320c87fbcf71bd78707116fe77b1592a02",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruska-produkce-ropy-prudce-klesa-putin-chce-stavet-nove-rafinerie-na-sibiri-380104",
+      "published_utc": "2026-12-01T17:00:00Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Ruská produkce ropy prudce klesá, Putin chce stavět nové rafinerie na Sibiři",
+      "lead_raw": "Produkce ropy v Rusku zaznamenala od konce října pokles přibližně na polovinu objemu, což zároveň představuje nejnižší hodnotu za více než 20 let, píše Bloomberg s odkazem na norskou analytickou společnost Rystad Energy. Stojí za tím přesné údery na rafinerie ze strany Ukrajiny, která se již téměř pět let brání plnohodnotné invazi Moskvy. Negativní vliv úderů zaznamenávají Rusové na čerpacích stanicích, někde dokonce tankují benzin z Egypta. Šéf Kremlu Vladimir Putin chce situaci vyřešit výstavbou nových rafinerií na Sibiři, podle experta by to však trvalo několik let.",
+      "title_en": "Russian oil production is sharply declining, Putin wants to build new refineries in Siberia",
+      "lead_en": "Oil production in Russia has dropped to about half since the end of October, marking the lowest level in more than 20 years, Bloomberg writes, citing the Norwegian analytical company Rystad Energy. This is due to precise strikes on refineries by Ukraine, which has been resisting a full-scale Moscow invasion for almost five years. Russians are noting a negative impact of the strikes at gas stations, and in some places, they are even refueling with gasoline from Egypt. Kremlin chief Vladimir Putin wants to resolve the situation by building new refineries in Siberia, but according to an expert, this would take several years.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 18,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 18,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "1637d9cd8709114bd4b11dcfd1b0ff7f69f4f54a",
+      "fingerprint": "70e1b13d450a1ec85efb4e9a0cd87c702c89b41e",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-firmam-v-cine-hrozi-sankce-i-zabaveni-majetku-varuje-washington-40611532",
+      "published_utc": "2026-12-01T16:58:13Z",
+      "collected_at_utc": "2026-12-02T01:35:07Z",
+      "title_raw": "Firmám v Číně hrozí sankce i zabavení majetku, varuje Washington",
+      "lead_raw": "Americká vláda v pondělí varovala firmy, které podnikají v Číně. Podle ní nové čínské předpisy výrazně zhoršují tamní podnikatelské prostředí a zvyšují rizika pro americké společnosti a jejich zaměstnance. Varování přichází jen pár týdnů před summitem 20 největších ekonomik světa v Miami, kde prezident Donald Trump přivítá čínského prezidenta Si Ťin-pchinga.",
+      "title_en": "Washington warns that companies in China face sanctions and asset seizures.",
+      "lead_en": "The U.S. government warned companies operating in China on Monday. According to them, the new Chinese regulations significantly worsen the business environment there and increase risks for American companies and their employees. The warning comes just weeks before the summit of the world's 20 largest economies in Miami, where President Donald Trump will welcome Chinese President Xi Jinping.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "648af070c871729bccd1a40e13807476f732beb0",
+      "fingerprint": "4662f3154bef381b1e801586fcb11de8101d68ee",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-kostely-a-klaster-na-zapadnim-brehu-se-staly-terci-utoku-usa-mluvi-o-izraelskem-terorismu-40611451",
+      "published_utc": "2026-12-01T16:55:41Z",
+      "collected_at_utc": "2026-12-02T01:35:07Z",
+      "title_raw": "Kostely a klášter na Západním břehu se staly terči útoku. USA mluví o „izraelském terorismu“",
+      "lead_raw": "Katolické kostely ve vesnicích Tajbeh a Abúd a pravoslavný klášter ve Vádí Prat na Západním břehu Jordánu se v noci na úterý staly terčem maskovaných útočníků, kteří je zapálili a poničili hebrejskými a protikřesťanskými nápisy. Izraelští představitelé včetně premiéra Benjamina Netanjahua a prezidenta Jicchaka Herzoga útok odsoudili. Velvyslanec USA Mike Huckabee mluví o „izraelských teroristech“.",
+      "title_en": "Churches and a monastery in the West Bank became targets of attacks. The USA speaks of \"Israeli terrorism\"",
+      "lead_en": "Catholic churches in the villages of Taybeh and Aboud and the Orthodox monastery in Wadi Prat in the West Bank became targets of masked attackers on Tuesday night, who set them on fire and damaged them with Hebrew and anti-Christian graffiti. Israeli officials, including Prime Minister Benjamin Netanyahu and President Yitzhak Herzog, condemned the attack. US Ambassador Mike Huckabee speaks of \"Israeli terrorists.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "9f7be469002c33475541356ba8d4b59ceb1c3c99",
+      "fingerprint": "10063f21ba804633759c64857d286346d8b70ccb",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-honicka-ve-stredomori-rusko-hleda-utocici-ukrajinskou-lod-a-posiluje-obranu-321933",
+      "published_utc": "2026-12-01T16:35:00Z",
+      "collected_at_utc": "2026-12-02T01:35:08Z",
+      "title_raw": "Honička ve Středomoří. Rusko hledá útočící ukrajinskou loď a posiluje obranu",
+      "lead_raw": "Moskva ve Středozemním moři pátrá po mateřské lodi, kterou Ukrajina použila k vypuštění bezpilotních plavidel při úderu na korvetu Merkurij.",
+      "title_en": "Chase in the Mediterranean. Russia is searching for an attacking Ukrainian ship and strengthening its defense",
+      "lead_en": "Moscow is searching in the Mediterranean Sea for the mothership that Ukraine used to launch drones during the strike on the corvette Mercury.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "11507b37e29f0ac6f8fc590888144c25ed8d1e99",
+      "fingerprint": "8683d8f204f38d240ac97c0e53a50bcbd9091103",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-blokace-ruskych-uctu-40611547",
+      "published_utc": "2026-12-01T16:27:41Z",
+      "collected_at_utc": "2026-12-02T01:35:07Z",
+      "title_raw": "Na blokaci mají 72 hodin. Francie si došlápne na ruská média",
+      "lead_raw": "Meta, Telegram a síť X mají 72 hodin na to, aby ve Francii zablokovaly přístup k vybraným účtům ruských médií a osob pod sankcemi Evropské unie. Francouzský regulátor Arcom mezi nimi uvádí účty RT a Sputniku. K příkazu přistoupil poté, co Telegram a X jeho dřívějším žádostem nevyhověly a Meta u dotčeného obsahu pouze vypnula monetizaci.",
+      "title_en": "They have 72 hours to block it. France will crack down on Russian media",
+      "lead_en": "Meta, Telegram, and the X network have 72 hours to block access to selected accounts of Russian media and individuals sanctioned by the European Union in France. The French regulator Arcom lists RT and Sputnik accounts among them. The order was issued after Telegram and X refused his earlier requests, and Meta only disabled monetization for the affected content.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "f937fcbeb497aa8d1792e4490a6636f5a8b3f587",
+      "fingerprint": "181ec1676cb0511f48d66d7545a4a86f188ed62e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-armada-body-demobilizace-ombudsmanka-resetilova.A261201_102611_zahranicni_aha",
+      "published_utc": "2026-12-01T16:00:00Z",
+      "collected_at_utc": "2026-12-02T01:35:09Z",
+      "title_raw": "A bodíky sbíráte? Bodový systém demobilizace zmítá ukrajinskou armádou",
+      "lead_raw": "Měsíc v první linii – jeden bod. Měsíc v týlu – jen 0,2 bodu. A až nasbíráte dvanáct bodů, budete mít od armády pokoj. Aspoň na rok. Tak v kostce zní návrh na bodový systém postupné demobilizace, s kterým přišla ukrajinská vojenská ombudsmanka Olha Rešetylova. Jenže vojáci z něj nadšení nejsou.",
+      "title_en": "And are you collecting points? The demobilization points system is shaking the Ukrainian army",
+      "lead_en": "Moon on the front line – one point. Moon in the rear – only 0.2 points. And once you collect twelve points, you'll be left with the army. At least for a year. That's the brief proposal for a points system of gradual demobilization, proposed by Ukrainian military ombudswoman Olha Reshetylova. But soldiers are not enthusiastic about it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "79df5d7b5e1fc9f8357eeb616cc5dabb915e770b",
+      "fingerprint": "3e923809d8bc2085a4216294e56f8b2c8e3ab185",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/european-commission-clears-77-million-crowns-agrofert-subsidies-8904145",
+      "published_utc": "2026-12-01T15:38:00Z",
+      "collected_at_utc": "2026-12-02T01:35:11Z",
+      "title_raw": "European Commission clears 77 million crowns in Agrofert subsidies",
+      "lead_raw": "European Commission clears 77 million crowns in Agrofert subsidies",
+      "title_en": "European Commission clears 77 million crowns in Agrofert subsidies",
+      "lead_en": "European Commission clears 77 million crowns in Agrofert subsidies",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "1757ef534ffda8edf51244e05368200829b8829c",
+      "fingerprint": "e4a339037bcee22189e8626b45d5d94fd3b6e5a6",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-obzalovalo-dvojici-ze-spionaze-pro-rusko-mela-cil-zabit-obchodnika-s-drony-321970",
+      "published_utc": "2026-12-01T15:18:46Z",
+      "collected_at_utc": "2026-12-02T01:35:08Z",
+      "title_raw": "Německo obžalovalo dvojici ze špionáže pro Rusko, měla cíl zabít obchodníka s drony",
+      "lead_raw": "Muž a žena v Německu sledovali obchodníka, který prodával drony na Ukrajinu, s cílem jej zabít. Tamní státní zastupitelství je nyní obžalovalo ze špionáže ve prospěch Ruska. Obžalovanými jsou Ukrajinec a žena s trojím občanstvím.",
+      "title_en": "Germany charged the pair with spying for Russia; the goal was to kill a drone dealer",
+      "lead_en": "A man and a woman in Germany were tracking a businessman who was selling drones to Ukraine with the intent to kill him. The local public prosecutor's office has now charged them with espionage for Russia. The accused are a Ukrainian and a woman with triple citizenship.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones",
+          "intelligence"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "358b67ea3d38333d08eb56a2cf0138fb6762b436",
+      "fingerprint": "0ad61ba3c015f059cf6de8cea8e6784cc2742047",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/konec-klecoveho-chovu-slepic-se-blizi-chovatele-uz-pozadali-o-temer-miliardu_2612011558_elv",
+      "published_utc": "2026-12-01T14:58:00Z",
+      "collected_at_utc": "2026-12-02T01:35:03Z",
+      "title_raw": "Konec klecového chovu slepic se blíží. Chovatelé už požádali o téměř miliardu korun na přestavbu",
+      "lead_raw": "Drůbežáři v Česku se připravují na konec klecových chovů. Zhruba 30 procent slepic se stále v klecích chová. Podle dat Českomoravské drůbežářské unie jde přibližně o 1 milion nosnic. Farmy musí haly stihnout přestavět do konce letošního roku. Na přestavbu klecového ustájení nosnic mohou farmáři od roku 2023 žádat v rámci strategického plánu Česka a EU.",
+      "title_en": "The end of cage chicken farming is approaching. Breeders have already requested nearly one billion crowns for the renovation",
+      "lead_en": "Poultry farmers in the Czech Republic are preparing for the end of cage farming. About 30 percent of hens are still kept in cages. According to data from the Czech-Moravian Poultry Union, this concerns approximately 1 million laying hens. Farms must rebuild their halls by the end of this year. Farmers can apply for the conversion of cage housing for laying hens from 2023 as part of the strategic plan of the Czech Republic and the EU.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "7c48e7f8219365a9e494829c79b8aec41be69d5f",
+      "fingerprint": "a1aa4d7711fc574c53324dff4b50a1f714a1edb9",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/arbitraz-otevrela-rusum-cestu-zpet-na-led-co-na-to-rikaji-politici-ci-ukrajinci-380084",
+      "published_utc": "2026-12-01T14:46:02Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Arbitráž otevřela Rusům cestu zpět na led. Co na to říkají politici či Ukrajinci?",
+      "lead_raw": "Po letech nucené pauzy mají ruští hokejisté šanci vrátit se na světové šampionáty. Rozhodla o tom mezinárodní sportovní arbitráž, přestože ruská invaze na Ukrajinu stále pokračuje. Verdikt, který by mohl ruským sportovcům otevřít cestu i na další mezinárodní soutěže, znovu oživil také debatu o oddělení sportu a politiky, které prosazují někteří politici z vládní koalice. Proti Rusům nechtějí nastoupit severské reprezentace, Češi, Kanaďané, Lotyši ani Ukrajinci. Najevo navíc vyšlo, že dva ze tří arbitrů krátce před rozhodnutím navštívili Moskvu, aniž by o tom informovali. Jak možný návrat Rusů vnímají ukrajinští sportovci, kteří se s důsledky invaze potýkají každý den, zjišťovali Reportéři ČT.",
+      "title_en": "Arbitration opened the way back onto the ice for Russians. What do politicians or Ukrainians say about this?",
+      "lead_en": "After years of forced pause, Russian hockey players have a chance to return to the World Championships. This was decided by the international sports arbitration, even though the Russian invasion of Ukraine is still ongoing. The verdict, which could open the way for Russian athletes to other international competitions, has also revived the debate about the separation of sport and politics, which some politicians from the ruling coalition are promoting. Nordic teams, Czechs, Canadians, Latvians, and Ukrainians do not want to face Russia. It also emerged that two of the three referees visited Moscow shortly before the decision without informing them. How Ukrainian athletes, who face the consequences of the invasion every day, perceive the possible return of Russians was investigated by Reporters ČT.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 10,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "coalition"
+        ],
+        "foreign_affairs": [
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "b8cafc0e5808a33cfaae46f084886bd3ee17b1df",
+      "fingerprint": "de6b311cd692dd130e6549c47eb845555648a803",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusky-utok-na-kyjev-zabil-pet-lidi-a-desitky-zranil-oznamily-urady-321922",
+      "published_utc": "2026-12-01T14:32:34Z",
+      "collected_at_utc": "2026-12-02T01:35:08Z",
+      "title_raw": "Ruský útok na Kyjev zabil pět lidí a desítky zranil, oznámily úřady",
+      "lead_raw": "Od rána se v hlavním městě Ukrajiny ozývaly výbuchy. Lidé se schovávali ve stanicích metra a vyčkávali až útok ustane. Rusové tentokrát zaútočili čtyřmi raketami, 36 střelami s plochou dráhou letu a také stovkou dronů.",
+      "title_en": "A Russian attack on Kyiv killed five people and injured dozens, authorities announced",
+      "lead_en": "Since morning, explosions have been heard in the Ukrainian capital. People hid in metro stations, waiting for the attack to subside. This time, the Russians attacked with four missiles, 36 cruise missiles, and also a hundred drones.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "ed96be5a6b3974f34a401cb870e5bdfc33743382",
+      "fingerprint": "d73030d33ff7a68435a5fc51a99ed580b033824e",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/evropska-komise-umozni-proplaceni-318-milionu-eur-dotaci-agrofertu-z-doby-pred_2612011514_jar",
+      "published_utc": "2026-12-01T14:22:00Z",
+      "collected_at_utc": "2026-12-02T01:35:03Z",
+      "title_raw": "Evropská komise umožní proplacení 3,18 milionu eur dotací Agrofertu z doby před Babišovým premiérstvím",
+      "lead_raw": "Evropská komise v úterý umožnila proplacení dotací firmám z holdingu Agrofert ve výši 3,18 milionu eur (zhruba 77 milionů korun) z Evropského zemědělského fondu pro rozvoj venkova, jejichž proplácení v září dočasně přerušila kvůli pokračujícímu prověřování možného střetu zájmů premiéra Andreje Babiše (ANO), informovala mluvčí komise.",
+      "title_en": "The European Commission will allow reimbursement of 3.18 million euros in subsidies to Agrofert from before Babiš's prime ministership",
+      "lead_en": "On Tuesday, the European Commission allowed subsidies from the Agrofert holding to be reimbursed amounting to 3.18 million euros (approximately 77 million CZK) from the European Agricultural Fund for Rural Development, whose payments were temporarily suspended in September due to ongoing investigations into a possible conflict of interest involving Prime Minister Andrej Babiš (ANO), the commission's spokesperson reported.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 18,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "336e44e91bd8087704e93c8ffe84cd3761e5a622",
+      "fingerprint": "7765307d840c9e11f52c324b886264e7764cc342",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-nemecku-obzalovali-dvojici-ze-spionaze-cilem-bylo-zabit-obchodnika-s-drony-380119",
+      "published_utc": "2026-12-01T14:00:58Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "V Německu obžalovali dvojici ze špionáže, cílem bylo zabít obchodníka s drony",
+      "lead_raw": "Německé generální státní zastupitelství obžalovalo muže a ženu ze špionáže ve prospěch Ruska. Informovalo o tom v úterý v tiskové zprávě. Ukrajinec a žena s rumunským, moldavským a tureckým občanstvím dle ní sledovali obchodníka, který dodává drony na Ukrajinu. Cílem shromažďování informací bylo podle úřadu sledovanou osobu zabít.",
+      "title_en": "In Germany, a pair was charged with espionage, with the goal of killing a drone dealer",
+      "lead_en": "The German General Prosecutor's Office charged a man and a woman with espionage in favor of Russia. This was reported on Tuesday in a press release. According to the report, a Ukrainian and a woman with Romanian, Moldovan, and Turkish citizenship were monitoring a businessman who supplies drones to Ukraine. The purpose of gathering information was, according to the office, to kill the person being monitored.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones",
+          "intelligence"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "355c2f62f10fea6ee4f3000e53f17df34bfd6e64",
+      "fingerprint": "6ebadb8bf1f129ead159a96e2a813ec90ee715b9",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-umoznila-vyplatit-agrofertu-dotace-ve-vysi-318-milionu-eur-380118",
+      "published_utc": "2026-12-01T13:50:45Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Evropská komise umožnila vyplatit Agrofertu dotace ve výši 3,18 milionu eur",
+      "lead_raw": "Evropská komise (EK) v úterý umožnila proplacení dotací firmám z holdingu Agrofert ve výši 3,18 milionu eur (zhruba 77 milionů korun) z Evropského zemědělského fondu pro rozvoj venkova (EZFRV), jejichž proplácení v září dočasně přerušila kvůli pokračujícímu prověřování v kauze střetu zájmů premiéra Andreje Babiše (ANO). Informovala o tom mluvčí EK.",
+      "title_en": "The European Commission allowed subsidies amounting to 3.18 million euros to be paid to Agrofert",
+      "lead_en": "On Tuesday, the European Commission (EC) allowed subsidies totaling 3.18 million euros (approximately 77 million CZK) from the European Agricultural Fund for Rural Development (EAFRD) to be reimbursed to companies from the Agrofert holding, whose payments were temporarily suspended in September due to ongoing investigations into the conflict of interest case involving Prime Minister Andrej Babiš (ANO). This was reported by an EC spokesperson.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 14,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "d77018df27003b2662ab93b69141ecbf65a0de4e",
+      "fingerprint": "6dd8460882c515be90b3bd7a9f44337b9fe1e38d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/schodek-rozpoctu-vzrostl-na-konci-listopadu-na-2976-miliardy-korun-380114",
+      "published_utc": "2026-12-01T13:00:00Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Schodek rozpočtu se na konci listopadu prohloubil na 297,6 miliardy korun",
+      "lead_raw": "Schodek státního rozpočtu se ke konci listopadu prohloubil na 297,6 miliardy korun. Průběžný deficit je tak meziročně o víc než 65 miliard vyšší. Příjmy státního rozpočtu v minulém měsíci stouply téměř o 46 miliard korun. Podle ministerstva financí stojí za růstem inkaso daní, výběr pojistného a příjmy z Evropské unie. Naopak výdaje se zvýšily o víc než 111 miliard. Nejvíc peněz šlo do sociální oblasti. Naplánovaný schodek za celý rok je 310 miliard korun.",
+      "title_en": "The budget deficit deepened to 297.6 billion crowns at the end of November",
+      "lead_en": "The state budget deficit deepened to 297.6 billion CZK by the end of November. The current deficit is thus more than 65 billion CZK higher year-on-year. State budget revenues increased by almost 46 billion CZK last month. According to the Ministry of Finance, the increase is driven by tax collection, insurance premium collection, and revenues from the European Union. On the other hand, expenditures increased by more than 111 billion. The largest amount of money went to the social sector. The planned deficit for the entire year is 310 billion CZK.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 4,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
+    {
+      "id": "a7d93adee1937bd81469b1d5cf29ef8c18ea5af3",
+      "fingerprint": "12cec77bbf6d4070243e89938f69b5da211dc3de",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-porusuje-prava-ukrajinskych-deti-zmizelych-na-krymu-uvedl-evropsky-soud-380110",
+      "published_utc": "2026-12-01T10:18:20Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Rusko porušuje práva ukrajinských dětí zmizelých z Krymu, uvedl evropský soud",
+      "lead_raw": "Rusko porušuje základní práva ukrajinských dětí, které beze stopy zmizely z ukrajinských pečovatelských ústavů po ruské okupaci Krymu v roce 2014. Rozhodl o tom v úterý Evropský soud pro lidská práva (ECHR), podle něhož ruské úřady tají místa pobytu těchto dětí a porušují několik článků Evropské úmluvy o lidských právech.",
+      "title_en": "Russia violates the rights of Ukrainian children missing from Crimea, European court stated",
+      "lead_en": "Russia is violating the fundamental rights of Ukrainian children who disappeared without a trace from Ukrainian care institutions after the Russian occupation of Crimea in 2014. This was decided on Tuesday by the European Court of Human Rights (ECHR), which states that Russian authorities conceal the whereabouts of these children and violate several articles of the European Convention on Human Rights.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:14Z"
+    },
+    {
+      "id": "b71515cc569bab1bdc9a767bd0ce70daf944525d",
+      "fingerprint": "7a49506c615aa029fb5a435846444951da57a34b",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-prijal-na-hrade-nemeckeho-prezidenta-steinmeiera-380107",
+      "published_utc": "2026-12-01T10:11:12Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Steinmeier: Německo zůstává v muniční iniciativě. Ukrajinu chce řešit s Babišem",
+      "lead_raw": "Německo chce, aby nadále pokračovala česká muniční iniciativa, a bude se na ní nadále podílet. Po jednání se svým českým protějškem Petrem Pavlem to v úterý v Praze řekl německý prezident Frank-Walter Steinmeier. Jeho země ale nemůže nahradit všechny další státy, které se neúčastní, dodal. Podpora Ukrajiny je podle něj odpovědností celé Evropy. O situaci na Ukrajině chce hovořit také s českým premiérem Andrejem Babišem (ANO). Státníci se dotkli i tématu veřejnoprávních médií v Česku.",
+      "title_en": "Steinmeier: Germany remains in the ammunition initiative. It wants to address Ukraine with Babiš",
+      "lead_en": "Germany wants the Czech ammunition initiative to continue and will continue to participate in it. After talks with his Czech counterpart Petr Pavel, German President Frank-Walter Steinmeier said this on Tuesday in Prague. However, his country cannot replace all other states that are not participating, he added. According to him, supporting Ukraine is the responsibility of all Europe. He also wants to discuss the situation in Ukraine with Czech Prime Minister Andrej Babiš (ANO). The statesmen also touched on the topic of public media in the Czech Republic.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 23,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership",
+          "public_broadcasting_policy"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "public_broadcasting_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:14Z"
+    },
+    {
+      "id": "245dcefbab1d8aa35e931dbfe7b9835c5a6f9b6c",
+      "fingerprint": "8416979f719aa297cee7a06d296b23d024696e8d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/vysetrovaci-zprava-osn-vini-izrael-z-valecnych-zlocinu-v-libanonu-380108",
+      "published_utc": "2026-12-01T09:46:58Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Vyšetřovací zpráva OSN viní Izrael z válečných zločinů v Libanonu. Jeruzalém to odmítá",
+      "lead_raw": "Vyšetřování OSN dospělo k závěru, že se Izrael letos v Libanonu dopustil válečných zločinů, uvedla agentura Reuters. Závěry Úřadu vysokého komisaře OSN pro lidská práva (OHCHR) zmiňují třeba hromadné nucené přesuny obyvatel na jihu země a smrtící útoky dronů na civilisty, například na uniformované záchranáře. Zpráva rovněž upozornila na „nerozlišující a cílené útoky“ libanonské teroristické skupiny Hizballáh v severním Izraeli. Izraelská diplomacie závěry odmítla, Izrael se podle ní bránil.",
+      "title_en": "The UN investigative report accuses Israel of war crimes in Lebanon. Jerusalem denies this",
+      "lead_en": "A UN investigation concluded that Israel committed war crimes in Lebanon this year, Reuters reported. The conclusions of the UN High Commissioner for Human Rights (OHCHR) mention, for example, mass forced displacements of people in the south of the country and deadly drone attacks on civilians, such as uniformed paramedics. The report also highlighted \"indiscriminate and targeted attacks\" by the Lebanese terrorist group Hezbollah in northern Israel. Israeli diplomacy rejected the conclusions, claiming Israel was defending itself.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism",
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:14Z"
+    },
+    {
+      "id": "46a45d596f546e0c1efa52cea3b37ca0306f24f8",
+      "fingerprint": "e9c75a950549359810c90cdaf42670a806f3ae52",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-kyjeve-se-ozyvaji-vybuchy-zaporozi-a-izjum-hlasi-obeti-a-zranene-380103",
+      "published_utc": "2026-12-01T08:11:27Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Ruský útok zabíjel v Kyjevě, mrtvé a raněné hlásí i další ukrajinská města",
+      "lead_raw": "Nejméně pět lidí zahynulo a přes šedesát dalších utrpělo zranění při ruských útocích na Kyjev, uvedly úřady. Rusové použili čtyři rakety, 36 střel s plochou dráhou letu a také stovku bezpilotních letadel. Část se podařilo zneškodnit, došlo však i k přímým zásahům, uvedl prezident Volodymyr Zelenskyj. Po ruském útoku, který zasáhl třípatrový dům v Záporoží na jihovýchodě Ukrajiny, stoupl počet raněných na pět. Patnáct lidí utrpělo zranění při bombardování Izjumu v Charkovské oblasti.",
+      "title_en": "Russian attack killed in Kyiv, with other Ukrainian cities also reporting dead and wounded",
+      "lead_en": "At least five people were killed and over sixty others injured in Russian attacks on Kyiv, authorities said. The Russians used four missiles, 36 cruise missiles, and also a hundred drones. Some were neutralized, but there were also direct hits, President Volodymyr Zelensky said. After a Russian attack that hit a three-story building in Zaporizhzhia in southeastern Ukraine, the number of wounded rose to five. Fifteen people were injured during the bombing of Izium in the Kharkiv region.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:14Z"
+    },
+    {
+      "id": "370128863d35432a1c899229811bf870d7b06e23",
+      "fingerprint": "02d58b636448e907f694ad9f3c6ba729c47aabb0",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nemame-vybaveni-co-chybi-si-kupujeme-sami-sdelili-vojaci-reporterum-ct-380099",
+      "published_utc": "2026-12-01T08:11:21Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Nemáme vybavení, co chybí, si kupujeme sami, sdělili vojáci Reportérům ČT",
+      "lead_raw": "Nemáme vybavení, nejsme dostatečně trénovaní na moderní válčení, co nám chybí, si musíme koupit sami – to jsou slova dvou českých vojáků, se kterými hovořili Reportéři ČT. Promluvit se rozhodli v utajení, za kritiku armády se obávají postihu. Náčelník generálního štábu Miroslav Hlaváč před pár dny veřejně varoval před nedostatkem peněz pro ozbrojené síly a stále agresivnějším Ruskem. Slibovaných dvou procent HDP na obranu však tuzemsko nedosáhlo ani v roce 2025. Ministr obrany Jaromír Zůna (za SPD) pak minulý týden zakázal Hlaváčovi jet na Ukrajinu sbírat zkušenosti. Premiér Andrej Babiš (ANO) ale nakonec v pondělí uvedl, že generál na Ukrajinu smí jet.",
+      "title_en": "We don't have equipment; what we are missing, we buy ourselves, the soldiers told ČT Reporters",
+      "lead_en": "We lack equipment, we are not sufficiently trained for modern warfare, what we lack, we have to buy ourselves – these are the words of two Czech soldiers interviewed by ČT Reporters. They decided to speak in secret, fearing punishment for criticizing the army. Chief of the General Staff Miroslav Hlaváč publicly warned a few days ago about a lack of funds for the armed forces and an increasingly aggressive Russia. However, the promised two percent of GDP for defense has not been reached by the country even in 2025. Defense Minister Jaromír Zůna (SPD) then banned Hlaváč from going to Ukraine to gain experience last week. Prime Minister Andrej Babiš (ANO) ultimately stated on Monday that the general is allowed to go to Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 14,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "macroeconomics"
+        ],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "macroeconomics",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:14Z"
+    },
     {
       "id": "0108d43555fd30573497eb4a34ab5e343ab241fc",
       "fingerprint": "797bddb3828d84fab511d8a3cc37b1a732dcdf86",
@@ -2028,2023 +4327,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-11-30T13:06:35Z"
-    },
-    {
-      "id": "44871e5caea02d6db4514e613dd019ba59dc777d",
-      "fingerprint": "16fac61e28934848782362d950e3b2f0643f3c17",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ve-spanelsku-zvitezili-opozicni-lidovci-tvrdi-prvni-pruzkumy.A261129_191733_zahranicni_bro",
-      "published_utc": "2026-11-29T23:07:00Z",
-      "collected_at_utc": "2026-11-30T02:32:05Z",
-      "title_raw": "Obrat ve Španělsku. Pravice slaví zisk většiny, Sánchez uznal porážku",
-      "lead_raw": "V předčasných parlamentních volbách ve Španělsku podle téměř úplných výsledků zvítězila opoziční Lidová strana (PP) Alberta Núñeze Feijóa, když porazila socialisty (PSOE) dosavadního premiéra Pedra Sáncheze. Na třetím místě je nacionalistická strana Vox Santiaga Abascala, s jejímiž poslanci má PP dostatek hlasů na sestavení většinové koaliční vlády.",
-      "title_en": "Turnaround in Spain. The right celebrates gaining a majority, Sánchez concedes defeat",
-      "lead_en": "In the early parliamentary elections in Spain, according to almost complete results, the opposition People's Party (PP) of Alberto Núñez Feijó won, defeating the socialists (PSOE) of the incumbent Prime Minister Pedro Sánchez. In third place is the nationalist party Vox of Santiago Abascala, with whose MPs the PP has enough votes to form a majority coalition government.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "6f87ff8f1c5d6c358cbfb3855b4c58b848983067",
-      "fingerprint": "55709df058c29995feaee2f108d0d362f02864da",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/zamestnanci-z-ciziny-filipinci-navyseni-kvot-karel-havlicek.A261129_190055_domaci_jans",
-      "published_utc": "2026-11-29T23:00:00Z",
-      "collected_at_utc": "2026-11-30T02:32:05Z",
-      "title_raw": "Filipínci se osvědčili. Firmy chtějí více pracovníků z ciziny, žádají navýšit kvóty",
-      "lead_raw": "Zaměstnávat cizince je pro velkou část firem nutností. V některých podnicích tvoří zahraniční pracovníci dokonce většinu a bez nich by se provoz zastavil, protože kvalifikovaných lidí je na trhu stále nedostatek. Ideální zaměstnanec už ale není jen Ukrajinec, v posledních letech roste poptávka zejména po Filipíncích. Kvóty na jejich počty už nestačí, za poslední měsíce se rychle vyčerpaly. Firmy proto chtějí, aby stát kvóty zvýšil.",
-      "title_en": "Filipinos have proven themselves. Companies want more foreign workers and are demanding quota increases",
-      "lead_en": "Employing foreigners is a necessity for a large part of companies. In some companies, foreign workers even make up the majority, and without them, operations would stop because there is still a shortage of qualified people in the market. However, the ideal employee is no longer just Ukrainians; in recent years, demand has especially grown for Filipinos. The quotas are no longer sufficient for their numbers; they have quickly been exhausted in recent months. Companies therefore want the state to increase quotas.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "87be4c1b5ef67f44e0e3123e6e6b9e816156e86c",
-      "fingerprint": "64d560d9888267930fdf401d44a8e4e0c39bc2e8",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/izraelsky-kabinet-prvotni-nasazeni-mezinarodni-sily-gaza.A261129_220720_zahranicni_ikul",
-      "published_utc": "2026-11-29T21:35:00Z",
-      "collected_at_utc": "2026-11-30T02:32:05Z",
-      "title_raw": "Izrael povolil první nasazení mezinárodních sil v Gaze. Mají odzbrojit Hamás",
-      "lead_raw": "Izraelský bezpečnostní kabinet v neděli rozhodl povolit počáteční pilotní nasazení Mezinárodních stabilizačních sil (ISF) v Pásmu Gazy. Izraelské ministerstvo zahraničí to uvedlo s tím, že jejich jediným stanoveným úkolem bude odzbrojení teroristického hnutí Hamás.",
-      "title_en": "Israel has authorized the first deployment of international forces in Gaza. They are supposed to disarm Hamas",
-      "lead_en": "The Israeli security cabinet decided on Sunday to authorize the initial pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The Israeli Ministry of Foreign Affairs stated that their only assigned task will be to disarm the terrorist movement Hamas.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "741b471f7c12b5a42bf9996924254fb2e8512d4b",
-      "fingerprint": "c8ca7b00012315a42e41e30b8a54d38074448050",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/izraelsky-kabinet-schvalil-prvotni-nasazeni-mezinarodnich-sil-v-gaze-380061",
-      "published_utc": "2026-11-29T21:00:25Z",
-      "collected_at_utc": "2026-11-30T02:32:01Z",
-      "title_raw": "Izraelský kabinet schválil prvotní nasazení mezinárodních sil v Gaze",
-      "lead_raw": "Izraelský bezpečnostní kabinet v neděli rozhodl povolit počáteční pilotní nasazení Mezinárodních stabilizačních sil (ISF) v Pásmu Gazy. Podle agentury AFP to uvedlo izraelské ministerstvo zahraničí s tím, že jejich jediným stanoveným úkolem bude odzbrojení teroristického hnutí Hamás. Server The Times of Israel (ToI) napsal, že kabinet k tomuto kroku přistoupil po několikatýdenním nátlaku Spojených států.",
-      "title_en": "The Israeli cabinet approved the initial deployment of international forces in Gaza",
-      "lead_en": "The Israeli security cabinet decided on Sunday to authorize the initial pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. According to AFP, the Israeli Ministry of Foreign Affairs stated that their sole assigned task will be the disarmament of the terrorist movement Hamas. The Times of Israel (ToI) wrote that the cabinet took this step after weeks of pressure from the United States.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "72fa48d2f07f42348ef6accc10a88e3a9985e82f",
-      "fingerprint": "694c03d2813c6f40c8971ebd60113fb0edcd9a0d",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-izrael-povoli-nasazeni-mezinarodnich-stabilizacnich-sil-v-gaze-40611117",
-      "published_utc": "2026-11-29T20:45:07Z",
-      "collected_at_utc": "2026-11-30T02:32:02Z",
-      "title_raw": "Izrael povolí nasazení Mezinárodních stabilizačních sil v Gaze",
-      "lead_raw": "Izraelský bezpečnostní kabinet v neděli rozhodl povolit počáteční pilotní nasazení Mezinárodních stabilizačních sil (ISF) v Pásmu Gazy. Podle agentury AFP to uvedlo izraelské ministerstvo zahraničí s tím, že jejich jediným stanoveným úkolem bude odzbrojení teroristického hnutí Hamás. Server The Times of Israel (ToI) napsal, že kabinet k tomuto kroku přistoupil po několikatýdenním nátlaku Spojených států.",
-      "title_en": "Israel will allow the deployment of the International Stabilization Force in Gaza",
-      "lead_en": "The Israeli security cabinet decided on Sunday to authorize the initial pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. According to AFP, the Israeli Ministry of Foreign Affairs stated that their sole assigned task will be the disarmament of the terrorist movement Hamas. The Times of Israel (ToI) wrote that the cabinet took this step after weeks of pressure from the United States.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "cd4437691589b1b05396f00c4f5eae3efba6579a",
-      "fingerprint": "13fd1d5e4b827c62d8d44d8d2f8970c6c5dafedd",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/volby-volby-ve-spanelsku-vyhrala-podle-pruzkumu-opozicni-lidova-strana-40611116",
-      "published_utc": "2026-11-29T19:10:22Z",
-      "collected_at_utc": "2026-11-30T02:32:02Z",
-      "title_raw": "Volby ve Španělsku vyhrála opoziční Lidová strana. Sánchez uznal porážku",
-      "lead_raw": "V předčasných parlamentních volbách ve Španělsku zvítězila opoziční Lidová strana (PP) Alberta Núňeze Feijóa. Porazila socialisty (PSOE) dosavadního premiéra Pedra Sáncheze, který už uznal porážku. Třetí místo obsadí krajně pravicová strana Vox.",
-      "title_en": "The opposition People's Party won the elections in Spain. Sánchez conceded defeat",
-      "lead_en": "In the early parliamentary elections in Spain, the opposition People's Party (PP) of Alberto Núñez Feijó won. It defeated the Socialists (PSOE) of the incumbent Prime Minister Pedro Sánchez, who had already acknowledged defeat. The far-right party Vox took third place.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "43acdb0ed033c3af613c32e508c7572fa1c93573",
-      "fingerprint": "8ceed991133592993a5c827ac77a9f55131d6e83",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/spanele-jdou-k-volbam-poprve-od-konce-diktatury-muze-byt-ve-vlade-krajni-pravice.A261128_121329_zahranicni_bro",
-      "published_utc": "2026-11-29T19:00:00Z",
-      "collected_at_utc": "2026-11-29T20:05:29Z",
-      "title_raw": "Pryč! křičeli na Sáncheze u urny. Volby ve Španělsku trhaly rekordy",
-      "lead_raw": "Miliony Španělů v neděli zamířily k předčasným parlamentním volbám, které provázel výrazně větší zájem než při minulém hlasování. Hlavními tématy byly dostupnost bydlení a životní náklady. Volby představují referendum o vládě levicového premiéra Pedra Sáncheze a mohou poprvé od konce Frankovy diktatury v roce 1975 přivést krajní pravici do vládní koalice.",
-      "title_en": "Away! they shouted at Sánchez at the ballot box. Elections in Spain broke records",
-      "lead_en": "Millions of Spaniards headed to early parliamentary elections on Sunday, which attracted significantly more interest than in the previous vote. The main topics were housing affordability and the cost of living. The elections represent a referendum on the government of left-wing Prime Minister Pedro Sánchez and may bring the far right into a governing coalition for the first time since the end of Franco's dictatorship in 1975.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "d3f1c00dbcc429239e586bc133b3b214c2be3b4c",
-      "fingerprint": "1acd70a8750f27cf63f6df4d4b15454b40475d86",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/euro-7-se-zameruje-na-pevne-castice-kontrolovat-bude-brzdy-a-pneumatiky-380053",
-      "published_utc": "2026-11-29T18:17:34Z",
-      "collected_at_utc": "2026-11-29T20:05:26Z",
-      "title_raw": "Euro 7 se zaměřuje na pevné částice. Kontrolovat bude brzdy a pneumatiky",
-      "lead_raw": "Emisní limity pro auta se od neděle rozšiřují, už nebudou jenom o tom, co vychází z výfuku. Evropská norma Euro 7 zavádí také kontrolu pevných částic uvolňovaných z brzd a pneumatik. V současnosti platí pouze pro nově schvalované vozy, za rok i pro ty už vyrobené a prodávané. Stávajících aut se netýká. Předpis má přispět ke snížení znečištění životního prostředí dopravou. Právě ta automobilová patří mezi hlavní producenty skleníkových plynů. V Evropě odpovídá za pětinu jejich produkce. Množství – i díky snaze EU – ale klesá.",
-      "title_en": "Euro 7 focuses on solid particles. It will check brakes and tires",
-      "lead_en": "Emission limits for cars will be expanded starting Sunday; they will no longer be just about what comes out of the exhaust. The European Euro 7 standard also introduces control of particulate matter released from brakes and tires. Currently, it applies only to newly approved cars, and next year also to those already manufactured and sold. It does not apply to existing cars. The regulation aims to help reduce environmental pollution caused by transport. Automotive pollution is among the main producers of greenhouse gases. In Europe, it accounts for one-fifth of their production. However, the amount – partly thanks to the EU's efforts – is decreasing.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "1cf90053bd9ef86ea32f4070ea781e1d3f6520ff",
-      "fingerprint": "724843a201bc3938652dc7fcf882eebc90deb68f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-putin-naridil-ponorkam-pripravit-se-na-utoky-po-celem-svete-40611096",
-      "published_utc": "2026-11-29T17:24:03Z",
-      "collected_at_utc": "2026-11-29T20:05:27Z",
-      "title_raw": "Putin nařídil ponorkám připravit se na útoky po celém světě",
-      "lead_raw": "Ruský vůdce Vladimir Putin v pátek prohlásil, že je nutné zdokonalit výzbroj ponorek tak, aby ruské námořnictvo mohlo plnit bojové mise kdekoli ve světě. Mezi úkoly námořnictva zmínil boj proti nepřátelským námořním seskupením a zničení nepřátelských strategických objektů, informoval server Agenstvo. Podle něj takové vymezení úkolů daleko přesahuje rámec války s Ukrajinou a vypadá jako příprava na vážnější konflikty.",
-      "title_en": "Putin ordered submarines to prepare for attacks around the world",
-      "lead_en": "Russian leader Vladimir Putin stated on Friday that it is necessary to improve submarine armament so that the Russian Navy can carry out combat missions anywhere in the world. Among the navy's tasks, he mentioned fighting enemy naval formations and destroying enemy strategic targets, reported the Agenstvo website. According to him, such a definition of tasks far exceeds the scope of the war with Ukraine and looks like preparation for more serious conflicts.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "56a49f755b14d2cbc171fcea78fdd8ebd1c12247",
-      "fingerprint": "ac5f9e922fbf28d7b77a1a5e97123c89b52c6905",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-snad-trump-prijde-s-mirovym-planem-za-ktery-nebude-platit-jen-ukrajina-40611081",
-      "published_utc": "2026-11-29T16:00:56Z",
-      "collected_at_utc": "2026-11-29T20:05:27Z",
-      "title_raw": "Zelenskyj: Snad Trump přijde s mírovým plánem, za který nebude platit jen Ukrajina",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj prohlásil, že doufá, že jeho americký protějšek bude stále hledat způsoby, jak ukončit ruskou válku na Ukrajině, aniž by za to musela platit pouze Ukrajina. Řekl to v rozhovoru pro stanici Al-Džazíra.",
-      "title_en": "Zelenskyy: Hopefully Trump will come up with a peace plan that won't be paid for only by Ukraine",
-      "lead_en": "Ukrainian President Volodymyr Zelensky stated that he hopes his American counterpart will continue to seek ways to end the Russian war in Ukraine without Ukraine having to pay for it alone. He said this in an interview with Al Jazeera.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "1e0cb50bf7bef276500289c770c4619c144c506e",
-      "fingerprint": "5560348b6f646f13a0c603f275d7b0d74b4b3b70",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-rusko-zvysi-dovoz-pohonnych-hmot-ze-zahranici-uvedl-ministr-energetiky-40611097",
-      "published_utc": "2026-11-29T15:21:40Z",
-      "collected_at_utc": "2026-11-29T20:05:27Z",
-      "title_raw": "Rusko zvýší dovoz pohonných hmot ze zahraničí, uvedl ministr energetiky",
-      "lead_raw": "Rusko se v důsledku ukrajinských útoků potýká s nedostatkem paliv, připustil podle státní tiskové agentury TASS ministr energetiky Alexandr Novak. Země proto navýší dovoz paliv ze zahraničí.",
-      "title_en": "Russia will increase fuel imports from abroad, said the Minister of Energy",
-      "lead_en": "Russia is facing fuel shortages as a result of Ukrainian attacks, Energy Minister Alexander Novak admitted, according to the state news agency TASS. Therefore, the country will increase fuel imports from abroad.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "75533232ffc93e57dcdc210f560327bd1d5377c2",
-      "fingerprint": "7925ad94de260794f5ea1c99f35579877db7fdf4",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/rusko-palivo-dovoz-valka-rafinerie-ukrajina.A261129_152617_zahranicni_dtt",
-      "published_utc": "2026-11-29T14:40:00Z",
-      "collected_at_utc": "2026-11-29T20:05:29Z",
-      "title_raw": "Rusko zvýší dovoz paliva z ciziny. Nedostatek existuje, přiznal ministr",
-      "lead_raw": "Rusko navýší dovoz pohonných hmot ze zahraničí, uvedl v neděli ministr energetiky Alexandr Novak. Připustil, že se země v důsledku ukrajinských útoků potýká s nedostatkem paliv.",
-      "title_en": "Russia will increase fuel imports from abroad. The shortage exists, admitted the minister",
-      "lead_en": "Russia will increase fuel imports from abroad, Energy Minister Alexander Novak said on Sunday. He admitted that the country is facing fuel shortages due to Ukrainian attacks.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "ab1d336d7e269976bf703c427e3e93a6fafc9536",
-      "fingerprint": "8b8e5fff350de7eebca5af84a1bb715565c6a7e7",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/tady-by-se-stretlo-nato-s-ruskem-jak-znate-pobalti.Q261127_004653_zpravodaj_kha",
-      "published_utc": "2026-11-29T13:31:00Z",
-      "collected_at_utc": "2026-11-29T20:05:29Z",
-      "title_raw": "Tady by se střetlo NATO s Ruskem. Jak znáte Pobaltí?",
-      "lead_raw": "Jak už léta upozorňují politici i odborníci, po Ukrajině by si ruský diktátor Vladimir Putin mohl chtít přivlastnit také Pobaltí. Hrozby, které takové rozhodnutí často předcházejí, z Kremlu přicházejí stále častěji. Naposledy se týkaly lodí a hraničních přechodů. Víte, na kterou zemi teď šéf Kremlu dští síru? A co vlastně víte o Pobaltí jako takovém? Zkuste si náš kvíz a uvidíte.",
-      "title_en": "This would be a clash between NATO and Russia. How do you know the Baltics?",
-      "lead_en": "As politicians and experts have been pointing out for years, after Ukraine, Russian dictator Vladimir Putin might also want to claim the Baltics. Threats that often precede such a decision are coming from the Kremlin more and more frequently. Most recently, they concerned ships and border crossings. Do you know which country the Kremlin chief is currently spraying sulfur on? And what do you actually know about the Baltics as such? Try our quiz and see.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "6e8c7119311a64e0d1c34d77f5bfca5276c6ec45",
-      "fingerprint": "baa3009940b8fc8ca5710c447d79b87d37de1fa2",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/kontroverzni-rusky-zpevak-v-praze-nevystoupi-slo-jen-o-rezervaci-je-pro-nas_2611291006_bod",
-      "published_utc": "2026-11-29T13:06:00Z",
-      "collected_at_utc": "2026-11-29T20:05:24Z",
-      "title_raw": "‚Vše jsme promysleli, koncert se neuskuteční.‘ Kontroverzní ruský zpěvák v klubu Distrikt nevystoupí",
-      "lead_raw": "Začátkem prosince měl v žižkovském klubu Distrikt vystoupit ruský rapper Scally Milano známý svými kontroverzními názory a texty, ve kterých používá prvky násilí a rasismu. Navíc patří k umělcům, kteří schvalují ruskou agresi na Ukrajině. Klub v neděli v reakci na otázky webu iROZHLAS oznámil, že akce v jeho prostorách nakonec neproběhne.",
-      "title_en": "'We have thought everything through, the concert will not take place.' Controversial Russian singer will not perform at the Distrikt club",
-      "lead_en": "At the beginning of December, Russian rapper Scally Milano, known for his controversial views and lyrics involving elements of violence and racism, was supposed to perform at the Žižkov club Distrikt. Moreover, he is among the artists who approve of Russian aggression in Ukraine. On Sunday, the club announced in response to questions from the iROZHLAS website that the event will ultimately not take place in its premises.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "22b405a67079bd4b54886157e4bf423b1363c5fa",
-      "fingerprint": "ba9bfbf20dfc647401e57c158ccc38969402b4a7",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajinske-drony-toljatti-samarska-oblast-utok-podnik.A261129_103651_zahranicni_dtt",
-      "published_utc": "2026-11-29T12:20:00Z",
-      "collected_at_utc": "2026-11-29T20:05:29Z",
-      "title_raw": "Masivní dronový úder na Rusko. Obrana hlásí přes tisíc sestřelů, hoří podniky",
-      "lead_raw": "Ruská protivzdušná obrana v noci na neděli sestřelila přes 1000 ukrajinských dronů, uvedlo ministerstvo obrany. Ukrajina, která se pátým rokem brání rozsáhlé ruské invazi, oznámila útok na průmyslový podnik ve městě Toljatti v Samarské oblasti.",
-      "title_en": "Massive drone strike on Russia. Defense reports over a thousand shootdowns, businesses are burning",
-      "lead_en": "Russian air defense shot down over 1,000 Ukrainian drones overnight into Sunday, the Ministry of Defense said. Ukraine, which has been defending itself against a large-scale Russian invasion for five years, announced an attack on an industrial enterprise in the city of Tolyatti in the Samara region.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 18,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry",
-          "air_defense",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "24b7af3897adb801fda51c70a5c83bfc4c68dc58",
-      "fingerprint": "6c1fe2e3270aff79c0712c52db31afe537c1f371",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/evropa-mela-byt-v-jednani-s-ruskem-jednotna-mini-pavel-varuje-pred-izolaci-ceska_2611291237_bod",
-      "published_utc": "2026-11-29T11:37:00Z",
-      "collected_at_utc": "2026-11-29T20:05:24Z",
-      "title_raw": "Evropa by měla být v jednání s Ruskem jednotná, míní Pavel. Zůnovo působení vidí jako destruktivní",
-      "lead_raw": "Evropské země by se měly shodnout na základních parametrech jednání s Ruskem a na podobě evropského bezpečnostního uspořádání po skončení války na Ukrajině. Se společnou pozicí by následně měly sebevědomě přistoupit k jednání nejen s Ruskem, ale i se Spojenými státy. V Nedělní debatě České televize (ČT) to řekl prezident Petr Pavel. Rovněž zmínil, že považuje působení ministra obrany Zůny za destruktivní.",
-      "title_en": "Europe should be united in dealings with Russia, Pavel believes. He sees Zún's actions as destructive",
-      "lead_en": "European countries should agree on the basic parameters of negotiations with Russia and on the form of the European security arrangement after the end of the war in Ukraine. With a common position, they should then confidently approach negotiations not only with Russia but also with the United States. President Petr Pavel said this in the Sunday debate on Czech Television (ČT). He also mentioned that he considers Defense Minister Zůna's actions destructive.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "53552050795b8d7a427b3f1c364d65f00815f0d6",
-      "fingerprint": "515f01cc10e456a788ca7808297b22dbaf5191e5",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pusobeni-zuny-v-cele-obrany-je-destruktivni-a-skodi-cesku-rekl-pavel-380052",
-      "published_utc": "2026-11-29T11:34:47Z",
-      "collected_at_utc": "2026-11-29T20:05:26Z",
-      "title_raw": "Zůna v čele obrany dle Pavla škodí Česku. Okamura kritiku označil za pochvalu práce SPD",
-      "lead_raw": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v Nedělní debatě. Zdůvodnil to Zůnovými personálními kroky i jeho postojem k Ukrajině. Vidí za tím vliv vládního hnutí SPD, které Zůnu do vlády nominovalo. Šéf SPD Tomio Okamura uvedl, že chápe prezidentovu kritiku působení Zůny jako pochvalu práce SPD, Zůna se brání výsledky rozvoje armády. V rozhovoru, který vedla Jana Peroutková, prezident hovořil také o podpoře Ukrajiny.",
-      "title_en": "According to Pavel, Zůna leading the defense harms the Czech Republic. Okamura called the criticism a praise of SPD's work",
-      "lead_en": "President Petr Pavel perceives Jaromír Zůna's (SPD) leadership of the Ministry of Defense recently as destructive and harmful to the Czech Republic. He stated this in the Sunday debate. He justified it by Zůna's personnel decisions and his stance on Ukraine. He sees the influence of the SPD government movement, which nominated Zůna to the government. SPD leader Tomio Okamura said he understands the president's criticism of Zůna's actions as praise of SPD's work, while Zůna defends himself against the results of the army's development. In the interview conducted by Jana Peroutková, the president also spoke about support for Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 24,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "f22bb2ff6b1a325433e1d0ceb20ac562a7ce33cf",
-      "fingerprint": "cbb97c14ab370a9d26c9eca455a9ee9ba639cb99",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/pavel-rusko-chce-ovladat-cast-evropy-v-niz-zijeme-nejednotnost-lidru-je-chyba.A261129_091554_domaci_meli",
-      "published_utc": "2026-11-29T11:34:00Z",
-      "collected_at_utc": "2026-11-29T11:38:51Z",
-      "title_raw": "Zůnovy kroky jsou destruktivní, škodí České republice, prohlásil Pavel",
-      "lead_raw": "Prezident Petr Pavel v Nedělní debatě České televize odmítl kritiku části evropských lídrů, podle nichž je výzva německého kancléře Friedricha Merze k pokrytí schodku ukrajinského rozpočtu vydíráním. Takové označení je podle hlavy státu přehnané a Merz má právo „mluvit do toho, jak jsou tyto peníze utráceny“. Pavel se v pořadu vyjádřil také k celkové podpoře Ukrajiny či k hrozbě, které Evropa čelí ze strany Ruska.",
-      "title_en": "Zůn's actions are destructive and harm the Czech Republic, Pavel declared",
-      "lead_en": "President Petr Pavel rejected criticism from some European leaders in the Sunday debate on Czech Television, who said that German Chancellor Friedrich Merz's call to cover Ukraine's budget deficit is blackmail. According to the head of state, such a label is exaggerated and that Merz has the right to \"have a say in how this money is spent.\" Pavel also commented on the overall support for Ukraine and the threat Europe faces from Russia.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 2,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "7a2505740a1131d0a47aa84927477c1d2607f786",
-      "fingerprint": "136e0f9eb55aa5f4ca06464698c9a60ff0369fca",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-pavel-pusobeni-ministra-zuny-je-destruktivni-a-skodi-ceske-republice-40611073",
-      "published_utc": "2026-11-29T11:25:23Z",
-      "collected_at_utc": "2026-11-29T11:38:49Z",
-      "title_raw": "Pavel: Působení ministra Zůny je destruktivní a škodí České republice",
-      "lead_raw": "„Působení ministra obrany Jaromíra Zůny (za SPD) vnímám jako destruktivní a jako škodící České republice,“ uvedl prezident Petr Pavel v Nedělní debatě České televize. Vadí mu politika SPD a její odmítavý postoj k podpoře Ukrajiny.",
-      "title_en": "Pavel: Minister Zůna's actions are destructive and harm the Czech Republic",
-      "lead_en": "\"I perceive the actions of Defense Minister Jaromír Zůna (for SPD) as destructive and harmful to the Czech Republic,\" said President Petr Pavel in the Sunday debate on Czech Television. He objects to SPD's policy and its dismissive stance on supporting Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "c61077dd12bac40edac84c65a09604a27efe9e84",
-      "fingerprint": "2187a4b368083d5647c8457aaa211a6226c94e39",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-sef-izraelske-arabske-strany-abbas-poprve-oznacil-hamas-za-teroristickou-organizaci-40611062",
-      "published_utc": "2026-11-29T10:38:41Z",
-      "collected_at_utc": "2026-11-29T11:38:49Z",
-      "title_raw": "Šéf izraelské arabské strany Abbás poprvé označil Hamás za teroristickou organizaci",
-      "lead_raw": "Předseda izraelské arabské strany Ra’am Mansúr Abbás vůbec poprvé označil hnutí Hamás za teroristickou organizaci. Informovala o tom izraelská média s tím, že tak učinil v předloženém návrhu zákona, jehož je on sám signatářem. Řekl to v rozhovoru pro Kanál 12.",
-      "title_en": "The head of the Israeli Arab party, Abbas, designated Hamas as a terrorist organization for the first time",
-      "lead_en": "The chairman of the Israeli Arab Party Ra'am, Mansour Abbas, for the very first time labeled Hamas a terrorist organization. Israeli media reported that he did so in a proposed law he himself signed. He said this in an interview with Channel 12.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "dd77cd6859ec1f7b8da95d170434d9492306473d",
-      "fingerprint": "42be5c90cadfaf8d498b70b7253473733d0e8cdd",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-ukrajine-po-ruskych-utocich-zemreli-dva-lide-uderum-udajne-celil-podnik-v-toljatti-380050",
-      "published_utc": "2026-11-29T10:07:06Z",
-      "collected_at_utc": "2026-11-29T20:05:26Z",
-      "title_raw": "Ruské údery si vyžádaly čtyři oběti. Kyjev zasáhl podnik v Toljatti",
-      "lead_raw": "Ukrajinské úřady uvedly, že při ruských úderech na Záporoží a Oděsu zemřeli v noci na neděli dva lidé a další byli zraněni. Dvě oběti pak hlásí Vinnycja ve středu země. Agresor vypustil na Ukrajinu celkem 140 bezpilotních letounů, uvedlo letectvo. Moskva v úderech pokračuje i během neděle, kdy zasáhla Charkov. Rusko tvrdí, že jeho protivzdušná obrana sestřelila přes tisíc ukrajinských dronů. Kyjev oznámil zásah průmyslového podniku ve městě Toljatti v Samarské oblasti.",
-      "title_en": "Russian strikes claimed four lives. Kyiv hit a facility in Tolyatti",
-      "lead_en": "Ukrainian authorities stated that two people died and others were injured in Russian strikes on Zaporizhzhia and Odesa overnight into Sunday. Vinnytsia reported two casualties in the center of the country. The aggressor launched a total of 140 drones into Ukraine, the air force said. Moscow continued strikes on Sunday, when it struck Kharkiv. Russia claims its air defense shot down over a thousand Ukrainian drones. Kyiv announced an industrial enterprise strike in the city of Tolyatti in the Samara region.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "air_defense",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "396288dc16e848a79ec964e6fe1526041b434085",
-      "fingerprint": "a923e862d4487643a98fb5927f782dc1ace0ab59",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ve-spanelsku-zacaly-predcasne-parlamentni-volby-321781",
-      "published_utc": "2026-11-29T09:09:07Z",
-      "collected_at_utc": "2026-11-29T20:05:28Z",
-      "title_raw": "Ve Španělsku se konají předčasné parlamentní volby",
-      "lead_raw": "Španělé volí v předčasných parlamentních volbách, které oznámil premiér Pedro Sánchez poté, co parlament neschválil vládní dekrety na lepší ochranu nájemníků. Průzkumy předpokládají těsný souboj socialistů a opozičních lidovců.",
-      "title_en": "Early parliamentary elections are held in Spain",
-      "lead_en": "Spaniards are voting in early parliamentary elections announced by Prime Minister Pedro Sánchez after the parliament failed to approve government decrees aimed at better protecting tenants. Polls predict a close contest between the socialists and the opposition Christian Democrats.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "15b2743bc3a9851ced05d0593e7e786e76b8fa79",
-      "fingerprint": "5cdebdb41eaf6810ac17a5a6f7e3a0e847436178",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-uderili-na-obri-prumyslovy-komplex-v-toljatti-40611058",
-      "published_utc": "2026-11-29T08:37:20Z",
-      "collected_at_utc": "2026-11-29T11:38:49Z",
-      "title_raw": "Ukrajinci udeřili na obří průmyslový komplex v Toljatti",
-      "lead_raw": "Ukrajinská armáda v noci na neděli zaútočila na petrochemický komplex ve městě Toljatti v Samarské oblasti, který vyrábí palivo pro ruské taktické a balistické rakety. Informovala o tom média. Gubernátor oblasti Vjačeslav Fedoriščev útok na region potvrdil.",
-      "title_en": "Ukrainians struck a huge industrial complex in Tolyatti",
-      "lead_en": "The Ukrainian army attacked a petrochemical complex in the city of Tolyatti in the Samara region overnight, which produces fuel for Russian tactical and ballistic missiles. This was reported by the media. Regional governor Vyacheslav Fedorishchev confirmed the attack on the region.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "951355d6b139a1d0e5f2966487fb34e211d5af7d",
-      "fingerprint": "78f017c4fb1d323c5c71679b0f2ec3b849311a7f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-utoky-na-zaporozi-a-odesu-si-vyzadaly-dva-mrtve-321780",
-      "published_utc": "2026-11-29T08:05:05Z",
-      "collected_at_utc": "2026-11-29T11:38:50Z",
-      "title_raw": "Ruské útoky na Záporoží a Oděsu si vyžádaly dva mrtvé",
-      "lead_raw": "Při nočních ruských útocích na Záporoží a Oděsu zemřeli dva lidé a další utrpěli zranění. Rusko současně oznámilo, že jeho protivzdušná obrana sestřelila přes tisíc ukrajinských dronů.",
-      "title_en": "Russian attacks on Zaporizhzhia and Odesa have claimed two lives",
-      "lead_en": "Two people died and others were injured in night Russian attacks on Zaporizhzhia and Odesa. At the same time, Russia announced that its air defense shot down over a thousand Ukrainian drones.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "air_defense",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "0f542da7d8fc638e9682ec16b384c5d599c71bf8",
-      "fingerprint": "9da754ac1e8c8646b58838f3f0a615c67ba14c7d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-valka-radio-propaganda.A261125_145446_zahranicni_dtt",
-      "published_utc": "2026-11-29T08:00:00Z",
-      "collected_at_utc": "2026-11-29T11:38:51Z",
-      "title_raw": "Ruský rock proložený návodem, jak se vzdát. Ukrajinci vysílají do ruských zákopů",
-      "lead_raw": "Ukrajina se snaží podkopat morálku ruských vojáků neobvyklou zbraní: rádiem. Místo propagandy hraje známé ruské hity a protiválečné písně proložené výzvami ke kapitulaci. Vysílání má v okupovaných oblastech i blízko fronty nepřátele přesvědčit, že další boj nemá smysl.",
-      "title_en": "Russian rock interspersed with instructions on how to surrender. Ukrainians send into Russian trenches",
-      "lead_en": "Ukraine is trying to undermine the morale of Russian soldiers with an unusual weapon: radio. Instead of propaganda, it plays well-known Russian hits and anti-war songs interspersed with calls for surrender. The broadcast aims to convince the enemy in occupied areas and near the front lines that further fighting is pointless.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 10,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "6e7e549ddae2b901f5c0d40cd8ed1e4fe5a2f6c7",
-      "fingerprint": "87c3cfa6541ea95a946f89ce7d3c014d2b6e89a6",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/komentare-komentar-moderni-otroctvi-je-i-v-cr-alex-svamberk-40611048",
-      "published_utc": "2026-11-29T07:00:00Z",
-      "collected_at_utc": "2026-11-29T11:38:49Z",
-      "title_raw": "KOMENTÁŘ: Moderní otroctví je i v ČR - Alex Švamberk",
-      "lead_raw": "Otřesný případ šestnáctileté Ukrajinky, která přišla o ruku, když čistila stroj, protože ho jiná zaměstnankyně spustila, není jen ukázkou flagrantního podceňování bezpečnosti práce, kdy dívka neprodělala ani povinné školení. Především ukazuje, že i u nás existuje moderní otroctví, ač se o něm nemluví.",
-      "title_en": "COMMENTARY: Modern slavery exists even in the Czech Republic - Alex Švamberk",
-      "lead_en": "The shocking case of a sixteen-year-old Ukrainian girl who lost her arm while cleaning a machine because another employee started it is not just a demonstration of flagrant underestimation of occupational safety, where the girl did not even undergo mandatory training. Above all, it shows that modern slavery exists here too, even though it is not talked about.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
     }
   ],
   "topic": "foreign_affairs"

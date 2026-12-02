@@ -1,9 +1,184 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-01T05:36:21Z",
-  "count": 19,
+  "updated_at_utc": "2026-12-02T01:36:14Z",
+  "count": 14,
   "articles": [
+    {
+      "id": "68ae55c591615d5e305ad8aaeadbfce304a041c6",
+      "fingerprint": "0cc2e0320c87fbcf71bd78707116fe77b1592a02",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruska-produkce-ropy-prudce-klesa-putin-chce-stavet-nove-rafinerie-na-sibiri-380104",
+      "published_utc": "2026-12-01T17:00:00Z",
+      "collected_at_utc": "2026-12-02T01:35:06Z",
+      "title_raw": "Ruská produkce ropy prudce klesá, Putin chce stavět nové rafinerie na Sibiři",
+      "lead_raw": "Produkce ropy v Rusku zaznamenala od konce října pokles přibližně na polovinu objemu, což zároveň představuje nejnižší hodnotu za více než 20 let, píše Bloomberg s odkazem na norskou analytickou společnost Rystad Energy. Stojí za tím přesné údery na rafinerie ze strany Ukrajiny, která se již téměř pět let brání plnohodnotné invazi Moskvy. Negativní vliv úderů zaznamenávají Rusové na čerpacích stanicích, někde dokonce tankují benzin z Egypta. Šéf Kremlu Vladimir Putin chce situaci vyřešit výstavbou nových rafinerií na Sibiři, podle experta by to však trvalo několik let.",
+      "title_en": "Russian oil production is sharply declining, Putin wants to build new refineries in Siberia",
+      "lead_en": "Oil production in Russia has dropped to about half since the end of October, marking the lowest level in more than 20 years, Bloomberg writes, citing the Norwegian analytical company Rystad Energy. This is due to precise strikes on refineries by Ukraine, which has been resisting a full-scale Moscow invasion for almost five years. Russians are noting a negative impact of the strikes at gas stations, and in some places, they are even refueling with gasoline from Egypt. Kremlin chief Vladimir Putin wants to resolve the situation by building new refineries in Siberia, but according to an expert, this would take several years.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 18,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 18,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:35:14Z"
+    },
+    {
+      "id": "12d4d258329ec9ac767b4ae053f6e1ea41f5497b",
+      "fingerprint": "fc13b5fd44629369ee0deb74250fc573eb507f1c",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-naftu-a-benzin-ve-stredu-vzrostou-o-jednotky-haleru/2908791",
+      "published_utc": "2026-12-01T13:10:00Z",
+      "collected_at_utc": "2026-12-02T01:35:05Z",
+      "title_raw": "Cenové stropy na naftu a benzin ve středu vzrostou o jednotky haléřů",
+      "lead_raw": "Praha - Cenové stropy na pohonné hmoty, které denně stanovuje stát, ve středu opět mírně vzrostou. Maximální cena nafty oproti dnešku stoupne o tři haléře na rovných 43 korun za litr. Zdraží rovněž i...",
+      "title_en": "Price caps on diesel and gasoline will increase by a few haléřů on Wednesday",
+      "lead_en": "Prague - The price caps on fuels, which the state sets daily, will rise slightly again on Wednesday. The maximum diesel price will increase by three haléřů compared to today, reaching exactly 43 crowns per liter. It will also increase...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-02T01:36:13Z"
+    },
     {
       "id": "96025a39d5904682c0fb68e2b4d32a4854024ce9",
       "fingerprint": "4447a946dd5437770830ff8b6bf9c804bf075813",
@@ -1045,495 +1220,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-11-30T13:06:35Z"
-    },
-    {
-      "id": "a8d778d58e378342150b5d3c7efa6abfc2e8cb18",
-      "fingerprint": "5de12cd287db19a4f40cda355c9924b6af27da36",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/eru-predstavi-regulovanou-cast-ceny-elektriny-a-plynu-pro-pristi-rok/2908548",
-      "published_utc": "2026-11-29T23:05:00Z",
-      "collected_at_utc": "2026-11-30T02:31:59Z",
-      "title_raw": "ERÚ představí regulovanou část ceny elektřiny a plynu pro příští rok",
-      "lead_raw": "Praha - Energetický regulační úřad (ERÚ) dnes představí regulovanou část cen elektřiny a plynu pro příští rok. V regulovaných cenách, které tvoří část konečné ceny pro odběratele, se podle analytiků zřejmě...",
-      "title_en": "ERÚ will present the regulated part of electricity and gas prices for next year",
-      "lead_en": "Prague - The Energy Regulatory Office (ERÚ) will today present the regulated part of electricity and gas prices for next year. According to analysts, the regulated prices, which form part of the final price for consumers, are likely...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 24,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices",
-          "energy_regulation"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_regulation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T02:32:07Z"
-    },
-    {
-      "id": "2257fc2b637263068fe94a04a5529e7b03912b2e",
-      "fingerprint": "9accb72a0e4d3a114cc008aae2b2ca67886505a4",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/datacentra-usa-zakon-demokrate-kritika-trump.A261125_162423_zahranicni_meli",
-      "published_utc": "2026-11-29T18:24:00Z",
-      "collected_at_utc": "2026-11-29T20:05:29Z",
-      "title_raw": "Zaplaví USA datacentra? Klíčový zákon štěpí demokraty a vzbuzuje obavy",
-      "lead_raw": "Výstavba infrastruktury se ve Spojených státech stává v době drahých energií stále palčivějším tématem. Sněmovna reprezentantů příští týden rozhodne o zásadní legislativě, která by investorům výrazně usnadnila budování dolů, elektráren či plynovodů napříč federálními pozemky. Americkou krajinu by však mohly zahltit datacentra, kterých se stále více Američanů obává.",
-      "title_en": "Will the USA flood data centers? A key law divides Democrats and raises concerns",
-      "lead_en": "Infrastructure construction is becoming an increasingly pressing issue in the United States amid times of expensive energy. The House of Representatives will decide next week on crucial legislation that would significantly ease investors' construction of mines, power plants, or pipelines across federal lands. However, the American landscape could be overwhelmed by data centers, which more and more Americans fear.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "natural_gas"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "dc40f3416180ea3928087f6f11bccdfb26af9fd0",
-      "fingerprint": "026fe8ea7c2666700495ecd0e68054f11085ac1d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/cinsky-boom-elektrickych-kamionu-zvysuje-poptavku-po-lithiu-pomaha-draha-ropa.A261124_131024_eko-zahranicni_ven",
-      "published_utc": "2026-11-29T16:00:00Z",
-      "collected_at_utc": "2026-11-29T20:05:29Z",
-      "title_raw": "Čínský boom elektrických kamionů zvyšuje poptávku po lithiu. Pomáhá drahá ropa",
-      "lead_raw": "Rostoucí ceny ropy zrychlují přechod čínských dopravců na elektrické kamiony. Jejich prodeje letos výrazně rostou a vytvářejí nový zdroj poptávky po lithiu, klíčové surovině pro výrobu baterií. Pro trh, který se potýká s obavami z nadbytečné nabídky, jde o nečekaně pozitivní zprávu. Zatím však tento trend nedokáže zvrátit pokles cen suroviny.",
-      "title_en": "China's electric truck boom is increasing demand for lithium. Expensive oil helps",
-      "lead_en": "Rising oil prices are accelerating the transition of Chinese carriers to electric trucks. Their sales are growing significantly this year, creating a new source of demand for lithium, a key raw material for battery production. For a market struggling with concerns about oversupply, this is unexpectedly positive news. So far, however, this trend has not been reversed by the drop in raw material prices.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "critical_minerals"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "critical_minerals",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:30Z"
-    },
-    {
-      "id": "8df27f5ee841ff49fea737c1adba6d317e72ec2d",
-      "fingerprint": "b57e06bdc69f8b6c9a94c3d6d67ee767ed9c4696",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-v-hormuzskem-prulivu-narazily-na-miny-dva-ropne-tankery-tvrdi-iran-321787",
-      "published_utc": "2026-11-29T11:59:48Z",
-      "collected_at_utc": "2026-11-29T20:05:28Z",
-      "title_raw": "V Hormuzském průlivu narazily na miny dva ropné tankery, tvrdí Írán",
-      "lead_raw": "Íránské revoluční gardy informovaly o dalších plavidlech, která v Hormuzském průlivu narazila na námořní miny. Šlo o dva tankery, přičemž jeden z nich převážel přes dva miliony barelů ropy. Bližší podrobnosti gardy neuvedly.",
-      "title_en": "Iran claims two oil tankers hit mines in the Strait of Hormuz",
-      "lead_en": "The Iranian Revolutionary Guards reported other vessels that encountered naval mines in the Strait of Hormuz. These were two tankers, one of which was carrying over two million barrels of oil. The guards did not provide further details.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T20:05:31Z"
-    },
-    {
-      "id": "43783945b5cd30df18d33300a30275dec65bba7d",
-      "fingerprint": "969ec08e9a2595cb5d07b185cd970f8f7e79ad01",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/svetylka-tolik-elektriny-nespotrebuji-uspornost-resi-o-adventu-v-ostravskem_2611291208_brz",
-      "published_utc": "2026-11-29T11:08:00Z",
-      "collected_at_utc": "2026-11-29T11:38:46Z",
-      "title_raw": "Světýlka tolik elektřiny nespotřebují. Úspornost řeší o adventu v ostravském centru, nejvíc ovlivňuje počasí",
-      "lead_raw": "Advent je tady a skoro se zdá, že města po celém Česku mezi sebou soutěží, které z nich rozsvítí více vánočních světel a dekorací. Ostrava není výjimkou. Elektřiny ale moc nespotřebují, všechny jsou to úsporné LED žárovky. Vánoční spotřebu tak nejvíc zvyšují jiné městské atrakce, jako třeba uměle chlazené kluziště nebo vyhlídkové kolo.",
-      "title_en": "The lights don't consume as much electricity. Energy-saving is addressed during Advent in the center of Ostrava, mostly influenced by the weather",
-      "lead_en": "Advent is here, and it almost seems that cities all over the Czech Republic are competing to see which of them will light up more Christmas lights and decorations. Ostrava is no exception. However, they don't consume much electricity; all are energy-saving LED bulbs. Christmas consumption is therefore most increased by other city attractions, such as artificially cooled ice rinks or observation wheels.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
-    },
-    {
-      "id": "3312216d7f62b3ccdb777144b77752e633b9d043",
-      "fingerprint": "6ebf10ddd00447bf9524fac0b94b893d3229364a",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/khnp-considers-hyundai-and-samsung-dukovany-construction-work-8903869",
-      "published_utc": "2026-11-29T06:42:00Z",
-      "collected_at_utc": "2026-11-29T11:38:53Z",
-      "title_raw": "KHNP considers Hyundai and Samsung for Dukovany construction work",
-      "lead_raw": "KHNP considers Hyundai and Samsung for Dukovany construction work",
-      "title_en": "KHNP considers Hyundai and Samsung for Dukovany construction work",
-      "lead_en": "KHNP considers Hyundai and Samsung for Dukovany construction work",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5
-    },
-    {
-      "id": "26356f03b2ff36eeec57eaf8a065954accd37259",
-      "fingerprint": "9bc962c51d5131b7408b71bb87ba3fe2302cfff7",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/plzen/zpravy/zcu-vedkyne-jaderna-energetika-vyzkum-oceneni-jana-jirickova-fakulta-rad.A260515_933150_plzen-zpravy_vb",
-      "published_utc": "2026-11-29T06:34:04Z",
-      "collected_at_utc": "2026-11-29T11:38:51Z",
-      "title_raw": "Plzeňská odbornice na jadernou energetiku získala prestižní francouzský řád",
-      "lead_raw": "Jana Jiřičková z Fakulty elektrotechnické Západočeské univerzity v Plzni (FEL ZČU) získala francouzský Řád akademických palem v hodnosti rytířky. Významné ocenění obdržela za výzkum jaderných technologií, přípravu budoucích odborníků i rozvoj česko-francouzské spolupráce. Vyznamenání jí v pondělí předal francouzský velvyslanec Stéphan Crouzata.",
-      "title_en": "The Plzeň expert in nuclear energy received the prestigious French order",
-      "lead_en": "Jana Jiřičková from the Faculty of Electrical Engineering at the University of West Bohemia in Pilsen (FEL ZČU) received the French Order of Academic Palms with the rank of Knight. She received a significant award for research on nuclear technologies, training future experts, and developing Czech-French cooperation. The award was presented to her on Monday by the French ambassador Stéphan Crouzata.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [
-          "nuclear_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [
-          {
-            "concept": "nuclear_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-29T11:38:54Z"
     }
   ],
   "topic": "energy"
