@@ -1,9 +1,220 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-02T01:36:14Z",
-  "count": 15,
+  "updated_at_utc": "2026-12-03T01:48:38Z",
+  "count": 7,
   "articles": [
+    {
+      "id": "4ca398724ef3a1905d9ad827d7d760883f8a52de",
+      "fingerprint": "b653be81f79adeefc783335d9529d505bfb27549",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-zasah-25patroveho-domu-u-kyjeva-kamera-zachytila-let-i-uder-rakety-40611742",
+      "published_utc": "2026-12-02T16:17:17Z",
+      "collected_at_utc": "2026-12-03T01:47:32Z",
+      "title_raw": "Kamera zachytila let i úder střely v Kyjevě",
+      "lead_raw": "KRÁTCE: Na obytný 25patrový dům se při úterním útoku na ukrajinské hlavní město Kyjev zaměřil jeden z útoků ruských sil. Ruská střela s plochou dráhou letu přímo zasáhla budovu na rozestavěném sídlišti. Rozsáhlý ruský útok, jehož hlavním cílem byly i další čtvrti ukrajinské metropole, si v úterý vyžádal pět mrtvých a na pět desítek zraněných. Rusové použili drony, střely s plochou dráhou letu a řízené rakety.",
+      "title_en": "The camera captured both the flight and the strike of a missile in Kyiv",
+      "lead_en": "BRIEF: One of the attacks by Russian forces targeted a 25-story residential building during Tuesday's attack on the Ukrainian capital Kyiv. A Russian cruise missile directly hit a building in an unfinished housing estate. The extensive Russian attack, whose main targets also targeted other districts of the Ukrainian capital, claimed five lives and injured about fifty people on Tuesday. The Russians used drones, cruise missiles, and guided missiles.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:37Z"
+    },
+    {
+      "id": "5362b1005081d5ef5721c30f6aa969389573a83e",
+      "fingerprint": "332329fe3b70dcbc23fa3be68324d621b5814731",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/v-arealu-byvaleho-dolu-na-karvinsku-vzniklo-nejvetsi-bateriove-uloziste-v-cesku/2909857",
+      "published_utc": "2026-12-02T14:27:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "V areálu bývalého dolu na Karvinsku vzniklo největší bateriové úložiště v Česku",
+      "lead_raw": "Stonava (Karvinsko) - V areálu bývalého černouhelného Dolu 9. květen ve Stonavě na Karvinsku zahájilo provoz bateriové úložiště BESS (Battery Energy Storage System) Stonava, které je s výkonem 100 megawattů...",
+      "title_en": "The largest battery storage facility in the Czech Republic was established in the area of a former mine in the Karviná district",
+      "lead_en": "Stonava (Karviná region) - The BESS (Battery Energy Storage System) Stonava battery storage system has started operating at the site of the former 9th May Hard Coal Mine in Stonava, Karviná district, with a capacity of 100 megawatts...",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "energy_storage"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "energy_storage",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
+    {
+      "id": "e85dfe799b26ef5d6db7c277e77bd6bd23ed3130",
+      "fingerprint": "4b5d42bb3d99888c4833818262ad856d522ea36f",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cesko-se-ve-srovnani-zdravi-a-bezpecnosti-propadla-z-cela-eu-na-4-pricku/2909796",
+      "published_utc": "2026-12-02T12:50:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Česko se ve srovnání zdraví a bezpečnosti propadla z čela EU na 4. příčku",
+      "lead_raw": "Praha - Česko se v letošním srovnání zdraví a bezpečnosti propadlo z čela Evropské unie na čtvrtou příčku. Vedle kybernetické bezpečnosti ztrácí hlavně ve zdravém životním stylu. Na prvním místě se umístilo...",
+      "title_en": "The Czech Republic has fallen from the top of the EU to 4th place in the health and safety comparison.",
+      "lead_en": "Prague - In this year's health and safety comparison, the Czech Republic has dropped from the top of the European Union to fourth place. Besides cybersecurity, it is mainly losing out in a healthy lifestyle. In first place was...",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
     {
       "id": "ab9fa4a045a0c06e87301bfa0b82b9f491392e5c",
       "fingerprint": "26a23dddc052ea941734e234d334db8cd2ee533d",
@@ -322,991 +533,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "bd6b30649e8d70522af3b027b18d91773607402b",
-      "fingerprint": "22da2cd2e0af6c5dac511fb279a39640002928a1",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vyssi-duchody-ve-skluzu-novela-jde-do-snemovny-hrozi-i-mimoradna-schuze-380090",
-      "published_utc": "2026-11-30T19:03:07Z",
-      "collected_at_utc": "2026-12-01T05:36:14Z",
-      "title_raw": "Vyšší důchody ve skluzu. Novela jde do sněmovny, hrozí i mimořádná schůze",
-      "lead_raw": "Vláda spěchá s prosazením důchodové novely. Počítá s výplatou mimořádné dvoutisícové dávky každému penzistovi a taky s lednovým zvýšením důchodů u seniorů nad 80 let. Zákon má zpoždění. Pokud vyšší důchody poslanci ve středu schválí, začne je Senát projednávat na schůzi začínající 16. prosince. V případě, že by horní komora návrh vrátila, měla by se sněmovna podle ministra práce Aleše Juchelky (ANO) kvůli důchodům do konce roku ještě jednou mimořádně sejít.",
-      "title_en": "Higher pensions are delayed. The amendment goes to the Chamber of Deputies, with the threat of an extraordinary session",
-      "lead_en": "The government is rushing to push through the pension amendment. It plans to pay an extraordinary 2,000-euro benefit to every pensioner and also a January pension increase for seniors over 80 years old. The law is delayed. If the higher pensions are approved by the deputies on Wednesday, the Senate will begin discussing them at a session starting December 16. If the upper chamber returns the proposal, the Chamber should meet again exceptionally by the end of the year due to pensions, according to Labor Minister Aleš Juchelka (ANO).",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 27,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "legislation",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "87781cea93b4fb8f295fa0d57b18c9621e8a988c",
-      "fingerprint": "13aa0bb13e088b84587b0d57876d6364c7a51580",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/predseda-senatu-milos-vystrcil-adventni-projev-prosinec.A261130_165203_domaci_linh",
-      "published_utc": "2026-11-30T16:30:00Z",
-      "collected_at_utc": "2026-12-01T05:36:17Z",
-      "title_raw": "Vystrčil přednese adventní projev v den významného výročí",
-      "lead_raw": "Předseda Senátu Miloš Vystrčil (ODS) letos přednese adventní projev v pátek 18. prosince, v den 30. výročí ustavující schůze české horní parlamentní komory. O termínu Vystrčilova čtvrtého vystoupení před vánočními svátky v pondělí informovala Andrea Kubová ze senátního tiskového oddělení.",
-      "title_en": "Vystrčil will deliver an Advent speech on the day of the significant anniversary",
-      "lead_en": "Senate Chairman Miloš Vystrčil (ODS) will deliver his Advent speech this year on Friday, December 18, the 30th anniversary of the founding session of the Czech upper parliamentary chamber. Andrea Kubová from the Senate press department informed about the date of Vystrčil's fourth speech before the Christmas holidays on Monday.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "political_parties"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "e5aed26d0c7cf45acc2313b4616b3e99da68fbe5",
-      "fingerprint": "104af4f3aa0ca4fd243921dc962dfd21ae815f8d",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/predseda-senatu-vystrcil-prednese-letosni-adventni-projev-v-patek-18-prosince/2908891",
-      "published_utc": "2026-11-30T15:48:00Z",
-      "collected_at_utc": "2026-12-01T05:36:13Z",
-      "title_raw": "Předseda Senátu Vystrčil přednese letošní adventní projev v pátek 18. prosince",
-      "lead_raw": "Praha - Předseda Senátu Miloš Vystrčil (ODS) letos přednese adventní projev v pátek 18. prosince, v den 30. výročí ustavující schůze české horní parlamentní komory. O termínu Vystrčilova čtvrtého vystoupení...",
-      "title_en": "Senate Chairman Vystrčil will deliver this year's Advent speech on Friday, December 18",
-      "lead_en": "Prague - Senate President Miloš Vystrčil (ODS) will deliver his Advent speech this year on Friday, December 18, the 30th anniversary of the inaugural session of the Czech upper parliamentary chamber. Regarding the date of Vystrčil's fourth speech...",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "political_parties"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:21Z"
-    },
-    {
-      "id": "e9f47eea4dc53a689fae780fc8bc655c47319be4",
-      "fingerprint": "6929e52db317ac33370b6a22f25378a21dd7f9e2",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kim-cong-un-severni-korea-kldr-letecka-zakladna-drony-armada.A261130_094034_zahranicni_aya",
-      "published_utc": "2026-11-30T11:15:00Z",
-      "collected_at_utc": "2026-11-30T13:06:32Z",
-      "title_raw": "Kim Čong-un dorazil na leteckou základnu i s dcerou. Pilotky označil za pýchu národa",
-      "lead_raw": "Severokorejský vůdce Kim Čong-un navštívil základnu 1. gardové letecké divize u příležitosti 81. výročí založení letectva. Doprovázela ho manželka Ri Sol-ču i dcera Kim Ču-e, která se po jeho boku objevuje na vojenských akcích čím dál častěji. Součástí oslav byly letecké ukázky, přehlídka útočných dronů i seskoky výsadkářů.",
-      "title_en": "Kim Jong-un arrived at the airbase with his daughter. He called female pilots the pride of the nation",
-      "lead_en": "North Korean leader Kim Jong-un visited the base of the 1st Guards Air Division on the occasion of the 81st anniversary of the founding of the Air Force. He was accompanied by his wife Ri Sol-ju and his daughter Kim Ju-e, who is increasingly appearing alongside him at military events. The celebrations included aerial demonstrations, a display of attack drones, and paratrooper parachutes.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "0dfa0d635c5fc087fba3b07f09357eb227ed197f",
-      "fingerprint": "23f1a17f9805c986af8304f3f63e58443cebe880",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-podivejte-se-nove-prouzky-i-barvy-na-bankovkach-maji-ztizit-padelani-321836",
-      "published_utc": "2026-11-30T11:09:05Z",
-      "collected_at_utc": "2026-11-30T13:06:30Z",
-      "title_raw": "České bankovky budou na první pohled jiné. Dostanou nový ochranný prvek",
-      "lead_raw": "Česká národní banka začne příští rok vydávat bankovky s novými ochrannými prvky, které je více zabezpečí proti padělání. Jako první se do oběhu dostane stokoruna, centrální banka její vydání plánuje na konec prvního čtvrtletí.",
-      "title_en": "Czech banknotes will look different at first glance. They will receive a new security feature",
-      "lead_en": "The Czech National Bank will start issuing banknotes next year with new security features that will provide greater protection against counterfeiting. The 100-crown note will be the first to enter circulation, with the central bank planning to issue it at the end of the first quarter.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "central_banking"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "47b239afdec934b59063dc0094d168f83f97f53f",
-      "fingerprint": "cf62dd659f0a57aa872a687fa5f5e7c7bb88b0cb",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/v-ostrove-u-karlovych-varu-budou-zastupitele-hlasovat-o-tom-kdo-se-stane_2611301153_tkp",
-      "published_utc": "2026-11-30T10:53:00Z",
-      "collected_at_utc": "2026-11-30T13:06:26Z",
-      "title_raw": "V Ostrově u Karlových Varů budou zastupitelé hlasovat o tom, kdo se stane starostou",
-      "lead_raw": "Ostrov u Karlových Varů je dalším městem, ve kterém si nově zvolení zastupitelé zvolí starostu a jeho zástupce. Hlasovat budou také o nové podobě městské rady. Ustavující schůzka zastupitelů začíná ve 13 hodin v zasedací místnosti na radnici.",
-      "title_en": "In Ostrov near Karlovy Vary, councilors will vote on who will become mayor",
-      "lead_en": "Ostrov near Karlovy Vary is another town where newly elected councilors will elect the mayor and his deputy. They will also vote on the new form of the city council. The inaugural meeting of the councilors begins at 1 p.m. in the meeting room at the town hall.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values",
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "1c705914bde050a7935a12cb6b120c52cde33f59",
-      "fingerprint": "951b680b1c332c5dd898f8fcd185458c91d7d392",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ficuv-poslanec-gluck-opsal-prace-ceskych-studentu-titul-pak-vratil.A261130_102444_zahranicni_kha",
-      "published_utc": "2026-11-30T10:07:00Z",
-      "collected_at_utc": "2026-11-30T13:06:32Z",
-      "title_raw": "Ficův poslanec Glück opisoval od českých studentů, titul vrátil. Kritizují i novou práci",
-      "lead_raw": "Současný šéf výboru slovenského parlamentu pro obranu a bezpečnost Richard Glück ve své rigorózní práci z roku 2020 podle Denníku N opsal práce studentů Právnické fakulty Masarykovy univerzity v Brně. Politik za vládní stranu Směr-SD loni titul doktora práv vrátil a následně získal nový. Úroveň Glückovy nové práce však zpochybnili dva odborníci. Podezření z plagiátorství u politiků na Slovensku není ojedinělé.",
-      "title_en": "Fico's MP Glück copied from Czech students and returned the degree. They also criticize the new work",
-      "lead_en": "The current head of the Slovak Parliament's Committee on Defense and Security, Richard Glück, in his 2020 rigorous thesis, copied the work of students from the Faculty of Law at Masaryk University in Brno, according to Denník N. The politician from the ruling party Smer-SD regained his doctorate in law last year and subsequently obtained a new one. However, the quality of Glück's new thesis was questioned by two experts. Suspicions of plagiarism among politicians in Slovakia are not uncommon.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_proper_name:Plaga"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 10,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "94899f8f2a5927b24b72e22f09fb9f680734125e",
-      "fingerprint": "8ce6210c8941c4762d3d11c1caae688731e92439",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cnb-zacne-vydavat-bankovky-s-novymi-ochrannymi-prvky/2908649",
-      "published_utc": "2026-11-30T09:29:00Z",
-      "collected_at_utc": "2026-11-30T13:06:27Z",
-      "title_raw": "ČNB začne vydávat bankovky s novými ochrannými prvky",
-      "lead_raw": "Praha - Česká národní banka (ČNB) začne příští rok vydávat bankovky s novými ochrannými prvky, které je více zabezpečí proti padělání. Jako první se do oběhu dostane stokoruna, centrální banka její vydání...",
-      "title_en": "The Czech National Bank will start issuing banknotes with new security features",
-      "lead_en": "Prague - The Czech National Bank (ČNB) will start issuing banknotes next year with new security features that will better protect them against counterfeiting. The first coin to enter circulation will be the 100-crown note, and the central bank will issue it...",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "central_banking"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "08cf29deb588f1371c8c2c1810901ede4e7767a9",
-      "fingerprint": "b42edf6b91a27c0e307c1a1a57e8b7942874eb85",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/regulovana-cast-cen-energii-se-od-ledna-mirne-zvysi-oznamil-urad.A261129_174010_ekonomika_hyk",
-      "published_utc": "2026-11-30T09:21:00Z",
-      "collected_at_utc": "2026-11-30T13:06:32Z",
-      "title_raw": "Domácnosti si připlatí za energie. Úřad řekl, o kolik zdraží regulovaná složka",
-      "lead_raw": "Energetický regulační úřad oznámil takzvanou regulovanou část cen energií pro rok 2027, u obou komodit dochází k mírnému zvýšení. Regulované ceny elektřiny pro domácnosti vzrostou v průměru meziročně přibližně o úroveň inflace, u plynu do dvou procentních bodů nad ní. Poplatek za obnovitelné zdroje energie zůstává i nadále nulový.",
-      "title_en": "Households will pay more for energy. The office announced by how much the regulated component will increase in price",
-      "lead_en": "The Energy Regulatory Office announced the so-called regulated part of energy prices for 2027, with a slight increase in both commodities. Regulated electricity prices for households will increase on average year-on-year by approximately the level of inflation, and for gas by up to two percentage points above it. The fee for renewable energy sources remains zero.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_percentage_reference"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 24,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices",
-          "renewable_energy",
-          "energy_regulation"
-        ],
-        "economy": [
-          "inflation",
-          "commodities"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "renewable_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "energy_regulation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "inflation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "commodities",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "07c285930903e5a23873c38b214244096bd6f911",
-      "fingerprint": "7224971e133aad4b6657f42f9a88fe60ff1e02e6",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snahou-zuny-je-destruovat-armadu-mini-stojanova-vondracek-ukazuje-na-procenta-380065",
-      "published_utc": "2026-11-30T07:10:57Z",
-      "collected_at_utc": "2026-11-30T13:06:28Z",
-      "title_raw": "Snahou Zůny je „destruovat armádu“, míní Stojanová. Vondráček ukazuje na procenta",
-      "lead_raw": "Cílem ministra obrany Jaromíra Zůny (za SPD) a hnutí SPD je „destruovat armádu“ v bezprecedentní bezpečnostní krizi, v níž se Česko nachází, uvedla v Duelu ČT24 místopředsedkyně poslaneckého klubu Pirátů Kateřina Stojanová. Navázala tak na slova prezidenta Petra Pavla, podle nějž Zůna v čele resortu „škodí Česku“. Podle Libora Vondráčka (Svobodní, klub SPD) bude Zůna prvním ministrem obrany po letech, který bude mít víc než dvě procenta HDP na obranu, které požaduje NATO. Prezidenta obvinil Vondráček z destrukce základů Česka snahou o zavedení eura či „fanděním Spojeným státům evropským“. V debatě se dále věnovali unijní půjčce Ukrajině a její možné podpoře od Česka a atmosféře v Poslanecké sněmovně. Diskusí provázel Petr Obrovský.",
-      "title_en": "Zůna's effort is to \"destroy the army,\" says Stojanová. Vondráček points to percentages",
-      "lead_en": "The goal of Defense Minister Jaromír Zůna (SPD) and the SPD movement is to \"destroy the army\" in the unprecedented security crisis in which the Czech Republic finds itself, said Kateřina Stojanová, vice-chairwoman of the Pirate parliamentary club, on ČT24's Duel. She followed up on the words of President Petr Pavel, who said that Zůna as head of the ministry \"harms the Czech Republic.\" According to Libor Vondráček (Svobodní, SPD club), Zůna will be the first defense minister in years to have more than two percent of GDP for defense, as demanded by NATO. Vondráček accused the president of destroying the foundations of the Czech Republic by trying to introduce the euro or \"supporting the United States of Europe.\" The discussion also addressed the EU loan to Ukraine and its possible support from the Czech Republic, as well as the atmosphere in the Chamber of Deputies. The discussion was hosted by Petr Obrovský.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "title:missing_percentage_reference"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 21,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 20,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "nato",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics",
-          "currency"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "532d05b6ea16878672ba7d747eb04fb5220d2994",
-      "fingerprint": "55c6c7696054dab86897957cefac061986ea0100",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropsti-vudci-blahoprali-vitezum-voleb-trumpa-potesila-sanchezova-porazka-380064",
-      "published_utc": "2026-11-30T03:23:02Z",
-      "collected_at_utc": "2026-11-30T13:06:28Z",
-      "title_raw": "Evropští lídři blahopřáli vítězům španělských voleb. Trumpa „potěšila“ Sánchezova porážka",
-      "lead_raw": "Americký prezident Donald Trump vyjádřil „potěšení“ nad porážkou španělského premiéra Pedra Sáncheze v nedělních parlamentních volbách. Evropští lídři včetně premiéra Andreje Babiše (ANO) poblahopřáli vítězi voleb Albertovi Núňezovi Feijóovi, jehož konzervativní Lidová strana (PP) získala nejvíce křesel. PP zřejmě zřejmě vytvoří koalici se stranou Vox Santiaga Abascala, čímž vrátí krajní pravici do ústřední vlády. Půjde o první obdobný krok od dob diktátora Francisca Franca ve 20. století.",
-      "title_en": "European leaders congratulated the winners of the Spanish elections. Trump was \"pleased\" by Sánchez's defeat",
-      "lead_en": "U.S. President Donald Trump expressed \"pleasure\" over the defeat of Spanish Prime Minister Pedro Sánchez in Sunday's parliamentary elections. European leaders, including Prime Minister Andrej Babiš (ANO), congratulated election winner Alberto Núñez Feijó, whose conservative People's Party (PP) won the most seats. PP will likely form a coalition with Santiago Abascal's Vox party, thereby returning the far right to central government. This will be the first similar step since dictator Francisco Franco in the 20th century.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 39,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "elections",
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:35Z"
     }
   ]
 }

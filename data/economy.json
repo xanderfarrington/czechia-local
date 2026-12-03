@@ -1,9 +1,1932 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-02T01:36:14Z",
-  "count": 34,
+  "updated_at_utc": "2026-12-03T01:48:38Z",
+  "count": 40,
   "articles": [
+    {
+      "id": "604b4e43cc0eb6300cc93cfa302ed8c45fa0e976",
+      "fingerprint": "596159e178cf516036fe2193cb0c0d80a8192ab4",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/rozpoctova-rada-zverejni-ctvrtletni-stanovisko-k-vyvoji-verejnych-financi/2910053",
+      "published_utc": "2026-12-02T23:05:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Rozpočtová rada zveřejní čtvrtletní stanovisko k vývoji veřejných financí",
+      "lead_raw": "Praha - Národní rozpočtová rada dnes zveřejní pravidelné čtvrtletní stanovisko k vývoji veřejných financí. V předchozím stanovisku z počátku září rada kritizovala očekávané zvýšení schodku státního rozpočtu...",
+      "title_en": "The Budget Council will publish a quarterly opinion on the development of public finances",
+      "lead_en": "Prague - The National Budget Council will today publish its regular quarterly opinion on the development of public finances. In a previous opinion from early September, the council criticized the expected increase in the state budget deficit...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 18,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "public_finances",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "public_finances",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "07a3a661117f6b84fb7bcfd9cdf3cdd2976d3e30",
+      "fingerprint": "79980f72d40076d720aae4f5b7c332979276d9fc",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/domaci/legalizace-svarcsystemu-nehrozi-vlada-zatim-nechce-menit-definici-zavisle-prace.A261202_141558_ekonomika_kris",
+      "published_utc": "2026-12-02T23:00:00Z",
+      "collected_at_utc": "2026-12-03T01:47:34Z",
+      "title_raw": "„Legalizace“ švarcsystému nehrozí. Vláda zatím nechce měnit definici závislé práce",
+      "lead_raw": "Zákon, který upravuje činnost kurýrů, řidičů, zkrátka těch, kteří dnes pracují přes digitální platformy, na poslední chvíli doznává změn. Ministr práce a sociálních věcí Aleš Juchelka (ANO) nakonec od kontroverzního zpřesňování definice závislé práce upustil.",
+      "title_en": "\"Legalization\" of the disguised employment system is not threatened. The government does not want to change the definition of dependent work for now",
+      "lead_en": "The law regulating the activities of couriers, drivers—in short, those currently working through digital platforms—is undergoing changes at the last minute. The Minister of Labour and Social Affairs, Aleš Juchelka (ANO), ultimately abandoned the controversial clarification of the definition of dependent work.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 20,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "labor_market"
+        ],
+        "domestic_politics": [
+          "government",
+          "legislation",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "labor_market",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "7cdcb2585c94e165c91fc5fa1dce3a68372e65a8",
+      "fingerprint": "fc19317790ca630a003722bbebd3a480f9e13455",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ve-snemovne-propukla-hadka-mezi-ods-a-poslankyni-zelenych-ohledne-kapitalismu/2910042",
+      "published_utc": "2026-12-02T22:25:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Ve Sněmovně propukla hádka mezi ODS a poslankyní Zelených ohledně kapitalismu",
+      "lead_raw": "Praha - Dnešní debatu před schvalováním státního rozpočtu na příští rok doprovodil spor mezi opozičními politiky Janem Skopečkem (ODS) a Gabrielou Svárovskou (Zelení/za Piráty) ohledně socialismu a kapitalismu....",
+      "title_en": "A quarrel broke out in the Chamber of Deputies between ODS and a Green MP regarding capitalism",
+      "lead_en": "Prague - Today's debate before the approval of the state budget for next year was accompanied by a dispute between opposition politicians Jan Skopeček (ODS) and Gabriela Svárovská (Greens/Pirates) regarding socialism and capitalism....",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "9e797a044da4b15991f367d05781bd5b63af4c52",
+      "fingerprint": "56c8ead1f1c2f87e550e2d90fb1668abd71f7faa",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/schvalovani-statniho-rozpoctu-na-2027-se-schodkem-386-miliard-korun.A261202_052057_domaci_kop",
+      "published_utc": "2026-12-02T21:35:00Z",
+      "collected_at_utc": "2026-12-03T01:47:34Z",
+      "title_raw": "Schodek 386 miliard prošel. Koalice přidala na vyšší slevy u jízdného i sport",
+      "lead_raw": "Státní rozpočet na příští rok se schodkem 386 miliard korun schválili poslanci. Koalice přesunula 1,6 miliardy korun na zvýšení slev u jízdného ve veřejné osobní dopravě pro studenty a seniory na 75 % i přidání 1,57 miliardy korun na sport. Poslanec SPD Miroslav Ševčik konečné hlasování vynechal, nebyl přihlášen k hlasování.",
+      "title_en": "The deficit of 386 billion has passed. The coalition added higher discounts on travel fares to sports",
+      "lead_en": "The state budget for next year, with a deficit of 386 billion crowns, was approved by MPs. The coalition moved 1.6 billion crowns to increase discounts on public transport fares for students and seniors to 75%, as well as to add 1.57 billion crowns for sports. SPD MP Miroslav Ševčik skipped the final vote and was not registered to vote.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 10,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "coalition",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "97796f364f3ef9d462895cf8dc1682fa6deccdea",
+      "fingerprint": "d2c714822edb57a627475e17efb3998ae5fc13f1",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-rozpocet-na-rok-2027-stat-bude-hospodarit-se-schodkem-386_2612022221_adn",
+      "published_utc": "2026-12-02T21:21:00Z",
+      "collected_at_utc": "2026-12-03T01:47:29Z",
+      "title_raw": "Sněmovna schválila rozpočet na rok 2027. Stát bude hospodařit se schodkem 386 miliard",
+      "lead_raw": "Sněmovna ve středu večer schválila státní rozpočet na příští rok se schodkem 386 miliard korun. Je to o 76 miliard korun více, než předpokládá letošní rozpočet. Koaliční většina při hlasování schválila mimo jiné návrh premiéra Andreje Babiše (ANO) a přesunula 1,6 miliardy korun z peněz na důchody a přidala je na zvýšení slev na jízdném ve veřejné dopravě pro studenty a důchodce.",
+      "title_en": "The Chamber of Deputies approved the budget for 2027. The state will manage a deficit of 386 billion",
+      "lead_en": "On Wednesday evening, the Chamber of Deputies approved the state budget for next year with a deficit of 386 billion crowns. This is 76 billion crowns more than this year's budget anticipates. The coalition majority approved, among other things, Prime Minister Andrej Babiš's (ANO) proposal during the vote, shifting 1.6 billion crowns from pension funds and adding them to increase discounts on public transport fares for students and pensioners.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 23,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "public_transport"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "public_transport",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "economy",
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "08c34c3f1ad9998cd4e1e1260e5af98cb89279e7",
+      "fingerprint": "53c23e740168bf1adef60bc7ed16dca2bb859c30",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-snemovna-schvalila-rozpocet-schodek-vzroste-na-386-miliard-40611622",
+      "published_utc": "2026-12-02T21:18:58Z",
+      "collected_at_utc": "2026-12-03T01:47:32Z",
+      "title_raw": "Sněmovna schválila rozpočet, schodek vzroste na 386 miliard",
+      "lead_raw": "Poslanci ve středu po mnohahodinové debatě schválili státní rozpočet na příští rok se schodkem 386 miliard korun. Stát tak plánuje hospodařit s deficitem o 76 miliard vyšším než letos. Zatímco opozice kritizuje další prohlubování zadlužování země, ministryně financí Alena Schillerová (ANO) označuje rozpočet za realistický a odpovědný. Zákon nyní dostane k podpisu prezident Petr Pavel.",
+      "title_en": "The Chamber of Deputies approved the budget, the deficit will rise to 386 billion",
+      "lead_en": "On Wednesday, after many hours of debate, MPs approved the state budget for next year with a deficit of 386 billion crowns. The state thus plans to manage a deficit 76 billion higher than this year. While the opposition criticizes the further deepening of the country's debt, Finance Minister Alena Schillerová (ANO) describes the budget as realistic and responsible. The law will now be sent to President Petr Pavel for signature.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 29,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "legislation",
+          "coalition",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "4be8d8658b3a4370fb6dd15ddc68fdbd0c3ba913",
+      "fingerprint": "8310c10e592c819ca420c2a35c9ffb21ef8d2cc7",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/ekonom-vit-hradil-mame-deficity-ktere-vedou-do-zdi-cechum-ale-prestalo-vadit_2612022148_jkd",
+      "published_utc": "2026-12-02T20:48:00Z",
+      "collected_at_utc": "2026-12-03T01:47:29Z",
+      "title_raw": "Ekonom Vít Hradil: Máme deficity, které vedou do zdi. Čechům to ale přestalo vadit",
+      "lead_raw": "Poslanci ve středu začali třetí čtení návrhu státního rozpočtu. Ekonom Vít Hradil už výraznější změny neočekává. Za zásadní problém přitom považuje proměnu postoje české společnosti k zadlužování státu.",
+      "title_en": "Economist Vít Hradil: We have deficits that lead to a wall. But Czechs stopped bothering",
+      "lead_en": "On Wednesday, MPs began the third reading of the state budget proposal. Economist Vít Hradil does not expect any significant changes. He considers the change in Czech society's attitude towards national debt to be a fundamental problem.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "398f6934ebe8b85e7c76125d8b96024208f77606",
+      "fingerprint": "23877594a5cd7eb9b127910c8b3514de04c76242",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/objektivni-a-verohodny-je-rozpocet-na-rok-2027-rika-murova-cincila-je-krizovy_2612022111_adn",
+      "published_utc": "2026-12-02T20:11:00Z",
+      "collected_at_utc": "2026-12-03T01:47:29Z",
+      "title_raw": "Objektivní a věrohodný, to je rozpočet na rok 2027, říká Murová. Činčila: Je krizový, ale bez krize",
+      "lead_raw": "Schvalování státního rozpočtu na příští rok jde do finále. Zatímco vláda zdůrazňuje potřebné investice, opozice varuje před nekontrolovaným zadlužováním. „Zvýšení slevy na jízdném pro studenty a seniory pomůže i těm, kdo to nepotřebují,“ kritizuje místopředseda rozpočtového výboru Benjamin Činčila (KDU-ČSL). „Za málo peněz hodně muziky, dojde tím k podpoře nejohroženějších,“ brání návrh členka rozpočtového výboru Jana Murová (ANO).",
+      "title_en": "Objective and credible, that is the budget for 2027, says Murová. Chinchilla: It is a crisis, but without a crisis",
+      "lead_en": "The approval of the state budget for next year is coming to a close. While the government emphasizes necessary investments, the opposition warns against uncontrolled borrowing. \"Increasing the fare discount for students and seniors will also help those who do not need it,\" criticizes the deputy chairman of the budget committee, Benjamin Činčila (KDU-ČSL). \"A lot of value for little money, it will support the most vulnerable,\" defends the proposal Budget Committee member Jana Murová (ANO).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 16,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:36Z"
+    },
+    {
+      "id": "731aa257a08b2dbceaccd374fa12349e5bcd12bc",
+      "fingerprint": "44c8b8a88613392c243bbc07060776c303cbf920",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zadne-reparace-ukrajine-platit-nebudeme-rekla-zacharovova-a-zminila-cesko-40611736",
+      "published_utc": "2026-12-02T17:57:06Z",
+      "collected_at_utc": "2026-12-03T01:47:32Z",
+      "title_raw": "Žádné reparace Ukrajině platit nebudeme, řekla Zacharovová a zmínila Česko",
+      "lead_raw": "Mluvčí ruské diplomacie Marija Zacharovová prohlásila, že Ruská federace nebude Ukrajině po skončení války platit žádné reparace. Uvedla to v souvislosti s půjčkou EU, kterou podle plánu bude Ukrajina splácet poté, co od Moskvy obdrží reparace. Informovala o tom ruská média, podle nichž Zacharovová navíc v této souvislosti zmínila Českou republiku, která společně se Slovenskem a Maďarskem nechce zvednout ruku pro podporu Ukrajiny v novém rozpočtu EU na roky 2028–2034.",
+      "title_en": "We will not pay any reparations to Ukraine, Zakharova said, mentioning the Czech Republic",
+      "lead_en": "Russian Foreign Ministry spokeswoman Maria Zakharova stated that the Russian Federation will not pay any reparations to Ukraine after the war ends. She said this in connection with the EU loan, which Ukraine is scheduled to repay after receiving reparations from Moscow. Russian media reported this, adding that Zakharova also mentioned the Czech Republic, which, together with Slovakia and Hungary, does not want to raise its hand in support of Ukraine in the new EU budget for 2028–2034.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 0,
+        "foreign_affairs": 19,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "eu_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "eu_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:37Z"
+    },
+    {
+      "id": "3d19106e629547b2f77195da916325b2e9d90435",
+      "fingerprint": "9d8e4ee3d80d3be365eed76e4ca3337c8d445429",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ke-schvalovani-snizeni-podpor-v-nezamestnanosti-se-poslanci-sejdou-pristi-stredu/2909935",
+      "published_utc": "2026-12-02T17:45:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Ke schvalování snížení podpor v nezaměstnanosti se poslanci sejdou příští středu",
+      "lead_raw": "Praha - K závěrečnému schvalování snížení podpor v nezaměstnanosti a změn v doplňkovém penzijním spoření se poslanci mimořádně sejdou příští týden ve středu. O svolání schůze z koaličního podnětu dnes...",
+      "title_en": "Members of Parliament will meet next Wednesday to approve the reduction of unemployment benefits",
+      "lead_en": "Prague - MPs will hold an extraordinary meeting next Wednesday to finalize the reduction of unemployment benefits and changes in supplementary pension savings. On convening a session on the coalition's initiative today...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "unemployment"
+        ],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:37Z"
+    },
+    {
+      "id": "90fb43ca949b8d2155dff7ee68d069c5ae052773",
+      "fingerprint": "9e7fc240b0e119cf5995b7d6e3d8b1cbfe1c810b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/prodej-elektromobilu-eu.A261202_100648_eko-zahranicni_rie",
+      "published_utc": "2026-12-02T17:00:00Z",
+      "collected_at_utc": "2026-12-03T01:47:34Z",
+      "title_raw": "Elektromobily v EU poprvé překonaly prodeje benzinových aut",
+      "lead_raw": "Elektromobily v Evropské unii poprvé za dvanáctiměsíční období překonaly v prodejích automobily s výhradně benzinovým pohonem. Podle údajů britského energetického think-tanku Ember tvořily bateriové elektromobily (BEV) za dvanáct měsíců do konce října 2026 celkem 23 procent registrací nových vozů, zatímco benzinové automobily 22 procent. Analytici označují tento vývoj za významný milník v celosvětovém přechodu k elektromobilitě.",
+      "title_en": "Electric cars in the EU have surpassed gasoline car sales for the first time",
+      "lead_en": "For the first time in a twelve-month period, electric cars in the European Union surpassed exclusively gasoline-powered cars in sales. According to data from the British energy think tank Ember, battery electric vehicles (BEVs) accounted for 23 percent of new vehicle registrations in the twelve months ending in October 2026, while gasoline cars accounted for 22 percent. Analysts describe this development as a significant milestone in the global transition to electromobility.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "automotive_market"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "automotive_market",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:37Z"
+    },
+    {
+      "id": "58134672c38e0af5598c666070f9d45eb0d883c2",
+      "fingerprint": "32be099d360a197b0070a04a60de2d0893f39f23",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-mirne-oslabila-px-tahly-dolu-vig-a-cez-erste-a-kb-rostly/2909911",
+      "published_utc": "2026-12-02T16:34:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Pražská burza mírně oslabila, PX táhly dolů VIG a ČEZ, Erste a KB rostly",
+      "lead_raw": "Praha - Pražská burza dnes mírně oslabila, index PX klesl o 0,19 procenta na 2613,05 bodu. Z předních emisí se nedařilo pojišťovně VIG, jejíž cenné papíry zlevnily o dvě procenta, a energetické společnosti...",
+      "title_en": "The Prague Stock Exchange weakened slightly, the PX was dragged down by VIG and ČEZ, while Erste and KB rose",
+      "lead_en": "Prague - The Prague Stock Exchange weakened slightly today, with the PX index falling by 0.19 percent to 2613.05 points. Among the leading issues, the insurance company VIG performed poorly, with its securities falling by two percent, and the energy company...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "capital_markets"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "capital_markets",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:37Z"
+    },
+    {
+      "id": "6f3f36c355fd29c057295ddb5c08cd2b4c181a4e",
+      "fingerprint": "ed854ae8d149519818e1a945d64301e75189047f",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/studie-fosilni-paliva-v-krizi-zdrazuji-vic-nez-elektrina-jeji-rozvoj-ale-vazne/2909903",
+      "published_utc": "2026-12-02T16:11:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Studie: Fosilní paliva v krizi zdražují víc než elektřina, její rozvoj ale vázne",
+      "lead_raw": "Praha - Vysoké ceny fosilních paliv letos zvýšily náklady EU na dovoz energií o více než 100 miliard eur (přes 2,43 bilionu Kč), aniž by unie získala jakoukoli energii navíc. Zatímco nafta od února do...",
+      "title_en": "Study: Fossil fuels are becoming more expensive than electricity during the crisis, but its development is stalling",
+      "lead_en": "Prague - High fossil fuel prices this year have increased the EU's energy import costs by more than 100 billion euros (over 2.43 trillion CZK), without the union gaining any additional energy. While diesel from February to...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 8,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [
+          "imports_exports",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:47:37Z"
+    },
+    {
+      "id": "f53170a994ff4deb08b7b09eb1ad94552b7cf5f7",
+      "fingerprint": "c831191d783b7c11c9459706f42bfdd6af5fcf96",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vzpurny-poslanec-nechce-hlasovat-pro-rozpocet-premlouva-ho-babis-i-schillerova-322052",
+      "published_utc": "2026-12-02T15:28:36Z",
+      "collected_at_utc": "2026-12-03T01:47:33Z",
+      "title_raw": "Vzpurný Ševčík nechce hlasovat pro rozpočet. Přemlouvá ho Babiš i Schillerová",
+      "lead_raw": "Špičky koalice se snaží přesvědčit poslance za SPD Miroslava Ševčíka, aby podpořil návrh státního rozpočtu na příští rok. Postoj zákonodárce řeší premiér i ministryně financí.",
+      "title_en": "Rebellious Ševčík refuses to vote for the budget. Babiš and Schillerová are persuading him",
+      "lead_en": "The coalition's leadership is trying to convince SPD MP Miroslav Ševčík to support the draft state budget for next year. The position of the legislator is being addressed by both the Prime Minister and the Minister of Finance.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 35,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "legislation",
+          "coalition",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
+    {
+      "id": "b7a8f5d759814adf596aca0fe413faf0a694c0d0",
+      "fingerprint": "bca6c8b3f9625f93792908b788ddb023563c4cd1",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-vlada-haji-ve-snemovne-rozpocet-podle-opozice-je-proziraci-322047",
+      "published_utc": "2026-12-02T15:16:31Z",
+      "collected_at_utc": "2026-12-03T01:47:33Z",
+      "title_raw": "Vláda uhájila ve Sněmovně rozpočet, podle opozice je „prožírací“",
+      "lead_raw": "Poslanci projednali ve třetím čtení o státním rozpočtu na rok 2027 a schválili ho. Opozice ještě před hlasováním obviňovala vládu z rozhazování peněz a špatného cílení podpory. Ministryně financí Alena Schillerová změny odmítla.",
+      "title_en": "The government defended the budget in the Chamber of Deputies, but according to the opposition, it is \"devouring.\"",
+      "lead_en": "MPs discussed and approved the state budget for 2027 in the third reading. Before the vote, the opposition accused the government of wasting money and poorly targeting support. Finance Minister Alena Schillerová rejected the changes.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
+    {
+      "id": "77996609950bd8faf2b88a015232ca7189a420f4",
+      "fingerprint": "66cb1408c0dd36c78c9bf404b8728b67c570edf1",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-statni-rozpocet-na-pristi-rok-se-schodkem-386-mld-kc/2908273",
+      "published_utc": "2026-12-02T14:36:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Sněmovna schválila státní rozpočet na příští rok se schodkem 386 mld. Kč",
+      "lead_raw": "Praha - Sněmovna dnes večer schválila státní rozpočet na příští rok se schodkem 386 miliard korun. Je to o 76 miliard korun více, než předpokládá letošní rozpočet. Koaliční většina při hlasování schválila...",
+      "title_en": "The Chamber of Deputies approved the state budget for next year with a deficit of 386 billion CZK",
+      "lead_en": "Prague - The Chamber of Deputies approved the state budget for next year this evening with a deficit of 386 billion crowns. This is 76 billion crowns more than this year's budget anticipates. The coalition majority approved in the vote...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 15,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
+    {
+      "id": "fd7fea2024765601f82adc2b37ec2989ecde37fd",
+      "fingerprint": "61e1567229d50cf9308306ef71b132d0281daf0e",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-provede-mimoradne-kontroly-vajec-a-drubeze-z-dovozu-zameri-se-na-salmonelu_2612021456_adn",
+      "published_utc": "2026-12-02T13:56:00Z",
+      "collected_at_utc": "2026-12-03T01:47:29Z",
+      "title_raw": "Česko provede mimořádné kontroly vajec a drůbeže z dovozu. Zaměří se na salmonelu",
+      "lead_raw": "V Česku ve středu začaly mimořádné kontroly vajec a drůbežího masa z dovozu zaměřené zejména na výskyt salmonely. Cílem je důslednější prověření, zda dovážené potraviny dodržují stejné standardy, jaké splňuje česká produkce. Mimořádné kontroly, které bude od středy dělat Státní veterinární správa (SVS) se Státní zemědělskou a potravinářskou inspekcí (SZPI), zadal ministr zemědělství Martin Šebestyán (za SPD). Informoval o tom v tiskové zprávě.",
+      "title_en": "The Czech Republic will carry out extraordinary inspections of imported eggs and poultry. It will focus on salmonella",
+      "lead_en": "Extraordinary inspections of imported eggs and poultry meat began in the Czech Republic on Wednesday, focusing mainly on the presence of salmonella. The goal is a more thorough verification of whether imported food meets the same standards as Czech production. The extraordinary inspections, which will be carried out from Wednesday by the State Veterinary Administration (SVS) together with the State Agricultural and Food Inspection Authority (SZPI), were ordered by the Minister of Agriculture Martin Šebestyán (SPD). He announced this in a press release.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
+    {
+      "id": "dd7faee417d72aa613b9fd483011c63667307cd5",
+      "fingerprint": "3806b46c10a0377f9e419ca3bd20ff0674192abf",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu",
+      "published_utc": "2026-12-02T12:25:00Z",
+      "collected_at_utc": "2026-12-03T01:47:29Z",
+      "title_raw": "Ekonom: Důchody už dnes rostou v závislosti na inflaci. Změny v penzích jen prohloubí budoucí potíže",
+      "lead_raw": "Důchodová novela vedle mimořádného příspěvku rozšiřuje dosavadní přidání podle věku, kdy se penze zvedá v pětaosmdesáti a sto letech. Oproti současnosti by si polepšili senioři, jimž bude 80, 90 a 95 let. „Jde o to, že to nezatíží rozpočet jenom třeba v příštím roce, ale s výjimkou jednorázových dvou tisíc korun to potom zatíží veřejné rozpočty v každém dalším roce, dokud opatření bude platné,“ vysvětluje pro Radiožurnál ekonom Petr Musil.",
+      "title_en": "Economist: Pensions are already rising today depending on inflation. Changes in pensions will only deepen future problems",
+      "lead_en": "The pension amendment, alongside the extraordinary allowance, expands the existing supplement according to the age at which pensions increase at eighty-five and one hundred years. Compared to the current situation, seniors aged 80, 90, and 95 would benefit. \"The point is that this will not burden the budget only next year, but with the exception of a one-time two thousand crowns, it will then burden public budgets every year as long as the measure is valid,\" explains economist Petr Musil to Radiožurnál.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 19,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation",
+          "public_finances",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "public_finances",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:37Z"
+    },
+    {
+      "id": "100815e481261ea49bc434a9c31a44a0af55614f",
+      "fingerprint": "32896c1e0454998d2ba6cf41f9a74f7dffca5557",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/snemovna-schvaluje-statni-rozpocet-380140",
+      "published_utc": "2026-12-02T11:24:08Z",
+      "collected_at_utc": "2026-12-03T01:47:31Z",
+      "title_raw": "Poslanci schválili státní rozpočet na příští rok",
+      "lead_raw": "Poslanci schválili ve středu večer státní rozpočet na rok 2027, který počítá se schodkem 386 miliard korun. Pro hlasovalo 104 poslanců, proti bylo 88 poslanců. Koalice odmítla v tomto třetím, závěrečném čtení všechny pozměňovací návrhy – na přesuny peněz mezi jednotlivými kapitolami – které přednesla opozice. Přijato bylo jen několik úprav rozpočtu, ty, které navrhla koalice. Zákon dostane k podpisu prezident Petr Pavel. Zákonodárci schválili také rozpočet Státního fondu dopravní infrastruktury. Poslanci schůzi přerušili do páteční deváté hodiny ráno.",
+      "title_en": "Deputies approved the state budget for next year",
+      "lead_en": "On Wednesday evening, deputies approved the state budget for 2027, which includes a deficit of 386 billion CZK. 104 deputies voted in favor, 88 against. In this third and final reading, the coalition rejected all amendments – on transfers of funds between individual chapters – presented by the opposition. Only a few budget amendments were adopted, those proposed by the coalition. The law will be sent to President Petr Pavel for signature. Lawmakers also approved the budget of the State Fund for Transport Infrastructure. Deputies suspended the session until nine o'clock on Friday morning.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 14,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:38Z"
+    },
+    {
+      "id": "a18ce06b2e1682c7b0aac45d97ebce7a93c7137e",
+      "fingerprint": "819fb414c1d9a014d27593253b4a6e2a259966aa",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/nezamestnanost-v-eu-v-rijnu-zustala-na-62-procenta-nejnizsi-byla-v-cesku/2909686",
+      "published_utc": "2026-12-02T10:29:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Nezaměstnanost v EU v říjnu zůstala na 6,2 procenta, nejnižší byla v Česku",
+      "lead_raw": "Brusel - Míra nezaměstnanosti v Evropské unii v říjnu podle sezonně přepočtených údajů činila 6,2 procenta. Zůstala tak na stejné úrovni jako v září. Nejnižší byla v České republice, kde činila 3,0 procenta,...",
+      "title_en": "Unemployment in the EU remained at 6.2 percent in October, with the lowest rate in the Czech Republic",
+      "lead_en": "Brussels - The unemployment rate in the European Union in October, according to seasonally adjusted data, was 6.2 percent. It thus remained at the same level as in September. The lowest was in the Czech Republic, where it stood at 3.0 percent,...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "unemployment"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:38Z"
+    },
+    {
+      "id": "bd300d10f67f4939ce09b8218ab467d98d0d700a",
+      "fingerprint": "ae604dced81a24c7640953c783e92fc92b141f0c",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/policie-obvinila-ctyri-lidi-z-dovozu-307-kilogramu-kokainu-z-kolumbie/2909657",
+      "published_utc": "2026-12-02T09:53:00Z",
+      "collected_at_utc": "2026-12-03T01:47:30Z",
+      "title_raw": "Policie obvinila čtyři lidi z dovozu 307 kilogramů kokainu z Kolumbie",
+      "lead_raw": "Praha - Policisté z Národní protidrogové centrály obvinili čtyři lidi z dovozu více než 307 kilogramů kokainu ukrytého v krmné směsi z Kolumbie do Česka. Zásilku zajistili němečtí celníci, směřovala do...",
+      "title_en": "Police charged four people with importing 307 kilograms of cocaine from Colombia",
+      "lead_en": "Prague - Police officers from the National Drug Headquarters charged four people with importing more than 307 kilograms of cocaine hidden in a feed mixture from Colombia to the Czech Republic. The shipment was seized by German customs officers and was destined for...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-03T01:48:38Z"
+    },
     {
       "id": "34ca0e0cc748fe94ce535cd17f1dd3b942c362d2",
       "fingerprint": "dc4a209970b70516fd2488245e21b9c21e84ac41",
@@ -1489,1245 +3412,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "44359d5fd8951718b8dc22b7b8a7729ca82dd786",
-      "fingerprint": "ff6bce4d47051e3fe298b4ec71c82f47e68b51f9",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/csu-zverejni-zpresnene-udaje-o-vyvoji-hospodarstvi-ve-tretim-ctvrtleti/2909019",
-      "published_utc": "2026-11-30T23:05:00Z",
-      "collected_at_utc": "2026-12-01T05:36:13Z",
-      "title_raw": "ČSÚ zveřejní zpřesněné údaje o vývoji hospodářství ve třetím čtvrtletí",
-      "lead_raw": "Praha - Český statistický úřad (ČSÚ) dnes zveřejní zpřesněné údaje o vývoji ekonomiky ve třetím čtvrtletí. Podle předběžného odhadu z konce října se hrubý domácí produkt (HDP) meziročně zvýšil o 1,6 procenta,...",
-      "title_en": "The Czech Statistical Office will publish revised data on economic development in the third quarter",
-      "lead_en": "Prague - The Czech Statistical Office (ČSÚ) will publish revised data on the economy's development in the third quarter today. According to a preliminary estimate from the end of October, the gross domestic product (GDP) increased by 1.6 percent year-on-year,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "macroeconomics"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "5b8a66d948c7a869b4e022a208542783cd670338",
-      "fingerprint": "b2800d1eb3db73624b3ee6f06a694604b6e5760d",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-financi-zverejni-vysledek-statniho-rozpoctu-ke-konci-listopadu/2909016",
-      "published_utc": "2026-11-30T23:02:00Z",
-      "collected_at_utc": "2026-12-01T05:36:13Z",
-      "title_raw": "Ministerstvo financí zveřejní výsledek státního rozpočtu ke konci listopadu",
-      "lead_raw": "Praha - Ministerstvo financí dnes zveřejní výsledek hospodaření státu za prvních 11 měsíců roku. Na konci října byl schodek státního rozpočtu 230,9 miliardy korun. Listopad zpravidla přináší výrazné prohloubení...",
-      "title_en": "The Ministry of Finance will publish the state budget result at the end of November",
-      "lead_en": "Prague - The Ministry of Finance will publish the state's financial results for the first 11 months of the year today. At the end of October, the state budget deficit was 230.9 billion crowns. November usually brings a significant deepening...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 14,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "96025a39d5904682c0fb68e2b4d32a4854024ce9",
-      "fingerprint": "4447a946dd5437770830ff8b6bf9c804bf075813",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/vyhral-ten-kdo-fixoval-v-prvnim-pololeti-shoduji-se-odbornici-u-rustu-ceny-energii.A261130_124926_ekonomika_hyk",
-      "published_utc": "2026-11-30T23:00:00Z",
-      "collected_at_utc": "2026-12-01T05:36:17Z",
-      "title_raw": "Vyhrál ten, kdo fixoval v prvním pololetí, shodují se odborníci u růstu ceny energií",
-      "lead_raw": "Energetický regulační úřad v pondělí zveřejnil cenové výměry, jimiž stanovuje regulované složky ceny elektřiny a plynu pro nadcházející rok. Cena v případě obou komodit mírně poroste. Spotřebitel však může ovlivnit neregulovanou složku energií. A to svým výběrem dodavatele i konkrétní smlouvou, upozorňují experti.",
-      "title_en": "The winner was the one who fixed in the first half of the year, experts agree on the rise in energy prices",
-      "lead_en": "On Monday, the Energy Regulatory Office published price orders setting the regulated components of electricity and gas prices for the coming year. The price for both commodities will rise slightly. However, consumers can influence the unregulated energy component. This is done both through their choice of supplier and specific contract, experts warn.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 21,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices",
-          "energy_regulation"
-        ],
-        "economy": [
-          "commodities"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_regulation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "commodities",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "0397e7441e828170cd9b35a07989e9197fdd3e5f",
-      "fingerprint": "0a1e226e4bad723b371a786a3066e1bed13b5e5a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-pojistovny-se-budou-skladat-na-krizovy-fond-ma-chranit-jejich-klienty-40611216",
-      "published_utc": "2026-11-30T19:40:29Z",
-      "collected_at_utc": "2026-12-01T05:36:15Z",
-      "title_raw": "Pojišťovny se budou skládat na krizový fond. Má chránit jejich klienty",
-      "lead_raw": "Pojišťovny mají povinně přispívat do nového fondu, který by pomáhal řešit jejich případné vážné finanční problémy. Vláda Andreje Babiše (ANO) v pondělí schválila návrh zákona o ozdravných postupech a řešení krize v pojišťovnictví. Cílem je ochránit klienty pojišťoven a minimalizovat případné náklady pro daňové poplatníky. Podle dalšího vládního návrhu budou muset pojišťovny při řízení rizik zohledňovat také kybernetické hrozby či dopady klimatických změn.",
-      "title_en": "Insurance companies will contribute to a crisis fund. It is meant to protect their clients",
-      "lead_en": "Insurance companies are required to contribute to a new fund that would help address any serious financial problems they may face. On Monday, Andrej Babiš's (ANO) government approved a draft law on recovery procedures and crisis management in insurance. The goal is to protect insurance clients and minimize potential costs for taxpayers. According to another government proposal, insurance companies will have to consider cyber threats and the impacts of climate change when managing risks.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 22,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "government",
-          "legislation",
-          "political_parties",
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "e83862448e9a7fc38b7a8260becd2f849d72c02e",
-      "fingerprint": "d29d3d1d6cb7b1b4aa84feebc4a89df71ea33592",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/platy-v-socialnich-sluzbach-se-musi-zvysit-jinak-se-vylidni-upozornuje-sefka_2611302012_dci",
-      "published_utc": "2026-11-30T19:12:00Z",
-      "collected_at_utc": "2026-12-01T05:36:12Z",
-      "title_raw": "Platy v sociálních službách se musí zvýšit. Jinak se vylidní, upozorňuje šéfka zdravotnických odborů",
-      "lead_raw": "Odbory zastupující lékaře a sociální pracovníky se chystají na vyjednávání s vládou. „Velmi jsme kritizovali státní rozpočet, protože tam došlo k navýšení peněz do sociálních služeb pouze o miliardu. Ministr nás ujišťuje, že se musí zapojit kraje a města, aby dofinancovaly sociální služby. Mám ale obavy, že to nebude dostatečné,“ říká ve Dvaceti minutách Radiožurnálu nová předsedkyně Odborového svazu zdravotnictví a sociální péče Jana Hnyková.",
-      "title_en": "Salaries in social services must be increased. Otherwise, they will become depopulated, warns the head of the health unions",
-      "lead_en": "Trade unions representing doctors and social workers are preparing to negotiate with the government. \"We have strongly criticized the state budget because there was only an increase in funds for social services by one billion. The minister assures us that regions and cities must get involved to co-finance social services. However, I am concerned that this will not be sufficient,\" says Jana Hnyková, the new chairwoman of the Health and Social Care Trade Union, on Radiožurnál's Twenty Minutes.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "100534cf1c47794e9737038e59a60070fa375450",
-      "fingerprint": "60e96b28de8cb50996011b40278e4ea09b4b8190",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/skoda-auto-obhajila-titul-exporter-roku-export-nejvic-vzrostl-warhorse-studios/2908974",
-      "published_utc": "2026-11-30T19:00:00Z",
-      "collected_at_utc": "2026-12-01T05:36:13Z",
-      "title_raw": "Škoda Auto obhájila titul Exportér roku, export nejvíc vzrostl Warhorse Studios",
-      "lead_raw": "Praha - Ocenění Exportér roku 2026 obhájila Škoda Auto, zvítězila díky rekordnímu exportu za rok 2025 ve výši 627,8 miliardy korun. Meziročně Škoda Auto zvýšila hodnotu exportu o 40 miliard. Nejvýrazněji...",
-      "title_en": "Škoda Auto defended its Exporter of the Year title, while the largest export growth was for Warhorse Studios",
-      "lead_en": "Prague - Škoda Auto defended its Exporter of the Year 2026 award, winning thanks to a record export for 2025 amounting to 627.8 billion CZK. Year-on-year, Škoda Auto increased its export value by 40 billion. Most significantly...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 11,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "71edcbae45a770528a86ba184f6d248f505ebb1a",
-      "fingerprint": "6724a05e344d801712168d1d71428ae0a11fde4f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dane-lez-ktera-dohnala-fialu-a-ted-i-babise-321876",
-      "published_utc": "2026-11-30T17:15:00Z",
-      "collected_at_utc": "2026-12-01T05:36:16Z",
-      "title_raw": "Lež, která dohnala Fialu. A teď i Babiše",
-      "lead_raw": "Je spravedlivé, že se nejprve bývalý a teď i současný premiér musejí kroutit v komických výmluvách, když se jejich kategorické daňové sliby rozpadají na prach. Je to jistá satisfakce. Bohužel ji ale všichni zaplatíme.",
-      "title_en": "A lie that caught up with Fiala. And now Babiš too",
-      "lead_en": "It is fair that first the former and now the current prime minister have to writhe in comical excuses while their categorical tax promises crumble to dust. It is a certain satisfaction. Unfortunately, we all have to pay for it.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 11,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "57b51fafdebc81e9c6354279e7678583a41d3f0f",
-      "fingerprint": "d291506505974b8ccc81ccb4b5b676c6a85bd62b",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/zive-statni-rozpocet-slevy-na-jizdnem-i-sektorove-dane-poslechnete-si-debatu_2611301810_ako",
-      "published_utc": "2026-11-30T17:10:00Z",
-      "collected_at_utc": "2026-12-01T05:36:12Z",
-      "title_raw": "Státní rozpočet, slevy na jízdném i sektorové daně. Poslechněte si debatu Kulatý stůl",
-      "lead_raw": "Jaké přesuny peněz podpoří poslanci při středečním schvalování státního rozpočtu na příští rok? A je rozumné zvyšovat slevy z jízdného pro seniory a pro studenty nebo dát víc peněz na podporu sportu? Poslechněte si pravidelnou pondělní debatu Kulatý stůl.",
-      "title_en": "State budget, fare discounts, and sectoral taxes. Listen to the debate Round Table",
-      "lead_en": "What transfers of funds will the deputies support during Wednesday's approval of the state budget for next year? And is it reasonable to increase discounts on fare for seniors and students or to allocate more money to support sports? Listen to the regular Monday debate Round Table.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 21,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "taxation",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:20Z"
-    },
-    {
-      "id": "75654b59d574eb30c2fe9f5cbafd990b6cd08ebe",
-      "fingerprint": "9701c54dc67bf94c86f20f901a10d83e75fd6ff2",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-posilila-akcie-pojistovny-vig-ziskaly-sedm-procent/2908916",
-      "published_utc": "2026-11-30T16:25:00Z",
-      "collected_at_utc": "2026-12-01T05:36:13Z",
-      "title_raw": "Pražská burza posílila, akcie pojišťovny VIG získaly sedm procent",
-      "lead_raw": "Praha - Pražská burza v úvodu týdne posílila, index PX stoupl o 1,5 procenta na 2621,08 bodu. Se ziskem uzavřely všechny finanční tituly v čele s pojišťovnou VIG, jejíž akcie si připsaly sedm procent....",
-      "title_en": "The Prague Stock Exchange strengthened, shares of the insurance company VIG gained seven percent",
-      "lead_en": "Prague - The Prague Stock Exchange strengthened at the start of the week, with the PX index rising by 1.5 percent to 2621.08 points. All financial stocks, led by the insurance company VIG, closed with gains, whose shares gained seven percent....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "capital_markets"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "capital_markets",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:21Z"
-    },
-    {
-      "id": "58f8a9f6b1cb7b85b4d99ac3e1ccc331b837e203",
-      "fingerprint": "35f277bd04552cea55834638a686ca1c04fefee4",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/ridici-na-d11-se-dockali-oprava-useku-mezi-podebrady-a-sadskou-ve-smeru-na-prahu_2611301526_tkp",
-      "published_utc": "2026-11-30T14:26:00Z",
-      "collected_at_utc": "2026-12-01T05:36:12Z",
-      "title_raw": "Řidiči na D11 se dočkali. Oprava úseku mezi Poděbrady a Sadskou ve směru na Prahu je hotová",
-      "lead_raw": "Státní Ředitelství silnic a dálnic (ŘSD) v pondělí dokončilo opravu dálnice D11 mezi Poděbrady a Sadskou na Nymbursku ve směru na Prahu. Práce trvaly asi čtyři měsíce a stály 757 milionů korun bez DPH. Původní odhad nákladů byl 1,3 miliardy bez daně. V tiskové zprávě to oznámil Luděk Hubáček z ŘSD. Při zahájení prací v srpnu silničáři předpokládali dokončení opravy do konce října.",
-      "title_en": "Drivers on the D11 have been waiting for it. The repair of the section between Poděbrady and Sadská in the direction of Prague is complete",
-      "lead_en": "The State Directorate of Roads and Motorways (ŘSD) completed the repair of the D11 motorway between Poděbrady and Sadská in the Nymburk district towards Prague on Monday. The work lasted about four months and cost 757 million CZK excluding VAT. The original cost estimate was 1.3 billion CZK excluding tax. This was announced in a press release by Luděk Hubáček from ŘSD. When work began in August, road workers expected the repair to be completed by the end of October.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-01T05:36:21Z"
-    },
-    {
-      "id": "78279e4043df05023de4db752c4271de148131b4",
-      "fingerprint": "822907ebb93b88ac2f64e7a77ed9a32da3d9bcdb",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/magazin-historie-zavadeli-ceskoslovenske-tramvaje-na-urale-jidlo-si-tam-pasovali-v-sedackach-321416",
-      "published_utc": "2026-11-30T12:00:00Z",
-      "collected_at_utc": "2026-11-30T13:06:30Z",
-      "title_raw": "Zaváděli tramvaje T3 na Urale. Jídlo si tam museli pašovat v sedačkách",
-      "lead_raw": "Naše červené tramvaje byly světově druhým nejrozšířenějším typem i lukrativním vývozním artiklem. Milan Vlček jich v SSSR v sedmdesátých letech pomáhal uvést do provozu přes dvě stě. Tehdy tam mimojiné poznal „ruskou duši“.",
-      "title_en": "They introduced T3 trams in the Urals. They had to smuggle food there in seats",
-      "lead_en": "Our red trams were the world's second most widespread type and a lucrative export item. Milan Vlček helped put over two hundred of them into operation in the USSR in the 1970s. At that time, among other things, he met the \"Russian soul\" there.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "4f16c769fd50a603d2352be0b7fc4e7c93d3f387",
-      "fingerprint": "4f2dd5e18600c8c463d5beea1f76eebb4b8ba57a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-dluhy-domacnosti-u-bank-v-rijnu-stouply-na-28-bilionu-korun-40611183",
-      "published_utc": "2026-11-30T10:42:10Z",
-      "collected_at_utc": "2026-11-30T13:06:29Z",
-      "title_raw": "Dluhy domácností u bank v říjnu stouply na 2,8 bilionu korun",
-      "lead_raw": "Češi se u bank za poslední rok výrazně zadlužili. Dluhy domácností v říjnu meziměsíčně stouply o 19,7 miliardy korun na 2,8 bilionu korun. Jsou tak o čtvrt bilionu vyšší než před rokem. Objem úvěrů nefinančním podnikům se meziměsíčně zvýšil o 32,9 miliardy korun na 1,71 bilionu korun. Vyplývá to z předběžných údajů, které v pondělí zveřejnila Česká národní banka.",
-      "title_en": "Household debts to banks rose to 2.8 trillion crowns in October",
-      "lead_en": "Czechs have significantly indebted themselves to banks over the past year. Household debts in October rose month-on-month by 19.7 billion CZK to 2.8 trillion CZK. This is a quarter of a trillion CZK higher than a year ago. The volume of loans to non-financial corporations increased month-on-month by 32.9 billion CZK to 1.71 trillion CZK. This is according to preliminary data published by the Czech National Bank on Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "central_banking",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "a4af0f854239c7bd4086a51033607e1cc2a4638e",
-      "fingerprint": "ccc99bf2013fd58618bdd5f91c1e65be98a07d8a",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-sikelova-periodicka-tabulka-jak-cech-shani-pro-evropu-vzacne-prvky-321525",
-      "published_utc": "2026-11-30T09:30:00Z",
-      "collected_at_utc": "2026-11-30T13:06:30Z",
-      "title_raw": "„Jako Čechovi se mi někdy špatně odpovídá.“ Síkela popisuje reakce v Bruselu",
-      "lead_raw": "Jozef Síkela musí v poslední době odpovídat i na nelehké otázky týkající se protivládních demonstrací. Kromě toho zodpovídá za budování investičního projektu EU za 400 miliard eur jménem Global Gateway. První výsledky přicházejí.",
-      "title_en": "\"As a Czech, sometimes it's hard for me to answer.\" Síkela describes the reactions in Brussels",
-      "lead_en": "Recently, Jozef Síkela has also had to answer difficult questions regarding anti-government demonstrations. In addition, he is responsible for building an EU investment project worth 400 billion euros called Global Gateway. The first results are coming.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "corporate_investment",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "corporate_investment",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "066c46416cf98d103ec170fc6bb6dbd77e791e6c",
-      "fingerprint": "5507eb95be3c00171d62525deb3dce0d02e917fd",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/lotyssko-celi-ruskym-provokacim-riga-chce-dal-investovat-do-obrany-380067",
-      "published_utc": "2026-11-30T08:20:38Z",
-      "collected_at_utc": "2026-11-30T13:06:28Z",
-      "title_raw": "Lotyšsko čelí ruským provokacím, Riga chce dál investovat do obrany",
-      "lead_raw": "Lotyšsko se potýká s ruskými provokacemi. Na konci týdne do jeho vzdušného prostoru pronikl další cizí dron. Riga nadále navyšuje obranné výdaje, které se už přiblížily pěti procentům HDP. V investicích chce pokračovat i nový kabinet, který se moci ujal teprve před dvěma týdny.",
-      "title_en": "Latvia faces Russian provocations, Riga wants to continue investing in defense",
-      "lead_en": "Latvia is struggling with Russian provocations. At the end of the week, another foreign drone entered its airspace. Riga continues to increase defense spending, which has already approached five percent of GDP. The new cabinet, which only took office two weeks ago, also wants to continue investing.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:34Z"
-    },
-    {
-      "id": "5bdb14bcf1b32c827a652a1340c6964aa54c5ee4",
-      "fingerprint": "e353a3339f652b6d85e8adcbbf611db0af6ef63e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prosazeni-letosnich-priorit-vlady-je-nejiste-koalici-tlaci-cas-i-vyhrady-senatu-380056",
-      "published_utc": "2026-11-30T06:00:00Z",
-      "collected_at_utc": "2026-11-30T13:06:28Z",
-      "title_raw": "Prosazení letošních priorit vlády je nejisté. Koalici tlačí čas i výhrady Senátu",
-      "lead_raw": "Schválení některých letošních priorit vlády je kvůli legislativním lhůtám nejisté. Koalice chce do konce roku prosadit mimořádnou daň pro rafinerie či změny v důchodovém systému včetně jednorázového příspěvku dva tisíce korun pro penzisty. Oba návrhy ale vyvolávají kritiku mezi senátory. Část z nich se už nyní přiklání k vrácení sektorové daně do sněmovny. Ministři spěchají také s novelou trestního zákoníku.",
-      "title_en": "The implementation of this year's government priorities is uncertain. The coalition is pressed by time and Senate objections",
-      "lead_en": "The approval of some of the government's priorities this year is uncertain due to legislative deadlines. The coalition wants to push through an extraordinary tax for refineries and changes in the pension system by the end of the year, including a one-time contribution of two thousand crowns for pensioners. Both proposals, however, provoke criticism among senators. Some of them are already leaning toward returning the sectoral tax to the Chamber of Deputies. Ministers are also rushing to amend the Criminal Code.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 12,
-        "domestic_politics": 30,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [
-          "taxation",
-          "pensions",
-          "currency"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "legislation",
-          "coalition"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "pensions",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-11-30T13:06:35Z"
     }
   ],
   "topic": "economy"
