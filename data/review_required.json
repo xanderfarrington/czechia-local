@@ -1,9 +1,95 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T14:30:23Z",
+  "updated_at_utc": "2026-12-04T22:23:32Z",
   "count": 2,
   "articles": [
+    {
+      "id": "d07eb63c1a86e921899db8772dcf0449e219883f",
+      "fingerprint": "70a2b33c99c6691a48107c1f2c05762dbfdabbe8",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/vtipy-okamuro-ukrajince-nepustis-ale-filipinci-ti-nevadi-co-na-to-volici-spd-40612201",
+      "published_utc": "2026-12-04T17:05:54Z",
+      "collected_at_utc": "2026-12-04T22:23:26Z",
+      "title_raw": "Okamuro, Ukrajince nepustíš, ale Filipínci ti nevadí? Co na to voliči SPD?",
+      "lead_raw": "",
+      "title_en": "Okamuro, you won't let Ukrainians in, but Filipinos don't bother you? What do SPD voters say about that?",
+      "lead_en": "",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:missing_proper_name:Okamura"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T22:23:31Z"
+    },
     {
       "id": "238146d9da34df20fec10fe38236e428ebf98dbc",
       "fingerprint": "4b9564d9d38b662cea1801b14dc7708f5bc63951",
@@ -70,83 +156,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-04T14:30:21Z"
-    },
-    {
-      "id": "4ca398724ef3a1905d9ad827d7d760883f8a52de",
-      "fingerprint": "b653be81f79adeefc783335d9529d505bfb27549",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-zasah-25patroveho-domu-u-kyjeva-kamera-zachytila-let-i-uder-rakety-40611742",
-      "published_utc": "2026-12-02T16:17:17Z",
-      "collected_at_utc": "2026-12-03T01:47:32Z",
-      "title_raw": "Kamera zachytila let i úder střely v Kyjevě",
-      "lead_raw": "KRÁTCE: Na obytný 25patrový dům se při úterním útoku na ukrajinské hlavní město Kyjev zaměřil jeden z útoků ruských sil. Ruská střela s plochou dráhou letu přímo zasáhla budovu na rozestavěném sídlišti. Rozsáhlý ruský útok, jehož hlavním cílem byly i další čtvrti ukrajinské metropole, si v úterý vyžádal pět mrtvých a na pět desítek zraněných. Rusové použili drony, střely s plochou dráhou letu a řízené rakety.",
-      "title_en": "The camera captured both the flight and the strike of a missile in Kyiv",
-      "lead_en": "BRIEF: One of the attacks by Russian forces targeted a 25-story residential building during Tuesday's attack on the Ukrainian capital Kyiv. A Russian cruise missile directly hit a building in an unfinished housing estate. The extensive Russian attack, whose main targets also targeted other districts of the Ukrainian capital, claimed five lives and injured about fifty people on Tuesday. The Russians used drones, cruise missiles, and guided missiles.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:37Z"
     }
   ]
 }
