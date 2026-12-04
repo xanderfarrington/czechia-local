@@ -1,9 +1,729 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T04:00:10Z",
-  "count": 36,
+  "updated_at_utc": "2026-12-04T14:30:23Z",
+  "count": 41,
   "articles": [
+    {
+      "id": "090459420ded4f26928e456ca9d8143a7c6bd3d8",
+      "fingerprint": "34ff0acc25753bb8a1ce65f2f6981dbc97c22fdb",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/domaci/prumerna-mzda-2026.A261204_134501_ekonomika_skr",
+      "published_utc": "2026-12-04T13:09:00Z",
+      "collected_at_utc": "2026-12-04T14:30:19Z",
+      "title_raw": "Průměrná mzda je přes 50 tisíc. Rozdíl mezi Prahou a kraji je až 20 tisíc korun",
+      "lead_raw": "Průměrná mzda v ČR stoupla ve třetím čtvrtletí meziročně o 5,8 procenta na 50 463 korun. Ve srovnání se stejným loňským obdobím tak měli zaměstnanci ve výplatě v průměru o 2 747 korun více. Rozdíly mezi jednotlivými kraji jsou však až dvacet tisíc korun.",
+      "title_en": "The average salary is over 50,000 CZK. The difference between Prague and the regions is up to 20,000 CZK",
+      "lead_en": "The average wage in the Czech Republic rose year-on-year by 5.8 percent in the third quarter to 50,463 crowns. Compared to the same period last year, employees earned on average 2,747 crowns more. However, differences between regions can be as much as twenty thousand crowns.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "wages",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "wages",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "4f7d59097fe57b04fa916a76b4b50f63ffbfeb25",
+      "fingerprint": "6f094ebc2c78df12a72e070f37d895e7b2611c0c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-obce-a-kraje-si-uz-v-cnb-zridily-temer-osm-set-sporicich-uctu-ulozily-na-ne-pres-24-miliard-40612116",
+      "published_utc": "2026-12-04T12:54:41Z",
+      "collected_at_utc": "2026-12-04T14:30:16Z",
+      "title_raw": "Obce a kraje si už v ČNB zřídily téměř osm set spořicích účtů. Uložily na ně přes 24 miliard",
+      "lead_raw": "Obce a kraje začaly ve velkém využívat nové spořicí účty u státu. Od začátku října si jich v České národní bance založily 784, z toho 780 v korunách a čtyři v eurech. Celkem na nich měly na počátku prosince 24,5 miliardy korun, informovalo v pátek ministerstvo financí.",
+      "title_en": "Municipalities and regions have already opened nearly eight hundred savings accounts at the Czech National Bank. They have deposited over 24 billion in them",
+      "lead_en": "Municipalities and regions have started making extensive use of new savings accounts with the state. Since the beginning of October, they have opened 784 of them at the Czech National Bank, of which 780 were in crowns and four in euros. In total, they had 24.5 billion crowns in them at the beginning of December, the Ministry of Finance reported on Friday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "central_banking",
+          "currency"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "66e3d6f8bc5eacb5905cd48549b0e42c71082934",
+      "fingerprint": "95dec756384b47cf3f9c0d69e8f17784265c7ea2",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-vlevo-dole-dane-se-budou-zvysovat-je-to-jiste-at-uz-bude-u-vlady-kdokoliv-322187",
+      "published_utc": "2026-12-04T12:40:00Z",
+      "collected_at_utc": "2026-12-04T14:30:17Z",
+      "title_raw": "Daně se budou zvyšovat. Je to jisté",
+      "lead_raw": "V tuzemské politické debatě bylo dlouho téma zvyšování daní naprosté tabu. Teď nastal zlom: politici napříč stranami se už nebojí mluvit o vyšších odvodech státu. Co se změnilo?",
+      "title_en": "Taxes will increase. It is certain",
+      "lead_en": "In the domestic political debate, the topic of raising taxes was long an absolute taboo. Now a turning point has come: politicians across parties are no longer afraid to talk about higher state contributions. What has changed?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "f17d5aea361d94ecd20a35262f4ab919c875e89c",
+      "fingerprint": "ad1538bf267d13d66d977bfb959956990b7e2a4a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/sarov-je-kolebkou-sovetske-atomove-bomby-pro-rusko-ma-stale-strategicky-vyznam-380204",
+      "published_utc": "2026-12-04T12:10:04Z",
+      "collected_at_utc": "2026-12-04T14:30:15Z",
+      "title_raw": "Sarov je kolébkou sovětské atomové bomby. Pro Rusko má stále strategický význam",
+      "lead_raw": "Ruský Sarov, kde došlo k incidentu v jaderném výzkumném středisku, patří ke klíčovým centrům ruského jaderného programu. Sovětští vědci tam vyvinuli svou první atomovou bombu. Je přirovnáván k americkému výzkumnému centru v Los Alamos. Dodnes se v uzavřeném městě věnují nejen vývoji jaderných zbraní, ale také výzkumu termojaderné fúze či laserových technologií, přiblížil ve Studiu ČT24 člen vědecké redakce České televize Vladimír Piskala.",
+      "title_en": "Sarov is the cradle of the Soviet atomic bomb. It still holds strategic importance for Russia",
+      "lead_en": "Russian Sarov, where the nuclear research center incident occurred, is one of the key centers of the Russian nuclear program. Soviet scientists developed their first atomic bomb there. It is compared to the American research center in Los Alamos. To this day, the closed city focuses not only on developing nuclear weapons but also on thermonuclear fusion research and laser technologies, explained Vladimír Piskala, a member of the scientific editorial team of Czech Television, on Studio ČT24.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "mergers_acquisitions"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "mergers_acquisitions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "27207955c2df54bc639a7e57cd22087fd52412c6",
+      "fingerprint": "f0307b505874f525b14f71910ae37fb767b07a5a",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/oecd-lowers-czech-economic-growth-forecast-year-17-percent-8904414",
+      "published_utc": "2026-12-04T11:10:00Z",
+      "collected_at_utc": "2026-12-04T14:30:20Z",
+      "title_raw": "OECD lowers Czech economic growth forecast for this year to 1.7 percent",
+      "lead_raw": "OECD lowers Czech economic growth forecast for this year to 1.7 percent",
+      "title_en": "OECD lowers Czech economic growth forecast for this year to 1.7 percent",
+      "lead_en": "OECD lowers Czech economic growth forecast for this year to 1.7 percent",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "gdp_growth"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "gdp_growth",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
+    {
+      "id": "5ad6a1166e066f5ff330b6744d60186087068683",
+      "fingerprint": "47522b6bc38b4e83d468358f2273e21ea670d7a6",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/oecd-zhorsila-vyhled-rustu-ceske-ekonomiky-na-letosni-rok/2910763",
+      "published_utc": "2026-12-04T10:56:00Z",
+      "collected_at_utc": "2026-12-04T14:30:14Z",
+      "title_raw": "OECD zhoršila výhled růstu české ekonomiky na letošní rok",
+      "lead_raw": "Paříž - Organizace pro hospodářskou spolupráci a rozvoj (OECD) zhoršila výhled růstu české ekonomiky na letošní rok na 1,7 procenta. V červnu čekala růst o 1,9 procenta. Uvedla to dnes v aktualizovaném...",
+      "title_en": "OECD worsened the growth outlook for the Czech economy this year",
+      "lead_en": "Paris - The Organisation for Economic Co-operation and Development (OECD) has downgraded the growth forecast for the Czech economy this year to 1.7 percent. In June, it expected growth of 1.9 percent. This was stated today in an updated...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "gdp_growth"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "gdp_growth",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "ee0f2886d1f558dd9e745a13c8c380ecfba8d3a5",
+      "fingerprint": "ab2e9008f6046d9b553725f570bf65413214a969",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/mzdy-v-cesku-ve-tretim-ctvrtleti-realne-vzrostly-o-37-ocekavalo-se-vice/2910570",
+      "published_utc": "2026-12-04T10:22:00Z",
+      "collected_at_utc": "2026-12-04T14:30:14Z",
+      "title_raw": "Mzdy v Česku ve třetím čtvrtletí reálně vzrostly o 3,7%, očekávalo se více",
+      "lead_raw": "Praha - Průměrná mzda v Česku ve třetím čtvrtletí meziročně vzrostla o 5,8 procenta na 50.463 korun. Při zohlednění inflace se reálně zvýšila o 3,7 procenta, vyplývá z údajů, které dnes zveřejnil Český...",
+      "title_en": "Wages in the Czech Republic rose in real terms by 3.7% in the third quarter, more was expected",
+      "lead_en": "Prague - The average wage in the Czech Republic rose year-on-year by 5.8 percent in the third quarter to 50,463 crowns. Taking inflation into account, it actually increased by 3.7 percent, according to data published today by the Czech...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 17,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation",
+          "wages",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "wages",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "8ba46072c8b79e52f44706f36ef8c0fb0e259281",
+      "fingerprint": "9fc7f2d1c1d90953e568e7c297d2096e3350c608",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/podil-elektromobilu-na-trhu-v-cesku-byl-v-listopadu-tesne-pod-10-procenty/2910718",
+      "published_utc": "2026-12-04T09:55:00Z",
+      "collected_at_utc": "2026-12-04T14:30:14Z",
+      "title_raw": "Podíl elektromobilů na trhu v Česku byl v listopadu těsně pod 10 procenty",
+      "lead_raw": "Zájem o nové elektromobily v České republice není stále ani na poloviční úrovni současného stavu v Evropské Unii, přesto roste. Z čerstvé statistiky Svazu dovozců automobilů vyplývá, že v listopadu měla...",
+      "title_en": "The share of electric cars in the Czech market was just under 10 percent in November",
+      "lead_en": "Interest in new electric cars in the Czech Republic is still not even half of the current level in the European Union, yet it is growing. Fresh statistics from the Association of Car Importers show that in November it was supposed to...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "4bb0971d45da6bcb5f67b25c1ad8dea612061f94",
+      "fingerprint": "c513a8e530da6d2d291686c3a2b185542d5e7c0c",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/obce-a-kraje-si-zatim-v-cnb-zridily-784-sporicich-uctu-je-na-nich-245-mld-kc/2910680",
+      "published_utc": "2026-12-04T09:01:00Z",
+      "collected_at_utc": "2026-12-04T14:30:14Z",
+      "title_raw": "Obce a kraje si zatím v ČNB zřídily 784 spořicích účtů, je na nich 24,5 mld. Kč",
+      "lead_raw": "Praha - Obce a kraje si zatím v České národní bance (ČNB) založily 784 spořicích účtů, z toho 780 v korunách a čtyři v eurech. Zůstatek na nich byl na počátku prosince 24,5 miliardy korun. Dnes o tom...",
+      "title_en": "Municipalities and regions have so far opened 784 savings accounts at the Czech National Bank, with 24.5 billion CZK on them. CZK",
+      "lead_en": "Prague - Municipalities and regions have so far opened 784 savings accounts at the Czech National Bank (Czech National Bank), of which 780 were in crowns and four in euros. The balance on them was 24.5 billion crowns at the beginning of December. Today, about this...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "central_banking",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "fffe74b0498aed0f46776fed50f0716199229223",
+      "fingerprint": "406565d14dd905871f989504cbebabb92b7ae5b5",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/inflace-v-listopadu-stagnovala-analytici-cekaji-pristi-rok-jeji-rust/2910569",
+      "published_utc": "2026-12-04T08:24:00Z",
+      "collected_at_utc": "2026-12-04T14:30:14Z",
+      "title_raw": "Inflace v listopadu stagnovala, analytici čekají příští rok její růst",
+      "lead_raw": "Praha - Spotřebitelské ceny v Česku v listopadu meziročně vzrostly o 2,4 procenta, stejně jako v říjnu. ve srovnání s předchozím měsícem se ceny snížily o 0,3 procenta. Vyplývá to z předběžného odhadu,...",
+      "title_en": "Inflation stagnated in November, analysts expect it to rise next year",
+      "lead_en": "Prague - Consumer prices in the Czech Republic rose by 2.4 percent year-on-year in November, the same as in October. Compared to the previous month, prices decreased by 0.3 percent. This is according to a preliminary estimate,...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:23Z"
+    },
     {
       "id": "102031492f290dc0f838a52ecce9e831d38b7850",
       "fingerprint": "41c37565f8d2d38234d46dd49f78b414732fdf19",
@@ -2819,401 +3539,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-03T01:48:37Z"
-    },
-    {
-      "id": "fd7fea2024765601f82adc2b37ec2989ecde37fd",
-      "fingerprint": "61e1567229d50cf9308306ef71b132d0281daf0e",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-provede-mimoradne-kontroly-vajec-a-drubeze-z-dovozu-zameri-se-na-salmonelu_2612021456_adn",
-      "published_utc": "2026-12-02T13:56:00Z",
-      "collected_at_utc": "2026-12-03T01:47:29Z",
-      "title_raw": "Česko provede mimořádné kontroly vajec a drůbeže z dovozu. Zaměří se na salmonelu",
-      "lead_raw": "V Česku ve středu začaly mimořádné kontroly vajec a drůbežího masa z dovozu zaměřené zejména na výskyt salmonely. Cílem je důslednější prověření, zda dovážené potraviny dodržují stejné standardy, jaké splňuje česká produkce. Mimořádné kontroly, které bude od středy dělat Státní veterinární správa (SVS) se Státní zemědělskou a potravinářskou inspekcí (SZPI), zadal ministr zemědělství Martin Šebestyán (za SPD). Informoval o tom v tiskové zprávě.",
-      "title_en": "The Czech Republic will carry out extraordinary inspections of imported eggs and poultry. It will focus on salmonella",
-      "lead_en": "Extraordinary inspections of imported eggs and poultry meat began in the Czech Republic on Wednesday, focusing mainly on the presence of salmonella. The goal is a more thorough verification of whether imported food meets the same standards as Czech production. The extraordinary inspections, which will be carried out from Wednesday by the State Veterinary Administration (SVS) together with the State Agricultural and Food Inspection Authority (SZPI), were ordered by the Minister of Agriculture Martin Šebestyán (SPD). He announced this in a press release.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:37Z"
-    },
-    {
-      "id": "dd7faee417d72aa613b9fd483011c63667307cd5",
-      "fingerprint": "3806b46c10a0377f9e419ca3bd20ff0674192abf",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/ekonom-duchody-uz-dnes-ostou-v-zavislosti-na-inflaci-zmeny-v-penzich-jen_2612021325_ntu",
-      "published_utc": "2026-12-02T12:25:00Z",
-      "collected_at_utc": "2026-12-03T01:47:29Z",
-      "title_raw": "Ekonom: Důchody už dnes rostou v závislosti na inflaci. Změny v penzích jen prohloubí budoucí potíže",
-      "lead_raw": "Důchodová novela vedle mimořádného příspěvku rozšiřuje dosavadní přidání podle věku, kdy se penze zvedá v pětaosmdesáti a sto letech. Oproti současnosti by si polepšili senioři, jimž bude 80, 90 a 95 let. „Jde o to, že to nezatíží rozpočet jenom třeba v příštím roce, ale s výjimkou jednorázových dvou tisíc korun to potom zatíží veřejné rozpočty v každém dalším roce, dokud opatření bude platné,“ vysvětluje pro Radiožurnál ekonom Petr Musil.",
-      "title_en": "Economist: Pensions are already rising today depending on inflation. Changes in pensions will only deepen future problems",
-      "lead_en": "The pension amendment, alongside the extraordinary allowance, expands the existing supplement according to the age at which pensions increase at eighty-five and one hundred years. Compared to the current situation, seniors aged 80, 90, and 95 would benefit. \"The point is that this will not burden the budget only next year, but with the exception of a one-time two thousand crowns, it will then burden public budgets every year as long as the measure is valid,\" explains economist Petr Musil to Radiožurnál.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 19,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "inflation",
-          "public_finances",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "inflation",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "public_finances",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:37Z"
-    },
-    {
-      "id": "100815e481261ea49bc434a9c31a44a0af55614f",
-      "fingerprint": "32896c1e0454998d2ba6cf41f9a74f7dffca5557",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/snemovna-schvaluje-statni-rozpocet-380140",
-      "published_utc": "2026-12-02T11:24:08Z",
-      "collected_at_utc": "2026-12-03T01:47:31Z",
-      "title_raw": "Poslanci schválili státní rozpočet na příští rok",
-      "lead_raw": "Poslanci schválili ve středu večer státní rozpočet na rok 2027, který počítá se schodkem 386 miliard korun. Pro hlasovalo 104 poslanců, proti bylo 88 poslanců. Koalice odmítla v tomto třetím, závěrečném čtení všechny pozměňovací návrhy – na přesuny peněz mezi jednotlivými kapitolami – které přednesla opozice. Přijato bylo jen několik úprav rozpočtu, ty, které navrhla koalice. Zákon dostane k podpisu prezident Petr Pavel. Zákonodárci schválili také rozpočet Státního fondu dopravní infrastruktury. Poslanci schůzi přerušili do páteční deváté hodiny ráno.",
-      "title_en": "Deputies approved the state budget for next year",
-      "lead_en": "On Wednesday evening, deputies approved the state budget for 2027, which includes a deficit of 386 billion CZK. 104 deputies voted in favor, 88 against. In this third and final reading, the coalition rejected all amendments – on transfers of funds between individual chapters – presented by the opposition. Only a few budget amendments were adopted, those proposed by the coalition. The law will be sent to President Petr Pavel for signature. Lawmakers also approved the budget of the State Fund for Transport Infrastructure. Deputies suspended the session until nine o'clock on Friday morning.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 14,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:38Z"
-    },
-    {
-      "id": "a18ce06b2e1682c7b0aac45d97ebce7a93c7137e",
-      "fingerprint": "819fb414c1d9a014d27593253b4a6e2a259966aa",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/nezamestnanost-v-eu-v-rijnu-zustala-na-62-procenta-nejnizsi-byla-v-cesku/2909686",
-      "published_utc": "2026-12-02T10:29:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "Nezaměstnanost v EU v říjnu zůstala na 6,2 procenta, nejnižší byla v Česku",
-      "lead_raw": "Brusel - Míra nezaměstnanosti v Evropské unii v říjnu podle sezonně přepočtených údajů činila 6,2 procenta. Zůstala tak na stejné úrovni jako v září. Nejnižší byla v České republice, kde činila 3,0 procenta,...",
-      "title_en": "Unemployment in the EU remained at 6.2 percent in October, with the lowest rate in the Czech Republic",
-      "lead_en": "Brussels - The unemployment rate in the European Union in October, according to seasonally adjusted data, was 6.2 percent. It thus remained at the same level as in September. The lowest was in the Czech Republic, where it stood at 3.0 percent,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "unemployment"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "unemployment",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:38Z"
-    },
-    {
-      "id": "bd300d10f67f4939ce09b8218ab467d98d0d700a",
-      "fingerprint": "ae604dced81a24c7640953c783e92fc92b141f0c",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/policie-obvinila-ctyri-lidi-z-dovozu-307-kilogramu-kokainu-z-kolumbie/2909657",
-      "published_utc": "2026-12-02T09:53:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "Policie obvinila čtyři lidi z dovozu 307 kilogramů kokainu z Kolumbie",
-      "lead_raw": "Praha - Policisté z Národní protidrogové centrály obvinili čtyři lidi z dovozu více než 307 kilogramů kokainu ukrytého v krmné směsi z Kolumbie do Česka. Zásilku zajistili němečtí celníci, směřovala do...",
-      "title_en": "Police charged four people with importing 307 kilograms of cocaine from Colombia",
-      "lead_en": "Prague - Police officers from the National Drug Headquarters charged four people with importing more than 307 kilograms of cocaine hidden in a feed mixture from Colombia to the Czech Republic. The shipment was seized by German customs officers and was destined for...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:38Z"
     }
   ],
   "topic": "economy"

@@ -1,9 +1,76 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T04:00:10Z",
-  "count": 4,
+  "updated_at_utc": "2026-12-04T14:30:23Z",
+  "count": 2,
   "articles": [
+    {
+      "id": "238146d9da34df20fec10fe38236e428ebf98dbc",
+      "fingerprint": "4b9564d9d38b662cea1801b14dc7708f5bc63951",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-donecka-oblast-cholodny-jar-kramatorsk-druzkivka-donbas.A261204_125032_zahranicni_aha/foto",
+      "published_utc": "2026-12-04T14:24:00Z",
+      "collected_at_utc": "2026-12-04T14:30:19Z",
+      "title_raw": "Mráz, smrt a elektrokola. Ukrajinští vojáci nafotili poslední bašty Donbasu",
+      "lead_raw": "Je to všehovšudy patnáct kilometrů, taxíkem byste to střihli za deset minut. Dnes je silnice mezi Karmatorskem a Družkivkou bránou do náručí mrazivé smrti. Snímky z posledních měst v Donbasu pod kontrolou Kyjeva nyní zveřejnila ukrajinská 93. samostatná mechanizovaná brigáda „Cholodnyj Jar“.",
+      "title_en": "Frost, death, and electric bikes. Ukrainian soldiers photographed the last strongholds of Donbas",
+      "lead_en": "It's a total of fifteen kilometers; a taxi would take ten minutes. Today, the road between Karmatorsk and Druzhkivka is a gateway into the arms of a chilling death. Images from the last cities in Donbas under Kyiv's control have now been published by the Ukrainian 93rd Separate Mechanized Brigade \"Kholodny Yar.\"",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
     {
       "id": "4ca398724ef3a1905d9ad827d7d760883f8a52de",
       "fingerprint": "b653be81f79adeefc783335d9529d505bfb27549",
@@ -80,207 +147,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-03T01:47:37Z"
-    },
-    {
-      "id": "5362b1005081d5ef5721c30f6aa969389573a83e",
-      "fingerprint": "332329fe3b70dcbc23fa3be68324d621b5814731",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/v-arealu-byvaleho-dolu-na-karvinsku-vzniklo-nejvetsi-bateriove-uloziste-v-cesku/2909857",
-      "published_utc": "2026-12-02T14:27:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "V areálu bývalého dolu na Karvinsku vzniklo největší bateriové úložiště v Česku",
-      "lead_raw": "Stonava (Karvinsko) - V areálu bývalého černouhelného Dolu 9. květen ve Stonavě na Karvinsku zahájilo provoz bateriové úložiště BESS (Battery Energy Storage System) Stonava, které je s výkonem 100 megawattů...",
-      "title_en": "The largest battery storage facility in the Czech Republic was established in the area of a former mine in the Karviná district",
-      "lead_en": "Stonava (Karviná region) - The BESS (Battery Energy Storage System) Stonava battery storage system has started operating at the site of the former 9th May Hard Coal Mine in Stonava, Karviná district, with a capacity of 100 megawatts...",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_storage"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_storage",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:37Z"
-    },
-    {
-      "id": "e85dfe799b26ef5d6db7c277e77bd6bd23ed3130",
-      "fingerprint": "4b5d42bb3d99888c4833818262ad856d522ea36f",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cesko-se-ve-srovnani-zdravi-a-bezpecnosti-propadla-z-cela-eu-na-4-pricku/2909796",
-      "published_utc": "2026-12-02T12:50:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "Česko se ve srovnání zdraví a bezpečnosti propadla z čela EU na 4. příčku",
-      "lead_raw": "Praha - Česko se v letošním srovnání zdraví a bezpečnosti propadlo z čela Evropské unie na čtvrtou příčku. Vedle kybernetické bezpečnosti ztrácí hlavně ve zdravém životním stylu. Na prvním místě se umístilo...",
-      "title_en": "The Czech Republic has fallen from the top of the EU to 4th place in the health and safety comparison.",
-      "lead_en": "Prague - In this year's health and safety comparison, the Czech Republic has dropped from the top of the European Union to fourth place. Besides cybersecurity, it is mainly losing out in a healthy lifestyle. In first place was...",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "title:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:37Z"
-    },
-    {
-      "id": "e3cb8a70964e5d145d18df209490a48cd2deb0ab",
-      "fingerprint": "13c4d23047261fa929bc9d7e6ae00fff7fdd63c6",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cesko-se-ve-srovnani-zdravi-a-bezpecnosti-propadlo-z-cela-eu-na-4-pricku/2909796",
-      "published_utc": "2026-12-02T12:50:00Z",
-      "collected_at_utc": "2026-12-04T03:59:02Z",
-      "title_raw": "Česko se ve srovnání zdraví a bezpečnosti propadlo z čela EU na 4. příčku",
-      "lead_raw": "Praha - Česko se v letošním srovnání zdraví a bezpečnosti propadlo z čela Evropské unie na čtvrtou příčku. Vedle kybernetické bezpečnosti ztrácí hlavně ve zdravém životním stylu. Na prvním místě se umístilo...",
-      "title_en": "The Czech Republic has dropped from the EU to 4th place in the health and safety comparison.",
-      "lead_en": "Prague - In this year's health and safety comparison, the Czech Republic has dropped from the top of the European Union to fourth place. Besides cybersecurity, it is mainly losing out in a healthy lifestyle. In first place was...",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "title:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
     }
   ]
 }

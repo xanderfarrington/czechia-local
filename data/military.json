@@ -1,9 +1,1131 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T04:00:10Z",
-  "count": 31,
+  "updated_at_utc": "2026-12-04T14:30:23Z",
+  "count": 41,
   "articles": [
+    {
+      "id": "385bdf5262e4b97ccc88270244d45bce83f4dea6",
+      "fingerprint": "33ea0f1476ca2752ec7c5d27f4a4bbc56156b82a",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/estonsko-baltske-more-finsky-zaliv-rusko-valka-nato.A261204_135429_zahranicni_jhr",
+      "published_utc": "2026-12-04T13:14:00Z",
+      "collected_at_utc": "2026-12-04T14:30:19Z",
+      "title_raw": "Zaútočte a zavřeme Balt, hrozí Estonci Rusku. Putina chtějí ukáznit jako dítě",
+      "lead_raw": "Pokud Rusko zahájí útok na jakoukoliv zemi EU či NATO, uzavřeme pro něj strategicky důležité Baltské moře a přeneseme válku na ruské území. Uvedl to estonský ministr zahraničí Margus Tsahkna. Jeho země má nyní s Ruskem velmi napjaté vztahy. Moskva už varovala, že se pohybují na hranici otevřené války.",
+      "title_en": "Attack and close the Baltic, Estonians threaten Russia. They want to discipline Putin like a child",
+      "lead_en": "If Russia launches an attack on any EU or NATO country, we will close the strategically important Baltic Sea for it and transfer the war onto Russian territory. This was stated by Estonian Foreign Minister Margus Tsahkna. His country currently has very tense relations with Russia. Moscow has already warned that they are on the brink of open war.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "35f12cfc23c446aa52d2a9406c2f6a5c1a2498d2",
+      "fingerprint": "bca50a65e6570c896ae256468a83f0082ff4fac8",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-nemecko-urychlene-poskytne-ukrajine-strely-pro-iris-t-40612102",
+      "published_utc": "2026-12-04T12:57:03Z",
+      "collected_at_utc": "2026-12-04T14:30:16Z",
+      "title_raw": "Německo urychleně poskytne Ukrajině střely pro Iris-T",
+      "lead_raw": "Německý ministr obrany Boris Pistorius oznámil, že Berlín urychleně poskytne Ukrajině další střely pro systémy protivzdušné obrany Iris-T SLM, a to ze zásob německé armády. Podle Pistoriuse jde o reakci „na ruský teror vůči civilnímu obyvatelstvu“.",
+      "title_en": "Germany will urgently provide Ukraine with missiles for the Iris-T",
+      "lead_en": "German Defense Minister Boris Pistorius announced that Berlin will urgently provide Ukraine with additional missiles for the Iris-T SLM air defense systems, from German army stockpiles. According to Pistorius, this is a response \"to Russian terror against the civilian population.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "defense_ministry",
+          "air_defense"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "f815a49b68eb5e02e0c441536670fc30fa3b7349",
+      "fingerprint": "7f8ed76a67d609a967104f4c19d239553ae20737",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/andrej-babis-tiskovy-briefing-petr-pavel-jaromir-zuna.A261204_093651_domaci_ikro",
+      "published_utc": "2026-12-04T12:48:00Z",
+      "collected_at_utc": "2026-12-04T14:30:19Z",
+      "title_raw": "Zůna je zkušený, o prioritách obrany s ním budu jednat, reagoval Babiš na výtky Pavla",
+      "lead_raw": "Premiér Andrej Babiš chce jednat s ministrem obrany Jaromírem Zůnou (za SPD) o prioritách, rozpočtu a zakázkách. Řekl to po schůzce s prezidentem Petrem Pavlem, který ministra v týdnu ostře kritizoval. „Pan Zůna je zkušený,“ podotkl Babiš a připomněl, že členy vlády navrhuje i odvolává předseda kabinetu.",
+      "title_en": "Zůna is experienced, I will discuss defense priorities with him, Babiš responded to Pavel's criticisms",
+      "lead_en": "Prime Minister Andrej Babiš wants to negotiate with Defense Minister Jaromír Zůna (SPD) about priorities, budget, and contracts. He said this after a meeting with President Petr Pavel, who sharply criticized the minister during the week. \"Mr. Zůna is experienced,\" Babiš noted, reminding that government members are proposed and dismissed by the head of the cabinet.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "e88a96f3e02a7e769a952df9c01f2a005e5418d7",
+      "fingerprint": "2efde2ab7d5766d0ca41e9c4571d22e1828215f7",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/babis-si-nemuze-dovolit-konflikt-s-spd-proto-lici-spor-mezi-pavlem-a-zunou-jako_2612041443_kvr",
+      "published_utc": "2026-12-04T12:43:00Z",
+      "collected_at_utc": "2026-12-04T14:30:12Z",
+      "title_raw": "Babiš si nemůže dovolit konflikt s SPD. Proto líčí spor mezi Pavlem a Zůnou jako osobní, usuzuje politolog",
+      "lead_raw": "Prezident Petr Pavel se v pátek sešel s premiérem Andrejem Babišem (ANO) poté, co několikrát kritizoval počínání ministra obrany Jaromíra Zůny (za SPD). Jeho kroky jsou podle prezidenta v poslední době destruktivní a škodící Česku. Odvolání ministra ale prezident požadovat nechtěl. „(Babiš) se ministra Zůny nezastal, takže člena vlastní vlády uvrhá do velmi nepříjemné, nekomfortní situace,“ popisuje pro Radiožurnál politolog Lukáš Jelínek.",
+      "title_en": "Babiš cannot afford a conflict with SPD. Therefore, he describes the dispute between Pavel and Zůna as personal, the political scientist concludes",
+      "lead_en": "President Petr Pavel met with Prime Minister Andrej Babiš (ANO) on Friday after he repeatedly criticized the actions of Defense Minister Jaromír Zůna (SPD). According to the president, his actions have recently been destructive and harmful to the Czech Republic. However, the president did not want to demand the minister's dismissal. \"(Babiš) did not defend Minister Zůna, so he is putting a member of his own government in a very unpleasant, uncomfortable situation,\" political scientist Lukáš Jelínek told Radiožurnál.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 30,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership",
+          "appointments"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "appointments",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "a6ed6ac40ca2e4510f64282b85835e92c51bce43",
+      "fingerprint": "4a36c9a361be8d4444c243a1cce75031d9a6328c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/jaromir-zuna-ministerstvo-obrany-andrej-babis-kritika-resort-petr-pavel.A261204_125807_domaci_ikro",
+      "published_utc": "2026-12-04T12:33:00Z",
+      "collected_at_utc": "2026-12-04T14:30:19Z",
+      "title_raw": "Zůna reaguje na Babišovu kritiku: Pracujeme, zahraniční cesty mají svůj účel",
+      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) ve vyjádření pro iDNES.cz hájí své působení v čele resortu a odmítá, že by se jeho práce soustředila na jiné než ministerské záležitosti. Poukazuje také na výsledky resortu v hlavních řídicích procesech a na rozsáhlou zahraniční agendu. „Jakákoliv z mých cest do zahraničí má vždy podstatný účel,“ podotkl. Množství cest mimo republiku mu v pátek vyčetl premiér Andrej Babiš (ANO), více úsilí má podle něj směřovat do vedení obrany.",
+      "title_en": "Zůna responds to Babiš's criticism: We are working, foreign trips have their purpose",
+      "lead_en": "Defense Minister Jaromír Zůna (SPD) defends his tenure as head of the ministry in a statement to iDNES.cz and rejects that his work focuses on matters other than ministerial matters. He also points to the ministry's results in major management processes and its extensive foreign agenda. \"Any of my trips abroad always has a significant purpose,\" he noted. Prime Minister Andrej Babiš (ANO) criticized him on Friday for the number of trips abroad, saying he should direct more effort towards leading defense.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 17,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:21Z"
+    },
+    {
+      "id": "aa82b65d7f6323f07125cdb9713fec1c55a6a63f",
+      "fingerprint": "59670131885c7c22e6f1a6e41e33c17a00e4a2bf",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-pm-babis-offers-mild-rebuke-president-pavel-criticises-defence-minister-8904430",
+      "published_utc": "2026-12-04T12:15:00Z",
+      "collected_at_utc": "2026-12-04T14:30:20Z",
+      "title_raw": "Czech PM Babiš offers mild rebuke as President Pavel criticises defence minister",
+      "lead_raw": "Tensions between the president and minister of defence have intensified recently, with Petr Pavel accusing Jaromír Zůna of doing Czechia more harm than good. But Mr. Pavel said he would not demand Mr. Zůna’s sacking – and on Friday the prime minister did nothing more than mildly rebuke the defence chief.",
+      "title_en": "Czech PM Babiš offers mild rebuke as President Pavel criticises defence minister",
+      "lead_en": "Tensions between the president and minister of defence have intensified recently, with Petr Pavel accusing Jaromír Zůna of doing Czechia more harm than good. But Mr. Pavel said he would not demand Mr. Zůna’s sacking – and on Friday the prime minister did nothing more than mildly rebuke the defence chief.",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "9a8bea419a18279bfbcb00b1da74e0f703c9b1de",
+      "fingerprint": "b0a1c00f6f67ea9036f3cbb7d29e589e5c26f7a6",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/-babis-zuna-musi-travit-vic-casu-rizenim-resortu-nez-cestami-do-zahranici/2910421",
+      "published_utc": "2026-12-04T11:30:00Z",
+      "collected_at_utc": "2026-12-04T14:30:14Z",
+      "title_raw": "Babiš: Zůna musí trávit víc času řízením resortu než cestami do zahraničí",
+      "lead_raw": "Praha - Ministr obrany Jaromír Zůna (za SPD) musí trávit víc času řízením resortu než cestami do zahraničí a na velvyslanectví. Po dnešní schůzce s prezidentem Petrem Pavlem to řekl premiér Andrej Babiš...",
+      "title_en": "Babiš: Zůna has to spend more time managing the ministry than traveling abroad",
+      "lead_en": "Prague - Defense Minister Jaromír Zůna (SPD) has to spend more time managing the ministry than traveling abroad or at embassies. After today's meeting with President Petr Pavel, Prime Minister Andrej Babiš said this...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 12,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 17,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors",
+          "embassies"
+        ],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "d9d541ec442b92a21516f996903958e243eabb43",
+      "fingerprint": "5ebf41ce1477db5c49853ba4769af334cd6e5177",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-cesi-neveri-usa-a-nesouhlasi-s-pozadavky-ruska-k-nato-ukazal-pruzkum-322116",
+      "published_utc": "2026-12-04T10:04:33Z",
+      "collected_at_utc": "2026-12-04T14:30:17Z",
+      "title_raw": "Češi odmítají ruské požadavky na NATO a nevěří USA, ukázal průzkum",
+      "lead_raw": "Nadpoloviční většina Čechů odmítá požadavek Ruska na stažení NATO na hranice z roku 1997 a nevěří, že jsou USA stále garantem bezpečnosti v Evropě, ukázal průzkum Medianu.",
+      "title_en": "Czechs reject Russian demands on NATO and do not trust the USA, a survey has shown",
+      "lead_en": "A majority of Czechs reject Russia's demand to withdraw NATO to the 1997 borders and do not believe that the USA is still a guarantor of security in Europe, a Median survey has shown.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "29bf798d20b9b7293f5d0d08ff14a930278c3410",
+      "fingerprint": "167f4d72cd47a9b3537d794a5e7b492aebebd57d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-estonsko-aktivita-lesni-cesty-kaceni-lesu-letiste-narva.A261204_092510_zahranicni_kha",
+      "published_utc": "2026-12-04T09:23:00Z",
+      "collected_at_utc": "2026-12-04T14:30:19Z",
+      "title_raw": "Koridor pro útok? Rusko u Estonska kácí lesy a obnovuje základnu, odhalují snímky",
+      "lead_raw": "Rusové potichu opravují vojenskou infrastrukturu, kácejí lesy a budují cesty u estonské hranice. Ukázaly to satelitní snímky z Leningradské oblasti, na něž upozornil analytik vystupující pod pseudonymem Shells and Steel. Obnovila se aktivita na opuštěném letišti, podél břehu pohraniční řeky Narva pak proběhly stavební práce.",
+      "title_en": "A corridor for the attack? Russia is cutting down forests near Estonia and restoring a base, images reveal",
+      "lead_en": "The Russians are quietly repairing military infrastructure, cutting down forests, and building roads near the Estonian border. This was shown by satellite images from the Leningrad region, highlighted by an analyst using the pseudonym Shells and Steel. Activity resumed at the abandoned airport, and construction work took place along the bank of the border river Narva.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "abde3cf91d59563a58747f2e3485f3d86c2d8c06",
+      "fingerprint": "6f683524d7b1a8a17dbe98eca9250bdfa197136c",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-jednal-hodinu-s-babisem-resit-meli-zunu-premier-brzy-vystoupi-322130",
+      "published_utc": "2026-12-04T09:04:03Z",
+      "collected_at_utc": "2026-12-04T14:30:17Z",
+      "title_raw": "Zůna bude muset vysvětlovat. Vyhradím si na to den, vzkázal mu Babiš",
+      "lead_raw": "Premiér Andrej Babiš se chce sejít s ministrem obrany Jaromírem Zůnou, kterého kritizuje prezident Petr Pavel. S hlavou státu dnes předseda vlády jednal na Hradě. Řešili i volbu nového šéfa antimonopolního úřadu.",
+      "title_en": "Zůna will have to explain. I will set aside a day for that, Babiš told him",
+      "lead_en": "Prime Minister Andrej Babiš wants to meet with Defense Minister Jaromír Zůna, who is criticized by President Petr Pavel. The Prime Minister met with the head of state today at the Castle. They also discussed the election of a new head of the antitrust office.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:22Z"
+    },
+    {
+      "id": "60a15caf614c8b5c40a4b5f9495f0d0707647156",
+      "fingerprint": "0507a7a5eb0d604239175a4808e7c653cb0909c0",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pavel-nebude-pozadovat-odvolani-zuny-babis-si-ma-vyhodnotit-zda-s-hlavou-statu_2612040817_adn",
+      "published_utc": "2026-12-04T07:17:00Z",
+      "collected_at_utc": "2026-12-04T14:30:12Z",
+      "title_raw": "Pavel nebude požadovat odvolání Zůny. Babiš si má vyhodnotit, zda s hlavou státu sdílí obavy o obranu",
+      "lead_raw": "Prezident Petr Pavel nebude na páteční schůzce s premiérem Andrejem Babišem (ANO) po předsedovi vlády požadovat odvolání ministra obrany Jaromíra Zůny (za SPD). Novinářům při příchodu na Pražský hrad řekl, že je na Babišovi, aby si vyhodnotil, zda s hlavou státu sdílí pohled na rizika v oblasti obrany. Pavel v posledních dnech kritizoval Zůnu opakovaně, své výhrady v pátek Babišovi zopakuje.",
+      "title_en": "Pavel will not demand Zůna's dismissal. Babiš is to evaluate whether he shares the head of state's concerns about the defense",
+      "lead_en": "President Petr Pavel will not demand the dismissal of Defense Minister Jaromír Zůna (SPD) at Friday's meeting with Prime Minister Andrej Babiš (ANO). Upon arriving at Prague Castle, he told reporters that it is up to Babiš to assess whether he shares the head of state's view on defense risks. Pavel has repeatedly criticized Zůna in recent days and will repeat his objections to Babiš on Friday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 27,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership",
+          "appointments"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "appointments",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-04T14:30:23Z"
+    },
+    {
+      "id": "5a4978356690e9da7abfe7329f73c433cbd75a80",
+      "fingerprint": "f3c2897d0b5377b3459b54bd58e049b223492d82",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/pavel-will-not-demand-defence-ministers-dismissal-meeting-babis-8904370",
+      "published_utc": "2026-12-04T06:51:00Z",
+      "collected_at_utc": "2026-12-04T14:30:20Z",
+      "title_raw": "Pavel will not demand defence minister’s dismissal at meeting with Babiš",
+      "lead_raw": "Pavel will not demand defence minister’s dismissal at meeting with Babiš",
+      "title_en": "Pavel will not demand defence minister’s dismissal at meeting with Babiš",
+      "lead_en": "Pavel will not demand defence minister’s dismissal at meeting with Babiš",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
     {
       "id": "c508dc5baca69553c42146acde2737265623e03e",
       "fingerprint": "9e4c7b6630616190c3f38764b79aced191a4fcba",
@@ -133,16 +1255,16 @@
     },
     {
       "id": "a047952cdc853221c880a1c0816747dfa3854233",
-      "fingerprint": "1eac50cd56df9c565b4686a68a978b8ab172561d",
+      "fingerprint": "36bcafaaaa994ba912524e23e39b80fed6c9cfae",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-nejedna-o-konci-valky-na-ukrajine-vazne-rekl-rubio-v-nato-380195",
       "published_utc": "2026-12-04T03:01:51Z",
-      "collected_at_utc": "2026-12-04T03:59:04Z",
+      "collected_at_utc": "2026-12-04T14:30:15Z",
       "title_raw": "Rusko nejedná o konci války na Ukrajině vážně, řekl Rubio v NATO",
-      "lead_raw": "„Rusko to s jednáním o mírovém řešení války na Ukrajině nemyslí vážně,“ prohlásil ve středu ministr zahraničí USA Marco Rubio na středeční schůzce v Bruselu svým protějškům ze zemí NATO. V noci na pátek o tom s odvoláním na své zdroje informovala agentura Reuters. Poznamenala, že Rubiovo vyjádření je v „ostrém rozporu“ s prohlášeními prezidenta USA Donalda Trumpa. Ten tvrdí, že se chce Moskva dohodnout na ukončení své agrese vůči Ukrajině.",
+      "lead_raw": "„Rusko to s jednáním o mírovém řešení války na Ukrajině nemyslí vážně,“ prohlásil ve středu ministr zahraničí USA Marco Rubio na schůzce v Bruselu se svými protějšky ze zemí NATO. V noci na pátek o tom s odvoláním na své zdroje informovala agentura Reuters. Poznamenala, že Rubiovo vyjádření je v „ostrém rozporu“ s prohlášeními prezidenta USA Donalda Trumpa. Ten tvrdí, že se chce Moskva dohodnout na ukončení své agrese vůči Ukrajině.",
       "title_en": "Russia is not seriously considering ending the war in Ukraine, Rubio said at NATO",
-      "lead_en": "\"Russia is not serious about negotiations on a peaceful resolution of the war in Ukraine,\" US Secretary of State Marco Rubio said on Wednesday at a meeting in Brussels to his NATO counterparts. Reuters reported this overnight on Friday, citing its sources. It noted that Rubio's statement is in \"sharp contradiction\" with statements by US President Donald Trump. He claims that Moscow wants to agree to end its aggression against Ukraine.",
+      "lead_en": "\"Russia is not serious about talks about a peaceful resolution of the war in Ukraine,\" said US Secretary of State Marco Rubio on Wednesday at a meeting in Brussels with his NATO counterparts. Reuters reported this overnight into Friday, citing its sources. It noted that Rubio's statement is in \"sharp contradiction\" with statements by US President Donald Trump. He claims that Moscow wants to agree to end its aggression against Ukraine.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -232,20 +1354,20 @@
       "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
+      "translated_at_utc": "2026-12-04T14:30:23Z"
     },
     {
       "id": "dfd1c28341549b2100c5ac9bbe5f56e31958c0f6",
-      "fingerprint": "f84f1d81792dc16bd79cad67bcc77fb87e2e3d69",
+      "fingerprint": "ed6986e574b8703380e2be19685edb40908b1cf9",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-bude-jednat-s-babisem-resit-maji-antimonopolni-urad-ci-bezpecnost-380194",
       "published_utc": "2026-12-04T02:47:35Z",
-      "collected_at_utc": "2026-12-04T03:59:04Z",
-      "title_raw": "Pavel bude jednat s Babišem, řešit mají antimonopolní úřad či bezpečnost",
-      "lead_raw": "Prezident republiky Petr Pavel bude na Pražském s premiérem Andrejem Babišem (ANO) obsazení funkce předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS). Zabývat by se měli také aktuálními otázkami domácí politiky a bezpečnosti. Pavel v posledních dnech opakovaně kritizoval působení ministra obrany Jaromíra Zůny (za SPD), označil ho mimo jiné za destruktivní a škodící Česku.",
-      "title_en": "Pavel will negotiate with Babiš, they are supposed to discuss the antitrust office and security",
-      "lead_en": "President Petr Pavel will be at the Prague Meeting with Prime Minister Andrej Babiš (ANO) to fill the position of chairman of the Office for the Protection of Competition (ÚOHS). They are also expected to address current issues of domestic politics and security. In recent days, Pavel has repeatedly criticized the conduct of Defense Minister Jaromír Zůna (SPD), calling it, among other things, destructive and harmful to the Czech Republic.",
+      "collected_at_utc": "2026-12-04T14:30:15Z",
+      "title_raw": "Zůna musí věnovat víc času řízení resortu, řekl Babiš po jednání s Pavlem",
+      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) musí podle premiéra Andreje Babiše (ANO) věnovat víc času řízení resortu než cestám do zahraničí a návštěvám velvyslanectví. Babiš to řekl po jednání s prezidentem Petrem Pavlem na Pražském hradě. Pavel před schůzkou uvedl, že po premiérovi nebude požadovat Zůnovo odvolání. Podle prezidenta je přitom třeba si uvědomit, v jaké realitě žijeme a kdo s jakým zadáním řídí obranu. Premiér také oznámil, že výběr nového předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) projedná v koalici a poté se znovu obrátí na prezidenta.",
+      "title_en": "Zůna must devote more time to managing the ministry, Babiš said after the meeting with Pavel",
+      "lead_en": "According to Prime Minister Andrej Babiš (ANO), Defense Minister Jaromír Zůna (SPD) must devote more time to managing the ministry than to trips abroad and visits to embassies. Babiš said this after talks with President Petr Pavel at Prague Castle. Before the meeting, Pavel stated that he would not demand Zůna's dismissal from the prime minister. According to the president, it is necessary to realize the reality we live in and who is managing defense with which mandate. The prime minister also announced that the selection of a new chairman of the Office for the Protection of Competition (ÚOHS) will be discussed within the coalition and then he will turn to the president again.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -255,22 +1377,27 @@
       "translation_error": null,
       "translation_warnings": [],
       "topic_scores": {
-        "diplomacy": 0,
+        "diplomacy": 15,
         "military": 6,
         "energy": 0,
         "economy": 0,
-        "domestic_politics": 17,
+        "domestic_politics": 23,
         "foreign_affairs": 0,
         "local_events": 0
       },
       "matched_keywords": {
-        "diplomacy": [],
+        "diplomacy": [
+          "ambassadors",
+          "embassies",
+          "negotiations"
+        ],
         "military": [
           "defense_ministry"
         ],
         "energy": [],
         "economy": [],
         "domestic_politics": [
+          "coalition",
           "political_parties",
           "czech_leaders",
           "leadership"
@@ -279,7 +1406,29 @@
         "local_events": []
       },
       "classification_details": {
-        "diplomacy": [],
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
         "military": [
           {
             "concept": "defense_ministry",
@@ -292,6 +1441,13 @@
         "energy": [],
         "economy": [],
         "domestic_politics": [
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
           {
             "concept": "political_parties",
             "strength": 3,
@@ -318,13 +1474,14 @@
         "local_events": []
       },
       "topics": [
+        "diplomacy",
         "military",
         "domestic_politics"
       ],
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
+      "translated_at_utc": "2026-12-04T14:30:23Z"
     },
     {
       "id": "102031492f290dc0f838a52ecce9e831d38b7850",
@@ -2597,163 +3754,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-03T01:48:37Z"
-    },
-    {
-      "id": "a6c38ec590394a240ef0632810ced183b36b2a30",
-      "fingerprint": "1bbcaca78ddead87d08ae76667344a2a31e1fc15",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/izraelska-armada-zdemolovala-na-zapadnim-brehu-sest-osadnickych-zakladen-380142",
-      "published_utc": "2026-12-02T10:27:43Z",
-      "collected_at_utc": "2026-12-03T01:47:31Z",
-      "title_raw": "Izraelská armáda tvrdí, že zdemolovala na Západním břehu šest osadnických základen",
-      "lead_raw": "Izraelská armáda oznámila, že na Západním břehu Jordánu zdemolovala šest základen židovských osadníků a třináct osadníků zatkla, píše ve středu agentura Reuters. Jedná se podle ní o vzácný příklad izraelského zákroku v době rostoucího násilí osadníků namířeného proti Palestincům na okupovaném Západním břehu. Podle izraelské armády byla nyní zdemolovaná stanoviště „zdrojem násilností“.",
-      "title_en": "The Israeli army claims to have demolished six settlement bases in the West Bank",
-      "lead_en": "The Israeli army announced that it demolished six bases of Jewish settlers in the West Bank and arrested thirteen settlers, Reuters reported on Wednesday. According to them, this is a rare example of Israeli intervention amid escalating settler violence against Palestinians in the occupied West Bank. According to the Israeli army, the now demolished sites were a \"source of violence.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:38Z"
-    },
-    {
-      "id": "ac52f98bb426069d4dd9f85135273385e7da0633",
-      "fingerprint": "6093eca3270586819a44ac2a4e200a0456cbf020",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajinci-se-po-krymskem-moste-soustredi-na-dalsi-ruskou-zasobovaci-tepnu-380131",
-      "published_utc": "2026-12-02T07:25:35Z",
-      "collected_at_utc": "2026-12-03T01:47:31Z",
-      "title_raw": "Ukrajinci se po Krymském mostě soustředí na další ruskou zásobovací tepnu",
-      "lead_raw": "Ukrajinští operátoři dronů se po zničení silniční části Krymského mostu soustřeďují na silnici R-280. Ta je na počátku zimy hlavním koridorem pro dodávky potravin, paliva a munice na okupovaná území Krymu a zbytku jižní Ukrajiny. Ruské okupační orgány už vyzvaly obyvatele, aby si vytvořili zásoby na tři měsíce. Panují také obavy, že armáda nedokáže ubránit zásobovací trasy.",
-      "title_en": "Ukrainians are focusing on another Russian supply artery after the Crimean Bridge.",
-      "lead_en": "Ukrainian drone operators are focusing on the R-280 road after the destruction of the road section of the Crimean Bridge. At the beginning of winter, it is the main corridor for deliveries of food, fuel, and ammunition to the occupied territories of Crimea and the rest of southern Ukraine. Russian occupation authorities have already urged residents to stock up for three months. There are also concerns that the army will not be able to defend supply routes.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "weapons",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:48:38Z"
     }
   ],
   "topic": "military"
