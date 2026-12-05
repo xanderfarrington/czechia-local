@@ -1,21 +1,759 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-05T17:49:41Z",
-  "count": 183,
+  "updated_at_utc": "2026-12-05T23:54:46Z",
+  "count": 167,
   "articles": [
     {
+      "id": "2b0c93233c120a0b8fb1967a926acc727f9c7618",
+      "fingerprint": "b07a9d60886e0d7967c17e2d5233527196b468f7",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kdyz-izraelska-vlada-visi-na-slove-terorista-koalicni-jednani-brzdi-i-strach-o-zivot.A261204_182623_zahranicni_bury",
+      "published_utc": "2026-12-05T23:00:00Z",
+      "collected_at_utc": "2026-12-05T23:54:43Z",
+      "title_raw": "Když izraelská vláda visí na slově terorista. Koaliční jednání brzdí i strach o život",
+      "lead_raw": "Od naší spolupracovnice v Izraeli – Izrael má za sebou nevídaný politický veletoč, doslova piruetu. Stačilo dvanáct hodin k tomu, aby se situace v koaličních jednáních otočila o 360 stupňů.",
+      "title_en": "When the Israeli government clings to the word terrorist. Coalition negotiations are also hindered by fear for life",
+      "lead_en": "From our colleague in Israel – Israel has gone through an unprecedented political upheaval, literally a pirouette. It took only twelve hours for the coalition negotiations to turn 360 degrees.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "11dbcfdceb6d186ea0fc2bc81efed3079a3e622d",
+      "fingerprint": "f012fc19ad43f13da391e5a8576e2aa869e3859f",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/federalni-soud-v-usa-odmitl-odlozit-vojenskou-popravu-nidala-hasana.A261205_101712_zahranicni_lupr",
+      "published_utc": "2026-12-05T21:15:00Z",
+      "collected_at_utc": "2026-12-05T23:54:43Z",
+      "title_raw": "První vojenská poprava v USA od roku 1961. Vraha zastřelili tam, kde sám zabíjel",
+      "lead_raw": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu 13 lidí na téže texaské základně v roce 2009. Informují o tom agentury AP a Reuters. Šlo o první vojenskou popravu v USA od roku 1961 a první popravu v americké armádě provedenou zastřelením od druhé světové války.",
+      "title_en": "The first military execution in the USA since 1961. The killer was shot where he himself was killing",
+      "lead_en": "At the Fort Hood military base, a firing squad shot former U.S. Army major Nidal Hasan, who was sentenced to death for the murder of 13 people at the same Texas base in 2009. This was reported by the AP and Reuters agencies. This was the first military execution in the U.S. since 1961 and the first execution in the U.S. military by shooting since World War II.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "903f693859678f503fc40df1ed9e26befc43e2f4",
+      "fingerprint": "17c21d98b5b0b9baf9234a0815f77f31e4b3fa2d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/pruzkum-vlada-cech-stem-procento-lide-ano-babis.A261205_215412_domaci_votr",
+      "published_utc": "2026-12-05T20:54:00Z",
+      "collected_at_utc": "2026-12-05T23:54:43Z",
+      "title_raw": "S vládou je spokojena čtvrtina Čechů, s opozicí ještě méně, ukázal průzkum",
+      "lead_raw": "S koaliční vládou ANO, SPD a Motoristů je spokojena čtvrtina Čechů, naopak nespokojena je téměř polovina. Vyplývá to z průzkumu společnosti STEM pro CNN Prima NEWS. Od září se výsledky téměř nezměnily, oproti obdobnému výzkumu ze začátku roku je ale hodnocení pro kabinet premiéra Andreje Babiše (ANO) výrazně horší, uvedli autoři průzkumu.",
+      "title_en": "A quarter of Czechs are satisfied with the government, and even less so with the opposition, a survey showed",
+      "lead_en": "A quarter of Czechs are satisfied with the coalition government of ANO, SPD, and Motorists, while nearly half are dissatisfied. This is according to a survey by the company STEM for CNN Prima NEWS. Since September, the results have changed almost unchanged, but compared to a similar survey at the beginning of the year, the assessment for Prime Minister Andrej Babiš's (ANO) cabinet is significantly worse, the survey authors stated.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 29,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "fffe412b76eb874ee359e29b0fe0e61a85dc5628",
+      "fingerprint": "5275c57d97b086610df03d90ba2c79d995c7e2dc",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-s-vladou-je-spokojena-ctvrtina-cechu-a-s-opozici-15-procent-lidi-322285",
+      "published_utc": "2026-12-05T20:21:40Z",
+      "collected_at_utc": "2026-12-05T23:54:42Z",
+      "title_raw": "S vládou je spokojena čtvrtina Čechů a s opozicí 15 procent lidí",
+      "lead_raw": "Pokles popularity kabinetu Andreje Babiše se dál prohlubuje, opozice ale i tak neposiluje. Výsledky vyplývají z posledního průzkumu agentury STEM.",
+      "title_en": "A quarter of Czechs are satisfied with the government, and 15 percent with the opposition",
+      "lead_en": "The decline in popularity of Andrej Babiš's cabinet continues to deepen, but the opposition is still not strengthening. The results come from the latest survey by the STEM agency.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "dec77bdd22caeba29859eca4eca6c99c6459f12c",
+      "fingerprint": "f11b4f8159b404948a00f4693ee73e31695c91fa",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-usa-popravili-byvaleho-vojaka-odsouzeneho-za-vrazdu-13-lidi-380235",
+      "published_utc": "2026-12-05T19:33:06Z",
+      "collected_at_utc": "2026-12-05T23:54:39Z",
+      "title_raw": "V USA popravili bývalého vojáka odsouzeného za vraždu 13 lidí",
+      "lead_raw": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu třinácti lidí na téže texaské základně v roce 2009. Informují o tom v sobotu večer SEČ agentury AP a Reuters. Šlo o první vojenskou popravu v USA od roku 1961 a první popravu v americké armádě provedenou zastřelením od druhé světové války.",
+      "title_en": "In the USA, a former soldier convicted of murdering 13 people was executed.",
+      "lead_en": "At the Fort Hood military base, a firing squad shot former U.S. Army major Nidal Hasan, who was sentenced to death for the murder of thirteen people at the same Texas base in 2009. This was reported on Saturday evening CET by AP and Reuters. This was the first military execution in the U.S. since 1961 and the first execution by shooting in the U.S. military since World War II.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "cccfddbaf0ae8a43e6bc187f6c61eab2db38afa5",
+      "fingerprint": "8c1b025bfc56f9ca2e72868ab48e9b404be0ed49",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/mikulas-cert-andel-svatek-deti-ulice-domacnost-cr.A261205_174657_domaci_votr/foto",
+      "published_utc": "2026-12-05T19:23:00Z",
+      "collected_at_utc": "2026-12-05T23:54:43Z",
+      "title_raw": "Mikuláš dorazil i na fotbalový stadion. Podívejte se, jak napříč Českem naděloval",
+      "lead_raw": "Po celém Česku opět chodí Mikuláš společně s čertem a andělem. Za dobré chování rozdává dětem sladkosti, ovoce, oříšky nebo drobné dárky. V některých případech se neposlušné děti za zlobení dočkají uhlí nebo brambor. Jak družina prochází zemí, ukazuje výběr fotografií.",
+      "title_en": "St. Nicholas also arrived at the football stadium. See how he distributed gifts across the Czech Republic",
+      "lead_en": "St. Nicholas is once again walking all over the Czech Republic together with the devil and the angel. For good behavior, he gives children sweets, fruit, nuts, or small gifts. In some cases, disobedient children receive coal or potatoes for misbehaving. The group moves through the country is shown in a selection of photographs.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "coal"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "coal",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "5db0248f6c266c891592aa97b68beee20036ef7d",
+      "fingerprint": "442bb2f6e9d275f23de4ad4cda6d368e0230552f",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-popraven-ceta-v-usa-zastrelila-odsouzeneho-vraha-13-lidi-322284",
+      "published_utc": "2026-12-05T19:22:42Z",
+      "collected_at_utc": "2026-12-05T23:54:42Z",
+      "title_raw": "Popraven. Četa v USA zastřelila odsouzeného vraha 13 lidí",
+      "lead_raw": "Bývalý americký vojenský psychiatr Nidal Hasan byl popraven vojenskou četou. Poprava se odehrála na místě, kde před 17 lety zastřelil 13 lidí a několik desítek dalších zranil.",
+      "title_en": "Executed. A platoon in the USA shot a convicted murderer of 13 people",
+      "lead_en": "Former American military psychiatrist Nidal Hasan was executed by a military platoon. The execution took place at the site where, 17 years ago, he shot 13 people and injured several dozen others.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "006b88363e36cd94ed28d2b14af3db7f1df773aa",
+      "fingerprint": "11c200c679bbfe6ee1ae0f76bc535884e715c2e2",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/sabotaze-ci-vrazdy-s-vyuzitim-jedu-ukrajinci-rozbili-rozsahlou-sit-ruskych-agentu-380233",
+      "published_utc": "2026-12-05T19:14:54Z",
+      "collected_at_utc": "2026-12-05T23:54:39Z",
+      "title_raw": "Sabotáže či vraždy s využitím jedů. Ukrajinci rozbili rozsáhlou síť ruských agentů",
+      "lead_raw": "Ukrajinská tajná služba SBU ve spolupráci s polskou policií rozbila síť ruských agentů. Ti měli plánovat nejen sabotáže, ale i vraždy s využitím výbušnin a jedů. Jen na Ukrajině skončilo podle prohlášení tajné služby v poutech 42 lidí. Síť ale měla působit i v dalších evropských zemích.",
+      "title_en": "Sabotage or murders using poisons. Ukrainians dismantled an extensive network of Russian agents",
+      "lead_en": "The Ukrainian secret service SBU, in cooperation with the Polish police, dismantled a network of Russian agents. They were said to have planned not only sabotage but also murders using explosives and poisons. According to the secret service's statement, 42 people ended up in handcuffs in Ukraine alone. However, the network was also said to operate in other European countries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "d0d58066641844805cb26773d43e6d6a1c4100cc",
+      "fingerprint": "153ae10666a7169dbb3bde117e7bc404b8731bcc",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/stem-s-vladou-je-spokojena-ctvrtina-cechu-a-s-opozici-15-procent-lidi/2911344",
+      "published_utc": "2026-12-05T19:09:00Z",
+      "collected_at_utc": "2026-12-05T23:54:38Z",
+      "title_raw": "STEM: S vládou je spokojena čtvrtina Čechů a s opozicí 15 procent lidí",
+      "lead_raw": "Praha - S koaliční vládou ANO, SPD a Motoristů je spokojena čtvrtina Čechů, naopak nespokojena je téměř polovina. Vyplývá to z průzkumu společnosti STEM pro CNN Prima NEWS . Od září se výsledky téměř...",
+      "title_en": "STEM: A quarter of Czechs are satisfied with the government and 15 percent with the opposition",
+      "lead_en": "Prague - A quarter of Czechs are satisfied with the coalition government of ANO, SPD, and Motorists, while nearly half are dissatisfied. This is according to a survey by the company STEM for CNN Prima NEWS. Since September, the results have almost...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
+      "id": "267fbd8f2ed2717a7c652db6843b4179957f7fdd",
+      "fingerprint": "ea2d99edf7c34b8f3a357d56d092a3b9598c960a",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/mexiko-netopyri-kartely-specialni-sily.A261203_182835_zahranicni_jhr",
+      "published_utc": "2026-12-05T19:00:00Z",
+      "collected_at_utc": "2026-12-05T23:54:43Z",
+      "title_raw": "„Netopýři“ loví drogové bosse. Mexické speciální síly oslnily i Američany",
+      "lead_raw": "Příslušníci mexických drogových kartelů (včetně jejich bossů) se stávají z lovců lovnou zvěří. Na mušce je mají elitní síly mexické armády, kterým se pro jejich tichý přístup říká „Netopýři“. Na své základně mají sochy z ukořistěných zbraní svých protivníků a jejich činnost dělá dojem i na Američany.",
+      "title_en": "\"Bats\" hunt drug bosses. Mexican special forces also dazzled Americans",
+      "lead_en": "Members of Mexican drug cartels (including their bosses) are turning hunters into prey. They are targeted by elite forces of the Mexican army, who are called the \"Bats\" for their quiet approach. At their base, they have statues made from captured weapons of their opponents, and their activities also impress Americans.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
+    },
+    {
       "id": "3306292636c1330b7a7adf256d2b33a8cdd3650a",
-      "fingerprint": "a55ccbfeef0a6e75b4faa453c044dfe97898cb3c",
+      "fingerprint": "8aec78ac1b631b740c49ca46f4042b247627dc2b",
       "source": "Novinky",
       "source_language": "cs",
       "url": "https://www.novinky.cz/clanek/zahranicni-za-nic-na-svete-nebudeme-tolerovat-clenstvi-ukrajiny-v-nato-prohlasil-lavrov-40612254",
       "published_utc": "2026-12-05T17:45:19Z",
-      "collected_at_utc": "2026-12-05T17:49:35Z",
+      "collected_at_utc": "2026-12-05T23:54:40Z",
       "title_raw": "Za nic na světě nebudeme tolerovat členství Ukrajiny v NATO, prohlásil Lavrov",
-      "lead_raw": "Ruský ministr zahraničí Sergrej Lavrov v sobotu na summitu v Dohá uvedl, že Rusko nikdy nebude akceptovat vstup Ukrajiny do Severoatlantické aliance (NATO). Před blížícím se jednáním Ruska se západními představiteli tak zopakoval dlouhotrvající postoj Moskvy.",
+      "lead_raw": "Ruský ministr zahraničí Sergej Lavrov v sobotu na summitu v Dauhá uvedl, že Rusko nikdy nebude akceptovat vstup Ukrajiny do Severoatlantické aliance (NATO). Před blížícím se jednáním Ruska se západními představiteli tak zopakoval dlouhotrvající postoj Moskvy.",
       "title_en": "We will not tolerate Ukraine's NATO membership under any circumstances, Lavrov declared",
-      "lead_en": "Russian Foreign Minister Sergey Lavrov stated at the Doha summit on Saturday that Russia will never accept Ukraine's entry into the North Atlantic Treaty Organization (NATO). Ahead of the upcoming talks between Russia and Western officials, he reiterated Moscow's long-standing position.",
+      "lead_en": "Russian Foreign Minister Sergey Lavrov said at the Doha summit on Saturday that Russia will never accept Ukraine's entry into the North Atlantic Treaty Organization (NATO). Ahead of the upcoming talks between Russia and Western officials, he reiterated Moscow's long-standing position.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -113,7 +851,7 @@
       "relevant": true,
       "primary_topic": "diplomacy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
+      "translated_at_utc": "2026-12-05T23:54:46Z"
     },
     {
       "id": "4988f033dee04721c0694104f7b146b82677e5c6",
@@ -588,79 +1326,6 @@
       "translated_at_utc": "2026-12-05T17:49:40Z"
     },
     {
-      "id": "11dbcfdceb6d186ea0fc2bc81efed3079a3e622d",
-      "fingerprint": "ae3cac412608640ec1535430761621d06ac15b23",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/federalni-soud-v-usa-odmitl-odlozit-vojenskou-popravu-nidala-hasana.A261205_101712_zahranicni_lupr",
-      "published_utc": "2026-12-05T17:14:00Z",
-      "collected_at_utc": "2026-12-05T17:49:38Z",
-      "title_raw": "Poprava bude, soud odmítl její odložení. Vraha zastřelí tam, kde sám zabíjel",
-      "lead_raw": "Federální soud ve Spojených státech odmítl žádost o odklad vojenské popravy bývalého majora americké armády Nidala Hasana, odsouzeného za zabití 13 lidí na texaské základně Fort Hood v roce 2009. Žádost byla poslední možností oddálení výkonu nejvyššího trestu. O několik hodin dříve Nejvyšší soud USA zamítl žádost o zastavení popravy.",
-      "title_en": "The execution will take place, the court refused to postpone it. The murderer will be shot where he himself was killing",
-      "lead_en": "A federal court in the United States rejected a request to stay the military execution of former U.S. Army Major Nidal Hasan, convicted of killing 13 people at the Texas Fort Hood base in 2009. The request was the last resort to delay the execution of the highest sentence. A few hours earlier, the U.S. Supreme Court had rejected the request to stop the execution.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
       "id": "00acde3a245c63248e92c77d109e81605fd357f0",
       "fingerprint": "ed0bdb04257aa6a943a3d2a88c3639c15a3dbc4a",
       "source": "iROZHLAS - Economy",
@@ -816,16 +1481,16 @@
     },
     {
       "id": "48e84e7e2f1dffa0e3f46d27840144032f62beed",
-      "fingerprint": "afe66dd93bdd03060c439c8b31aa0ee21c40f351",
+      "fingerprint": "fdebad3be08f15b3056e49a53fe730d146ce00be",
       "source": "Novinky",
       "source_language": "cs",
       "url": "https://www.novinky.cz/clanek/domaci-babis-chce-dal-posilovat-spolupraci-s-vietnamem-doprovodi-ho-tam-50-firem-40612253",
       "published_utc": "2026-12-05T16:44:46Z",
-      "collected_at_utc": "2026-12-05T17:49:35Z",
+      "collected_at_utc": "2026-12-05T23:54:40Z",
       "title_raw": "Babiš chce dál posilovat spolupráci s Vietnamem, doprovodí ho tam 50 firem",
-      "lead_raw": "Premiér Andreje Babiše (ANO) odletěl na pracovní cestu do Vietnamu. Na čtyřdenní pracovní cestějo doprovodí zástupci 50 českých firem z oblasti automobilového, dopravního, obranného nebo důlního průmyslu. Na místě by měli uzavřít minimálně 12 smluv o obchodní spolupráci, ve hře je například navýšení dodávek letadel Skyfox.",
+      "lead_raw": "Premiér Andrej Babiš (ANO) odletěl na pracovní cestu do Vietnamu. Na čtyřdenní pracovní cestě ho doprovodí zástupci 50 českých firem z oblasti automobilového, dopravního, obranného nebo důlního průmyslu. Na místě by měli uzavřít minimálně 12 smluv o obchodní spolupráci, ve hře je například navýšení dodávek letadel Skyfox.",
       "title_en": "Babiš wants to further strengthen cooperation with Vietnam, accompanied by 50 companies",
-      "lead_en": "Prime Minister Andrej Babiš (ANO) flew on a business trip to Vietnam. Representatives of 50 Czech companies from the automotive, transport, defense, and mining industries will accompany him on the four-day business trip. At least 12 business cooperation agreements are expected to be signed on site, with plans including an increase in Skyfox aircraft deliveries.",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) has flown on a working trip to Vietnam. He will be accompanied on the four-day business trip by representatives of 50 Czech companies from the automotive, transport, defense, and mining industries. At least 12 business cooperation agreements are expected to be signed on site; for example, an increase in Skyfox aircraft deliveries is on the table.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -893,7 +1558,7 @@
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
+      "translated_at_utc": "2026-12-05T23:54:46Z"
     },
     {
       "id": "fc728e3b4ef95c918c4ee6101e68979445d7ff70",
@@ -3372,6 +4037,71 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-05T17:49:41Z"
+    },
+    {
+      "id": "34817d1821a6ca54ac52a9895b157de5be7da619",
+      "fingerprint": "cd11cdea696276cd86c52284a30207df0f678cec",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ozbrojenci-v-pakistanu-zajali-dve-desitky-lidi-vcetne-australanu-je-osm-mrtvych-380220",
+      "published_utc": "2026-12-05T08:50:06Z",
+      "collected_at_utc": "2026-12-05T23:54:39Z",
+      "title_raw": "Ozbrojenci, kteří v Pákistánu zajali dvacet lidí a osm zabili, jsou dle vlády mrtví",
+      "lead_raw": "Všichni útočníci, kteří v pákistánské provincii Balúčistán zajali dvacet rukojmích a osm z nich zabili, jsou po smrti, uvedly v sobotu v podvečer SELČ dle tiskových agentur pákistánské úřady po skončení operace na osvobození zajatých. O život přišel také jeden voják. Mezi oběťmi jsou dva občané Jihoafrické republiky a jeden Australan, upřesnilo pákistánské ministerstvo zahraničí. Podobné útoky se staly v Balúčistánu v nedávné minulosti opakovaně.",
+      "title_en": "The militants who captured twenty people and killed eight in Pakistan are, according to the government, dead.",
+      "lead_en": "All attackers who captured twenty hostages and killed eight of them in Pakistan's Balochistan province are dead, Pakistani authorities said on Saturday evening CEST, citing news agencies, after the operation to free the captives ended. One soldier also lost his life. Among the victims are two South African citizens and one Australian, the Pakistani Ministry of Foreign Affairs specified. Similar attacks have occurred repeatedly in Balochistan in recent history.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T23:54:46Z"
     },
     {
       "id": "b777c282c266be13b7994fc7cfdd2123e8ba8e89",
@@ -12668,2098 +13398,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-04T14:30:23Z"
-    },
-    {
-      "id": "102031492f290dc0f838a52ecce9e831d38b7850",
-      "fingerprint": "41c37565f8d2d38234d46dd49f78b414732fdf19",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/okamura-vydaje-na-obranu-ve-vysi-dvou-procent-hdp-jsou-dostacujici-ani-na-vic_2612040010_vaa",
-      "published_utc": "2026-12-03T23:10:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Okamura: Výdaje na obranu ve výši dvou procent HDP jsou dostačující. Ani na víc nemáme peníze",
-      "lead_raw": "Bývalý náčelník generálního štábu Jiří Šedivý Českému rozhlasu řekl, že SPD na ministerstvu obrany škodí. Kritiku směrem k ministrovi obrany Jaromíru Zůnovi vyslovil i prezident Petr Pavel. Vytkl mu například tvrzení, že výdaje na obranu ve výši dvou procent HDP jsou dostačující. „Je to dostačující a ani na víc nemáme peníze,“ řekl předseda SPD a Poslanecké sněmovny Tomio Okamura pro Radiožurnál.",
-      "title_en": "Okamura: Defense spending of two percent of GDP is sufficient. We don't have money for more",
-      "lead_en": "Former Chief of the General Staff Jiří Šedivý told Czech Radio that SPD is harming the Ministry of Defense. President Petr Pavel also expressed criticism of Defense Minister Jaromír Zůna. He criticized him, for example, for claiming that defense spending at two percent of GDP is sufficient. \"It is sufficient, and we don't have money for more,\" said SPD and Chamber of Deputies chairman Tomio Okamura to Radiožurnál.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 27,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_spending",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "073602f695a414bc58f9d66bdeeda9abb703c4a6",
-      "fingerprint": "74a410f4d58e94b8e0af1a4df8359dc7a62a7067",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/poslanci-budou-schvalovat-zprisneni-docasne-ochrany-uprchliku-z-ukrajiny/2910571",
-      "published_utc": "2026-12-03T23:07:00Z",
-      "collected_at_utc": "2026-12-04T03:59:02Z",
-      "title_raw": "Poslanci budou schvalovat zpřísnění dočasné ochrany uprchlíků z Ukrajiny",
-      "lead_raw": "Praha - Poslanci by dnes měli schvalovat navrhované zpřísnění podmínek dočasné ochrany uprchlíků z Ukrajiny před ruskou vojenskou invazí. V závěrečném kole jsou ve Sněmovně také dvě novely trestního zákona....",
-      "title_en": "MPs will approve tightening temporary protection for refugees from Ukraine",
-      "lead_en": "Prague - Members of parliament are expected to approve today the proposed tightening of conditions for temporary protection of refugees from Ukraine against the Russian military invasion. Two amendments to the criminal code are also in the final round in the Chamber of Deputies....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "legislation"
-        ],
-        "foreign_affairs": [
-          "ukraine",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "0f2c59b9a097ff89715b425ad2c02dc51bba82a1",
-      "fingerprint": "4c5c0fe60fa6b2d99a77c6fa9ba763d4d69fe45d",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/csu-zverejni-udaje-o-vyvoji-mezd-ve-tretim-ctvrtleti-podle-analytiku-dal-rostly/2910570",
-      "published_utc": "2026-12-03T23:07:00Z",
-      "collected_at_utc": "2026-12-04T03:59:03Z",
-      "title_raw": "ČSÚ zveřejní údaje o vývoji mezd ve třetím čtvrtletí, podle analytiků dál rostly",
-      "lead_raw": "Praha - Český statistický úřad dnes zveřejní údaje o vývoji mezd v Česku ve třetím čtvrtletí. Analytici předpokládají, že mzdy rostly podobným tempem jako v předchozím kvartálu. Průměrná nominální mzda...",
-      "title_en": "The Czech Statistical Office will publish data on wage developments in the third quarter, which analysts say continued to grow",
-      "lead_en": "Prague - The Czech Statistical Office will publish data today on wage developments in the Czech Republic for the third quarter. Analysts expect wages to grow at a similar pace as in the previous quarter. The average nominal wage...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "wages"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "wages",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "1dbf362856f503106f2674581820d4e8e8053a19",
-      "fingerprint": "a374f87a3aed69286f8caa7152335a9e03207242",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/pavel-bude-jednat-s-babisem-o-antimonopolnim-uradu-ci-bezpecnosti/2910421",
-      "published_utc": "2026-12-03T23:05:00Z",
-      "collected_at_utc": "2026-12-04T03:59:02Z",
-      "title_raw": "Pavel bude jednat s Babišem o antimonopolním úřadu či bezpečnosti",
-      "lead_raw": "Praha - Obsazení funkce předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) probere dnes na Pražském hradě prezident Petr Pavel s premiérem Andrejem Babišem (ANO). Zabývat by se měli také aktuálními...",
-      "title_en": "Pavel will negotiate with Babiš about the antitrust office and security",
-      "lead_en": "Prague - The appointment of the Chairman of the Office for the Protection of Competition (ÚOHS) will be discussed today at Prague Castle by President Petr Pavel and Prime Minister Andrej Babiš (ANO). They should also address current...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "d5e350c7b7cc74b06b8fa871c038483644b29f0d",
-      "fingerprint": "f7f73f28c19a5481ff24d038cdef4090ca95dc11",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/csu-zverejni-odhad-listopadove-inflace-podle-analytiku-stagnovala/2910569",
-      "published_utc": "2026-12-03T23:05:00Z",
-      "collected_at_utc": "2026-12-04T03:59:03Z",
-      "title_raw": "ČSÚ zveřejní odhad listopadové inflace, podle analytiků stagnovala",
-      "lead_raw": "Praha - Český statistický úřad (ČSÚ) dnes zveřejní předběžný odhad vývoje spotřebitelských cen v listopadu. Analytici předpokládají, že meziroční inflace setrvala na říjnových 2,4 procenta, zejména díky...",
-      "title_en": "The Czech Statistical Office will publish an estimate of November inflation, which analysts say stagnated",
-      "lead_en": "Prague - The Czech Statistical Office (ČSÚ) will today publish a preliminary estimate of consumer price developments in November. Analysts expect year-on-year inflation to remain at 2.4 percent in October, mainly thanks to...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "inflation"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "inflation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "fbe0cde96da40d054aa13721d572a373ad85d714",
-      "fingerprint": "04ed288c8c815bdc91c80efdf1eb4c5efa488bb9",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/magaziny/koktejl/potesil-vas-preplatek-neznamena-to-ze-mate-levny-tarif-upozornuje-expert.A261012_094304_test_matt",
-      "published_utc": "2026-12-03T23:00:00Z",
-      "collected_at_utc": "2026-12-04T03:59:07Z",
-      "title_raw": "Potěšil vás přeplatek? Neznamená to, že máte levný tarif, upozorňuje expert",
-      "lead_raw": "Přijde vyúčtování, na něm přeplatek několik tisíc korun a domácnost má pocit, že energie jsou nastavené správně. Jenže výše přeplatku sama o sobě vůbec neříká, zda člověk platí za plyn či elektřinu výhodnou cenu. Rozhodující je cena za spotřebovanou energii a stálé platby, ne výše záloh. Proč může domácnost dostávat peníze zpět a přesto mít zbytečně drahý tarif?",
-      "title_en": "Were you pleased with an overpayment? That doesn't mean you have a cheap plan, the expert warns",
-      "lead_en": "A bill comes in, with an overpayment of several thousand crowns, and the household feels that the energy is set correctly. But the amount of the overpayment alone does not indicate whether a person is paying a favorable price for gas or electricity. The decisive factor is the price of consumed energy and regular payments, not the amount of advances. Why can a household get money back and still have an unnecessarily expensive tariff?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "e77c28e856989ecd7a39e451fadac303d7c75d85",
-      "fingerprint": "f49d5d24be31b6bee8c50c1b916815f43bb79199",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-podepsal-zakon-urychlujici-vystavbu-energetickych-projektu-322175",
-      "published_utc": "2026-12-03T22:03:22Z",
-      "collected_at_utc": "2026-12-04T03:59:06Z",
-      "title_raw": "Trump podepsal zákon urychlující výstavbu energetických projektů",
-      "lead_raw": "Prezident USA připojil svůj podpis k rozsáhlému návrhu zákona, který by měl urychlit schvalování velkých projektů v energetice - jde například o elektrárny či datová centra. Kritici poukazují na oslabení enviromentální ochrany.",
-      "title_en": "Trump signed a law accelerating the construction of energy projects",
-      "lead_en": "The US President added his signature to a comprehensive bill intended to accelerate the approval of major energy projects – such as power plants and data centers. Critics point to the weakening of environmental protection.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "8a252c523fd2401709c22e3b225f72520ecea0a4",
-      "fingerprint": "cf574e970fab378c20182e87353bca7829c943e8",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-navrh-ministerstva-povede-k-zakazu-kratomu-upozornuji-poslanci-40611951",
-      "published_utc": "2026-12-03T21:51:00Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Návrh ministerstva povede k zákazu kratomu, upozorňují poslanci",
-      "lead_raw": "Ministerstvo zdravotnictví (MZd) podle opozičních poslanců navrhlo zavést faktický zákaz prodeje kratomu. Chce ho nařízením dát na seznam zařazených psychoaktivních látek podle zákona o návykových látkách. Ten stanoví povinnost látku dál odborně až dva roky posuzovat, prodávat se v té době ale nesmí. Řekli to na čtvrtečním semináři think tanku Ratio, který se věnuje racionální politice závislostí.",
-      "title_en": "The ministry's proposal will lead to a ban on kratom, warn MPs",
-      "lead_en": "According to opposition MPs, the Ministry of Health (MoH) proposed introducing a de facto ban on the sale of kratom. It wants to place it on the list of psychoactive substances under the Addictive Substances Act by regulation. The law mandates a continued expert assessment of the substance for up to two years, but it must not be sold during that time. This was stated at a Thursday seminar by the think tank Ratio, which focuses on rational addiction policy.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 21,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "legislation"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "496f4a0709250dfdb9dcefb8c6ac9611483690f4",
-      "fingerprint": "54ad3f4635874bf9d7b02967fc45973c000174bc",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-cina-ovladla-zpracovani-vzacnych-zemin-na-zapad-ma-paku-ze-studene-valky-40611392",
-      "published_utc": "2026-12-03T21:04:13Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Čína ovládla zpracování vzácných zemin. Na Západ má páku ze studené války",
-      "lead_raw": "Většina moderní elektroniky dnes závisí na vzácných zeminách a jejich zpracování ovládá Čína. Peking má téměř monopol i na výrobu silných magnetů pro automobilky a větrné elektrárny a může znovu zpřísnit jejich vývoz. Využil by tak nástroj, který na začátku studené války pomáhal Američanům udržet technologický náskok před Sovětským svazem.",
-      "title_en": "China has mastered rare earth processing. It has leverage for the West from the Cold War",
-      "lead_en": "Most modern electronics today depend on rare earth elements, and their processing is controlled by China. Beijing also has an almost monopoly on producing strong magnets for car manufacturers and wind farms and can tighten their exports again. It would thus use a tool that helped Americans maintain a technological lead over the Soviet Union at the start of the Cold War.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 21,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "wind_energy",
-          "critical_minerals"
-        ],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "critical_minerals",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "677c44ade8e67433ee9bdf62059f7a71f143541f",
-      "fingerprint": "018b46a5aaa9b74f5f1e89aebe7092f8b93c384b",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-posle-ukrajine-dalsi-rakety-pro-system-iris-t-uvedlo-jeho-ministerstvo-322169",
-      "published_utc": "2026-12-03T20:56:08Z",
-      "collected_at_utc": "2026-12-04T03:59:06Z",
-      "title_raw": "Německo pošle Ukrajině další rakety pro systém Iris-T, uvedlo jeho ministerstvo",
-      "lead_raw": "Německý ministr obrany Boris Pistorius rozhodl, že Německo poskytne Ukrajině další rakety. Jedná se i o reakci na středeční dopad ruského dronu u německého velvyslanectví v Kyjevě. Dodatečná podpora má má pokrýt celou zimu.",
-      "title_en": "Germany will send Ukraine more missiles for the Iris-T system, its ministry said",
-      "lead_en": "German Defense Minister Boris Pistorius decided that Germany will provide Ukraine with additional missiles. This is also a response to Wednesday's impact of a Russian drone near the German embassy in Kyiv. The additional support is intended to cover the entire winter.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 12,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "embassies"
-        ],
-        "military": [
-          "defense_ministry",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "8279fe7fe985097e91867cddf4296ed1497be26e",
-      "fingerprint": "9e6a6771bb0e57c36740f93f6b533c72fb3620f8",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/zdechovsky-evropska-komise-audit-slovensko-eurofondy.A261203_210933_zahranicni_sile",
-      "published_utc": "2026-12-03T20:43:00Z",
-      "collected_at_utc": "2026-12-04T03:59:07Z",
-      "title_raw": "Brusel vyšle na Slovensko auditory kvůli eurofondům, informoval Zdechovský",
-      "lead_raw": "Evropská komise pošle na Slovensko auditory, uvedl dnes český europoslanec Tomáš Zdechovský (KDU-ČSL, člen frakce EPP) s tím, že ještě tento měsíc začnou prověřovat IT projekty placené z evropských fondů, včetně projektů slovenského ministerstva investic, regionálního rozvoje a informatizace. V příštím roce se podle Zdechovského zaměří na veřejné zakázky, střet zájmů i možné podvody.",
-      "title_en": "Brussels will send auditors to Slovakia regarding EU funds, Zdechovský informed",
-      "lead_en": "The European Commission will send auditors to Slovakia, said Czech MEP Tomáš Zdechovský (KDU-ČSL, member of the EPP group) today, adding that they will begin reviewing IT projects funded by European funds, including projects of the Slovak Ministry of Investment, Regional Development and Informatization, later this month. Next year, according to Zdechovský, they will focus on public procurement, conflicts of interest, and possible fraud.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 10,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "2a936a0cd9cc7fa971ed9f9310e8d93482dcbf96",
-      "fingerprint": "13806f88198d7521f1cffdef78750f1a7ff8843d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ruska-uderna-skupina-u-pobalti-je-pripravena-a-ceka-na-rozkaz-varuje-bezpecnostni-expert.A261203_211305_zahranicni_remy",
-      "published_utc": "2026-12-03T20:22:00Z",
-      "collected_at_utc": "2026-12-04T03:59:07Z",
-      "title_raw": "Ruská úderná skupina u Pobaltí je připravena a čeká na rozkaz, varuje expert",
-      "lead_raw": "Moskva má v kaliningradské exklávě zformované plnohodnotné uskupení sil, které je schopné okamžitě zahájit útočné operace proti pobaltským státům a čeká pouze na politický povel. V rozhovoru pro ukrajinskou agenturu UNIAN na to upozornil Pavlo Lakijčuk, vedoucí bezpečnostních programů Centra pro globální studia Strategie XXI.",
-      "title_en": "The Russian strike group near the Baltics is ready and waiting for orders, warns an expert.",
-      "lead_en": "Moscow has formed a full-fledged force in the Kaliningrad exclave capable of immediately launching offensive operations against the Baltic states and is only waiting for political orders. Pavlo Lakijčuk, head of security programs at the Center for Global Studies of Strategy XXI, pointed this out in an interview with the Ukrainian agency UNIAN.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "30b4de94eb537aa6b3aa3b0647a452cb65c9a461",
-      "fingerprint": "9bd020f47d5d96abf17b4d7a314085bc4ca449a1",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/decinske-zakladky-se-rusi-aspon-nektere-ve-meste-neni-dost-deti-ktere-je-mohly_2612032100_brz",
-      "published_utc": "2026-12-03T20:00:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Děčínské základky se ruší, aspoň některé. Ve městě není dost dětí, které by je mohly navštěvovat",
-      "lead_raw": "Děčín připravuje snížení počtu školských zařízení. Jedná se zejména o základní školy, kterých má město aktuálně jedenáct. Podle magistrátu je totiž nutné reagovat na nižší počty dětí, jak vedení oznámilo na tiskové konferenci.",
-      "title_en": "Elementary schools in Děčín are being closed, at least some of them. There aren't enough children in the city who could attend them",
-      "lead_en": "Děčín is preparing to reduce the number of educational institutions. This mainly concerns elementary schools, of which the city currently has eleven. According to the city hall, it is necessary to respond to the lower number of children, as the management announced at a press conference.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "715061ada81f400301529e7b865a4c1d5e91afec",
-      "fingerprint": "faa88a5d659476b8967e8584f20e5dc82f5db023",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/liberecky-kraj/vulgarni-pisnicky-po-zkousce-siren-v-ceske-lipe-lze-hodnotit-jako-prestupek-380190",
-      "published_utc": "2026-12-03T19:33:12Z",
-      "collected_at_utc": "2026-12-04T03:59:04Z",
-      "title_raw": "Vulgární písničky po zkoušce sirén v České Lípě lze hodnotit jako přestupek",
-      "lead_raw": "Pravidelná zkouška sirén měla v České Lípě nečekanou dohru. Když houkání ztichlo, navázala na něj asi dvacetiminutová smyčka písniček s vulgárním obsahem. Signál pro zkoušku odesílají krajští hasiči, rozhlas ale provozuje radnice. Ta teď zjišťuje, kdo zařízení zneužil. „Jestliže obsah místního rozhlasu vyvolá veřejné pohoršení, může být taková situace hodnocena jako přestupek proti veřejnému pořádku,“ přiblížila policejní mluvčí Ivana Baláková.",
-      "title_en": "Vulgar songs after the siren rehearsal in Česká Lípa can be considered an offense",
-      "lead_en": "The regular siren test had an unexpected aftermath in Česká Lípa. When the siren died down, it was followed by about a twenty-minute loop of songs with vulgar content. The signal for the test is sent by the regional firefighters, but the radio is operated by the town hall. The town is now investigating who misused the equipment. \"If the content of the local radio causes public outrage, such a situation can be considered a public order offense,\" explained police spokeswoman Ivana Baláková.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "852f0361d6d49ce4999514faad7e22b1f6306ae1",
-      "fingerprint": "953cb900cf93da4f00dd10eb17c9286deeb1fd83",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-fuze-tesly-a-spacex-by-se-mohla-uskutecnit-jeste-pred-vanocemi-322164",
-      "published_utc": "2026-12-03T19:32:50Z",
-      "collected_at_utc": "2026-12-04T03:59:06Z",
-      "title_raw": "Fúze Tesly a SpaceX by se mohla uskutečnit ještě před Vánocemi",
-      "lead_raw": "Ještě před Vánocemi by mohlo dojít ke sloučení americké automobilky Tesla a vesmírné společnosti SpaceX, jak plánuje Elon Musk. Potenciální dohoda ale čelí zásadní kritice, především panují obavy související s národní bezpečností.",
-      "title_en": "The Tesla-SpaceX merger could happen before Christmas",
-      "lead_en": "Before Christmas, the American automaker Tesla and the space company SpaceX could merge, as Elon Musk plans. However, the potential deal faces major criticism, primarily concerns related to national security.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "mergers_acquisitions"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "mergers_acquisitions",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "ca43e544a967605391973159c060588a605dbd24",
-      "fingerprint": "9688c46835e31433bbf42d3f21ce2304aea3648d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/francie-britanie-rusko-valka-ukrajina-macron-burnham-le-penova.A261203_193701_zahranicni_jhr",
-      "published_utc": "2026-12-03T19:13:00Z",
-      "collected_at_utc": "2026-12-04T03:59:07Z",
-      "title_raw": "Francie na ruském radaru: Le Penová odmítá pomáhat Kyjevu, Macron terčem propagandy",
-      "lead_raw": "Ruské ministerstvo zahraničí si předvolalo velvyslance Británie a Francie kvůli přepisu údajného rozhovoru mezi britským premiérem Andym Burnhamem a francouzským prezidentem Emmanuelem Macronem ohledně prodlužování rusko-ukrajinské války. Londýn i Paříž označily záznam hovoru za podvrh. Kandidátka na prezidentku Francie Marine Le Penová mezitím uvedla, že její země si už nemůže dovolit posílat Ukrajině pomoc za miliardy eur.",
-      "title_en": "France on Russia's radar: Le Pen refuses to help Kyiv, Macron targeted by propaganda",
-      "lead_en": "The Russian Ministry of Foreign Affairs summoned the ambassadors of Britain and France over the transcription of an alleged conversation between British Prime Minister Andy Burnham and French President Emmanuel Macron regarding the prolongation of the Russia-Ukraine war. London and Paris both called the recording of the call a forgery. Meanwhile, French presidential candidate Marine Le Pen stated that her country can no longer afford to send Ukraine billions of euros in aid.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "a2fba23ca35bc3e4c20bc4a8945c0e2d32780130",
-      "fingerprint": "2eb4c5e7c3b79eb7c4e83c24924643fd40cde110",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/policie-zabavila-v-souvislosti-s-vysetrovanim-telefony-novinarum-deniku-alarm-380188",
-      "published_utc": "2026-12-03T19:10:00Z",
-      "collected_at_utc": "2026-12-04T03:59:04Z",
-      "title_raw": "Policie zabavila v souvislosti s vyšetřováním telefony novinářům Deníku Alarm",
-      "lead_raw": "Policie zabavila dvěma novinářům Deníku Alarm telefony v souvislosti s vyšetřováním žhářského útoku na pardubickou společnost LPP Holding. Postup policie vedení redakce na svém webu označila za nepřípustný zásah do novinářských práv a podala ústavní stížnost. Policie se k věci nevyjádřila s tím, že poskytování informací k případu si vyhradilo Vrchní státní zastupitelství v Praze. Policii kritizuje i Syndikát novinářů České republiky.",
-      "title_en": "The police confiscated phones from journalists of Deník Alarm in connection with the investigation",
-      "lead_en": "The police confiscated phones from two journalists of Deník Alarm in connection with the investigation of the arson attack on the Pardubice-based company LPP Holding. The police described the editorial management's actions on their website as an unacceptable interference with journalists' rights and filed a constitutional complaint. The police did not comment on the matter, stating that the High Public Prosecutor's Office in Prague reserved the right to provide information about the case. The Syndicate of Journalists of the Czech Republic also criticizes the police.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "f4840242a2dc5b4aa1d678724006101af11219d4",
-      "fingerprint": "1d7f20aa479a375fdc0ca767e1d1a5d0341d035b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/povinne-pouzivani-elektronickych-zadanek-mimoradna-schuze-snemovny.A261203_050459_domaci_kop",
-      "published_utc": "2026-12-03T19:07:00Z",
-      "collected_at_utc": "2026-12-04T03:59:07Z",
-      "title_raw": "Malá i Šrámková navrhly zákaz reklamy na kojeneckou výživu. Vládní návrh vadí SPD",
-      "lead_raw": "Změnu zákona o regulaci reklamy, která má podpořit kojení před umělou výživou, projednávali ve čtvrtek poslanci. Šéfka poslanců ANO Taťána Malá předložila pozměňovací návrh, který má úplně zakázat reklamu na počáteční kojeneckou výživu. Kvůli tomu, že původní vládní návrh má umožnit reklamu na vakcinační strategii ministerstva zdravotnictví, budí odpor hnutí SPD Tomia Okamury.",
-      "title_en": "Malá and Šrámková proposed banning advertising for infant formula. The government proposal bothers SPD",
-      "lead_en": "On Thursday, MPs discussed an amendment to the law regulating advertising, which aims to support breastfeeding over formula. ANO parliamentary leader Taťána Malá submitted an amendment proposal aimed at completely banning advertising for infant formula. Because the original government proposal is supposed to allow advertising of the Ministry of Health's vaccination strategy, it is met with opposition from Tomio Okamura's SPD movement.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 33,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "legislation",
-          "political_parties",
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "a5ae56865459311e15d0c97c3482605bc98bfb6d",
-      "fingerprint": "62ebbbc0825a14e6b6f45a19ff18983262ae269c",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/jako-armada-divokych-prasat-ridici-driftuji-na-jihomoravskych-polich-a-nici_2612032000_brz",
-      "published_utc": "2026-12-03T19:00:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Jako armáda divokých prasat. Řidiči driftují na jihomoravských polích a ničí výsadbu, řeší to policie",
-      "lead_raw": "Policie na jihu Moravy řeší případy nepovoleného driftování na polích. Zasněžené lány přilákaly řidiče, kteří je zemědělcům zorali pneumatikami svých aut. Třeba v Němčičkách na Hustopečsku po sobě zanechali hluboké koleje a rozjezdili patnáct hektarů zasetého ozimého žita.",
-      "title_en": "Like an army of wild boars. Drivers drift in South Moravian fields and destroy plantings, police are investigating it",
-      "lead_en": "The police in South Moravia are dealing with cases of unauthorized drifting in fields. Snow-covered fields attracted drivers who plowed them up for farmers with their car tires. For example, in Němčičky in the Hustopeče district, they left deep ruts behind and drove fifteen hectares of sown winter rye.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "693c81c9311935641b30b31af02e325e22491bf0",
-      "fingerprint": "0a7e697b9ce67f74835eb7542a8419ced6e1d584",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-musi-jednat-s-ruskem-vyzvala-merkelova-40611887",
-      "published_utc": "2026-12-03T18:46:31Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Evropa musí jednat s Ruskem, vyzvala Merkelová",
-      "lead_raw": "Bývalá německá kancléřka Angela Merkelová vyzvala Německo a Evropu k většímu diplomatickému úsilí ve vztahu k Rusku s cílem ukončit válku na Ukrajině. Pozitivně hodnotila nedávné setkání německého ministra zahraničí Johanna Wadephula s jeho ruským protějškem Sergejem Lavrovem.",
-      "title_en": "Europe must negotiate with Russia, Merkel urged",
-      "lead_en": "Former German Chancellor Angela Merkel called on Germany and Europe to intensify diplomatic efforts towards Russia to end the war in Ukraine. She positively assessed the recent meeting between German Foreign Minister Johann Wadephul and his Russian counterpart Sergey Lavrov.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "b6bc3689ec27b14e2e74ab38697ff276c0504e05",
-      "fingerprint": "d2f2d65c2f6f0c51ccb147c38796e8aa5ab21fb4",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-rekl-ze-je-zklamany-vykonem-zuny-ve-funkci-ministra-obrany-380189",
-      "published_utc": "2026-12-03T18:21:59Z",
-      "collected_at_utc": "2026-12-04T03:59:04Z",
-      "title_raw": "Pavel řekl, že je zklamaný výkonem Zůny ve funkci ministra obrany",
-      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (za SPD) ve funkci. Řekl to serveru Deník.cz. Zůnovi se podle Pavla některými personálními opatřeními daří zbavit lidí, kteří mají vzdělání i zkušenosti a jsou připraveni pro Česko mnoho obětovat, a zároveň Zůna poslušně vykonává opatření, která nejen nepřispívají k důvěryhodnosti Česka mezi spojenci, ale i oslabují její obranyschopnost. Zůna uvedl, že ministerstvo v naprosté většině hlavních ukazatelů řízení a rozvoje dosahuje historicky nejvyšších hodnot.",
-      "title_en": "Pavel said he was disappointed with Zůna's performance as Minister of Defense",
-      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromír Zůna (for SPD) in office. He told the Deník.cz website. According to Pavel, Zůna is managing with some personnel measures to get rid of people who have education and experience and are ready to sacrifice a lot for the Czech Republic, while at the same time Zůna obediently implements measures that not only fail to contribute to the credibility of the Czech Republic among allies but also weaken its defense capability. Zůna stated that the ministry is achieving historically highest values in the vast majority of key management and development indicators.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 13,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "197e32a7ec869df8b3c13bf213941e1201751c27",
-      "fingerprint": "a5343237c9a7943f02fd05a4ea8b09ead65cb662",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-moskva-si-zve-na-koberecek-velvyslance-britanie-a-francie-40611999",
-      "published_utc": "2026-12-03T18:19:01Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Moskva si zve na kobereček velvyslance Británie a Francie",
-      "lead_raw": "Moskva si předvolala velvyslance Velké Británie a Francie kvůli přepisu údajného hovoru mezi britským ministerským předsedou Andym Burnhamem a francouzským prezidentem Emmanuelem Macronem. Londýn i Paříž označily záznam za podvrh.",
-      "title_en": "Moscow invites the British and French ambassadors for a reprimand",
-      "lead_en": "Moscow summoned the ambassadors of the United Kingdom and France due to the transcription of an alleged conversation between British Prime Minister Andy Burnham and French President Emmanuel Macron. London and Paris labeled the recording a forgery.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "767efe5b697311f4f2ec4e787f3b8d8d9640624a",
-      "fingerprint": "2517c32d6c58394853c4b70874cfd03f89f04d70",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-chce-zakazat-prodej-kratomu-tvrdi-opozice-vojtech-to-nevyloucil-322154",
-      "published_utc": "2026-12-03T17:59:23Z",
-      "collected_at_utc": "2026-12-04T03:59:06Z",
-      "title_raw": "Ministerstvo chce zakázat prodej kratomu, tvrdí opozice. Vojtěch to nevyloučil",
-      "lead_raw": "Podle opoziční politiků chce ministerstvo zdravotnictví faktický zákaz prodeje kratomu. Ministr Adam Vojtěch to nevyloučil. Experti varují, že přílišná regulace povede k posílení černého trhu, nebo náhradě jinými látkami.",
-      "title_en": "The opposition claims that the ministry wants to ban the sale of kratom. Vojtěch did not rule it out",
-      "lead_en": "According to opposition politicians, the Ministry of Health wants a de facto ban on kratom sales. Minister Adam Vojtěch did not rule this out. Experts warn that excessive regulation will lead to strengthening the black market or replacing it with other substances.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "coalition",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:10Z"
-    },
-    {
-      "id": "7faae10b9d2c0c6914f235e68d6907fe74f1753a",
-      "fingerprint": "fea9c5a1cab1031c66872a575dc69d947f36de9c",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zuna-ztratil-moji-duveru-rekl-prezident-pavel-z-jeho-vykonu-ve-funkci-ministra_2612031857_vaa",
-      "published_utc": "2026-12-03T17:57:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Zůna ztratil moji důvěru, řekl prezident Pavel. Z jeho výkonu ve funkci ministra obrany je zklamaný",
-      "lead_raw": "Prezident Petr Pavel je zklamán z výkonu ministra obrany Jaromíra Zůny (SPD) ve funkci. Řekl to ve čtvrtek serveru Deník.cz. Zůnovi se podle něj daří zbavit lidí, kteří mají vzdělání i zkušenosti. Zůna podle něj zároveň poslušně vykonává opatření, která nejen nepřispívají k důvěryhodnosti ČR, ale oslabují její obranyschopnost. Zůna uvedl, že ministerstvo v naprosté většině hlavních ukazatelů řízení a rozvoje dosahuje historicky nejvyšších hodnot.",
-      "title_en": "Zůna has lost my trust, said President Pavel. He is disappointed with his performance as Minister of Defense",
-      "lead_en": "President Petr Pavel is disappointed with the performance of Defense Minister Jaromír Zůna (SPD) in office. He said this on Thursday to the Deník.cz website. According to him, Zůna is succeeding in getting rid of people who have both education and experience. At the same time, Zůna obediently implements measures that not only fail to contribute to the credibility of the Czech Republic but also weaken its defense capabilities. Zůna stated that the ministry is achieving historically highest values in the vast majority of key management and development indicators.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 13,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:10Z"
-    },
-    {
-      "id": "23437405e257989cf2655b6dc997b73f8e5a70cb",
-      "fingerprint": "984c4f9a8c7fbb6cb4683e04ab8255f570900d3c",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-nemecko-si-predvolalo-ruskeho-velvyslance-40611998",
-      "published_utc": "2026-12-03T17:55:02Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Německo si předvolalo ruského velvyslance",
-      "lead_raw": "Německé ministerstvo zahraničí si ve čtvrtek předvolalo ruského velvyslance. Důvodem je poškozená německá ambasáda během středečních ruských úderů na Kyjev. Oznámil to ministr zahraničí Johann Wadephul, který je nyní na jednání Organizace pro bezpečnost a spolupráci v Evropě (OBSE) ve švýcarském Luganu.",
-      "title_en": "Germany summoned the Russian ambassador",
-      "lead_en": "The German Foreign Ministry summoned the Russian ambassador on Thursday. The reason is the damaged German embassy during Wednesday's Russian strikes on Kyiv. This was announced by Foreign Minister Johann Wadephul, who is currently attending a meeting of the Organization for Security and Co-operation in Europe (OSCE) in Lugano, Switzerland.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 23,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "embassies",
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:10Z"
-    },
-    {
-      "id": "aa783d89d516a7217d29acb4541edb6aff414ba5",
-      "fingerprint": "2b26ecdc0748487ec680217bfda989f96bd74fa5",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-podporila-povinne-elektronicke-zadanky-a-vedeni-zdravotni-dokumentace/2907572",
-      "published_utc": "2026-12-03T17:55:00Z",
-      "collected_at_utc": "2026-12-04T03:59:02Z",
-      "title_raw": "Sněmovna podpořila povinné elektronické žádanky a vedení zdravotní dokumentace",
-      "lead_raw": "Praha - Používání elektronických žádanek na vyšetření patrně bude pro lékaře postupně povinné. Od roku 2029 by měli lékaři vést výhradně elektronicky také pacientovu zdravotní dokumentaci. Předpokládá...",
-      "title_en": "The Chamber of Deputies supported mandatory electronic requests and the management of medical records.",
-      "lead_en": "Prague - The use of electronic referrals for examinations will likely gradually become mandatory for doctors. From 2029, doctors should also keep patients' medical records exclusively electronically. It assumes...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:10Z"
     }
   ]
 }
