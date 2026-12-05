@@ -1,9 +1,158 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-05T06:38:58Z",
-  "count": 20,
+  "updated_at_utc": "2026-12-05T17:49:41Z",
+  "count": 12,
   "articles": [
+    {
+      "id": "6be1eb3401bfa8cca54278cd5fad3f544f2544df",
+      "fingerprint": "6c0fa6af4fd5e97ba7e5f509b82f0cadd4e771ef",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/vtipy-mikulas-chodi-nejen-na-letnou-ale-i-do-parlamentu-dostane-babis-uhli-40612242",
+      "published_utc": "2026-12-05T13:28:50Z",
+      "collected_at_utc": "2026-12-05T17:49:35Z",
+      "title_raw": "Mikuláš chodí nejen na Letnou, ale i do Parlamentu. Dostane Babiš uhlí?",
+      "lead_raw": "",
+      "title_en": "St. Nicholas visits not only Letná but also the Parliament. Will Babiš get coal?",
+      "lead_en": "",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "coal"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "coal",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T17:49:40Z"
+    },
+    {
+      "id": "7a5b9c994e88bd10d6d61dfb280d93b48c9cfe55",
+      "fingerprint": "d450082d30c24953fe372e909a32092a19958c61",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/jednani-kurdu-s-irackou-vladou-odkryvaji-bolava-mista-380210",
+      "published_utc": "2026-12-05T08:00:00Z",
+      "collected_at_utc": "2026-12-05T17:49:34Z",
+      "title_raw": "Jednání Kurdů s iráckou vládou odkrývají bolavá místa",
+      "lead_raw": "Irácká vláda slibuje tamním Kurdům respektování jejich ústavních práv i podíl na nerostném bohatství země. Trvá ale na posílení pravomocí centrálních úřadů. Kurdové se obávají oslabení své autonomie v rámci Iráku. Další jednání o kontrole ropných polí a hraničních přechodů se odložilo po vyostření vzájemné rétoriky. Právě příjmy z ropy jsou motorem rozvoje Kurdistánu. O část z nich nyní může metropole Irbíl přijít. Větší kontrolu nad ropným průmyslem požaduje Bagdád, který kvůli krizi v Hormuzu hledá nové příjmy.",
+      "title_en": "Kurdish negotiations with the Iraqi government reveal sore spots",
+      "lead_en": "The Iraqi government promises the local Kurds respect for their constitutional rights and a share of the country's mineral wealth. However, it insists on strengthening the powers of the central authorities. The Kurds fear a weakening of their autonomy within Iraq. Further talks on controlling oil fields and border crossings were postponed after escalating mutual rhetoric. It is precisely oil revenues that are driving Kurdistan's development. The capital Erbil may now lose some of them. Baghdad demands greater control over the oil industry, seeking new revenues due to the Hormuz crisis.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T17:49:41Z"
+    },
     {
       "id": "63cdbcc98fc8e8b147849fa91288b3d05df8b009",
       "fingerprint": "93842a4e6d023e4bd78ade5141cdf3c8342a2178",
@@ -757,865 +906,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "9b39950c6db82344d0f68c497c38b2b919d4eb06",
-      "fingerprint": "ad7443c768b1d181aab4bda2344e6dc3b8fce102",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/orlen-se-kvuli-mimoradne-dani-obratil-na-evropskou-unii-podle-tuska-musi-mit-v_2612031607_vaa",
-      "published_utc": "2026-12-03T15:07:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Orlen se kvůli mimořádné dani obrátil na Evropskou unii. Podle Tuska musí mít v řešení cen pocit férovosti",
-      "lead_raw": "Řešení vzrůstu cen energií má být podle polského premiéra Donalda Tuska symetrické. Po společném jednání členů české a polské vlády uvedl, že zatímco státy hledají zdroje pro kompenzování cen paliv, palivové koncerny vydělávají. Orlen jako výrobce ale musí mít pocit, že je s ním zacházeno dobře a férově.",
-      "title_en": "Orlen turned to the European Union regarding the extraordinary tax. According to Tusk, there must be a sense of fairness in price management",
-      "lead_en": "According to Polish Prime Minister Donald Tusk, the solution to rising energy prices should be symmetrical. After a joint meeting between members of the Czech and Polish governments, he stated that while states are seeking sources to compensate fuel prices, fuel companies are profiting. Orlen as a producer must feel that it is being treated well and fairly.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:10Z"
-    },
-    {
-      "id": "ba1ca040ca851fd0d25ae5c25b740d9169e0be1e",
-      "fingerprint": "ccff324850adc098564b9b66da4dd37c5fc97022",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ceska-a-polska-vlada-po-spolecnem-jednani-ve-varsave-380175",
-      "published_utc": "2026-12-03T13:15:48Z",
-      "collected_at_utc": "2026-12-04T03:59:04Z",
-      "title_raw": "Není prostor pro ústupky ruským provokacím, řekl Tusk po jednání se členy české vlády",
-      "lead_raw": "Další ruské provokace ukázaly, že není prostor pro žádné ústupky, uvedl polský premiér Donald Tusk po mezivládních konzultacích ve Varšavě. Je podle něj třeba, aby byla Evropa důsledná. Český premiér Andrej Babiš (ANO) uvedl, že na prvním místě je bezpečnost. Připomenul, že Česko pomáhalo s hlídáním vzdušného prostoru Pobaltí. Obě vlády také ladily společnou taktiku před dalším jednáním o rozpočtu EU. Tusk a Babiš se kromě toho shodli, že růst cen energií je velký problém, který musí řešit EU.",
-      "title_en": "There is no room for concessions to Russian provocations, Tusk said after talks with members of the Czech government",
-      "lead_en": "Further Russian provocations have shown that there is no room for any concessions, said Polish Prime Minister Donald Tusk after intergovernmental consultations in Warsaw. According to him, Europe must be consistent. Czech Prime Minister Andrej Babiš (ANO) stated that security comes first. He reminded that the Czech Republic helped monitor the Baltic airspace. Both governments also coordinated a joint tactic ahead of the next EU budget negotiations. Tusk and Babiš also agreed that rising energy prices are a major problem that the EU must address.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 8,
-        "domestic_politics": 20,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_prices"
-        ],
-        "economy": [
-          "eu_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "eu_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:10Z"
-    },
-    {
-      "id": "a8c908818b97d05314a232abdf0ec9ee22031338",
-      "fingerprint": "3ab87b948423e99272915ed5d25e874fc5381e3f",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/v-patek-v-cesku-opet-o-nekolik-haleru-vzrostou-maximalni-ceny-pohonnych-hmot/2908791",
-      "published_utc": "2026-12-03T13:08:00Z",
-      "collected_at_utc": "2026-12-04T03:59:03Z",
-      "title_raw": "V pátek v Česku opět o několik haléřů vzrostou maximální ceny pohonných hmot",
-      "lead_raw": "Praha - V pátek v Česku opět vzrostou maximální ceny pohonných hmot, čerpací stanice je budou smět prodávat o několik haléřů dráž. Cenový strop na benzin vzroste o 23 haléřů na 38,91 koruny za litr, maximální...",
-      "title_en": "On Friday, maximum fuel prices in the Czech Republic will rise again by several haléře",
-      "lead_en": "Prague - On Friday, maximum fuel prices will rise again in the Czech Republic, with gas stations allowed to sell fuel for several haléřů more. The price cap on gasoline will rise by 23 haléřů to 38.91 crowns per liter, with the maximum...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "0dba194e545251f4524166858d56c7c647d6c969",
-      "fingerprint": "5f0a2d15779563e75798e367a9d583d3b2dc7739",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/visegrad-countries-seek-eu-funds-energy-price-compensation-8904312",
-      "published_utc": "2026-12-03T12:04:00Z",
-      "collected_at_utc": "2026-12-04T03:59:08Z",
-      "title_raw": "Visegrad countries to seek EU funds for energy price compensation",
-      "lead_raw": "Visegrad countries to seek EU funds for energy price compensation",
-      "title_en": "Visegrad countries to seek EU funds for energy price compensation",
-      "lead_en": "Visegrad countries to seek EU funds for energy price compensation",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5
-    },
-    {
-      "id": "57cefa823eb77d11d9430239efdc919f0112a817",
-      "fingerprint": "d6c6acaf3d9e49dd408c19942d1195b90c57c02d",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/po-opakovanem-zlevnovani-ceka-ceny-paliv-zrejme-obrat-dalsi-pokles-uz-analytici_2612031241_elev",
-      "published_utc": "2026-12-03T11:41:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Po opakovaném zlevňování čeká ceny paliv zřejmě obrat. Další pokles už analytici nečekají",
-      "lead_raw": "Ceny pohonných hmot v Česku by se po několikatýdenním zlevňování mohly stabilizovat, případně mírně vzrůst. Další výrazné zlevňování analytici neočekávají. Další vývoj bude záviset na situaci na Blízkém východě, kurzu dolaru i dostupnosti ropných produktů. Vyplývá to z vyjádření analytiků pro ČTK.",
-      "title_en": "After repeated price reductions, fuel prices are likely to reverse. Analysts do not expect another decline",
-      "lead_en": "Fuel prices in the Czech Republic could stabilize or even slightly rise after several weeks of price declines. Analysts do not expect any further significant price reductions. Further developments will depend on the situation in the Middle East, the dollar exchange rate, and the availability of petroleum products. This is according to analysts' statements to Czech News Agency.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "f1612dfd29770cd4500e768e3a40a7ab5123dc9f",
-      "fingerprint": "0e30325b2313b7b0c0d95db1e96600d660f6bfb0",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vodne-a-stocne-zdrazi-zvyseni-cen-energii-se-promita-i-do-ceny-pitne-vody-rika_2612031228_elv",
-      "published_utc": "2026-12-03T11:28:00Z",
-      "collected_at_utc": "2026-12-04T03:59:01Z",
-      "title_raw": "Vodné a stočné zdraží. ‚Zvýšení cen energií se promítá i do ceny pitné vody,‘ říká odborník",
-      "lead_raw": "Za pitnou vodu z kohoutku zaplatíme příští rok více. Vodné a stočné zdraží většinou o 6–10 procent, vyplývá z informací od měst nebo vodárenských společností. Lidé tak zaplatí za kubík vody skoro 122 korun, což je skoro stejně jako v Ostravě nebo v Pardubicích, a v části středních Čech až 199 korun. Situaci pro Český rozhlas Radiožurnál přiblížil ředitel a člen představenstva Sdružení oboru vodovodů a kanalizací Vilém Žák.",
-      "title_en": "Water and sewage fees will increase. 'The increase in energy prices is also reflected in the price of drinking water,' says the expert",
-      "lead_en": "Next year, we will pay more for tap drinking water. Water and sewage fees will usually increase by 6–10 percent, according to information from cities or water companies. People will thus pay almost 122 crowns per cubic meter of water, which is almost the same as in Ostrava or Pardubice, and in parts of Central Bohemia up to 199 crowns. The situation was explained to Czech Radio Radiožurnál by Vilém Žák, director and board member of the Association of Water Supply and Sewerage Industries.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "a411f2a6e13b403649642d01ccd0000b6aa0410d",
-      "fingerprint": "fe7cbd9585c887945effeba61a68a52ffcceec40",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/paliva-v-cr-v-tydnu-opet-zlevnila-benzin-je-za-3732-kcl-a-nafta-za-4192-kcl/2910218",
-      "published_utc": "2026-12-03T10:53:00Z",
-      "collected_at_utc": "2026-12-04T03:59:03Z",
-      "title_raw": "Paliva v ČR v týdnu opět zlevnila, benzin je za 37,32 Kč/l a nafta za 41,92 Kč/l",
-      "lead_raw": "Praha - Průměrná cena pohonných hmot v ČR se v uplynulém týdnu snížila o další zhruba korunu. Litr nejprodávanějšího benzinu Natural 95 u čerpacích stanic zlevnil o 81 haléřů na průměrných 37,32 Kč, což...",
-      "title_en": "Fuel prices in the Czech Republic dropped again during the week, with gasoline at 37.32 CZK/l and diesel at 41.92 CZK/l",
-      "lead_en": "Prague - The average price of fuel in the Czech Republic decreased by about another crown last week. A liter of the best-selling Natural 95 gasoline at gas stations dropped by 81 haléřů to an average of 37.32 CZK, which...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "18b30d101e8e48040a2ae0b58b53dc95e026c229",
-      "fingerprint": "41a691159b5f3db9ec1f4dc8590eae8db6ef65c0",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/orlen-unipetrol-asks-european-commission-review-proposed-refinery-tax-8904298",
-      "published_utc": "2026-12-03T10:45:00Z",
-      "collected_at_utc": "2026-12-04T03:59:08Z",
-      "title_raw": "Orlen Unipetrol asks European Commission to review proposed refinery tax",
-      "lead_raw": "Orlen Unipetrol asks European Commission to review proposed refinery tax",
-      "title_en": "Orlen Unipetrol asks European Commission to review proposed refinery tax",
-      "lead_en": "Orlen Unipetrol asks European Commission to review proposed refinery tax",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5
-    },
-    {
-      "id": "e83ba021c75aa033d0c5ceccb58435a220d00597",
-      "fingerprint": "090dcc2dd6ae7db047f80659008fd24024164780",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-orlen-unipetrol-se-kvuli-mimoradne-dani-obratil-na-evropskou-komisi-322106",
-      "published_utc": "2026-12-03T09:37:13Z",
-      "collected_at_utc": "2026-12-04T03:59:06Z",
-      "title_raw": "Orlen Unipetrol se kvůli mimořádné dani obrátil na Evropskou komisi",
-      "lead_raw": "Sněmovna schválila zavedení mimořádné daně pro rafinerie, která by se v Česku týkala pouze dvou podniků, oba vlastní Orlen Unipetrol. Podle společnosti návrh narušuje rovné podmínky hospodářské soutěže a obrátila se na EK.",
-      "title_en": "Orlen Unipetrol has turned to the European Commission regarding the extraordinary tax",
-      "lead_en": "The Chamber of Deputies approved the introduction of an extraordinary tax for refineries, which would apply in the Czech Republic to only two companies, both owned by Orlen Unipetrol. According to the company, the proposal disrupts fair competition and has turned to the European Commission.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 6,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "661fbcab88b46dba822fafc6708dba0476ebd656",
-      "fingerprint": "f80f116b0b73a5d3a0c03d7674e4ab3d3dba189f",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/orlen-unipetrol-se-obratil-na-ek-kvuli-mimoradne-dani-rafineriim/2910164",
-      "published_utc": "2026-12-03T09:09:00Z",
-      "collected_at_utc": "2026-12-04T03:59:03Z",
-      "title_raw": "Orlen Unipetrol se obrátil na EK kvůli mimořádné dani rafinériím",
-      "lead_raw": "Litvínov (Mostecko) - Skupina Orlen Unipetrol se obrátila na Evropskou komisi (EK) se žádostí o prověření souladu navrhované mimořádné daně pro rafinérský sektor s pravidly Evropské unie (EU) pro hospodářskou...",
-      "title_en": "Orlen Unipetrol has turned to the European Commission regarding the extraordinary tax on refineries",
-      "lead_en": "Litvínov (Most region) - The Orlen Unipetrol Group has approached the European Commission (EC) with a request to review the compliance of the proposed extraordinary tax for the refining sector with the European Union (EU) rules for economic...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
     }
   ],
   "topic": "energy"
