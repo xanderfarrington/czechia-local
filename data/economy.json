@@ -1,9 +1,158 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T22:23:32Z",
-  "count": 37,
+  "updated_at_utc": "2026-12-05T06:38:58Z",
+  "count": 34,
   "articles": [
+    {
+      "id": "a003042296388557113a32fa7e5dede96de0f32f",
+      "fingerprint": "1672d960a14036f61f5f53a9d403b274821441e9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-moje-duse-je-zlomena-zoufali-cinane-celi-generacni-pasti-321628",
+      "published_utc": "2026-12-05T05:30:00Z",
+      "collected_at_utc": "2026-12-05T06:38:55Z",
+      "title_raw": "„Moje duše je zlomená.“ Zoufalí Číňané čelí generační pasti",
+      "lead_raw": "Zatímco Čína chrlí rekordní počty vysokoškoláků, umělá inteligence mění pracovní trh, na který se roky připravovali. Pozic pro nováčky tak ubývá a na zoufalství absolventů se snaží vydělat kariérní agentury.",
+      "title_en": "\"My soul is broken.\" Desperate Chinese face a generational trap",
+      "lead_en": "While China churns out record numbers of university graduates, artificial intelligence is transforming the labor market they have prepared for years. Positions for newcomers are thus decreasing, and career agencies are trying to capitalize on the desperation of graduates.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "labor_market"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "labor_market",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "c431bc3779f4bdf371d9362806e40e0011fa1bb8",
+      "fingerprint": "019e99d22f7232c6bbe671250723cb7a62571300",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/plzen-osadi-61-krizovatek-videodetektory-semafory-maji-lepe-reagovat-na-provoz_2612050624_zfr",
+      "published_utc": "2026-12-05T05:24:00Z",
+      "collected_at_utc": "2026-12-05T06:38:52Z",
+      "title_raw": "Plzeň osadí 61 křižovatek videodetektory. Semafory mají lépe reagovat na provoz",
+      "lead_raw": "Plzeň v nejbližších týdnech nainstaluje stovky videodetektorů na 61 křižovatkách se semafory a na 27 dalších vytížených místech. Zařízení mají zpřesnit sledování dopravy a umožnit úpravu signalizace podle aktuálního provozu. Instalace bude stát 42,5 milionu korun včetně DPH, téměř 30 milionů pokryje dotace, sdělil ČTK náměstek primátora Aleš Tolar (STAN).",
+      "title_en": "Plzeň will equip 61 intersections with video detectors. Traffic lights are expected to respond better to traffic",
+      "lead_en": "In the coming weeks, Plzeň will install hundreds of video detectors at 61 traffic light intersections and at 27 other busy locations. The devices are intended to improve traffic monitoring and allow adjustment of signaling according to current traffic. The installation will cost 42.5 million CZK including VAT, with nearly 30 million covered by subsidies, Deputy Mayor Aleš Tolar (STAN) told Czech News Agency.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation",
+          "currency"
+        ],
+        "domestic_politics": [
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
     {
       "id": "a7b74ee8e91ef8857e33371f7acbc8bc2f876f90",
       "fingerprint": "32163c289df8817bbc45ce40b71552965e863d9a",
@@ -2459,432 +2608,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "00d2f490625e8a046cbd9d547ad7dac52fb5d4ef",
-      "fingerprint": "714a7a1dc24414705a6a0e818ea1a3c6432e7e1c",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/czech-lower-house-approves-2027-state-budget-386-billion-crown-deficit-8904257",
-      "published_utc": "2026-12-03T05:54:00Z",
-      "collected_at_utc": "2026-12-04T03:59:08Z",
-      "title_raw": "Czech lower house approves 2027 state budget with 386-billion-crown deficit",
-      "lead_raw": "Czech lower house approves 2027 state budget with 386-billion-crown deficit",
-      "title_en": "Czech lower house approves 2027 state budget with 386-billion-crown deficit",
-      "lead_en": "Czech lower house approves 2027 state budget with 386-billion-crown deficit",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 15,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5
-    },
-    {
-      "id": "e942b1a9df81d50724e6b057d6f764bc6fb4eda3",
-      "fingerprint": "42a0cbf17b9c18c7ce81e356cbd9cdc086ec8269",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/na-zemedelske-dotace-da-stat-pristi-rok-395-mld-kc-mene-nez-letos/2910059",
-      "published_utc": "2026-12-02T23:53:00Z",
-      "collected_at_utc": "2026-12-04T03:59:03Z",
-      "title_raw": "Na zemědělské dotace dá stát příští rok 3,95 mld. Kč, méně než letos",
-      "lead_raw": "Praha - Zemědělci a potravináři mají dostat příští rok na národních dotacích celkem 3,95 miliardy korun. Částka je ve srovnání s letoškem o 50 milionů korun nižší. Návrh podpůrných programů na rok 2027...",
-      "title_en": "The state will allocate 3.95 billion CZK for agricultural subsidies next year, less than this year",
-      "lead_en": "Prague - Farmers and food producers are to receive a total of 3.95 billion CZK in national subsidies next year. This amount is 50 million CZK lower compared to this year. Proposal of support programs for 2027...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "agricultural_subsidies",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "agricultural_subsidies",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "604b4e43cc0eb6300cc93cfa302ed8c45fa0e976",
-      "fingerprint": "596159e178cf516036fe2193cb0c0d80a8192ab4",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/rozpoctova-rada-zverejni-ctvrtletni-stanovisko-k-vyvoji-verejnych-financi/2910053",
-      "published_utc": "2026-12-02T23:05:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "Rozpočtová rada zveřejní čtvrtletní stanovisko k vývoji veřejných financí",
-      "lead_raw": "Praha - Národní rozpočtová rada dnes zveřejní pravidelné čtvrtletní stanovisko k vývoji veřejných financí. V předchozím stanovisku z počátku září rada kritizovala očekávané zvýšení schodku státního rozpočtu...",
-      "title_en": "The Budget Council will publish a quarterly opinion on the development of public finances",
-      "lead_en": "Prague - The National Budget Council will today publish its regular quarterly opinion on the development of public finances. In a previous opinion from early September, the council criticized the expected increase in the state budget deficit...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 18,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "public_finances",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "public_finances",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
-    },
-    {
-      "id": "07a3a661117f6b84fb7bcfd9cdf3cdd2976d3e30",
-      "fingerprint": "79980f72d40076d720aae4f5b7c332979276d9fc",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/legalizace-svarcsystemu-nehrozi-vlada-zatim-nechce-menit-definici-zavisle-prace.A261202_141558_ekonomika_kris",
-      "published_utc": "2026-12-02T23:00:00Z",
-      "collected_at_utc": "2026-12-03T01:47:34Z",
-      "title_raw": "„Legalizace“ švarcsystému nehrozí. Vláda zatím nechce měnit definici závislé práce",
-      "lead_raw": "Zákon, který upravuje činnost kurýrů, řidičů, zkrátka těch, kteří dnes pracují přes digitální platformy, na poslední chvíli doznává změn. Ministr práce a sociálních věcí Aleš Juchelka (ANO) nakonec od kontroverzního zpřesňování definice závislé práce upustil.",
-      "title_en": "\"Legalization\" of the disguised employment system is not threatened. The government does not want to change the definition of dependent work for now",
-      "lead_en": "The law regulating the activities of couriers, drivers—in short, those currently working through digital platforms—is undergoing changes at the last minute. The Minister of Labour and Social Affairs, Aleš Juchelka (ANO), ultimately abandoned the controversial clarification of the definition of dependent work.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 20,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "labor_market"
-        ],
-        "domestic_politics": [
-          "government",
-          "legislation",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "labor_market",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
-    },
-    {
-      "id": "7cdcb2585c94e165c91fc5fa1dce3a68372e65a8",
-      "fingerprint": "fc19317790ca630a003722bbebd3a480f9e13455",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ve-snemovne-propukla-hadka-mezi-ods-a-poslankyni-zelenych-ohledne-kapitalismu/2910042",
-      "published_utc": "2026-12-02T22:25:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "Ve Sněmovně propukla hádka mezi ODS a poslankyní Zelených ohledně kapitalismu",
-      "lead_raw": "Praha - Dnešní debatu před schvalováním státního rozpočtu na příští rok doprovodil spor mezi opozičními politiky Janem Skopečkem (ODS) a Gabrielou Svárovskou (Zelení/za Piráty) ohledně socialismu a kapitalismu....",
-      "title_en": "A quarrel broke out in the Chamber of Deputies between ODS and a Green MP regarding capitalism",
-      "lead_en": "Prague - Today's debate before the approval of the state budget for next year was accompanied by a dispute between opposition politicians Jan Skopeček (ODS) and Gabriela Svárovská (Greens/Pirates) regarding socialism and capitalism....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 18,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "political_parties"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
     }
   ],
   "topic": "economy"

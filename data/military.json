@@ -1,21 +1,272 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T22:23:32Z",
-  "count": 46,
+  "updated_at_utc": "2026-12-05T06:38:58Z",
+  "count": 47,
   "articles": [
     {
+      "id": "416916144424cfefec382552fc08535856a8b6f6",
+      "fingerprint": "a07c16164773b441e3e753ecea5e4c0234a14512",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-rusko-kaci-lesy-a-rychle-buduje-vojenske-objekty-pobliz-hranic-s-finskem-40612151",
+      "published_utc": "2026-12-05T04:56:00Z",
+      "collected_at_utc": "2026-12-05T06:38:54Z",
+      "title_raw": "Rusko kácí lesy a rychle buduje vojenské objekty poblíž hranic s Finskem",
+      "lead_raw": "Rusko po vstupu Finska a Švédska do NATO rozšiřuje několik vojenských zařízení podél hranic se severovýchodním křídlem Aliance. Staví se na nejméně šesti místech, od ruské Leningradské oblasti až po Arktidu. Rusové budují ubytovací kapacity pro vojáky, sklady techniky a rozšiřují výcvikové prostory. Kde „překáží“ les, nemilosrdně ho vykácí, a to v pásech dlouhých desítky kilometrů.",
+      "title_en": "Russia is cutting down forests and rapidly building military facilities near the border with Finland",
+      "lead_en": "After Finland and Sweden joined NATO, Russia is expanding several military facilities along the borders with the Alliance's northeastern flank. They are being built in at least six locations, from Russia's Leningrad region to the Arctic. The Russians are building accommodation facilities for soldiers, equipment warehouses, and expanding training facilities. Where forests \"get in the way,\" they mercilessly cut it down in strips tens of kilometers long.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "86c827b81882f8c3f0f9e3935d59df2c1b74fafc",
+      "fingerprint": "480cf216d87dc8e619fdfe6f2f10515fa6502840",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-ostre-zkousky-ukrajinci-testuji-novou-strelu-na-skutecnych-cilech-v-rusku-40611984",
+      "published_utc": "2026-12-05T04:40:00Z",
+      "collected_at_utc": "2026-12-05T06:38:54Z",
+      "title_raw": "Ostré zkoušky. Ukrajinci testují novou střelu na skutečných cílech v Rusku",
+      "lead_raw": "Ukrajina testuje svou balistickou střelu „Sapsan“ domácí výroby tím, že ji odpaluje na skutečné cíle na ruském území. Potvrdil plukovník Serhij Musijenko, velitel raketových vojsk a dělostřelectva Ukrajiny.",
+      "title_en": "Intense tests. Ukrainians are testing a new missile on real targets in Russia",
+      "lead_en": "Ukraine is testing its domestically produced \"Sapsan\" ballistic missile by launching it at real targets on Russian territory. Confirmed Colonel Serhiy Musiyenko, commander of Ukraine's missile forces and artillery.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "f816c9ee534d65230b8a1c3e08006908a8111189",
+      "fingerprint": "7d5c5e6321135686152b37d7be9ef3129cbc2f77",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-322261",
+      "published_utc": "2026-12-04T22:27:08Z",
+      "collected_at_utc": "2026-12-05T06:38:55Z",
+      "title_raw": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
+      "lead_raw": "Na ukrajinská města, včetně Kyjeva, v pátek večer opět mířily ruské drony i balistické střely. Útok zabil minimálně dva lidi. Rusko v poslední době své údery na Kyjev zintenzivnilo.",
+      "title_en": "Russian evening strikes on Ukrainian cities, including Kyiv, have claimed six lives",
+      "lead_en": "Russian drones and ballistic missiles again targeted Ukrainian cities, including Kyiv, on Friday evening. The attack killed at least two people. Russia has recently intensified its strikes on Kyiv.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
       "id": "4b218ef627a86f7c07a8d5df52e23d38c054a83a",
-      "fingerprint": "04f5d7a699878cadb7a638a6178c31c0c224d962",
+      "fingerprint": "0d5837541aaffaf6812ce1503fcc69a38da4e00e",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-380216",
       "published_utc": "2026-12-04T22:09:39Z",
-      "collected_at_utc": "2026-12-04T22:23:25Z",
+      "collected_at_utc": "2026-12-05T06:38:53Z",
       "title_raw": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
-      "lead_raw": "Ruská armáda v pátek večer znovu útočila drony i balistickými střelami na ukrajinská města včetně Kyjeva, při úderech na metropoli zahynuli dva lidé a nejméně šest dalších utrpělo zranění. Informovala o tom ruská služba stanice BBC s odvoláním na vojenskou správu hlavního města. Starosta Kyjeva Vitalij Klyčko uvedl, že trosky dronu dopadly do otevřeného prostoru v centru města; poškozeny podle něj byly také prostory veřejnoprávní stanice Suspilne, kde nebyl nikdo zraněn. Z dalších ukrajinských měst jejich představitelé během dne hlásili nejméně čtyři zabité při ruských útocích.",
+      "lead_raw": "Ruská armáda v pátek večer znovu zaútočila na Kyjev drony a balistickými střelami. Podle vojenské správy hlavního města zahynuli dva lidé. Starosta Vitalij Klyčko později uvedl, že dalších sedmnáct lidí utrpělo zranění. Útok poškodil také sídlo veřejnoprávní stanice Suspilne, nikdo z jejích zaměstnanců se nezranil. V dalších částech Ukrajiny místní úřady během pátku hlásily nejméně čtyři mrtvé.",
       "title_en": "Russian evening strikes on Ukrainian cities, including Kyiv, have claimed six lives",
-      "lead_en": "On Friday evening, the Russian army again attacked Ukrainian cities including Kyiv with drones and ballistic missiles; two people were killed and at least six others injured in strikes on the capital. This was reported by the Russian BBC service citing the military administration of the capital. Kyiv Mayor Vitali Klitschko stated that drone debris fell into an open area in the city center; according to him, the public broadcaster Suspilne was also damaged, where no one was injured. Officials from other Ukrainian cities reported at least four killed in Russian attacks during the day.",
+      "lead_en": "The Russian army attacked Kyiv again on Friday evening with drones and ballistic missiles. According to the capital's military administration, two people died. Mayor Vitali Klitschko later said that another seventeen people were injured. The attack also damaged the headquarters of the public broadcaster Suspilne, but none of its employees were injured. In other parts of Ukraine, local authorities reported at least four deaths on Friday.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -102,7 +353,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
+      "translated_at_utc": "2026-12-05T06:38:58Z"
     },
     {
       "id": "c25663c089e4322e35e2abfa76b6d3a5f5410ad3",
@@ -4032,146 +4283,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-04T04:00:10Z"
-    },
-    {
-      "id": "66256e48d0839185ef437f6a3bbce5d28b0478b0",
-      "fingerprint": "cdae1ac5dc97bc98abdfa23331aa2c370bdb6c16",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/sergej-medvedev-vynulovani-ruska-rosstat-rusko-obeti-ztraty-valka.A261202_155838_zahranicni_aha",
-      "published_utc": "2026-12-02T23:00:00Z",
-      "collected_at_utc": "2026-12-03T01:47:34Z",
-      "title_raw": "Zavalíme vás mrtvolami. Putin „vynuloval” 800 tisíc Rusů a celé zemi je to jedno",
-      "lead_raw": "Nepotrvá to dlouho a počet padlých ruských vojáků dosáhne milionu. Je to hodně, nebo málo? „Z hlediska relativních čísel můžeme říci, že Putin vede nejkrvavější válku v dějinách Ruska. Po Stalinovi se stal největším likvidátorem občanů vlastní země,“ píše v komentáři pro iDNES Premium ruský opoziční publicista a historik Sergej Medveděv.",
-      "title_en": "We will overwhelm you with corpses. Putin \"zeroed\" 800,000 Russians and the whole country doesn't care",
-      "lead_en": "It won't be long before the number of fallen Russian soldiers reaches one million. Is that a lot or a little? \"In terms of relative numbers, we can say that Putin is waging the bloodiest war in Russian history. After Stalin, he has become the greatest destroyer of his own country's citizens,\" writes Russian opposition publicist and historian Sergei Medvedev in a commentary for iDNES Premium.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
-    },
-    {
-      "id": "204eebfccbf312485dfa0f3759a12eaa63732fec",
-      "fingerprint": "4cf4053a01ad428890610a9a8efc80b2a5078e41",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/odvolaci-soud-v-usa-povolil-popravu-strelce-ktery-zabil-trinact-lidi-380162",
-      "published_utc": "2026-12-02T22:59:07Z",
-      "collected_at_utc": "2026-12-03T01:47:31Z",
-      "title_raw": "Odvolací soud v USA povolil popravu střelce, který zabil třináct lidí",
-      "lead_raw": "Odvolací soud povolil popravu bývalého majora americké armády Nidala Hasana, který v roce 2009 zabil třináct lidí na základně Fort Hood. Napsala to agentura Reuters. Zvrátil tak rozhodnutí prvoinstančního soudu. Podle agentury je pravděpodobné, že Hasanovi obhájci se obrátí na nejvyšší soud.",
-      "title_en": "A U.S. appeals court has allowed the execution of the shooter who killed thirteen people",
-      "lead_en": "The appeals court allowed the execution of former U.S. Army major Nidal Hasan, who killed thirteen people at Fort Hood base in 2009. Reuters reported this. This overturned the decision of the first-instance court. According to the agency, it is likely that Hasan's lawyers will appeal to the Supreme Court.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
     }
   ],
   "topic": "military"

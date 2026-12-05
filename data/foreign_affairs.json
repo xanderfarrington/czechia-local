@@ -1,21 +1,544 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-04T22:23:32Z",
-  "count": 59,
+  "updated_at_utc": "2026-12-05T06:38:58Z",
+  "count": 63,
   "articles": [
     {
+      "id": "54da7e2ce5b9204f0f6ec8b2ec9a5f36cdffa790",
+      "fingerprint": "a7dc561fd74090bb9d96423f86f0075d690d8bc5",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-tiskovym-mluvcim-bileho-domu-bude-americky-velvyslanec-pri-osn-mike-waltz-322262",
+      "published_utc": "2026-12-05T06:18:43Z",
+      "collected_at_utc": "2026-12-05T06:38:55Z",
+      "title_raw": "Tiskovým mluvčím Bílého domu bude americký velvyslanec při OSN Mike Waltz",
+      "lead_raw": "Mike Waltz se vrací do Trumpovy administrativy, tentokrát na pozici mluvčího. Loni přitom musel opustit funkci poradce pro národní bezpečnost kvůli skandálu s přidáním novináře do neveřejné skupinové konverzace.",
+      "title_en": "The White House press secretary will be the U.S. Ambassador to the UN, Mike Waltz",
+      "lead_en": "Mike Waltz is returning to the Trump administration, this time as a spokesperson. Last year, he had to leave his role as National Security Advisor due to a scandal involving the addition of a journalist to a private group conversation.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "83c7d1bc9c4018dd0dafea2bd4c4c5673dd5c31a",
+      "fingerprint": "4dd3fe44fb162e86151c5a9edcf9f3a8d67194ce",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/rlp-od-ledna-zlevni-sluzby-prijde-o-stovky-milionu/2911132",
+      "published_utc": "2026-12-05T05:15:00Z",
+      "collected_at_utc": "2026-12-05T06:38:52Z",
+      "title_raw": "ŘLP od ledna zlevní služby, přijde o stovky milionů",
+      "lead_raw": "Praha - Státní podnik Řízení letového provozu ČR (ŘLP) od příštího roku na základě regulace Evropské unie sníží cenu za traťové služby pro letecké dopravce o 12,9 procenta. Cena za servisní jednotku,...",
+      "title_en": "Air Traffic Forces will reduce service prices starting in January, losing hundreds of millions",
+      "lead_en": "Prague - The state enterprise Air Traffic Control of the Czech Republic (ATM) will reduce the price for route services for air carriers by 12.9 percent starting next year based on European Union regulations. Price per service unit,...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "98d1553684bb09a6afb8867d4e7b2b4a4e847810",
+      "fingerprint": "8233145972fe2babf7272862f5e5efd8fad04128",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/stedry-vecer-v-polsku-litve-a-na-ukrajine-se-dostal-na-seznam-unesco-380215",
+      "published_utc": "2026-12-05T05:00:00Z",
+      "collected_at_utc": "2026-12-05T06:38:53Z",
+      "title_raw": "Štědrý večer v Polsku, Litvě a na Ukrajině se dostal na seznam UNESCO",
+      "lead_raw": "Na seznam nehmotného kulturního dědictví UNESCO se letos dostal Štědrý večer slavený v Litvě, Polsku a na Ukrajině včetně tradice nechat u štědrovečerního stolu jedno místo prázdné, upozornila agentura Reuters. O zápis vánočních oslav na seznam požádaly Vilnius, Varšava a Kyjev společně.",
+      "title_en": "Christmas Eve in Poland, Lithuania, and Ukraine was added to the UNESCO list",
+      "lead_en": "This year, Christmas Eve celebrated in Lithuania, Poland, and Ukraine, including the tradition of leaving one seat empty at the Christmas Eve table, was added to the UNESCO list of intangible cultural heritage, Reuters noted. Vilnius, Warsaw, and Kyiv jointly applied to inscribe Christmas celebrations on the list.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "86c827b81882f8c3f0f9e3935d59df2c1b74fafc",
+      "fingerprint": "480cf216d87dc8e619fdfe6f2f10515fa6502840",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-ostre-zkousky-ukrajinci-testuji-novou-strelu-na-skutecnych-cilech-v-rusku-40611984",
+      "published_utc": "2026-12-05T04:40:00Z",
+      "collected_at_utc": "2026-12-05T06:38:54Z",
+      "title_raw": "Ostré zkoušky. Ukrajinci testují novou střelu na skutečných cílech v Rusku",
+      "lead_raw": "Ukrajina testuje svou balistickou střelu „Sapsan“ domácí výroby tím, že ji odpaluje na skutečné cíle na ruském území. Potvrdil plukovník Serhij Musijenko, velitel raketových vojsk a dělostřelectva Ukrajiny.",
+      "title_en": "Intense tests. Ukrainians are testing a new missile on real targets in Russia",
+      "lead_en": "Ukraine is testing its domestically produced \"Sapsan\" ballistic missile by launching it at real targets on Russian territory. Confirmed Colonel Serhiy Musiyenko, commander of Ukraine's missile forces and artillery.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "9af0bc27d537a10059dfb0efb40139c15d97859e",
+      "fingerprint": "a19b3ec5d4b859bd8a89c1012d67668af2f1d647",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dobrovolnik-bojoval-proti-rusum-navzdory-zakazu-prezidenta-trestny-cin-nespachal_2612050500_hrk",
+      "published_utc": "2026-12-05T04:00:00Z",
+      "collected_at_utc": "2026-12-05T06:38:52Z",
+      "title_raw": "Dobrovolník bojoval proti Rusům navzdory zákazu prezidenta. Trestný čin nespáchal, rozhodl úřad Bradáčové",
+      "lead_raw": "Před Nejvyšším státním zastupitelstvím obstálo rozhodnutí o zastavení trestního stíhání muže, který bez povolení prezidenta republiky bojoval na Ukrajině proti ruským okupantům. Tento závěr redakci iROZHLAS.cz potvrdil úřad nejvyšší žalobkyně Lenky Bradáčové. Podle dostupných informací jde o první takový verdikt nejvyššího článku soustavy státního zastupitelství.",
+      "title_en": "The volunteer fought against the Russians despite the president's ban. He did not commit a crime, Bradáčová's office decided",
+      "lead_en": "The decision to discontinue the criminal prosecution of a man who fought in Ukraine against Russian occupiers without the president's permission has upheld the Supreme Public Prosecutor's Office before the Supreme Public Prosecutor's Office. This conclusion was confirmed to the editorial office of the iROZHLAS.cz by the office of the Supreme Prosecutor Lenka Bradáčová. According to available information, this is the first such verdict by the highest branch of the public prosecutor's system.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership",
+          "municipal_government"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "d4cd42ff60a303d64ffc128a362f16a7cc03884e",
+      "fingerprint": "47a8f259034ce3cabb2852671eab9e88c745fbb3",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/lekarka-z-armenie-pribeh-na-internu-krnov-lekari-odjinud.A261202_989588_olomouc-zpravy_zunt",
+      "published_utc": "2026-12-04T23:00:00Z",
+      "collected_at_utc": "2026-12-05T06:38:56Z",
+      "title_raw": "Kvůli lidem z Ukrajiny nešlo sehnat místo. Lékařka líčí cestu z Arménie do Česka",
+      "lead_raw": "Visačku se jménem v práci nenosí, pacienti ani zdravotníci ho stejně nepřečtou. „Když se představím, často říkají: ‚Aha, ta s tím divokým příjmením,‘ směje se krnovská interní lékařka Siranush Aghabekyan, která to bere jako lichotku. V rozhovoru pro iDNES.cz líčí, proč je na své tradiční arménské jméno hrdá, proč opustila vlast a zamilovala si Česko i zdejší houskové knedlíky.",
+      "title_en": "Because of people from Ukraine, it was impossible to find a job. A doctor describes the journey from Armenia to the Czech Republic",
+      "lead_en": "She doesn't wear a name tag at work, so neither patients nor healthcare workers can read it anyway. \"When I introduce myself, people often say: 'Ah, the one with that wild surname,'\" laughs Krnov internist Siranush Aghabekyan, who takes it as a compliment. In an interview for iDNES.cz, she explains why she is proud of her traditional Armenian name, why she left her homeland, and why she fell in love with the Czech Republic and the local bread dumplings.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
+      "id": "f816c9ee534d65230b8a1c3e08006908a8111189",
+      "fingerprint": "7d5c5e6321135686152b37d7be9ef3129cbc2f77",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-322261",
+      "published_utc": "2026-12-04T22:27:08Z",
+      "collected_at_utc": "2026-12-05T06:38:55Z",
+      "title_raw": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
+      "lead_raw": "Na ukrajinská města, včetně Kyjeva, v pátek večer opět mířily ruské drony i balistické střely. Útok zabil minimálně dva lidi. Rusko v poslední době své údery na Kyjev zintenzivnilo.",
+      "title_en": "Russian evening strikes on Ukrainian cities, including Kyiv, have claimed six lives",
+      "lead_en": "Russian drones and ballistic missiles again targeted Ukrainian cities, including Kyiv, on Friday evening. The attack killed at least two people. Russia has recently intensified its strikes on Kyiv.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-05T06:38:58Z"
+    },
+    {
       "id": "4b218ef627a86f7c07a8d5df52e23d38c054a83a",
-      "fingerprint": "04f5d7a699878cadb7a638a6178c31c0c224d962",
+      "fingerprint": "0d5837541aaffaf6812ce1503fcc69a38da4e00e",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-380216",
       "published_utc": "2026-12-04T22:09:39Z",
-      "collected_at_utc": "2026-12-04T22:23:25Z",
+      "collected_at_utc": "2026-12-05T06:38:53Z",
       "title_raw": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
-      "lead_raw": "Ruská armáda v pátek večer znovu útočila drony i balistickými střelami na ukrajinská města včetně Kyjeva, při úderech na metropoli zahynuli dva lidé a nejméně šest dalších utrpělo zranění. Informovala o tom ruská služba stanice BBC s odvoláním na vojenskou správu hlavního města. Starosta Kyjeva Vitalij Klyčko uvedl, že trosky dronu dopadly do otevřeného prostoru v centru města; poškozeny podle něj byly také prostory veřejnoprávní stanice Suspilne, kde nebyl nikdo zraněn. Z dalších ukrajinských měst jejich představitelé během dne hlásili nejméně čtyři zabité při ruských útocích.",
+      "lead_raw": "Ruská armáda v pátek večer znovu zaútočila na Kyjev drony a balistickými střelami. Podle vojenské správy hlavního města zahynuli dva lidé. Starosta Vitalij Klyčko později uvedl, že dalších sedmnáct lidí utrpělo zranění. Útok poškodil také sídlo veřejnoprávní stanice Suspilne, nikdo z jejích zaměstnanců se nezranil. V dalších částech Ukrajiny místní úřady během pátku hlásily nejméně čtyři mrtvé.",
       "title_en": "Russian evening strikes on Ukrainian cities, including Kyiv, have claimed six lives",
-      "lead_en": "On Friday evening, the Russian army again attacked Ukrainian cities including Kyiv with drones and ballistic missiles; two people were killed and at least six others injured in strikes on the capital. This was reported by the Russian BBC service citing the military administration of the capital. Kyiv Mayor Vitali Klitschko stated that drone debris fell into an open area in the city center; according to him, the public broadcaster Suspilne was also damaged, where no one was injured. Officials from other Ukrainian cities reported at least four killed in Russian attacks during the day.",
+      "lead_en": "The Russian army attacked Kyiv again on Friday evening with drones and ballistic missiles. According to the capital's military administration, two people died. Mayor Vitali Klitschko later said that another seventeen people were injured. The attack also damaged the headquarters of the public broadcaster Suspilne, but none of its employees were injured. In other parts of Ukraine, local authorities reported at least four deaths on Friday.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -102,7 +625,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
+      "translated_at_utc": "2026-12-05T06:38:58Z"
     },
     {
       "id": "f453e4dcc13f6e390f1509ae39cc9200c66a2b53",
@@ -4697,220 +5220,6 @@
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5
-    },
-    {
-      "id": "e9ffd5266cf9e6df7afb128c81d603385fb8f679",
-      "fingerprint": "ec075d392df992f17cd687182ced7d740450a453",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/deti-uprchliku-nemaji-byt-zavrene-v-detenci-zduraznuje-pravnicka-ktera-uspela-se_2612030010_jar",
-      "published_utc": "2026-12-02T23:10:00Z",
-      "collected_at_utc": "2026-12-03T01:47:29Z",
-      "title_raw": "Děti uprchlíků nemají být zavřené v detenci, zdůrazňuje právnička, která uspěla se stížností v OSN",
-      "lead_raw": "Česká republika podle výboru OSN porušila práva dětí při zadržení čtyřčlenné uprchlické rodiny, kterou umístila do detenčního zařízení pro migranty. „Ten případ nebyl ojedinělý, každý rok tam skončí několik desítek dětí. A my pomáháme každému, kdo za námi přijde,“ vysvětluje v Interview Plus právnička z Organizace pro pomoc uprchlíkům Zuzana Pavelková, která celou věc výboru předložila.",
-      "title_en": "Refugee children should not be locked up in detention, emphasizes a lawyer who succeeded in filing a complaint at the UN",
-      "lead_en": "According to the UN committee, the Czech Republic violated children's rights by detaining a four-member refugee family placed in a migrant detention facility. \"This case was not unique; several dozen children end up there every year. And we help everyone who comes to us,\" explains Zuzana Pavelková, a lawyer from the Refugee Aid Organization who presented the whole matter to the committee, in Interview Plus.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
-    },
-    {
-      "id": "eb18707e118fba01491f05fa4c9a47206a81e78c",
-      "fingerprint": "3540d7944981207c9731b01d6fd04f0e14f9dc2b",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/poslanci-se-sejdou-k-predloham-ktere-vesmes-vychazeji-z-unijnich-predpisu/2907572",
-      "published_utc": "2026-12-02T23:05:00Z",
-      "collected_at_utc": "2026-12-03T01:47:30Z",
-      "title_raw": "Poslanci se sejdou k předlohám, které vesměs vycházejí z unijních předpisů",
-      "lead_raw": "Praha - Poslanci se dnes sejdou k předlohám, které vesměs vycházejí z předpisů Evropské unie. Koalice nechala k jejich projednání v úvodním kole nebo už ve druhém čtení svolat mimořádnou schůzi. Neuskuteční...",
-      "title_en": "Members will meet on the proposals, which are mostly based on EU regulations",
-      "lead_en": "Prague - Members of Parliament will meet today to discuss the drafts, which mostly stem from European Union regulations. The coalition has scheduled an extraordinary session for their discussion either in the initial round or already in the second reading. It will not take place...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "coalition"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
-    },
-    {
-      "id": "8142f1761323c02d91e6d970a2d47822d8e3cb83",
-      "fingerprint": "991fb362cc9d50408b7918eef72adff1db842409",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/nebezpecne-chemikalie-nejsou-pod-kontrolou-redakce-otestovala-e-shopy.A261202_194300_domaci_kton",
-      "published_utc": "2026-12-02T23:00:00Z",
-      "collected_at_utc": "2026-12-03T01:47:34Z",
-      "title_raw": "Nebezpečné chemikálie nejsou pod kontrolou. Redakce otestovala e-shopy",
-      "lead_raw": "„Zásilka je připravena k vyzvednutí,“ zní zpráva oznamující, že je nelegální nákup dokončený. Redakci iDNES.cz se podařilo na českých e-shopech získat chemikálie potřebné k výrobě výbušnin. Prodej běžným lidem je přitom zakázán. Nebezpečné žíraviny k zákazníkům cestují běžnou poštou. Látky, které se podařilo sehnat, by mohly sloužit například pro výrobu třaskaviny s přezdívkou Matka Satana oblíbené u teroristů.",
-      "title_en": "Dangerous chemicals are not under control. The editorial team tested e-shops",
-      "lead_en": "\"The shipment is ready for pickup,\" reads the message announcing that the illegal purchase has been completed. The editorial team of iDNES.cz managed to obtain chemicals needed for the production of explosives on Czech e-shops. Sale to ordinary people is prohibited. Dangerous corrosive substances travel to customers by regular mail. The substances they managed to obtain could be used, for example, to produce a detonator nicknamed Mother Satan, popular among terrorists.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-03T01:47:36Z"
     }
   ],
   "topic": "foreign_affairs"
