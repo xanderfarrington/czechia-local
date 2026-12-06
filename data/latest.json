@@ -1,9 +1,631 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-05T23:54:46Z",
-  "count": 167,
+  "updated_at_utc": "2026-12-06T06:25:32Z",
+  "count": 170,
   "articles": [
+    {
+      "id": "6db2788c939a789504fd636f8445553f912ca481",
+      "fingerprint": "a6861ca62286bea43413bb1605e25691a53d9222",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-izrael-zlikvidoval-vojenskeho-sefa-hamasu-40612271",
+      "published_utc": "2026-12-06T06:18:03Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Izrael zlikvidoval vojenského šéfa Hamásu",
+      "lead_raw": "Izraelská armáda v noci na neděli v Pásmu Gazy udeřila na vojenského šéfa teroristického hnutí Hamás, oznámil izraelský premiér Benjamin Netanjahu. Podle zdrojů AFP byl velitel zabit.",
+      "title_en": "Israel eliminated Hamas's military chief",
+      "lead_en": "The Israeli army struck the military leader of the terrorist movement Hamas in the Gaza Strip overnight, announced Israeli Prime Minister Benjamin Netanyahu. According to AFP sources, the commander was killed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "c0e66adafe3a78a01ccce5a60a96d4fc2dc2bee0",
+      "fingerprint": "beb382363cd337e8ca523b615d4372f588334dc7",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iranu-dojde-do-konce-prosince-ropa-uvedl-sef-cia-ratcliffe-40612270",
+      "published_utc": "2026-12-06T06:16:38Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Íránu dojde do konce prosince ropa, uvedl šéf CIA Ratcliffe",
+      "lead_raw": "Írán nebude mít do konce měsíce žádné příjmy z ropy, řekl v sobotu podle stanice NBC News ředitel americké Ústřední zpravodajské služby (CIA) John Ratcliffe. Teherán bude nucen ve válce s USA učinit ústupky, jelikož jeho ekonomika se rozpadá v důsledku americké blokády íránských přístavů, uvedl šéf CIA na Národním obranném fóru Ronalda Reagana v Kalifornii.",
+      "title_en": "Iran will run out of oil by the end of December, said CIA chief Ratcliffe",
+      "lead_en": "Iran will have no oil revenue until the end of the month, said John Ratcliffe, director of the U.S. Central Intelligence Agency (CIA), on Saturday, according to NBC News. Tehran will be forced to make concessions in the war with the U.S., as its economy collapses due to the U.S. blockade of Iranian ports, said the CIA chief at Ronald Reagan's National Defense Forum in California.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "intelligence"
+        ],
+        "energy": [
+          "oil"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "5662e7cb4c5f49da37636e46951abc11b7c325ea",
+      "fingerprint": "79cd28130ad99be44f595317cb0a0b853d8ee3c4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nejtajnejsi-cislo-valky-lezelo-v-tabulce-ruskeho-statistickeho-uradu-322032",
+      "published_utc": "2026-12-06T05:30:00Z",
+      "collected_at_utc": "2026-12-06T06:25:28Z",
+      "title_raw": "Nejtajnější číslo války leželo v tabulce ruského statistického úřadu",
+      "lead_raw": "Uniklá data ruského statistického úřadu odhalují skutečné ztráty války na Ukrajině. Podle dat Rusko do konce září zapsalo přes 490 tisíc padlých. Co nám vlastní ruská evidence říká o válce a proč Rusko tuhle cenu dál platí?",
+      "title_en": "The most secret war figure was in the table of the Russian statistical office",
+      "lead_en": "Leaked data from the Russian statistical office reveal the real losses of the war in Ukraine. According to the data, Russia had recorded over 490,000 dead by the end of September. What does Russia's own records tell us about the war and why does Russia continue to pay this price?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "9349a2c557098290219a0c4d668d2b1dae6746cc",
+      "fingerprint": "9f04396312149b92ecc8c27680fadf7ab1b4e38e",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ods-v-usti-se-nepoucila-a-zase-ji-zbehl-zastupitel-ke-koalici-s-ano-a-spd-skodi_2612060600_jgr",
+      "published_utc": "2026-12-06T05:00:00Z",
+      "collected_at_utc": "2026-12-06T06:25:22Z",
+      "title_raw": "ODS v Ústí se nepoučila a zase jí ‚zběhl‘ zastupitel ke koalici s ANO a SPD. ‚Škodí nám,‘ stěžují si straníci",
+      "lead_raw": "Historie se možná neopakuje, v případě ústecké ODS se ale alespoň rýmuje. Zatímco v roce 2022 šlo o ‚zradu‘ na ústeckém magistrátu, letos jde o městský obvod Severní Terasa, kde se zastupitel Michal Šidák přidal ke koalici s ANO, SPD či Motoristy. Nejde přitom o řadového politika, až do těchto událostí byl dlouholetým členem širšího vedení ODS a podílel se tak na celostátním směřování strany. Pro iROZHLAS.cz nyní popisuje své motivace.",
+      "title_en": "ODS in Ústí did not learn its lesson, and once again a councilor 'defected' to a coalition with ANO and SPD. 'They harm us,' complain party members",
+      "lead_en": "History may not repeat itself, but in the case of Ústí's ODS, at least it rhymes. While in 2022 it was a 'betrayal' at the Ústí city hall, this year it concerns the northern Terasa city district, where councilor Michal Šidák joined a coalition with ANO, SPD, and Motorists. He is not an ordinary politician; until these events, he was a long-time member of the broader ODS leadership and thus contributed to the party's nationwide direction. He now describes his motivations for iROZHLAS.cz.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 24,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "coalition",
+          "political_parties",
+          "municipal_government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "9410218499f7d24843cd51fa3aa508a8c2bcfb06",
+      "fingerprint": "5bd9a3d1d4bc438e8c5965d949fdcbb171c27f6d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/macinka-miri-do-jordanska-a-na-kypr-zucastni-se-konference-o-humanite-ve-valce.A261205_150114_domaci_bro",
+      "published_utc": "2026-12-06T05:00:00Z",
+      "collected_at_utc": "2026-12-06T06:25:29Z",
+      "title_raw": "Macinka míří do Jordánska a na Kypr. Zúčastní se konference o humanitě ve válce",
+      "lead_raw": "Ministr zahraničních věcí Petr Macinka v neděli odlétá na třídenní návštěvu Jordánska a Kypru. V blízkovýchodním království se zúčastní konference Humanity in War zaměřené na dodržování Ženevských konvencí v současných válkách. Na Kypru navštíví Společné záchranné a koordinační centrum v Larnace. Spolu s ministrem letí i podnikatelská delegace.",
+      "title_en": "Macinka is heading to Jordan and Cyprus. He will participate in a conference on humanity in war",
+      "lead_en": "Foreign Minister Petr Macinka is flying on Sunday for a three-day visit to Jordan and Cyprus. In the Middle Eastern kingdom, he will participate in the Humanity in War conference focused on compliance with the Geneva Conventions in current wars. In Cyprus, he will visit the Joint Rescue and Coordination Center in Larnaca. A business delegation is flying with the minister.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 2,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "75a1cde9b0acb17a9c081e5a893501db4d2e6013",
+      "fingerprint": "29f77610e464cc540caac0098439e88e75371415",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-pracky-nebo-lednicky-mohou-brzo-zdrazit-eu-chce-na-jejich-dovoz-uhlikove-clo-40612184",
+      "published_utc": "2026-12-06T04:59:00Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Pračky nebo ledničky mohou brzo zdražit, EU chce na jejich dovoz uhlíkové clo",
+      "lead_raw": "Brzy mohou lidé platit za spotřební zboží jako lednice nebo pračky zase o něco víc. Od roku 2028 chce totiž Evropská unie rozšířit uhlíkové clo i na hotové výrobky dovážené ze zemí mimo Unii. U pračky by podle propočtu Mateusze Matlocha z ČSOB mohl plný náklad na clo činit asi 165 korun za kus. Vzhledem k ceně spotřebičů to sice není horentní částka, ovšem opět se jedná o opatření, které přinese nárůst cen.",
+      "title_en": "Washing machines or refrigerators may soon become more expensive; the EU wants a carbon tariff on their imports",
+      "lead_en": "Soon, people will have to pay a bit more for consumer goods like refrigerators or washing machines. From 2028, the European Union wants to extend the carbon tariff to finished products imported from countries outside the Union. According to calculations by Mateusz Matloch from ČSOB, the full cost of customs duties could be about 165 crowns per piece for washing machines. Considering the price of appliances, this is not a huge amount, but again it is a measure that will bring price increases.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "a630f7b139ed44910aed5742390163272fc2d3e1",
+      "fingerprint": "03c097ae48c0c17da7d46ae3df56815fce7b0c89",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/pocasi-mraz-na-ukrajinu-prisel-drive-nez-obvykle-rusy-poskozena-energetika-zaziva-napor-40612239",
+      "published_utc": "2026-12-06T04:42:00Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Mráz na Ukrajinu přišel dříve než obvykle, Rusy poškozená energetika zažívá nápor",
+      "lead_raw": "Na Ukrajině v následujících dnech zesílí mrazy. Na východě země mohou teploty klesnout až k −18 °C a místy ani přes den nevystoupí nad −10 °C. Zima letos na Ukrajinu dorazila v některých oblastech až o dva týdny dříve, než je obvyklé. Mrazy navíc přicházejí v době, kdy se země potýká s rozsáhlými výpadky elektřiny po ruských útocích na energetickou infrastrukturu.",
+      "title_en": "The frost hit Ukraine earlier than usual, the energy sector damaged by Russia is experiencing a surge",
+      "lead_en": "In Ukraine, frosts will intensify in the coming days. In the east of the country, temperatures may drop to as low as −18 °C and in some places will not rise above −10 °C even during the day. This year, winter arrived in Ukraine in some areas up to two weeks earlier than usual. Moreover, the frosts come at a time when the country is struggling with extensive power outages following Russian attacks on energy infrastructure.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "6d92ba2397a818b38ff9b5fe8dbddc13193d1f27",
+      "fingerprint": "f8a1b975eebeca046ae9377b88efebe2f1d4bd69",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-snizeni-veku-trestni-odpovednosti-system-nezachrani-reforem-je-potreba-daleko-vice-40611925",
+      "published_utc": "2026-12-06T04:39:00Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Snížení věku trestní odpovědnosti systém nezachrání, reforem je potřeba daleko více",
+      "lead_raw": "Snížení věku trestní odpovědnosti z 15 na 13 let, které prosazuje ministr spravedlnosti Jeroným Tejc (za ANO), problémy nevyřeší. S dětskými pachateli těch nejzávažnější násilných trestných činů, ale i s jejich rodinami je totiž podle odborníků potřeba pracovat. A k tomu v Česku chybí odborníci, finance i funkční programy.",
+      "title_en": "Lowering the age of criminal responsibility will not save the system; much more reforms are needed",
+      "lead_en": "Lowering the age of criminal responsibility from 15 to 13, advocated by Justice Minister Jeroným Tejc (for ANO), will not solve the problems. According to experts, work is needed with child perpetrators of the most serious violent crimes, as well as with their families. And for that, the Czech Republic lacks experts, finances, and functional programs.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
     {
       "id": "2b0c93233c120a0b8fb1967a926acc727f9c7618",
       "fingerprint": "b07a9d60886e0d7967c17e2d5233527196b468f7",
@@ -12901,503 +13523,6 @@
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5
-    },
-    {
-      "id": "91957d7d678d62a43d7f24e1f5271a5b582233c4",
-      "fingerprint": "9a65f434875f9b9171e028a169c49e4571dbef15",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/beloruske-rehabilitacni-centrum-bude-militarizovat-unesene-deti-upozornuje-ukrajina-380139",
-      "published_utc": "2026-12-04T06:00:00Z",
-      "collected_at_utc": "2026-12-04T14:30:15Z",
-      "title_raw": "Běloruské „rehabilitační centrum“ bude militarizovat unesené děti, upozorňuje Ukrajina",
-      "lead_raw": "Běloruský paralympik a podporovatel kremelského režimu Aljaksej Talaj připravuje „rehabilitační centrum“ pro ukrajinské děti odvezené z Ruskem okupovaných území. Za myšlenkou rehabilitace dětí s amputacemi má však ve skutečnosti stát jejich militarizace a vnucování protiukrajinského postoje. Jen do roku 2024 bylo do Běloruska odvlečeno nejméně tři a půl tisíce dětí z patnácti ukrajinských měst, poté ruský spojenec přestal informace zveřejňovat.",
-      "title_en": "Belarusian \"rehabilitation center\" will militarize kidnapped children, Ukraine warns",
-      "lead_en": "Belarusian Paralympian and Kremlin regime supporter Aljaksei Talayi is preparing a \"rehabilitation center\" for Ukrainian children taken from Russian-occupied territories. However, the idea behind the rehabilitation of children with amputations is actually their militarization and the imposition of an anti-Ukrainian stance. By 2024 alone, at least three and a half thousand children from fifteen Ukrainian cities had been taken to Belarus, after which the Russian ally stopped publishing the information.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:23Z"
-    },
-    {
-      "id": "eaa8d1a50500cc4df6f571664ebbf7e1adf295e3",
-      "fingerprint": "33f08b12f2d1938ec6270dc87f1f92a99f98da7a",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/czech-mps-vote-stricter-temporary-protection-rules-ukrainian-refugees-8904368",
-      "published_utc": "2026-12-04T04:59:00Z",
-      "collected_at_utc": "2026-12-04T14:30:20Z",
-      "title_raw": "Czech MPs to vote on stricter temporary protection rules for Ukrainian refugees",
-      "lead_raw": "Czech MPs to vote on stricter temporary protection rules for Ukrainian refugees",
-      "title_en": "Czech MPs to vote on stricter temporary protection rules for Ukrainian refugees",
-      "lead_en": "Czech MPs to vote on stricter temporary protection rules for Ukrainian refugees",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "c508dc5baca69553c42146acde2737265623e03e",
-      "fingerprint": "9e4c7b6630616190c3f38764b79aced191a4fcba",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-to-s-jednanim-o-miru-na-ukrajine-nemysli-vazne-rekl-sef-americke-diplomacie-rubio-40612006",
-      "published_utc": "2026-12-04T03:57:44Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Rusko to s jednáním o míru na Ukrajině nemyslí vážně, řekl šéf americké diplomacie Rubio",
-      "lead_raw": "Rusko to s jednáním o mírovém řešení války na Ukrajině nemyslí vážně, řekl americký ministr zahraničí Marco Rubio během diskuse se svými protějšky ze zemí NATO. Invazi na Ukrajinu označil za strategickou chybu a vyzval evropské země, aby Kyjev nadále podporovaly. Rubio měl tvrdit, že silná ukrajinská armáda posílí pozici Kyjeva u jednacího stolu. Agentura Reuters se přitom odvolává na čtyři zdroje obeznámené s Rubiovými slovy.",
-      "title_en": "Russia is not serious about peace negotiations in Ukraine, said U.S. Secretary of State Rubio",
-      "lead_en": "Russia is not serious about negotiations on a peaceful resolution of the war in Ukraine, said U.S. Secretary of State Marco Rubio during a discussion with his NATO counterparts. He called the invasion of Ukraine a strategic mistake and called on European countries to continue supporting Kyiv. Rubio reportedly claimed that a strong Ukrainian army would strengthen Kyiv's position at the negotiating table. Reuters cited four sources familiar with Rubio's words.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 18,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 21,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations",
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [
-          "armed_forces",
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "a047952cdc853221c880a1c0816747dfa3854233",
-      "fingerprint": "36bcafaaaa994ba912524e23e39b80fed6c9cfae",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-nejedna-o-konci-valky-na-ukrajine-vazne-rekl-rubio-v-nato-380195",
-      "published_utc": "2026-12-04T03:01:51Z",
-      "collected_at_utc": "2026-12-04T14:30:15Z",
-      "title_raw": "Rusko nejedná o konci války na Ukrajině vážně, řekl Rubio v NATO",
-      "lead_raw": "„Rusko to s jednáním o mírovém řešení války na Ukrajině nemyslí vážně,“ prohlásil ve středu ministr zahraničí USA Marco Rubio na schůzce v Bruselu se svými protějšky ze zemí NATO. V noci na pátek o tom s odvoláním na své zdroje informovala agentura Reuters. Poznamenala, že Rubiovo vyjádření je v „ostrém rozporu“ s prohlášeními prezidenta USA Donalda Trumpa. Ten tvrdí, že se chce Moskva dohodnout na ukončení své agrese vůči Ukrajině.",
-      "title_en": "Russia is not seriously considering ending the war in Ukraine, Rubio said at NATO",
-      "lead_en": "\"Russia is not serious about talks about a peaceful resolution of the war in Ukraine,\" said US Secretary of State Marco Rubio on Wednesday at a meeting in Brussels with his NATO counterparts. Reuters reported this overnight into Friday, citing its sources. It noted that Rubio's statement is in \"sharp contradiction\" with statements by US President Donald Trump. He claims that Moscow wants to agree to end its aggression against Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:23Z"
-    },
-    {
-      "id": "dfd1c28341549b2100c5ac9bbe5f56e31958c0f6",
-      "fingerprint": "ed6986e574b8703380e2be19685edb40908b1cf9",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-bude-jednat-s-babisem-resit-maji-antimonopolni-urad-ci-bezpecnost-380194",
-      "published_utc": "2026-12-04T02:47:35Z",
-      "collected_at_utc": "2026-12-04T14:30:15Z",
-      "title_raw": "Zůna musí věnovat víc času řízení resortu, řekl Babiš po jednání s Pavlem",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) musí podle premiéra Andreje Babiše (ANO) věnovat víc času řízení resortu než cestám do zahraničí a návštěvám velvyslanectví. Babiš to řekl po jednání s prezidentem Petrem Pavlem na Pražském hradě. Pavel před schůzkou uvedl, že po premiérovi nebude požadovat Zůnovo odvolání. Podle prezidenta je přitom třeba si uvědomit, v jaké realitě žijeme a kdo s jakým zadáním řídí obranu. Premiér také oznámil, že výběr nového předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) projedná v koalici a poté se znovu obrátí na prezidenta.",
-      "title_en": "Zůna must devote more time to managing the ministry, Babiš said after the meeting with Pavel",
-      "lead_en": "According to Prime Minister Andrej Babiš (ANO), Defense Minister Jaromír Zůna (SPD) must devote more time to managing the ministry than to trips abroad and visits to embassies. Babiš said this after talks with President Petr Pavel at Prague Castle. Before the meeting, Pavel stated that he would not demand Zůna's dismissal from the prime minister. According to the president, it is necessary to realize the reality we live in and who is managing defense with which mandate. The prime minister also announced that the selection of a new chairman of the Office for the Protection of Competition (ÚOHS) will be discussed within the coalition and then he will turn to the president again.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 23,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "embassies",
-          "negotiations"
-        ],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:23Z"
     }
   ]
 }

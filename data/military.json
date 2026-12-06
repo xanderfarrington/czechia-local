@@ -1,9 +1,169 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-05T23:54:46Z",
-  "count": 48,
+  "updated_at_utc": "2026-12-06T06:25:32Z",
+  "count": 47,
   "articles": [
+    {
+      "id": "6db2788c939a789504fd636f8445553f912ca481",
+      "fingerprint": "a6861ca62286bea43413bb1605e25691a53d9222",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-izrael-zlikvidoval-vojenskeho-sefa-hamasu-40612271",
+      "published_utc": "2026-12-06T06:18:03Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Izrael zlikvidoval vojenského šéfa Hamásu",
+      "lead_raw": "Izraelská armáda v noci na neděli v Pásmu Gazy udeřila na vojenského šéfa teroristického hnutí Hamás, oznámil izraelský premiér Benjamin Netanjahu. Podle zdrojů AFP byl velitel zabit.",
+      "title_en": "Israel eliminated Hamas's military chief",
+      "lead_en": "The Israeli army struck the military leader of the terrorist movement Hamas in the Gaza Strip overnight, announced Israeli Prime Minister Benjamin Netanyahu. According to AFP sources, the commander was killed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
+    {
+      "id": "c0e66adafe3a78a01ccce5a60a96d4fc2dc2bee0",
+      "fingerprint": "beb382363cd337e8ca523b615d4372f588334dc7",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iranu-dojde-do-konce-prosince-ropa-uvedl-sef-cia-ratcliffe-40612270",
+      "published_utc": "2026-12-06T06:16:38Z",
+      "collected_at_utc": "2026-12-06T06:25:27Z",
+      "title_raw": "Íránu dojde do konce prosince ropa, uvedl šéf CIA Ratcliffe",
+      "lead_raw": "Írán nebude mít do konce měsíce žádné příjmy z ropy, řekl v sobotu podle stanice NBC News ředitel americké Ústřední zpravodajské služby (CIA) John Ratcliffe. Teherán bude nucen ve válce s USA učinit ústupky, jelikož jeho ekonomika se rozpadá v důsledku americké blokády íránských přístavů, uvedl šéf CIA na Národním obranném fóru Ronalda Reagana v Kalifornii.",
+      "title_en": "Iran will run out of oil by the end of December, said CIA chief Ratcliffe",
+      "lead_en": "Iran will have no oil revenue until the end of the month, said John Ratcliffe, director of the U.S. Central Intelligence Agency (CIA), on Saturday, according to NBC News. Tehran will be forced to make concessions in the war with the U.S., as its economy collapses due to the U.S. blockade of Iranian ports, said the CIA chief at Ronald Reagan's National Defense Forum in California.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "intelligence"
+        ],
+        "energy": [
+          "oil"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T06:25:32Z"
+    },
     {
       "id": "11dbcfdceb6d186ea0fc2bc81efed3079a3e622d",
       "fingerprint": "f012fc19ad43f13da391e5a8576e2aa869e3859f",
@@ -3940,363 +4100,6 @@
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5
-    },
-    {
-      "id": "c508dc5baca69553c42146acde2737265623e03e",
-      "fingerprint": "9e4c7b6630616190c3f38764b79aced191a4fcba",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-to-s-jednanim-o-miru-na-ukrajine-nemysli-vazne-rekl-sef-americke-diplomacie-rubio-40612006",
-      "published_utc": "2026-12-04T03:57:44Z",
-      "collected_at_utc": "2026-12-04T03:59:05Z",
-      "title_raw": "Rusko to s jednáním o míru na Ukrajině nemyslí vážně, řekl šéf americké diplomacie Rubio",
-      "lead_raw": "Rusko to s jednáním o mírovém řešení války na Ukrajině nemyslí vážně, řekl americký ministr zahraničí Marco Rubio během diskuse se svými protějšky ze zemí NATO. Invazi na Ukrajinu označil za strategickou chybu a vyzval evropské země, aby Kyjev nadále podporovaly. Rubio měl tvrdit, že silná ukrajinská armáda posílí pozici Kyjeva u jednacího stolu. Agentura Reuters se přitom odvolává na čtyři zdroje obeznámené s Rubiovými slovy.",
-      "title_en": "Russia is not serious about peace negotiations in Ukraine, said U.S. Secretary of State Rubio",
-      "lead_en": "Russia is not serious about negotiations on a peaceful resolution of the war in Ukraine, said U.S. Secretary of State Marco Rubio during a discussion with his NATO counterparts. He called the invasion of Ukraine a strategic mistake and called on European countries to continue supporting Kyiv. Rubio reportedly claimed that a strong Ukrainian army would strengthen Kyiv's position at the negotiating table. Reuters cited four sources familiar with Rubio's words.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 18,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 21,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations",
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [
-          "armed_forces",
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T03:59:09Z"
-    },
-    {
-      "id": "a047952cdc853221c880a1c0816747dfa3854233",
-      "fingerprint": "36bcafaaaa994ba912524e23e39b80fed6c9cfae",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-nejedna-o-konci-valky-na-ukrajine-vazne-rekl-rubio-v-nato-380195",
-      "published_utc": "2026-12-04T03:01:51Z",
-      "collected_at_utc": "2026-12-04T14:30:15Z",
-      "title_raw": "Rusko nejedná o konci války na Ukrajině vážně, řekl Rubio v NATO",
-      "lead_raw": "„Rusko to s jednáním o mírovém řešení války na Ukrajině nemyslí vážně,“ prohlásil ve středu ministr zahraničí USA Marco Rubio na schůzce v Bruselu se svými protějšky ze zemí NATO. V noci na pátek o tom s odvoláním na své zdroje informovala agentura Reuters. Poznamenala, že Rubiovo vyjádření je v „ostrém rozporu“ s prohlášeními prezidenta USA Donalda Trumpa. Ten tvrdí, že se chce Moskva dohodnout na ukončení své agrese vůči Ukrajině.",
-      "title_en": "Russia is not seriously considering ending the war in Ukraine, Rubio said at NATO",
-      "lead_en": "\"Russia is not serious about talks about a peaceful resolution of the war in Ukraine,\" said US Secretary of State Marco Rubio on Wednesday at a meeting in Brussels with his NATO counterparts. Reuters reported this overnight into Friday, citing its sources. It noted that Rubio's statement is in \"sharp contradiction\" with statements by US President Donald Trump. He claims that Moscow wants to agree to end its aggression against Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:23Z"
-    },
-    {
-      "id": "dfd1c28341549b2100c5ac9bbe5f56e31958c0f6",
-      "fingerprint": "ed6986e574b8703380e2be19685edb40908b1cf9",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-bude-jednat-s-babisem-resit-maji-antimonopolni-urad-ci-bezpecnost-380194",
-      "published_utc": "2026-12-04T02:47:35Z",
-      "collected_at_utc": "2026-12-04T14:30:15Z",
-      "title_raw": "Zůna musí věnovat víc času řízení resortu, řekl Babiš po jednání s Pavlem",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) musí podle premiéra Andreje Babiše (ANO) věnovat víc času řízení resortu než cestám do zahraničí a návštěvám velvyslanectví. Babiš to řekl po jednání s prezidentem Petrem Pavlem na Pražském hradě. Pavel před schůzkou uvedl, že po premiérovi nebude požadovat Zůnovo odvolání. Podle prezidenta je přitom třeba si uvědomit, v jaké realitě žijeme a kdo s jakým zadáním řídí obranu. Premiér také oznámil, že výběr nového předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) projedná v koalici a poté se znovu obrátí na prezidenta.",
-      "title_en": "Zůna must devote more time to managing the ministry, Babiš said after the meeting with Pavel",
-      "lead_en": "According to Prime Minister Andrej Babiš (ANO), Defense Minister Jaromír Zůna (SPD) must devote more time to managing the ministry than to trips abroad and visits to embassies. Babiš said this after talks with President Petr Pavel at Prague Castle. Before the meeting, Pavel stated that he would not demand Zůna's dismissal from the prime minister. According to the president, it is necessary to realize the reality we live in and who is managing defense with which mandate. The prime minister also announced that the selection of a new chairman of the Office for the Protection of Competition (ÚOHS) will be discussed within the coalition and then he will turn to the president again.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 23,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "embassies",
-          "negotiations"
-        ],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:23Z"
     }
   ],
   "topic": "military"
