@@ -1,9 +1,386 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-06T17:42:35Z",
-  "count": 56,
+  "updated_at_utc": "2026-12-06T23:59:22Z",
+  "count": 51,
   "articles": [
+    {
+      "id": "0314c65e8c01db965e752f9e3ed2c204a32cc755",
+      "fingerprint": "14c81fcdd9f4aab30e464cc65ee710d6febf8126",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/psychiatrie-centrum-dusevniho-zdravi-reforma-evropska-unie.A261206_201407_domaci_jans",
+      "published_utc": "2026-12-06T23:00:00Z",
+      "collected_at_utc": "2026-12-06T23:59:20Z",
+      "title_raw": "Reforma psychiatrické péče vázne. Nových center funguje jen polovina, nejsou lidé",
+      "lead_raw": "Už žádné zbytečné zavírání lidí do „blázinců“, integrujme je do běžného života a dejme jim možnost navštěvovat psychiatra ambulantně. Tak by se dala ve zkratce shrnout reforma psychiatrické péče, kterou v posledních třinácti letech razí Evropská unie a k níž se zavázalo i Česko. Nových denních psychiatrických zařízení však vzniklo o polovinu méně, než byl plán. Chybí personál.",
+      "title_en": "Psychiatric care reform is stalled. Only half of the new centers are operating; there are no people.",
+      "lead_en": "No more unnecessary locking people up in \"asylums,\" let's integrate them into everyday life and give them the opportunity to visit psychiatrists on an outpatient basis. This is a brief summary of the psychiatric care reform that the European Union has been pushing for the past thirteen years and to which the Czech Republic has also committed. However, half as many new day psychiatric facilities have been established as planned. There is a shortage of staff.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "8442f3b8186f3f3b5d909a673c4dea7bdd516453",
+      "fingerprint": "d0adc288c706c0efeec310a31a6b1a0b7dc75343",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-stabilizovala-frontu-ustupky-nebudou-rusko.A261206_220943_zahranicni_balu",
+      "published_utc": "2026-12-06T21:33:00Z",
+      "collected_at_utc": "2026-12-06T23:59:20Z",
+      "title_raw": "Ukrajina stabilizovala frontu a ústupky Rusku nejsou na místě, tvrdí Drapatyj",
+      "lead_raw": "Ukrajinské armádě se podle hlavního velitele Mychajla Drapatyje podařilo stabilizovat frontovou linii a snížit vlastní ztráty o čtvrtinu. Generál proto nevidí důvod k územním ústupkům Rusku při případných mírových jednáních.",
+      "title_en": "Ukraine has stabilized the front, and concessions to Russia are not appropriate, says Drapatyj",
+      "lead_en": "According to the commander-in-chief Mykhailo Drapaty, the Ukrainian army has managed to stabilize the front line and reduce its own losses by a quarter. Therefore, the general sees no reason for territorial concessions to Russia in potential peace talks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "peace_negotiations",
+          "negotiations"
+        ],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "peace_negotiations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "ff442603580411b6527254e461c7eff4096e5ea8",
+      "fingerprint": "afe340095096ca4da523485a770d85dffdf5f4ea",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ukrajina-stabilizovala-frontu-prohlasil-general-322319",
+      "published_utc": "2026-12-06T20:35:00Z",
+      "collected_at_utc": "2026-12-06T23:59:18Z",
+      "title_raw": "Ukrajina stabilizovala frontu, prohlásil generál",
+      "lead_raw": "Podle velitele ukrajinské armády Mychajla Drapatyje Ukrajina stabilizovala frontovou linii a nemá tudíž důvod ustupovat u jednání s Ruskem. Generál ale očekává, že zesílí ruské útoky na civilní cíle během letošní zimy.",
+      "title_en": "Ukraine has stabilized the front, declared the general",
+      "lead_en": "According to Ukrainian army commander Mykhailo Drapaty, Ukraine has stabilized the front line and therefore has no reason to back down in negotiations with Russia. However, the general expects Russian attacks on civilian targets to intensify during this winter.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "8e178b394059ff5c8bc2d91142d27e884892fff3",
+      "fingerprint": "de11ee3a15b71df63120c6f368674002baf77794",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/barrow-gambie-prezidentske-volby-39-procent-hlasu.A261206_201559_zahranicni_balu",
+      "published_utc": "2026-12-06T20:26:00Z",
+      "collected_at_utc": "2026-12-06T23:59:20Z",
+      "title_raw": "Volby v Gambii vyhrál stávající prezident. Lidé hlasovali neobvyklým způsobem",
+      "lead_raw": "V západoafrické Gambii vyhrál prezidentské volby stávající prezident Adama Barrow. Podle komise získal v sobotním hlasování 39 procent hlasů a do nejvyšší funkce byl zvolen potřetí.",
+      "title_en": "The current president won the elections in Gambia. People voted in an unusual way",
+      "lead_en": "In West African Gambia, the incumbent president Adama Barrow won the presidential election. According to the commission, he received 39 percent of the vote in Saturday's vote and was elected to the highest office for the third time.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "foreign_elections"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "foreign_elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "1f8965cc4fe2a2dfb4bac4ee280b616a0c8995c2",
+      "fingerprint": "0fd1616a8446f18053022871f1488f72aeb7cb9a",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-stabilizovala-frontu-nema-duvod-k-ustupkum-rusku-prohlasil-general-40612324",
+      "published_utc": "2026-12-06T20:09:07Z",
+      "collected_at_utc": "2026-12-06T23:59:17Z",
+      "title_raw": "Ukrajina stabilizovala frontu, nemá důvod k ústupkům Rusku, prohlásil generál",
+      "lead_raw": "Ukrajinským silám se podařilo stabilizovat frontu, nemá proto důvod souhlasit s ústupky Rusku nebo usednout s ním k jednacímu stolu. V neděli to před novináři řekl hlavní velitel ukrajinských ozbrojených sil Mychajlo Drapatyj.",
+      "title_en": "Ukraine has stabilized the front and has no reason to make concessions to Russia, declared the general",
+      "lead_en": "Ukrainian forces have managed to stabilize the front and therefore have no reason to agree to concessions to Russia or sit down at the negotiating table with it. This was stated on Sunday to reporters by the commander-in-chief of the Ukrainian armed forces, Mykhailo Drapatyi.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
     {
       "id": "9a612a08d08efa9e679c4d3a8892930abe002697",
       "fingerprint": "46759fa47a6cebd9c87aea543892fb0adfb761b4",
@@ -3944,802 +4321,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "d4cd42ff60a303d64ffc128a362f16a7cc03884e",
-      "fingerprint": "47a8f259034ce3cabb2852671eab9e88c745fbb3",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/lekarka-z-armenie-pribeh-na-internu-krnov-lekari-odjinud.A261202_989588_olomouc-zpravy_zunt",
-      "published_utc": "2026-12-04T23:00:00Z",
-      "collected_at_utc": "2026-12-05T06:38:56Z",
-      "title_raw": "Kvůli lidem z Ukrajiny nešlo sehnat místo. Lékařka líčí cestu z Arménie do Česka",
-      "lead_raw": "Visačku se jménem v práci nenosí, pacienti ani zdravotníci ho stejně nepřečtou. „Když se představím, často říkají: ‚Aha, ta s tím divokým příjmením,‘ směje se krnovská interní lékařka Siranush Aghabekyan, která to bere jako lichotku. V rozhovoru pro iDNES.cz líčí, proč je na své tradiční arménské jméno hrdá, proč opustila vlast a zamilovala si Česko i zdejší houskové knedlíky.",
-      "title_en": "Because of people from Ukraine, it was impossible to find a job. A doctor describes the journey from Armenia to the Czech Republic",
-      "lead_en": "She doesn't wear a name tag at work, so neither patients nor healthcare workers can read it anyway. \"When I introduce myself, people often say: 'Ah, the one with that wild surname,'\" laughs Krnov internist Siranush Aghabekyan, who takes it as a compliment. In an interview for iDNES.cz, she explains why she is proud of her traditional Armenian name, why she left her homeland, and why she fell in love with the Czech Republic and the local bread dumplings.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "f816c9ee534d65230b8a1c3e08006908a8111189",
-      "fingerprint": "7d5c5e6321135686152b37d7be9ef3129cbc2f77",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-322261",
-      "published_utc": "2026-12-04T22:27:08Z",
-      "collected_at_utc": "2026-12-05T06:38:55Z",
-      "title_raw": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
-      "lead_raw": "Na ukrajinská města, včetně Kyjeva, v pátek večer opět mířily ruské drony i balistické střely. Útok zabil minimálně dva lidi. Rusko v poslední době své údery na Kyjev zintenzivnilo.",
-      "title_en": "Russian evening strikes on Ukrainian cities, including Kyiv, have claimed six lives",
-      "lead_en": "Russian drones and ballistic missiles again targeted Ukrainian cities, including Kyiv, on Friday evening. The attack killed at least two people. Russia has recently intensified its strikes on Kyiv.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "4b218ef627a86f7c07a8d5df52e23d38c054a83a",
-      "fingerprint": "267d5a13c84c4a3c23e466851df2452d6b520fd7",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-380216",
-      "published_utc": "2026-12-04T22:09:39Z",
-      "collected_at_utc": "2026-12-05T17:49:34Z",
-      "title_raw": "Ruské údery na Ukrajině zabíjely, zranily i děti u vánočního stromu v Záporoží",
-      "lead_raw": "Ruská armáda v pátek večer a v noci na sobotu znovu útočila na civilisty v ukrajinských městech. Na Kyjev udeřila drony a balistickými střelami. Podle vojenské správy hlavního města zahynuli při nočních útocích dva lidé. Starosta Vitalij Klyčko v sobotu ráno uvedl, že dalších osmnáct utrpělo zranění. Útok poškodil také sídlo veřejnoprávní stanice Suspilne. Řadu mrtvých hlásí po nočních a denních sobotních ruských náletech také další ukrajinská města, například Kremenčuk, Slovjansk, Rivne nebo Záporoží. Tam kromě toho v sobotu ruský dron zranil několik lidí včetně malých dětí u vánočního stromu.",
-      "title_en": "Russian strikes in Ukraine killed and injured children by the Christmas tree in Zaporizhzhia",
-      "lead_en": "The Russian army attacked civilians again in Ukrainian cities on Friday evening and during the night into Saturday. It struck Kyiv with drones and ballistic missiles. According to the capital's military administration, two people were killed in the nighttime attacks. Mayor Vitali Klitschko said on Saturday morning that another eighteen were injured. The attack also damaged the headquarters of the public broadcaster Suspilne. Several deaths are also reported after the night and daytime Russian airstrikes in other Ukrainian cities, such as Kremenchuk, Sloviansk, Rivne, and Zaporizhzhia. There, on Saturday, a Russian drone injured several people, including small children near a Christmas tree.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 20,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "missiles",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "f453e4dcc13f6e390f1509ae39cc9200c66a2b53",
-      "fingerprint": "ac037ee0f4dc3ad601ad9cfca12f82b5d5c05902",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/faltova-zkraceni-zvysene-podpory-na-90-dnu-nekomu-staci-pro-ty-kteri-zde-nikoho_2612042139_vsn",
-      "published_utc": "2026-12-04T20:39:00Z",
-      "collected_at_utc": "2026-12-04T22:23:23Z",
-      "title_raw": "Faltová: Zkrácení zvýšené podpory na 90 dnů někomu stačí. Pro ty, kteří zde nikoho nemají, je to málo",
-      "lead_raw": "Podmínky dočasné ochrany Ukrajinců, kteří do Česka uprchli před ruskou agresí, se zpřísní. Například dočasně chránění žadatelé o humanitární dávku budou muset být zaměstnáni a zdržovat se na území Česka alespoň 16 dnů. Dočasná ochrana pak zanikne při vyhoštění. „Jsme velmi kritičtí k tomu, že by měla zaniknout lidem, kteří nad 30 dní vycestují z území České republiky,“ říká pro Radiožurnál ředitelka Sdružení pro integraci a migraci Magda Faltová.",
-      "title_en": "Faltová: Shortening the increased support to 90 days is enough for some. For those who have no one here, it is too little",
-      "lead_en": "The conditions for temporary protection of Ukrainians who fled to the Czech Republic fleeing Russian aggression will be tightened. For example, temporarily protected applicants for humanitarian benefits will have to be employed and stay in the Czech Republic for at least 16 days. Temporary protection will then cease upon deportation. \"We are very critical that it should be terminated for people who leave the territory of the Czech Republic for more than 30 days,\" says Magda Faltová, director of the Association for Integration and Migration, in an interview with Radiožurnál.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "abeb709d2b5c94f526f40e16dbcb94374a2a2bcd",
-      "fingerprint": "63743f14af937812554a5aaf36e0b6af0e29c362",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-cesti-ovocnari-ziskaji-od-eu-podporu-176-milionu-korun-kvuli-urode-zasazene-mrazy-322258",
-      "published_utc": "2026-12-04T20:21:58Z",
-      "collected_at_utc": "2026-12-04T22:23:27Z",
-      "title_raw": "Čeští ovocnáři získají od EU podporu 176 milionů korun kvůli úrodě zasažené mrazy",
-      "lead_raw": "Podpora v hodnotě 176 milionů korun od Evropské unie má pomoci českým pěstitelům ovoce, jejichž úrodu zasáhly jarní mrazy. Letošní sklizeň bude zřejmě druhá nejnižší v novodobé historii českého ovocnářství.",
-      "title_en": "Czech fruit growers will receive 176 million CZK in support from the EU due to the frost-affected crop",
-      "lead_en": "Support worth 176 million CZK from the European Union is intended to help Czech fruit growers whose crops were affected by spring frosts. This year's harvest will likely be the second lowest in the modern history of Czech fruit growing.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "54d1d9f0bf3c6a35cdb9645a7eabfbd49a0c9e0e",
-      "fingerprint": "75efa59a43749a6f4b67156d35c27087abcba33d",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cr-ziska-od-eu-podporu-176-mil-kc-pro-pestitele-ovoce-postizene-jarnimi-mrazy/2911029",
-      "published_utc": "2026-12-04T19:24:00Z",
-      "collected_at_utc": "2026-12-04T22:23:24Z",
-      "title_raw": "ČR získá od EU podporu 176 mil. Kč pro pěstitele ovoce postižené jarními mrazy",
-      "lead_raw": "Praha - Česko obdrží od Evropské unie (EU) podporu 7,2 milionu eur (175,7 milionu korun) pro pěstitele ovoce, které postihly jarní mrazy. Návrh Evropské komise (EK) byl dnes schválen. Na dotaz ČTK to...",
-      "title_en": "The Czech Republic will receive support from the EU of 176 million CZK for fruit growers affected by spring frosts",
-      "lead_en": "Prague - The Czech Republic will receive support of 7.2 million euros (175.7 million CZK) from the European Union (EU) for fruit growers affected by spring frosts. The European Commission's (EC) proposal was approved today. In response to Czech News Agency's inquiry, it...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "63cdbcc98fc8e8b147849fa91288b3d05df8b009",
-      "fingerprint": "93842a4e6d023e4bd78ade5141cdf3c8342a2178",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/francie-svedsko-izrael-palestina-ekologie-7-rijen-malm-hamas-ekologie.A261204_193625_zahranicni_jhr",
-      "published_utc": "2026-12-04T19:24:00Z",
-      "collected_at_utc": "2026-12-04T22:23:29Z",
-      "title_raw": "Francie vyhostila švédského akademika kvůli jeho výrokům o Hamásu",
-      "lead_raw": "Francie do Švédska deportovala propalestinského ekologického akademika Andrease Malma, jenž napsal knihu o vyhození ropovodu do vzduchu a čelil kritice kvůli výrokům o útoku palestinského teroristického hnutí Hamás na Izrael ze 7. října 2023. Ten označil za osvobození.",
-      "title_en": "France expelled a Swedish academic over his statements about Hamas",
-      "lead_en": "France deported pro-Palestinian environmental academic Andreas Malm to Sweden, who wrote a book about blowing up the pipeline and faced criticism over statements about the attack by the Palestinian terrorist movement Hamas on Israel on October 7, 2023. He called it a liberation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "4082579990bfa77207457458d307426829401ccc",
-      "fingerprint": "31b0464ec925343a61af320463eb9b5eee90eb00",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/evropa-stinova-flotila-rusko-valka-na-ukrajine-francie-britanie.A261204_193157_zahranicni_jhr",
-      "published_utc": "2026-12-04T18:47:00Z",
-      "collected_at_utc": "2026-12-04T22:23:29Z",
-      "title_raw": "Přitvrdíme proti ruské stínové flotile, shodly se evropské země včetně Česka",
-      "lead_raw": "Evropské země přitvrdí svou politiku i konkrétní kroky proti takzvané ruské stínové flotile. Na jednání zhruba 40 států v Paříži, včetně týmu z USA, se shodly, že chtějí častěji zasahovat proti jejím plavidlům, rozšířit sankce a lépe koordinovat postup proti obcházení postihů, díky němuž Moskvě dál plynou příjmy z prodeje ropy na vedení útočné války proti Ukrajině.",
-      "title_en": "European countries including the Czech Republic agreed, European countries including the Czech Republic agreed",
-      "lead_en": "European countries will toughen their policies and take concrete steps against the so-called Russian shadow fleet. At a meeting of about 40 countries in Paris, including a team from the USA, they agreed to intervene more frequently against its vessels, expand sanctions, and better coordinate efforts against sanctions circumvention, which continues to allow Moscow to receive revenues from oil sales to wage an offensive war against Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "a4d1e5db285c01bcfc060351e9ea2f8d0d78bc7f",
-      "fingerprint": "d72a940d4483a87ccb66a6343cfac5faeed748f4",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropske-zeme-se-shodly-ze-pritvrdi-sankce-i-zasahy-proti-ruske-stinove-flotile-322254",
-      "published_utc": "2026-12-04T18:40:03Z",
-      "collected_at_utc": "2026-12-04T22:23:27Z",
-      "title_raw": "Evropské země se shodly, že přitvrdí sankce i zásahy proti ruské stínové flotile",
-      "lead_raw": "Země EU, Ukrajina, Kanada a Nový Zéland chtějí zpřísnit svůj přístup k ruské stínové flotile. Její fungování pomáhá Kremlu financovat agresi na Ukrajině. Země chtějí rozšířit sankce a častěji kontrolovat plavidla.",
-      "title_en": "European countries agreed to toughen sanctions and crackdowns against the Russian shadow fleet",
-      "lead_en": "EU countries, Ukraine, Canada, and New Zealand want to tighten their approach to the Russian shadow fleet. Its operation helps the Kremlin finance aggression in Ukraine. The countries want to expand sanctions and inspect vessels more frequently.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 25,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy",
-          "ukraine",
-          "russia",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "e2e18aa090ae7de2a0a91e16387b8fe783a97530",
-      "fingerprint": "2595f9ce664dd33757d01eaa2f9af2a911d1b476",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nebudme-prekvapeni-utok-na-rusy-tisice-kilometru-od-fronty-dava-smysl-322237",
-      "published_utc": "2026-12-04T18:30:00Z",
-      "collected_at_utc": "2026-12-04T22:23:27Z",
-      "title_raw": "Nebuďme překvapeni. Útok na Rusy tisíce kilometrů od fronty dává smysl",
-      "lead_raw": "Ukrajinské námořní drony potopily 22. listopadu v libyjském Benghází ruskou korvetu Merkurij. Útok stvrdil, že Ukrajinci na africkém kontinentu působí dlouhodobě.",
-      "title_en": "Let's not be surprised. An attack on Russians thousands of kilometers from the front makes sense",
-      "lead_en": "Ukrainian naval drones sank the Russian corvette Mercury on November 22 in Benghazi, Libya. The attack confirmed that Ukrainians have been operating on the African continent for a long time.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
     }
   ],
   "topic": "foreign_affairs"

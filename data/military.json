@@ -1,20 +1,645 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-06T17:42:35Z",
-  "count": 44,
+  "updated_at_utc": "2026-12-06T23:59:22Z",
+  "count": 47,
   "articles": [
     {
+      "id": "8442f3b8186f3f3b5d909a673c4dea7bdd516453",
+      "fingerprint": "d0adc288c706c0efeec310a31a6b1a0b7dc75343",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-stabilizovala-frontu-ustupky-nebudou-rusko.A261206_220943_zahranicni_balu",
+      "published_utc": "2026-12-06T21:33:00Z",
+      "collected_at_utc": "2026-12-06T23:59:20Z",
+      "title_raw": "Ukrajina stabilizovala frontu a ústupky Rusku nejsou na místě, tvrdí Drapatyj",
+      "lead_raw": "Ukrajinské armádě se podle hlavního velitele Mychajla Drapatyje podařilo stabilizovat frontovou linii a snížit vlastní ztráty o čtvrtinu. Generál proto nevidí důvod k územním ústupkům Rusku při případných mírových jednáních.",
+      "title_en": "Ukraine has stabilized the front, and concessions to Russia are not appropriate, says Drapatyj",
+      "lead_en": "According to the commander-in-chief Mykhailo Drapaty, the Ukrainian army has managed to stabilize the front line and reduce its own losses by a quarter. Therefore, the general sees no reason for territorial concessions to Russia in potential peace talks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "peace_negotiations",
+          "negotiations"
+        ],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "peace_negotiations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "d2845e55b198b0d474ebdeb46143fbcbfb0ee9ef",
+      "fingerprint": "87cf77b55f8be7f8b0c2ffa035f1a84abdd15422",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-americkou-f-16-nad-hormuzem-sestrelil-jiny-americky-letoun-40612327",
+      "published_utc": "2026-12-06T20:59:16Z",
+      "collected_at_utc": "2026-12-06T23:59:17Z",
+      "title_raw": "Americkou F-16 nad Hormuzem sestřelil jiný americký letoun",
+      "lead_raw": "Americká stíhačka F-16, která se v pátek zřítila nedaleko Hormuzského průlivu, byla omylem sestřelena jiným americkým letounem. S odkazem na americkou armádu o tom v neděli večer informovala agentura AFP.",
+      "title_en": "Another American aircraft shot down an American F-16 over Hormuz",
+      "lead_en": "The American F-16 fighter jet that crashed near the Strait of Hormuz on Friday was mistakenly shot down by another American aircraft. AFP reported this on Sunday evening, citing the U.S. military.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "ff442603580411b6527254e461c7eff4096e5ea8",
+      "fingerprint": "afe340095096ca4da523485a770d85dffdf5f4ea",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ukrajina-stabilizovala-frontu-prohlasil-general-322319",
+      "published_utc": "2026-12-06T20:35:00Z",
+      "collected_at_utc": "2026-12-06T23:59:18Z",
+      "title_raw": "Ukrajina stabilizovala frontu, prohlásil generál",
+      "lead_raw": "Podle velitele ukrajinské armády Mychajla Drapatyje Ukrajina stabilizovala frontovou linii a nemá tudíž důvod ustupovat u jednání s Ruskem. Generál ale očekává, že zesílí ruské útoky na civilní cíle během letošní zimy.",
+      "title_en": "Ukraine has stabilized the front, declared the general",
+      "lead_en": "According to Ukrainian army commander Mykhailo Drapaty, Ukraine has stabilized the front line and therefore has no reason to back down in negotiations with Russia. However, the general expects Russian attacks on civilian targets to intensify during this winter.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "1f8965cc4fe2a2dfb4bac4ee280b616a0c8995c2",
+      "fingerprint": "0fd1616a8446f18053022871f1488f72aeb7cb9a",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-stabilizovala-frontu-nema-duvod-k-ustupkum-rusku-prohlasil-general-40612324",
+      "published_utc": "2026-12-06T20:09:07Z",
+      "collected_at_utc": "2026-12-06T23:59:17Z",
+      "title_raw": "Ukrajina stabilizovala frontu, nemá důvod k ústupkům Rusku, prohlásil generál",
+      "lead_raw": "Ukrajinským silám se podařilo stabilizovat frontu, nemá proto důvod souhlasit s ústupky Rusku nebo usednout s ním k jednacímu stolu. V neděli to před novináři řekl hlavní velitel ukrajinských ozbrojených sil Mychajlo Drapatyj.",
+      "title_en": "Ukraine has stabilized the front and has no reason to make concessions to Russia, declared the general",
+      "lead_en": "Ukrainian forces have managed to stabilize the front and therefore have no reason to agree to concessions to Russia or sit down at the negotiating table with it. This was stated on Sunday to reporters by the commander-in-chief of the Ukrainian armed forces, Mykhailo Drapatyi.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "7b1f3083da0cc3762f7c069b9a15d0085fb0a33c",
+      "fingerprint": "0e9ee43ce3bc69b5abe52c7c75a0f0ca97a34b1d",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-hamas-prisel-o-velitele-kdo-dnes-rozhoduje-o-jeho-budoucnosti-322314",
+      "published_utc": "2026-12-06T19:30:00Z",
+      "collected_at_utc": "2026-12-06T23:59:18Z",
+      "title_raw": "Hamás přišel o velitele. Kdo dnes rozhoduje o jeho budoucnosti?",
+      "lead_raw": "Izrael oznámil zabití dalšího velitele vojenského křídla Hamásu. Hnutí však navzdory ztrátám dál působí v Gaze a jeho politické vedení se hlásí k plánu postupného odzbrojení.",
+      "title_en": "Hamas has lost its commander. Who decides its future today?",
+      "lead_en": "Israel announced the killing of another commander of Hamas's military wing. Despite losses, the movement continues to operate in Gaza, and its political leadership adheres to a plan for gradual disarmament.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "6e65ec069521289436bcfe3a8c054b2805dbd021",
+      "fingerprint": "1b67ffff4ea48dacbbdc5fb46b4f8350b2f1eb44",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babisova-vlada-uraduje-bezmala-rok-personalni-zmeny-premier-nechysta-380254",
+      "published_utc": "2026-12-06T19:04:20Z",
+      "collected_at_utc": "2026-12-06T23:59:16Z",
+      "title_raw": "Babišova vláda úřaduje bezmála rok. Personální změny premiér nechystá",
+      "lead_raw": "Za pár dní to bude rok, co se Andrej Babiš (ANO) vrátil do Strakovy akademie coby předseda vlády. Za tu dobu se jeho kabinet personálně téměř neproměnil a Babiš podle svého vyjádření pro ČT nyní žádné výměny ministrů nechystá. Ve hře podle vládních zástupců není ani možnost prohození postů. V této souvislosti se v poslední době hovoří o ministrovi obrany za SPD Jaromíru Zůnovi, kterého kritizuje prezident Petr Pavel i opozice. Výhrady k fungování jeho resortu zmínil i sám Babiš.",
+      "title_en": "Babiš's government has been in office for almost a year. The prime minister is not planning personnel changes",
+      "lead_en": "In a few days, it will be a year since Andrej Babiš (ANO) returned to Straka's Academy as prime minister. During that time, his cabinet has hardly changed in terms of personnel, and according to his statement to Czech Television, Babiš currently does not plan any ministerial changes. According to government representatives, there is also no possibility of swapping posts in the game. In this context, there has recently been talk of Defense Minister Jaromír Zůn from SPD, who is criticized by President Petr Pavel and the opposition. Babiš himself has also mentioned reservations about the functioning of his ministry.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 30,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "686d9a7a8f82cda5fc8efa30145a05cb56cfaa2c",
+      "fingerprint": "c7cec955d3f1541bc4484b41b591b9a8e91d985e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/nato/cv90-obrnene-vozidlo-ukrajina-svedsko-finsko-litva-obrana-armada.A261206_180011_zpr_nato_inc",
+      "published_utc": "2026-12-06T17:58:00Z",
+      "collected_at_utc": "2026-12-06T23:59:20Z",
+      "title_raw": "Severská edice boduje. Pětice zemí objednala naráz 400 pásových obrněnců",
+      "lead_raw": "Je to asi největší společná vojenská objednávka několika zemí z poslední doby. Švédsko, Finsko, Norsko, Nizozemsko a Litva spolu v jednom rámcovém kontraktu pořídí 400 pásových obrněných vozidel CV90. Za zhruba 5,5 miliardy eur (přes 134 miliard korun). Švédský výrobce BAE Systems Hägglunds dodá nejnovější variantu obrněnce, kterou si objednala také Česká republika. Jen bude vyzbrojen větším automatickým kanonem.",
+      "title_en": "The Nordic edition scores points. Five countries ordered 400 tracked armored vehicles at once",
+      "lead_en": "This is probably the largest joint military order by several countries in recent times. Sweden, Finland, Norway, the Netherlands, and Lithuania will together acquire 400 tracked CV90 armored vehicles under one framework contract. For about 5.5 billion euros (over 134 billion CZK). The Swedish manufacturer BAE Systems Hägglunds will deliver the latest variant of the armored vehicle, which the Czech Republic has also ordered. It will only be armed with a larger automatic cannon.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
+      "id": "1844ed5f80502189b21c2bb34ba563ca37ab9910",
+      "fingerprint": "93ec0b5a367d7bdb5a50ba81dea6e71cc545f8df",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/thansko-zadrzeni-predstavitele-arakanske-armady-ceska-republika.A261206_174452_zahranicni_balu",
+      "published_utc": "2026-12-06T17:44:00Z",
+      "collected_at_utc": "2026-12-06T23:59:20Z",
+      "title_raw": "V Thajsku zadrželi barmského povstalce. Snažil se odcestovat do Česka",
+      "lead_raw": "Thajské úřady zadržely na letišti v Bangkoku vysokého představitele povstalecké Arakanské armády Ťjo Hana, který se podle barmských médií snažil odcestovat do České republiky. Muži hrozí vydání do Barmy.",
+      "title_en": "A Burmese insurgent was detained in Thailand. He tried to travel to the Czech Republic",
+      "lead_en": "Thai authorities detained a senior official of the Rakhine Army rebel Tyo Han at Bangkok airport, who, according to Burmese media, tried to travel to the Czech Republic. The men face extradition to Burma.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
+    },
+    {
       "id": "5e7db756118c231331eeef0bdcf49068df056472",
-      "fingerprint": "1a8fb17771fe1e5a4fabc930f4371890c763ecfa",
+      "fingerprint": "7bf1915d91e411f1cb79bf96868299a514e4dbe2",
       "source": "Seznam Zprávy",
       "source_language": "cs",
       "url": "https://www.seznamzpravy.cz/clanek/sport-jilek-je-znovu-zlaty-vyhral-zavod-s-hromadnym-startem-322315",
       "published_utc": "2026-12-06T16:32:45Z",
-      "collected_at_utc": "2026-12-06T17:42:32Z",
-      "title_raw": "Jílek oslnil, je znovu zlatý. Po triumfu navrch přidal stříbro s Kainovou",
+      "collected_at_utc": "2026-12-06T23:59:18Z",
+      "title_raw": "Jílek je opět zlatý. Český rychlobruslař po triumfu vzápětí přidal stříbro",
       "lead_raw": "Rychlobruslař Metoděj Jílek zažil v Heerenveenu snový víkend. Po sobotním triumfu na 10 000 metrů ve světovém rekordu vyhrál i závod s hromadným startem. Třicet minut nato byl s Kateřinou Kainovou druhý ve smíšených dvojicích.",
-      "title_en": "Jílek dazzled and is gold again. After the triumph, he added a silver with Kainová on top of that",
+      "title_en": "Jílek is gold again. The Czech speed skater immediately added silver after his triumph",
       "lead_en": "Speed skater Metoděj Jílek experienced a dream weekend in Heerenveen. After his world record victory in the 10,000 meters on Saturday, he also won the mass start race. Thirty minutes later, he was second in mixed doubles with Kateřina Kainová.",
       "translation_status": "completed",
       "translation_version": 5,
@@ -67,7 +692,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-06T17:42:34Z"
+      "translated_at_utc": "2026-12-06T23:59:22Z"
     },
     {
       "id": "9013f01cf1ecccf9af1d8158b433a9fcac0883b5",
@@ -1064,6 +1689,71 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5
+    },
+    {
+      "id": "738cb404e77436e80865996781de0390e2a61209",
+      "fingerprint": "da72a57df1953c990f6926591484136be6313022",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-usa-vysetruji-moznost-ze-u-hormuzu-omylem-sestrelily-vlastni-stihacku-322290",
+      "published_utc": "2026-12-06T07:45:27Z",
+      "collected_at_utc": "2026-12-06T23:59:18Z",
+      "title_raw": "Sestřelili jsme si stíhačku, přiznala americká armáda",
+      "lead_raw": "Americké letectvo chybovalo a sestřelilo vlastní stíhačku. Pilot letounu F-16, který se zřítil do ománských vod, se katapultoval a vyvázl bez zranění.",
+      "title_en": "We shot down a fighter, admitted the US military",
+      "lead_en": "The U.S. Air Force made a mistake and shot down its own fighter. The pilot of an F-16 that crashed into Omani waters ejected and escaped unharmed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T23:59:22Z"
     },
     {
       "id": "d76acd1b8089fa1fff01048cddaff1a06c19f497",
@@ -3174,509 +3864,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "f816c9ee534d65230b8a1c3e08006908a8111189",
-      "fingerprint": "7d5c5e6321135686152b37d7be9ef3129cbc2f77",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-322261",
-      "published_utc": "2026-12-04T22:27:08Z",
-      "collected_at_utc": "2026-12-05T06:38:55Z",
-      "title_raw": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
-      "lead_raw": "Na ukrajinská města, včetně Kyjeva, v pátek večer opět mířily ruské drony i balistické střely. Útok zabil minimálně dva lidi. Rusko v poslední době své údery na Kyjev zintenzivnilo.",
-      "title_en": "Russian evening strikes on Ukrainian cities, including Kyiv, have claimed six lives",
-      "lead_en": "Russian drones and ballistic missiles again targeted Ukrainian cities, including Kyiv, on Friday evening. The attack killed at least two people. Russia has recently intensified its strikes on Kyiv.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "4b218ef627a86f7c07a8d5df52e23d38c054a83a",
-      "fingerprint": "267d5a13c84c4a3c23e466851df2452d6b520fd7",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-vecerni-udery-na-ukrajinska-mesta-vcetne-kyjeva-si-vyzadaly-sest-mrtvych-380216",
-      "published_utc": "2026-12-04T22:09:39Z",
-      "collected_at_utc": "2026-12-05T17:49:34Z",
-      "title_raw": "Ruské údery na Ukrajině zabíjely, zranily i děti u vánočního stromu v Záporoží",
-      "lead_raw": "Ruská armáda v pátek večer a v noci na sobotu znovu útočila na civilisty v ukrajinských městech. Na Kyjev udeřila drony a balistickými střelami. Podle vojenské správy hlavního města zahynuli při nočních útocích dva lidé. Starosta Vitalij Klyčko v sobotu ráno uvedl, že dalších osmnáct utrpělo zranění. Útok poškodil také sídlo veřejnoprávní stanice Suspilne. Řadu mrtvých hlásí po nočních a denních sobotních ruských náletech také další ukrajinská města, například Kremenčuk, Slovjansk, Rivne nebo Záporoží. Tam kromě toho v sobotu ruský dron zranil několik lidí včetně malých dětí u vánočního stromu.",
-      "title_en": "Russian strikes in Ukraine killed and injured children by the Christmas tree in Zaporizhzhia",
-      "lead_en": "The Russian army attacked civilians again in Ukrainian cities on Friday evening and during the night into Saturday. It struck Kyiv with drones and ballistic missiles. According to the capital's military administration, two people were killed in the nighttime attacks. Mayor Vitali Klitschko said on Saturday morning that another eighteen were injured. The attack also damaged the headquarters of the public broadcaster Suspilne. Several deaths are also reported after the night and daytime Russian airstrikes in other Ukrainian cities, such as Kremenchuk, Sloviansk, Rivne, and Zaporizhzhia. There, on Saturday, a Russian drone injured several people, including small children near a Christmas tree.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 20,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "missiles",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "c25663c089e4322e35e2abfa76b6d3a5f5410ad3",
-      "fingerprint": "acc8f946c6668fcb48610d5f9f163573be5576fb",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/mam-obavy-aby-vubec-slo-napravit-predseda-vyboru-pro-obranu-jednal-s-prezidentem_2612042215_vsn",
-      "published_utc": "2026-12-04T21:15:00Z",
-      "collected_at_utc": "2026-12-04T22:23:23Z",
-      "title_raw": "‚Mám obavy, aby to vůbec šlo napravit.‘ Předseda výboru pro obranu jednal s prezidentem",
-      "lead_raw": "Prezident Petr Pavel v pátek jednal i s předsedou sněmovního výboru pro obranu Josefem Flekem (STAN). Jedním z témat byla právě i situace na ministerstvu obrany. Podle Fleka by nestačilo jen odvolat šéfa resortu Jaromíra Zůnu (za SPD). Bylo by prý na místě úplně odebrat ministerstvo obrany hnutí SPD.",
-      "title_en": "'I am worried that this can even be fixed.' The chairman of the defense committee met with the president",
-      "lead_en": "President Petr Pavel also met on Friday with the chairman of the parliamentary defense committee, Josef Flek (STAN). One of the topics was precisely the situation at the Ministry of Defense. According to Flek, it would not be enough just to dismiss the head of the ministry, Jaromír Zůna (for SPD). It would be appropriate to completely remove the Ministry of Defense from the SPD movement.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 19,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "59bb9bb57441247c14fd4cfbb0588f562197f570",
-      "fingerprint": "f50543f04a97daa5582075184596e93196332bf2",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nejvyssi-soud-usa-odmitl-zarazit-sobotni-vojenskou-popravu-strelce-z-fort-hoodu-322259",
-      "published_utc": "2026-12-04T20:22:54Z",
-      "collected_at_utc": "2026-12-04T22:23:27Z",
-      "title_raw": "Nejvyšší soud USA odmítl zarazit sobotní vojenskou popravu střelce z Fort Hoodu",
-      "lead_raw": "Popravu bývalého majora americké armády americký soud odmítl pozastavit. Půjde tak o první zastřelení popravčí četou v USA od druhé světové války.",
-      "title_en": "The US Supreme Court refused to halt Saturday's military execution of the Fort Hood shooter",
-      "lead_en": "The execution of the former U.S. Army major was refused by a U.S. court. This will be the first execution squad in the U.S. since World War II.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "329fe7065173ed568ab719bcf23c6e175e8fa294",
-      "fingerprint": "d7ccb06090a647917a8f991b907860c7e439cf1f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-strelec-hasan-s-odvolanim-k-nejvyssimu-soudu-neuspel-v-sobotu-bude-popraven-40612215",
-      "published_utc": "2026-12-04T19:56:40Z",
-      "collected_at_utc": "2026-12-04T22:23:26Z",
-      "title_raw": "Střelec Hasan s odvoláním neuspěl. V sobotu bude popraven",
-      "lead_raw": "Americký nejvyšší soud v pátek odmítl pozastavit plánovanou vojenskou popravu bývalého majora americké armády Nidala Hasana, odsouzeného za zabití 13 lidí na texaské základně Fort Hood v roce 2009. Jeho sobotní popravě popravčí četou tak už nic nestojí v cestě. Informovaly o tom tiskové agentury, které připomínají, že půjde o první popravu příslušníka americké armády odsouzeného vojenským soudem od roku 1961 a první zastřelení popravčí četou v USA od druhé světové války.",
-      "title_en": "Shooter Hasan was unsuccessful in his appeal. He will be executed on Saturday",
-      "lead_en": "On Friday, the U.S. Supreme Court refused to suspend the planned military execution of former U.S. Army major Nidal Hasan, convicted of killing 13 people at the Texas base Fort Hood in 2009. Nothing now stands in the way of his Saturday execution by firing squad. This was reported by news agencies, which remind that this will be the first execution of a U.S. military member convicted by a military court since 1961 and the first firing squad execution in the U.S. since World War II.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "fbd60cd61a596d3b9e5da78f957285fcbdc016fb",
-      "fingerprint": "0bb47fb939e712569afb53dac6657901e8b2f85d",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/republikani-se-stavi-proti-trumpovi-kvuli-nvidii-i-prohranym-volbam-380214",
-      "published_utc": "2026-12-04T19:46:53Z",
-      "collected_at_utc": "2026-12-04T22:23:25Z",
-      "title_raw": "Republikáni se staví proti Trumpovi kvůli Nvidii i prohraným volbám",
-      "lead_raw": "Republikánští zákonodárci přehodnocují svůj vztah k prezidentu Donaldu Trumpovi kvůli aféře šéfa Nvidie Jensena Huanga, komplikují i jmenování některých úředníků nominovaných Trumpem a zvažují další kroky ve financování americké války proti Íránu. Během čtvrtečního Huangova slyšení v Senátu poukázali na to, že čipy Nvidie údajně učily umělou inteligenci, která se použila při íránských útocích na americké vojenské základny.",
-      "title_en": "Republicans oppose Trump because of Nvidia and lost elections",
-      "lead_en": "Republican lawmakers are reconsidering their relationship with President Donald Trump due to the scandal involving Nvidia CEO Jensen Huang, complicating the appointment of some officials nominated by Trump and considering further steps to fund the U.S. war against Iran. During Thursday's Senate hearing, they pointed out that Nvidia's chips allegedly taught artificial intelligence used in Iranian attacks on U.S. military bases.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:31Z"
     }
   ],
   "topic": "military"
