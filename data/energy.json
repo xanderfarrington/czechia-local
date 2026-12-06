@@ -1,9 +1,804 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-06T06:25:32Z",
-  "count": 12,
+  "updated_at_utc": "2026-12-06T17:42:35Z",
+  "count": 17,
   "articles": [
+    {
+      "id": "9a612a08d08efa9e679c4d3a8892930abe002697",
+      "fingerprint": "46759fa47a6cebd9c87aea543892fb0adfb761b4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-chce-blackout-na-ukrajine-rekl-zelenskyj-rakety-ponicily-elektrarnu-322316",
+      "published_utc": "2026-12-06T17:35:00Z",
+      "collected_at_utc": "2026-12-06T17:42:32Z",
+      "title_raw": "Rusko chce blackout na Ukrajině, řekl Zelenskyj. Rakety poničily elektrárnu",
+      "lead_raw": "Rusko v neděli podniklo v několika vlnách útok na tepelnou elektrárnu společnosti DTEK a vážně ji poškodilo. Ukrajinský prezident Volodymyr Zelenskyj říká, že Rusko chce svými útoky způsobit blackout na Ukrajině.",
+      "title_en": "Russia wants a blackout in Ukraine, Zelensky said. Missiles damaged the power plant",
+      "lead_en": "On Sunday, Russia launched several waves of attacks on the DTEK thermal power plant, seriously damaging it. Ukrainian President Volodymyr Zelensky says Russia wants to cause a blackout in Ukraine with its attacks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "692d57d78fd8e30413ad12587dedbcfe07f812c2",
+      "fingerprint": "b386d2ecb32b43ddadc72033aa3be04243e32cb8",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-utok-elektrarna.A261206_173516_zahranicni_kurl",
+      "published_utc": "2026-12-06T17:11:00Z",
+      "collected_at_utc": "2026-12-06T17:42:32Z",
+      "title_raw": "Rusko zaútočilo na ukrajinskou tepelnou elektrárnu a vážně ji poškodilo",
+      "lead_raw": "Rusko v několika vlnách zaútočilo na jednu z ukrajinských tepelných elektráren a vážně ji poškodilo. Jeden ze zaměstnanců byl zraněn, oznámila ukrajinská energetická společnost DTEK. Neupřesnila, kde se daná elektrárna nachází a kdy se stala terčem útoku.",
+      "title_en": "Russia attacked a Ukrainian thermal power plant and seriously damaged it",
+      "lead_en": "Russia attacked one of Ukraine's thermal power plants in several waves, seriously damaging it. One employee was injured, the Ukrainian energy company DTEK reported. It did not specify where the plant is located or when it was targeted.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "83de9ec08058b6547fb86cc834a63e0cd899efbf",
+      "fingerprint": "f40ce6dbf8edaaeea3fafae13366019590115f1a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-na-ukrajinskou-elektrarnu-a-vazne-ji-poskodilo-hlasi-energetici-380253",
+      "published_utc": "2026-12-06T16:48:47Z",
+      "collected_at_utc": "2026-12-06T17:42:30Z",
+      "title_raw": "Rusko udeřilo na ukrajinskou elektrárnu a vážně ji poškodilo, hlásí energetici",
+      "lead_raw": "Rusko v několika vlnách zaútočilo na jednu z ukrajinských tepelných elektráren a vážně ji poškodilo. Jeden ze zaměstnanců byl zraněn, oznámila v neděli ukrajinská energetická společnost DTEK na sociální síti. Neupřesnila, kde se daná elektrárna nachází a kdy se stala terčem útoku.",
+      "title_en": "Russia struck a Ukrainian power plant and seriously damaged it, energy experts report",
+      "lead_en": "Russia attacked one of Ukraine's thermal power plants in several waves, seriously damaging it. One employee was injured, the Ukrainian energy company DTEK announced on social media on Sunday. It did not specify where the plant is located or when it became the target of the attack.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "d6213ee6357792c15ae3a212dd3b0c840b311072",
+      "fingerprint": "582b5252e306ee981563b47f4fffda82f07cd251",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-zautocilo-na-ukrajinskou-tepelnou-elektrarnu-40612314",
+      "published_utc": "2026-12-06T16:34:04Z",
+      "collected_at_utc": "2026-12-06T17:42:31Z",
+      "title_raw": "Rusko zaútočilo na ukrajinskou tepelnou elektrárnu",
+      "lead_raw": "Rusko v neděli v několika vlnách zaútočilo na jednu z ukrajinských tepelných elektráren a vážně ji poškodilo, uvedla energetická společnost DTEK. Ta dále informovala, že při ruském úderu utrpěl zranění jeden ze zaměstnanců továrny.",
+      "title_en": "Russia attacked a Ukrainian thermal power plant",
+      "lead_en": "On Sunday, Russia attacked one of Ukraine's thermal power plants in several waves, seriously damaging it, the energy company DTEK reported. It further reported that one of the factory's employees was injured in the Russian strike.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "85254163ae1597d0773b861cf5457d2f37401d12",
+      "fingerprint": "bcce45b0cee26924bb4d716aeb23bd0fb044c7ee",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/moravske-univerzity-spolecne-podpori-ukrajinske-vysoke-skoly-poradaji-financni_2612061720_bod",
+      "published_utc": "2026-12-06T16:20:00Z",
+      "collected_at_utc": "2026-12-06T17:42:28Z",
+      "title_raw": "Moravské univerzity společně podpoří ukrajinské vysoké školy. Pořádají finanční sbírku",
+      "lead_raw": "Pracovníci olomoucké Univerzity Palackého (UP) a Masarykovy univerzity v Brně pořádají sbírku na podporu ukrajinských univerzit a výzkumných pracovišť. Chtějí vybrat milion korun na pořízení a dopravu přibližně padesáti přenosných bateriových stanic, které udrží v chodu výuku a výzkum při výpadcích elektřiny během ruských útoků.",
+      "title_en": "Moravian universities will jointly support Ukrainian universities. They are organizing a fundraising campaign",
+      "lead_en": "Staff from Palacký University (UP) in Olomouc and Masaryk University in Brno are organizing a fundraiser to support Ukrainian universities and research institutions. They want to raise one million crowns for the purchase and delivery of approximately fifty portable battery stations that will keep teaching and research running during power outages caused by Russian attacks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "357fcc0924c5c2585e9be7291bc37c4f61f03013",
+      "fingerprint": "4987580eee84f2df2e80df525d271bf94053c34a",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-chysta-nove-utoky-chce-uplny-black-out-na-ukrajine-varoval-zelenskyj.A261206_163441_zahranicni_kurl",
+      "published_utc": "2026-12-06T15:53:00Z",
+      "collected_at_utc": "2026-12-06T17:42:32Z",
+      "title_raw": "Rusko chystá nové útoky, varuje Zelenskyj. Přicestoval do Británie",
+      "lead_raw": "Rusko připravuje další útoky s cílem zničit ukrajinskou logistiku, energetickou infrastrukturu a způsobit totální výpadek dodávek elektřiny, varoval ukrajinský prezident Volodymyr Zelenskyj. Jeho země se s podporou Západu pátým rokem brání ruské agresi. Oznámil rovněž, že přicestoval do Británie.",
+      "title_en": "Russia is preparing new attacks, warns Zelenskyy. He arrived in Britain",
+      "lead_en": "Russia is preparing further attacks aimed at destroying Ukrainian logistics, energy infrastructure, and causing a total power outage, warned Ukrainian President Volodymyr Zelensky. His country has been defending itself against Russian aggression for five years with Western support. He also announced that he had arrived in Britain.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "55006fe25d20ad099f9cf52011418cb9f4c9eaa6",
+      "fingerprint": "8912acc3abb467762ed29f358d1a786de9114563",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-akcie-fondy-trhy-si-budoucnost-nechavaji-jako-prekvapeni-experti-za-ni-fakturuji-317768",
+      "published_utc": "2026-12-06T15:00:00Z",
+      "collected_at_utc": "2026-12-06T17:42:32Z",
+      "title_raw": "Trhy si budoucnost nechávají jako překvapení. Experti za ni fakturují",
+      "lead_raw": "Konec roku se blíží a s ním záplava prognóz o tom, co čeká ekonomiku, akcie, sazby nebo ropu. Výhledy mají smysl, pokud popisují scénáře a rizika. S přesnými čísly by ale experti měli šetřit, realita totiž mívá vlastní hlavu.",
+      "title_en": "Markets are keeping the future as a surprise. Experts invoice for it",
+      "lead_en": "The end of the year is approaching, bringing with it a flood of forecasts about what awaits the economy, stocks, rates, or oil. Outlook makes sense if it describes scenarios and risks. However, experts should be sparing with precise numbers, as reality often has its own mind.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "d8cc95fcf9f1e240b64ef1d4707dcc3ae27be8dd",
+      "fingerprint": "49cf7b390438c9b65af3a8fc45b01c1099fe0411",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-domacnosti-si-priplati-za-jistic-nekde-i-vice-nez-900-korun-rocne-40611842",
+      "published_utc": "2026-12-06T14:43:20Z",
+      "collected_at_utc": "2026-12-06T17:42:31Z",
+      "title_raw": "Domácnosti si připlatí za jistič, někde i více než 900 korun ročně",
+      "lead_raw": "Od Nového roku vzrostou měsíční platby za elektrický jistič. Vyšší měsíční platba zasáhne i domácnosti, které mají cenu elektřiny zafixovanou. Nejvíc si připlatí lidé, kteří elektřinou topí, a to i přes 900 korun ročně. U nejběžnější distribuční sazby se zdražení pohybuje v řádu desítek až nižších stovek korun za rok.",
+      "title_en": "Households pay more for the circuit breaker, sometimes even more than 900 crowns per year",
+      "lead_en": "From the New Year, monthly payments for electrical circuit breakers will increase. The higher monthly payment will also affect households that have fixed electricity prices. People who heat with electricity will pay the most, sometimes exceeding 900 crowns per year. For the most common distribution tariff, the price increase ranges from tens to hundreds of crowns per year.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 12,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "energy_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "e519847976260e53bd9ca34caf055f871d36079f",
+      "fingerprint": "b4f508cff8eec7d5673daf97f76ff13ce99ff69f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/iran-nebude-mit-do-konce-mesice-zadne-prijmy-z-ropy-tvrdi-sef-cia-ratcliffe-380243",
+      "published_utc": "2026-12-06T11:52:10Z",
+      "collected_at_utc": "2026-12-06T17:42:30Z",
+      "title_raw": "Írán nebude mít do konce měsíce žádné příjmy z ropy, tvrdí šéf CIA Ratcliffe",
+      "lead_raw": "Írán nebude mít do konce měsíce žádné příjmy z ropy, řekl v sobotu dle stanice NBC News ředitel americké Ústřední zpravodajské služby (CIA) John Ratcliffe. Teherán bude nucen ve válce s USA učinit ústupky, jelikož jeho ekonomika „se rozpadá“ v důsledku americké blokády íránských přístavů, prohlásil šéf CIA na Národním obranném fóru Ronalda Reagana v Kalifornii.",
+      "title_en": "Iran will have no oil revenues until the end of the month, says CIA chief Ratcliffe",
+      "lead_en": "Iran will have no oil revenues until the end of the month, said John Ratcliffe, director of the U.S. Central Intelligence Agency (CIA), on Saturday, according to NBC News. Tehran will be forced to make concessions in the war with the U.S., as its economy \"collapses\" due to the U.S. blockade of Iranian ports, said the CIA chief at Ronald Reagan's National Defense Forum in California.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "intelligence"
+        ],
+        "energy": [
+          "oil"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
+    {
+      "id": "4b02b94220e3985886c9a58641dcef5f49064876",
+      "fingerprint": "62135ac22423b4ac42d635a03b42046010184da0",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/ceny-baterii-se-v-jednotlivych-castech-sveta-lisi-v-evrope-zlevnily-o-ctyri-procenta.A261202_152251_eko-zahranicni_jla",
+      "published_utc": "2026-12-06T11:00:00Z",
+      "collected_at_utc": "2026-12-06T17:42:32Z",
+      "title_raw": "Ceny baterií se v jednotlivých částech světa liší. V Evropě zlevnily o čtyři procenta",
+      "lead_raw": "Baterie letos ve světě zdražily o pět procent, teprve podruhé od roku 2010. Za růstem stojí dražší suroviny a vyšší poptávka po velkých úložištích elektřiny. V Evropě naopak ceny klesly o čtyři procenta díky tomu, že čínští dodavatelé soupeří o zdejší zakázky.",
+      "title_en": "Battery prices vary in different parts of the world. In Europe, they have dropped by four percent",
+      "lead_en": "Batteries have become five percent more expensive worldwide this year, only the second time since 2010. The increase is driven by more expensive raw materials and higher demand for large electricity storage systems. In Europe, prices have fallen by four percent because Chinese suppliers are competing for contracts here.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-06T17:42:34Z"
+    },
     {
       "id": "c0e66adafe3a78a01ccce5a60a96d4fc2dc2bee0",
       "fingerprint": "beb382363cd337e8ca523b615d4372f588334dc7",
@@ -529,368 +1324,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-04T22:23:31Z"
-    },
-    {
-      "id": "9a1a7484a1d5cf4ab56279b56c2f2d17396203c2",
-      "fingerprint": "1646f51406bd508db7ec93e833a6cdca109aa46e",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihocesky-kraj-dve-hodiny-proudu-pro-brno-i-po-vypadku-v-medlankach-vzniklo-nejvetsi-bateriove-uloziste-ve-meste-40612135",
-      "published_utc": "2026-12-04T15:18:05Z",
-      "collected_at_utc": "2026-12-04T22:23:26Z",
-      "title_raw": "Dvě hodiny proudu pro Brno i po výpadku. V Medlánkách vzniklo největší bateriové úložiště ve městě",
-      "lead_raw": "Nedaleko Technologického parku vzniklo největší bateriové úložiště v Brně Airbattery. Tvoří ho 42 bateriových skříní. Zařízení dokáže během milisekund elektřinu přijmout nebo poslat zpět do sítě. Pomáhá tak předcházet nebezpečným výkyvům. Při nepřetržitém provozu na plný výkon by baterie teoreticky dokázala dodávat elektřinu 13,5 tisícům brněnských domácností přes dvě hodiny.",
-      "title_en": "Two hours of power for Brno even after the outage. The largest battery storage facility in the city was built in Medlánky",
-      "lead_en": "Near the Technology Park, the largest battery storage facility in Brno, Airbattery, has been established. It consists of 42 battery cabinets. The device can receive or send electricity back into the grid within milliseconds. This helps prevent dangerous fluctuations. With continuous operation at full power, the battery could theoretically supply electricity to 13,500 Brno households for over two hours.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_storage"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "energy_storage",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T22:23:32Z"
-    },
-    {
-      "id": "2d0fdba205075f515606cf97e357befc7adccc3d",
-      "fingerprint": "7d9c003c11acc6b8d654858cb18c10c9d17511b4",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/incident-rusko-atomova-bomba-jaderna-energie-petr-jancik-cesko-radiace.A261204_114134_domaci_svm",
-      "published_utc": "2026-12-04T13:30:00Z",
-      "collected_at_utc": "2026-12-04T14:30:19Z",
-      "title_raw": "Sarov už je otevřenější. O úniku bychom věděli, říká vědec, který v Rusku pracoval",
-      "lead_raw": "Incident v ruském jaderném středisku, při kterém zemřelo pět lidí, vyvolal obavy z utajované havárie. Podle výzkumníka a ostravského zastupitele Petra Jančíka, který před válkou na Ukrajině působil v Rusku v mezinárodním středisku pro jaderný výzkum, ale není důvod k panice. „Bezpečnostní standardy tam jsou shodné jako v našich dvou jaderných elektrárnách,“ popisuje v rozhovoru pro iDNES.cz situaci a způsob práce v ruském jaderném zařízení.",
-      "title_en": "Sarov is now more open. We would know about the leak, says a scientist who worked in Russia",
-      "lead_en": "The incident at the Russian nuclear center, in which five people died, raised concerns about a classified accident. According to researcher and Ostrava councilor Petr Jančík, who worked in Russia at the international nuclear research center before the war in Ukraine, there is no reason to panic. \"Safety standards there are the same as in our two nuclear power plants,\" he describes in an interview with iDNES.cz the situation and the way the Russian nuclear facility works.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 12,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "nuclear_energy",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "nuclear_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:21Z"
-    },
-    {
-      "id": "021309bbfc42d9929f2c0c18d1ff53dfbc43d24e",
-      "fingerprint": "0c9b290a5fa2ac092d2e4352ec83da223412c5fd",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-benzin-o-vikendu-zdrazi-40612133",
-      "published_utc": "2026-12-04T13:10:18Z",
-      "collected_at_utc": "2026-12-04T14:30:16Z",
-      "title_raw": "Benzin o víkendu výrazněji zdraží, nafta jen nepatrně",
-      "lead_raw": "Cenové stropy na paliva o víkendu opět porostou. Výrazněji zdraží benzin, jehož maximální cena v sobotu oproti pátku stoupne o 38 haléřů na 39,29 koruny za litr. Nejvyšší přípustná cena nafty u čerpacích stanic bude vyšší o tři haléře, stoupne tak na 43,20 koruny za litr. Jde o ceny pro celý víkend a pondělí.",
-      "title_en": "Gasoline will increase significantly over the weekend, diesel only slightly",
-      "lead_en": "Fuel price caps will rise again over the weekend. Gasoline will become more expensive, with its maximum price on Saturday rising by 38 haléřů compared to Friday to 39.29 crowns per liter. The highest allowable diesel price at gas stations will be three haléřů higher, rising to 43.20 crowns per liter. These prices apply for the entire weekend and Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:21Z"
-    },
-    {
-      "id": "16a80070acc31d76f52610058a9de6f034b3ccbd",
-      "fingerprint": "d6829d53de607925933ffae29bf83c8de6f09b8c",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-zasahy-do-trhu-s-elektrinou-vzduchem-letaji-desitky-miliardy-321187",
-      "published_utc": "2026-12-04T11:00:00Z",
-      "collected_at_utc": "2026-12-04T14:30:17Z",
-      "title_raw": "Zásahy do trhu s elektřinou? Vzduchem létají desítky miliardy",
-      "lead_raw": "Nově chystané stropy pro výrobce elektřiny dají vládě velkou moc. Výši zdanění půjde radikálně měnit bez souhlasu parlamentu.",
-      "title_en": "Interventions in the electricity market? Tens of billions are flying through the air",
-      "lead_en": "The newly prepared caps for electricity producers will give the government significant power. The tax rate can be radically changed without parliamentary approval.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:22Z"
-    },
-    {
-      "id": "bf05e523c9a6f68e984c13ff2438684c6a5f14b5",
-      "fingerprint": "10ed9bd5912ab5e0c9a8241879dc83c94bcd95bf",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/konec-hnedeho-uhli-na-sokolovsku-se-zrejme-o-par-let-posune-firma-resi_2612041115_brz",
-      "published_utc": "2026-12-04T07:38:00Z",
-      "collected_at_utc": "2026-12-04T14:30:12Z",
-      "title_raw": "Konec hnědého uhlí na Sokolovsku se zřejmě o pár let posune. Firma řeší komplikace energetického trhu",
-      "lead_raw": "Ačkoli společnost Sokolovská uhelná pokračuje v postupném útlumu těžby hnědého uhlí, je možné, že se termín úplného zastavení těžby o několik let posune. Do plánů totiž zasahuje současná situace na energetickém trhu, a tak vedení firmy zvažuje alternativní postupy.",
-      "title_en": "The end of brown coal in the Sokolov region will likely be postponed by a few years. The company is addressing complications in the energy market",
-      "lead_en": "Although Sokolovská uhelná continues the gradual phase-out of brown coal mining, it is possible that the date for a complete halt of mining will be postponed by several years. The current situation on the energy market is affecting the plans, so the company's management is considering alternative approaches.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "coal"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "coal",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-04T14:30:23Z"
     }
   ],
   "topic": "energy"
