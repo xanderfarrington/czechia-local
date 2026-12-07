@@ -1,9 +1,219 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-07T07:49:59Z",
+  "updated_at_utc": "2026-12-07T22:37:31Z",
   "count": 5,
   "articles": [
+    {
+      "id": "780a650d066026e2f906f8a6d407344d340b705f",
+      "fingerprint": "782bf93bc922e859674ec6439ea0d950bab5ff27",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/krimi-v-budejovicich-hledaji-trinactiletou-divku-v-patek-odesla-z-domu-a-zatim-se-nevratila-40612554",
+      "published_utc": "2026-12-07T18:56:30Z",
+      "collected_at_utc": "2026-12-07T22:36:27Z",
+      "title_raw": "V Budějovicích hledají třináctiletou dívku. V pátek odešla z domu a zatím se nevrátila",
+      "lead_raw": "Policisté pátrají po 13leté Karině Hnativ, která žije s rodinou u Českých Budějovic. Dívka ukrajinské národnosti odešla v pátek za kamarády a dosud se nevrátila. O pátrání informoval mluvčí jihočeské policie Milan Bajcura.",
+      "title_en": "In Budějovice, they are searching for a thirteen-year-old girl. She left home on Friday and has not yet returned",
+      "lead_en": "Police are searching for 13-year-old Karina Hnativ, who lives with her family near České Budějovice. The Ukrainian girl left on Friday to visit friends and has not yet returned. The search was reported by Milan Bajcura, spokesperson for the South Bohemian police.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "ff1c06346d032c42edf6589880a4af3dec5901ec",
+      "fingerprint": "423d0f33011887ef158f41243de6c0edfc7a0934",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/hasici-zasahuji-u-pozaru-haly-na-berounsku-v-plamenech-je-prumyslovy-areal_2612071722_jos",
+      "published_utc": "2026-12-07T16:22:00Z",
+      "collected_at_utc": "2026-12-07T22:36:24Z",
+      "title_raw": "‚Oheň se dál nešíří.‘ Stovka hasičů zasahovala u požáru bývalého pivovaru na Berounsku",
+      "lead_raw": "V Osově na Berounsku od pondělního odpoledne hořela hala v průmyslovém areálu, zasahovalo kolem 100 hasičů. Ve 21.00 dostali hasiči požár pod kontrolu. Dohašování bude pokračovat v noci. Nikdo se nezranil. Budou se redukovat síly a prostředky, řekl před 21.30 mluvčí krajských hasičů Tomáš Bakalář. Mluvčí středočeské policie Vlasta Suchánková i nezávislá starostka Marcela Čabounová uvedly, že evakuace nebyla nutná.",
+      "title_en": "'The fire is no longer spreading.' A hundred firefighters responded to the fire at the former brewery in the Beroun region",
+      "lead_en": "In Osov in the Beroun district, a hall in an industrial area caught fire since Monday afternoon, with around 100 firefighters involved. At 9:00 p.m., firefighters brought the fire under control. Firefighting efforts will continue throughout the night. No one was injured. Forces and resources will be reduced, said Tomáš Bakalář, spokesperson for the regional firefighters, before 9:30 p.m. Central Bohemian police spokesperson Vlasta Suchánková and independent mayor Marcela Čabounová stated that evacuation was not necessary.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values",
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "public_emergency"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "public_emergency",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "097e70111e07d6cffaa3095eda08be3410e75bac",
+      "fingerprint": "875882cb847ca18c443a2dff4533800501760b7c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ferimu-za-znasilneni-zalobkyne-znovu-navrhla-navyseni-trileteho-trestu-380267",
+      "published_utc": "2026-12-07T10:27:26Z",
+      "collected_at_utc": "2026-12-07T22:36:26Z",
+      "title_raw": "Soud znovu zprostil Feriho obžaloby z dalšího znásilnění",
+      "lead_raw": "Obvodní soud pro Prahu 3 v pondělí opětovně zprostil bývalého poslance Dominika Feriho obžaloby z dalšího znásilnění. Skutek popsaný v obžalobě podle soudu nebyl trestným činem. Státní zástupkyně Feriho viní z toho, že si v roce 2015 v jeho bytě při styku s tehdy sedmnáctiletou dívkou tajně sundal kondom a i přes její nesouhlas styk dokončil. Pro případné odvolání si ponechala zákonnou lhůtu. Třicetiletý exposlanec vinu popírá. Pondělní rozsudek není pravomocný.",
+      "title_en": "The court again acquitted Feri of charges of further rape",
+      "lead_en": "The District Court for Prague 3 on Monday once again acquitted former MP Dominik Feri of charges of further rape. According to the court, the act described in the indictment was not a criminal offense. The prosecutor accuses Feri of secretly removing a condom in 2015 in his apartment during contact with a then seventeen-year-old girl and, despite her objection, completing the encounter. She reserved a legal deadline for any possible appeal. The 30-year-old former MP denies guilt. Monday's verdict is not final.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "legislation"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:37:31Z"
+    },
     {
       "id": "e940abbb24abec6324f1ec22150f1e5bf6a6db97",
       "fingerprint": "9d5ecf7e07a9ab322c34e83547f37fa1616d76aa",
@@ -170,240 +380,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-06T17:42:34Z"
-    },
-    {
-      "id": "c0091fa32a1b7adc0ea27a34b3e7005262d38426",
-      "fingerprint": "357312a2f92d796fed4bb1173fe9ff4741bd1e38",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-chce-vyplatit-13-duchody-jeste-pred-podzimnimi-volbami-v-roce-2027-40612266",
-      "published_utc": "2026-12-05T20:36:22Z",
-      "collected_at_utc": "2026-12-05T23:54:40Z",
-      "title_raw": "Fico chce vyplatit 13. důchody ještě před podzimními volbami v roce 2027",
-      "lead_raw": "Slovenský premiér Robert Fico (Směr) chce prosadit, aby byly v příštím roce vyplaceny 13. důchody ještě před parlamentními volbami. Ty se mají konat 25. září 2027, ale předseda parlamentu Richard Raši (Hlas) je ještě oficiálně nevyhlásil.",
-      "title_en": "Fico wants to pay out the 13th pensions before the autumn elections in 2027",
-      "lead_en": "Slovak Prime Minister Robert Fico (Direction) wants to push for the 13th pensions to be paid out next year before the parliamentary elections. These are scheduled for September 25, 2027, but the Speaker of Parliament Richard Raši (Hlas) has not yet officially announced them.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "title:missing_numeric_values",
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T23:54:46Z"
-    },
-    {
-      "id": "fb13fbf29af52e76e8561972861f5b456a071d07",
-      "fingerprint": "a6c9cc809d098110ac1d30a64348b807b1ef4fc5",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-vrah-z-fort-hood-byl-zastrelen-popravci-cetou-40612262",
-      "published_utc": "2026-12-05T19:27:01Z",
-      "collected_at_utc": "2026-12-05T23:54:40Z",
-      "title_raw": "Vrah z Fort Hood byl zastřelen popravčí četou",
-      "lead_raw": "Nidal Hasan byl v jednu hodinu odpoledne místního času (20:00 SEČ) popraven ve Fort Hood. Na stejném místě, kde v roce 2009 zastřelil třináct lidí a dalších 32 zranil. Poprvé od druhé světové války byl nejvyšší trest vykonán vojenskou popravčí četou.",
-      "title_en": "The Fort Hood killer was shot by a firing squad",
-      "lead_en": "Nidal Hasan was executed at 1 p.m. local time (8:00 PM CET) at Fort Hood. At the same place where in 2009 he shot thirteen people and injured another 32. For the first time since World War II, the highest sentence was carried out by a military firing squad.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T23:54:46Z"
-    },
-    {
-      "id": "870d5f803601073341b81a06b4b6450dd2cb0bfe",
-      "fingerprint": "103106dcfb9d829182a5293c3dc3a7afb91ab675",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-stem-s-vladou-je-spokojena-ctvrtina-cechu-s-opozici-je-to-jeste-horsi-40612263",
-      "published_utc": "2026-12-05T19:20:39Z",
-      "collected_at_utc": "2026-12-05T23:54:40Z",
-      "title_raw": "STEM: S vládou je spokojena čtvrtina Čechů, s opozicí je to ještě horší",
-      "lead_raw": "S koaliční vládou ANO, SPD a Motoristů je spokojena čtvrtina Čechů, naopak nespokojena je téměř polovina. Vyplývá to z průzkumu společnosti STEM pro CNN Prima NEWS. Od září se výsledky téměř nezměnily, oproti obdobnému výzkumu ze začátku roku je ale hodnocení pro kabinet premiéra Andreje Babiše (ANO) výrazně horší, uvedli autoři průzkumu. S opozicí je spokojeno 15 procent lidí a nespokojeno 49 procent.",
-      "title_en": "STEM: A quarter of Czechs are satisfied with the government, but the opposition is even worse",
-      "lead_en": "A quarter of Czechs are satisfied with the coalition government of ANO, SPD, and Motorists, while nearly half are dissatisfied. This is according to a STEM survey for CNN Prima NEWS. Since September, the results have changed almost unchanged, but compared to a similar survey at the beginning of the year, the rating for Prime Minister Andrej Babiš's (ANO) cabinet is significantly worse, the survey authors said. Fifteen percent of people are satisfied with the opposition and 49 percent dissatisfied.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 29,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T23:54:46Z"
     }
   ]
 }

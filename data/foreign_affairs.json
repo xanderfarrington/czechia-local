@@ -1,9 +1,1053 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-07T07:49:59Z",
-  "count": 54,
+  "updated_at_utc": "2026-12-07T22:37:31Z",
+  "count": 50,
   "articles": [
+    {
+      "id": "dd03a3ee151c3fe4dc76628e2f9c34d7cc599f7f",
+      "fingerprint": "dad1d7e6d0b4ff8b4e99cf491b2ff4e0c18d871d",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-spanelske-pravicove-strany-pochybuji-o-volbach-ktere-vyhraly-322404",
+      "published_utc": "2026-12-07T20:01:19Z",
+      "collected_at_utc": "2026-12-07T22:36:28Z",
+      "title_raw": "Španělské pravicové strany pochybují o volbách, které vyhrály",
+      "lead_raw": "Španělské parlamentní volby v listopadu vyhrály, teď o nich Lidová strana a VOX pochybují. Zároveň vznesly na končící vládu několik požadavků.",
+      "title_en": "Spanish right-wing parties doubt the elections they won",
+      "lead_en": "They won the Spanish parliamentary elections in November, but now the People's Party and VOX doubt them. At the same time, they have made several demands of the outgoing government.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "foreign_elections"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "foreign_elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "7d083cacb18d66899f434ce5f58728eb727572d8",
+      "fingerprint": "6732f99ff41d60e42e38b53a025dc9e41394b2c2",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-kazde-ctyri-minuty-zemre-na-ukrajine-jeden-rusky-vojak-prohlasil-sef-nato-322400",
+      "published_utc": "2026-12-07T18:19:33Z",
+      "collected_at_utc": "2026-12-07T22:36:28Z",
+      "title_raw": "Každé čtyři minuty zemře na Ukrajině jeden ruský voják, prohlásil šéf NATO",
+      "lead_raw": "Speciální vojenská operace, která podle Ruska měla trvat pár dní, má už podle generálního tajemníka NATO 700 tisíc obětí na straně agresora. Putin je podle něj lídrem, který nemá problém obětovat životy tolika lidí.",
+      "title_en": "Every four minutes, a Russian soldier dies in Ukraine, declared the NATO chief",
+      "lead_en": "The special military operation, which Russia claimed lasted only a few days, already has 700,000 casualties on the aggressor's side, according to the NATO Secretary General. Putin is a leader who has no problem sacrificing the lives of so many people.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 24,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "nato",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "abb1a45c94bbffe81fede5df2203050f83735ea6",
+      "fingerprint": "280e1993b1829a91426c125abe27ffae86425d11",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-na-krymu-jsme-teprve-zacali-varuje-sef-ukrajinske-armady-40612489",
+      "published_utc": "2026-12-07T18:03:49Z",
+      "collected_at_utc": "2026-12-07T22:36:27Z",
+      "title_raw": "Na Krymu jsme teprve začali, varuje šéf ukrajinské armády",
+      "lead_raw": "Vrchní velitel ozbrojených sil Ukrajiny Mychajlo Drapatyj prohlásil, že operace zaměřená na izolaci okupovaného Krymského poloostrova teprve začala. Řekl to v neděli na tiskové konferenci, kde dále uvedl, že Ukrajina válku vyhraje a nakonec osvobodí všechna Ruskem okupovaná území.",
+      "title_en": "We have only just begun in Crimea, warns the head of the Ukrainian army",
+      "lead_en": "The Commander-in-Chief of the Armed Forces of Ukraine, Mykhailo Drapaty, stated that the operation aimed at isolating the occupied Crimean Peninsula has only just begun. He said this on Sunday at a press conference, where he further stated that Ukraine will win the war and ultimately liberate all territories occupied by Russia.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "8e1ae4558514e084c445acabc8a13c0980e1d27e",
+      "fingerprint": "df2d7f788e7e69c1fcaf96f9a005f2a844ed1594",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-podvodnik-vylakal-v-bratislave-od-zeny-pres-11-milionu-korun-dopadli-ho-pri-predavani-penez-40612530",
+      "published_utc": "2026-12-07T17:13:59Z",
+      "collected_at_utc": "2026-12-07T22:36:27Z",
+      "title_raw": "Podvodník vylákal v Bratislavě od ženy přes 1,1 milionu korun, dopadli ho při předávání peněz",
+      "lead_raw": "Přímo při činu byl dopaden dvacetiletý občan Ukrajiny, který v Bratislavě vylákal od sedmačtyřicetileté ženy 47 tisíc eur (přes 1,1 milionu korun). Muži hrozí až čtyřletý pobyt za mřížemi.",
+      "title_en": "A fraudster extorted over 1.1 million crowns from a woman in Bratislava, caught handing over money",
+      "lead_en": "A twenty-year-old Ukrainian citizen was caught in the act and extorted 47,000 euros (over 1.1 million crowns) from a forty-seven-year-old woman in Bratislava. The man faces up to four years behind bars.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "1adf062b727ad5d9a51dfd748288ef26e4839118",
+      "fingerprint": "7c82c307646a3011cd546fa0b5692046d80d527b",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/jak-ochranit-nemeckou-elektrickou-sit-prikladem-muze-byt-ukrajina-380276",
+      "published_utc": "2026-12-07T16:30:00Z",
+      "collected_at_utc": "2026-12-07T22:36:26Z",
+      "title_raw": "Jak ochránit německou elektrickou síť? Příkladem může být Ukrajina",
+      "lead_raw": "Sabotáže, drony a hackerské útoky – hybridní hrozby výrazně narůstají. Jednou z klíčových oblastí zájmu je také zásobování energií. Odborníci považují Ukrajinu za vzor, pokud jde o ochranu kritické infrastruktury.",
+      "title_en": "How to protect the German electrical grid? Ukraine is an example",
+      "lead_en": "Sabotage, drones, and hacking attacks – hybrid threats are increasing significantly. One of the key areas of interest is also energy supply. Experts consider Ukraine a model when it comes to protecting critical infrastructure.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "261a582cea74d11d4397197da8b2a66e6174647b",
+      "fingerprint": "22e8a29b6ef367112a5ea83a00aae50c0f34d16b",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-existencni-loterie-valka-meni-pohled-ukrajincu-na-psychicke-potize-320040",
+      "published_utc": "2026-12-07T16:10:00Z",
+      "collected_at_utc": "2026-12-07T22:36:28Z",
+      "title_raw": "„Existenční loterie.“ Válka mění pohled Ukrajinců na psychické potíže",
+      "lead_raw": "Dlouhé nasazení na frontě, ruské útoky i každodenní nejistota zanechávají na Ukrajincích psychické následky. Země se snaží rozšířit odbornou péči a připravit zdravotnický systém na dlouhodobé dopady války.",
+      "title_en": "\"Existential lottery.\" The war changes Ukrainians' perspective on mental health issues",
+      "lead_en": "Long deployment on the front, Russian attacks, and daily uncertainty are leaving psychological consequences on Ukrainians. The country is trying to expand specialized care and prepare the healthcare system for the long-term impacts of the war.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:30Z"
+    },
+    {
+      "id": "7ef78769d4118c4f6cac45dae7023d57c4e01109",
+      "fingerprint": "88dbe605c295ac6f7351ca9cf903fd096e2a9548",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-ai-muse-v-eu-40612527",
+      "published_utc": "2026-12-07T15:45:42Z",
+      "collected_at_utc": "2026-12-07T22:36:27Z",
+      "title_raw": "Češi se dočkali. Osobní AI pomocník od Mety je dostupný zdarma",
+      "lead_raw": "Nakoupí vánoční dárky, naplánuje dovolenou, vyřídí e-maily nebo pomůže s reklamací. Na svěřených úkolech přitom může pracovat i když jeho majitel spí. Americká společnost Meta Platforms v pondělí zpřístupnila svého osobního pomocníka s umělou inteligencí (AI) Muse v celé Evropské unii, tedy i v Česku. V základní podobě je služba dostupná zdarma.",
+      "title_en": "Czechs have finally received it. Meta's personal AI assistant is available for free",
+      "lead_en": "They buy Christmas gifts, plan vacations, handle emails, or help with complaints. They can work on assigned tasks even while their owner is asleep. The American company Meta Platforms made its personal artificial intelligence (AI) assistant Muse available on Monday throughout the European Union, including the Czech Republic. The basic form of the service is available for free.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:31Z"
+    },
+    {
+      "id": "95a70f68a4dfc64937551726b5f4a78505d57139",
+      "fingerprint": "e434e3928d5ecec96d75e2e9706e6b91a23215d5",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-velka-britanie-posle-ukrajine-vetsi-pocet-strel-storm-shadow-322389",
+      "published_utc": "2026-12-07T15:44:01Z",
+      "collected_at_utc": "2026-12-07T22:36:28Z",
+      "title_raw": "Velká Británie pošle Ukrajině větší počet střel Storm Shadow",
+      "lead_raw": "Ukrajina obdrží v lednu od Velké Británie „významný balíček“ zbraní. Vyplynulo to ze schůzky ukrajinského prezidenta Volodymyra Zelenského v Londýně.",
+      "title_en": "Great Britain will send Ukraine a larger number of Storm Shadow missiles",
+      "lead_en": "Ukraine will receive a \"significant package\" of weapons from the United Kingdom in January. This emerged from a meeting of Ukrainian President Volodymyr Zelensky in London.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:31Z"
+    },
+    {
+      "id": "0e29f9ccf09a76f7245bb7747dbc2a05918918ce",
+      "fingerprint": "a252d7ceae19d48be225f72f819a035e2d6cd010",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/srbsko-obvinilo-sedm-lidi-preprava-vybusniny-drony-rusko-eu.A261207_161203_zahranicni_sile",
+      "published_utc": "2026-12-07T15:42:00Z",
+      "collected_at_utc": "2026-12-07T22:36:29Z",
+      "title_raw": "Z Ruska pašovali do EU výbušniny a drony. Srbské úřady dopadly a obvinily sedm lidí",
+      "lead_raw": "Srbské úřady obvinily sedm lidí z nelegální přepravy výbušnin a dronů z Ruska v období od loňského prosince do letošního října. Konečnou destinací přepravovaných výbušnin a bezpilotních prostředků měly být podle úřadů státy Evropské unie.",
+      "title_en": "Explosives and drones were smuggled from Russia into the EU. Serbian authorities caught and charged seven people",
+      "lead_en": "Serbian authorities charged seven people with illegally transporting explosives and drones from Russia between last December and this October. According to the authorities, the final destination of the transported explosives and unmanned aerial vehicles was European Union countries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:31Z"
+    },
+    {
+      "id": "89f2c33561aefba37f66637a652323f9237887b2",
+      "fingerprint": "4ba6b41a45ab8c05c6a9fec9833225771d6a98e3",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/britanie-ukrajina-vetsi-pocet-strel-storm-shadow-britsky-premier.A261207_152527_zahranicni_sile",
+      "published_utc": "2026-12-07T14:58:00Z",
+      "collected_at_utc": "2026-12-07T22:36:29Z",
+      "title_raw": "Londýn posílí ukrajinskou obranu. Dodá více střel Storm Shadow",
+      "lead_raw": "Spojené království poskytne Ukrajině bránící se ruské invazi další střely s plochou dráhou letu Storm Shadow. Dnes to u příležitosti návštěvy ukrajinského prezidenta Volodymyra Zelenského v Londýně prohlásil britský premiér Andy Burnham. Ministerský předseda počet střel neupřesnil, dodávku chystanou na leden ale označil za „významný balíček“.",
+      "title_en": "London will strengthen Ukrainian defenses. Will deliver more Storm Shadow missiles",
+      "lead_en": "The United Kingdom will provide Ukraine, which is defending against the Russian invasion, with more Storm Shadow cruise missiles. British Prime Minister Andy Burnham said this today on the occasion of Ukrainian President Volodymyr Zelensky's visit to London. The Prime Minister did not specify the number of missiles but described the delivery planned for January as a \"significant package.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:31Z"
+    },
+    {
+      "id": "30056287e09d49c1250c9f9c230a8ae2abfa80cb",
+      "fingerprint": "debae8da55499afab56c3c4fe34485f494dca457",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/armada-cesko-sama-neubrani-experti-popsali-sest-slabin-poucit-se-lze-z-ukrajiny.A261207_141239_domaci_ikro",
+      "published_utc": "2026-12-07T14:42:00Z",
+      "collected_at_utc": "2026-12-07T22:36:29Z",
+      "title_raw": "Armáda Česko sama neubrání. Experti popsali šest slabin, poučit se lze z Ukrajiny",
+      "lead_raw": "Připravenost armády nestačí. Česko musí posílit také krizové řízení, strategickou komunikaci a spolupráci se samosprávami, firmami i občanskou společností. Na šest slabin českého systému odolnosti upozornili v pondělí odborníci z Asociace pro mezinárodní otázky (AMO) na debatě v Poslanecké sněmovně. Inspiraci čerpají mimo jiné v ukrajinských zkušenostech.",
+      "title_en": "The army cannot defend the Czech Republic alone. Experts described six weaknesses; lessons can be learned from Ukraine",
+      "lead_en": "The army's readiness alone is not enough. The Czech Republic must also strengthen crisis management, strategic communication, and cooperation with local governments, companies, and civil society. Experts from the Association for International Affairs (AMO) pointed out six weaknesses of the Czech resilience system on Monday during a debate in the Chamber of Deputies. They draw inspiration, among other things, from Ukrainian experiences.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:31Z"
+    },
+    {
+      "id": "207d21e2fcb2a844ec4c74863a1b95c8b0271e6f",
+      "fingerprint": "409530fc2381a2528ab5b435962c43903251c4f2",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-scientists-study-toxic-soil-contamination-caused-war-ukraine-czech-film-8904627",
+      "published_utc": "2026-12-07T13:41:00Z",
+      "collected_at_utc": "2026-12-07T22:36:29Z",
+      "title_raw": "Czech scientists study toxic soil contamination caused by the war in Ukraine, Czech film incentives suspended amid long-term funding uncertainty.",
+      "lead_raw": "Czech scientists study toxic soil contamination caused by the war in Ukraine, Czech film incentives suspended amid long-term funding uncertainty.",
+      "title_en": "Czech scientists study toxic soil contamination caused by the war in Ukraine, Czech film incentives suspended amid long-term funding uncertainty.",
+      "lead_en": "Czech scientists study toxic soil contamination caused by the war in Ukraine, Czech film incentives suspended amid long-term funding uncertainty.",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "ffe4080ae637eb46cc2d023c720afaf8b5c3e52d",
+      "fingerprint": "4ae4bbcf7a39817faa6942ec36da0fe1da0fdc8a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/durynska-rozvedka-varuje-pred-moznymi-utoky-novicokem-v-nemecku-380275",
+      "published_utc": "2026-12-07T13:40:17Z",
+      "collected_at_utc": "2026-12-07T22:36:26Z",
+      "title_raw": "Durynská rozvědka varuje před možnými útoky novičokem v Německu",
+      "lead_raw": "Tajná služba německé spolkové země Durynsko varuje před rizikem ruských útoků nervově paralytickou látkou novičok v Německu, ohroženi jsou podle ní zejména představitelé společností dodávajících zbraně na Ukrajinu. V pondělí zveřejněném rozhovoru s deníkem Handelsblatt na takové nebezpečí upozornil šéf durynské rozvědky Stephan Kramer.",
+      "title_en": "Thuringian intelligence warns of possible Novichok attacks in Germany",
+      "lead_en": "The intelligence service of the German federal state of Thuringia warns of the risk of Russian attacks with the nerve agent Novichok in Germany, with representatives of companies supplying weapons to Ukraine being particularly at risk. In an interview published Monday with the newspaper Handelsblatt, Stephan Kramer, the head of Thuringian intelligence, warned about such a danger.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:36:31Z"
+    },
+    {
+      "id": "5efa9e69a2df5ae28edb830d748812ada5b7e169",
+      "fingerprint": "1b644bea63a1725a4b03cd31efc9af58a21aa24c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusky-utok-na-kryvyj-rih-zabil-cloveka-tercem-uderu-byl-i-charkov-380263",
+      "published_utc": "2026-12-07T08:33:08Z",
+      "collected_at_utc": "2026-12-07T22:36:26Z",
+      "title_raw": "Ruské útoky mají oběti v Kryvém Rihu či Charkovské oblasti",
+      "lead_raw": "Ruské útoky na ukrajinské město Kryvyj Rih zabily jednoho člověka a dalších šest lidí zranily, uvedl náčelník městské vojenské správy Oleksandr Vilkul. V Charkovské oblasti zabily ruské údery nejméně tři lidi, další zranily, vyplývá z informací ukrajinských úřadů. Zranění včetně dětí jsou i po ruském úderu na Charkov. Moskva bez podrobností tvrdí, že zlikvidovala desítky ukrajinských dronů nad ruským územím, nad poloostrovem Krym a nad Černým mořem.",
+      "title_en": "Russian attacks have casualties in Kryvyi Rih and Kharkiv region",
+      "lead_en": "Russian attacks on the Ukrainian city of Kryvyi Rih killed one person and injured six others, said Oleksandr Vilkul, head of the city military administration. In the Kharkiv region, Russian strikes killed at least three people and injured others, according to Ukrainian authorities. There are injuries, including children, even after the Russian strike on Kharkiv. Moscow claims without details that it destroyed dozens of Ukrainian drones over Russian territory, over the Crimean Peninsula, and over the Black Sea.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T22:37:31Z"
+    },
     {
       "id": "08dbf3950287743b0821e4555becad916ad3dc81",
       "fingerprint": "b01ead67b386123ebc2e1c67df1b7a58e3a53899",
@@ -2916,1641 +3960,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-05T23:54:46Z"
-    },
-    {
-      "id": "006b88363e36cd94ed28d2b14af3db7f1df773aa",
-      "fingerprint": "11c200c679bbfe6ee1ae0f76bc535884e715c2e2",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/sabotaze-ci-vrazdy-s-vyuzitim-jedu-ukrajinci-rozbili-rozsahlou-sit-ruskych-agentu-380233",
-      "published_utc": "2026-12-05T19:14:54Z",
-      "collected_at_utc": "2026-12-05T23:54:39Z",
-      "title_raw": "Sabotáže či vraždy s využitím jedů. Ukrajinci rozbili rozsáhlou síť ruských agentů",
-      "lead_raw": "Ukrajinská tajná služba SBU ve spolupráci s polskou policií rozbila síť ruských agentů. Ti měli plánovat nejen sabotáže, ale i vraždy s využitím výbušnin a jedů. Jen na Ukrajině skončilo podle prohlášení tajné služby v poutech 42 lidí. Síť ale měla působit i v dalších evropských zemích.",
-      "title_en": "Sabotage or murders using poisons. Ukrainians dismantled an extensive network of Russian agents",
-      "lead_en": "The Ukrainian secret service SBU, in cooperation with the Polish police, dismantled a network of Russian agents. They were said to have planned not only sabotage but also murders using explosives and poisons. According to the secret service's statement, 42 people ended up in handcuffs in Ukraine alone. However, the network was also said to operate in other European countries.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T23:54:46Z"
-    },
-    {
-      "id": "3306292636c1330b7a7adf256d2b33a8cdd3650a",
-      "fingerprint": "8aec78ac1b631b740c49ca46f4042b247627dc2b",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-za-nic-na-svete-nebudeme-tolerovat-clenstvi-ukrajiny-v-nato-prohlasil-lavrov-40612254",
-      "published_utc": "2026-12-05T17:45:19Z",
-      "collected_at_utc": "2026-12-05T23:54:40Z",
-      "title_raw": "Za nic na světě nebudeme tolerovat členství Ukrajiny v NATO, prohlásil Lavrov",
-      "lead_raw": "Ruský ministr zahraničí Sergej Lavrov v sobotu na summitu v Dauhá uvedl, že Rusko nikdy nebude akceptovat vstup Ukrajiny do Severoatlantické aliance (NATO). Před blížícím se jednáním Ruska se západními představiteli tak zopakoval dlouhotrvající postoj Moskvy.",
-      "title_en": "We will not tolerate Ukraine's NATO membership under any circumstances, Lavrov declared",
-      "lead_en": "Russian Foreign Minister Sergey Lavrov said at the Doha summit on Saturday that Russia will never accept Ukraine's entry into the North Atlantic Treaty Organization (NATO). Ahead of the upcoming talks between Russia and Western officials, he reiterated Moscow's long-standing position.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 14,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits",
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T23:54:46Z"
-    },
-    {
-      "id": "e75e721baf9526edb0b5651f008f6d88d6c56903",
-      "fingerprint": "097c1d93c9f55ce5cdf276124d1998abb8d3616c",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusky-dron-dopadl-mezi-lidi-u-stromku-v-zaporozi-322281",
-      "published_utc": "2026-12-05T17:35:00Z",
-      "collected_at_utc": "2026-12-05T17:49:36Z",
-      "title_raw": "Ruský dron dopadl mezi lidi u stromku v Záporoží",
-      "lead_raw": "Rusko pokračuje v útocích na ukrajinská města. Dronové a raketové údery si vyžádaly mrtvé a zraněné mezi civilisty. Evropská unie útoky odsoudila a obvinila Moskvu ze záměrného zabíjení civilního obyvatelstva.",
-      "title_en": "A Russian drone fell among people near a tree in Zaporizhzhia",
-      "lead_en": "Russia continues attacks on Ukrainian cities. Drone and missile strikes have resulted in civilian deaths and injuries. The European Union condemned the attacks and accused Moscow of deliberately killing civilians.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 16,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy",
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "5e58f0b3f1a0972fbd0e4001ca962aab762c48dd",
-      "fingerprint": "e4c378b796d6132307c831409df570dab39dc783",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusky-dron-zranil-lidi-vcetne-deti-u-stromku-v-zaporozi-oznamil-zelenskyj.A261205_143552_zahranicni_lupr",
-      "published_utc": "2026-12-05T17:35:00Z",
-      "collected_at_utc": "2026-12-05T17:49:38Z",
-      "title_raw": "Ruský dron zasáhl lidi stojící u vánočního stromu. Zelenskyj ukázal záběry",
-      "lead_raw": "Rusko v sobotu opět udeřilo na hlavní město Ukrajiny, drony útočily i v dalších oblastech. Nejméně pět lidí, včetně dvou malých dětí, zasáhl a zranil ruský dron na náměstí s vánočním stromkem v Záporoží na jihovýchodě země. Ukrajinský prezident Volodymyr Zelenskyj ruský útok označil za záměrný, odporný, krutý a naprosto cynický.",
-      "title_en": "A Russian drone hit people standing by a Christmas tree. Zelensky showed footage",
-      "lead_en": "On Saturday, Russia struck again the Ukrainian capital, with drones attacking other areas as well. At least five people, including two small children, were hit and injured by a Russian drone at a Christmas tree square in Zaporizhzhia in the southeast of the country. Ukrainian President Volodymyr Zelensky called the Russian attack deliberate, disgusting, cruel, and utterly cynical.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "b93663b9f66ecc40c19b06ce857a35ad680733b6",
-      "fingerprint": "4b2975193d9b0d1a92e4f523a02e319868cc2f01",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-odpalovaci-zarizeni-rusko-valka-balisticke-strely-s-400-iskander.A261202_170034_zahranicni_jhr",
-      "published_utc": "2026-12-05T17:31:00Z",
-      "collected_at_utc": "2026-12-05T17:49:38Z",
-      "title_raw": "Údery přímo u zdroje. Ukrajinci znásobili útoky na ruská odpalovací zařízení",
-      "lead_raw": "Ukrajinci stupňují své útoky na ruská odpalovací zařízení. V listopadu zdvojnásobili počet úspěšných zásahů. Ukrajinská armáda se tímto způsobem snaží nepříteli zabránit ve vypouštění balistických střel přímo v zárodku.",
-      "title_en": "Strikes right at the source. Ukrainians have intensified attacks on Russian launchers",
-      "lead_en": "The Ukrainians are intensifying their attacks on Russian launchers. In November, they doubled the number of successful strikes. The Ukrainian army is trying to prevent the enemy from launching ballistic missiles at the inception.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "missiles"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "fc728e3b4ef95c918c4ee6101e68979445d7ff70",
-      "fingerprint": "2bffa9e560f582d5f56ff7394fab534cac4fe776",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/icc-uz-o-ceske-specialisty-na-ukrajine-neprojevil-zajem-rekl-zuna-novinkam-380232",
-      "published_utc": "2026-12-05T16:40:54Z",
-      "collected_at_utc": "2026-12-05T17:49:34Z",
-      "title_raw": "ICC už o české specialisty na Ukrajině neprojevil zájem, řekl Zůna Novinkám",
-      "lead_raw": "Tuzemští vojenští policisté už nebudou pomáhat s vyšetřováním možných válečných zločinů na Ukrajině po ruské vojenské invazi. Ministr obrany Jaromír Zůna (za SPD) serveru Novinky.cz řekl, že Mezinárodní trestní soud (ICC) v Haagu „o další českou podporu neprojevil zájem“. V plánu zahraničních misí armády na roky 2027 a 2028 mise na vyšetřování válečných zločinů chybí. Schvalování tohoto plánu na další dva roky sněmovna v minulém týdnu z podnětu vládního hnutí SPD přerušila, termín dalšího jednání nebyl stanoven.",
-      "title_en": "The ICC no longer showed interest in Czech specialists in Ukraine, Zůna told Novinky",
-      "lead_en": "Domestic military police will no longer assist in investigating possible war crimes in Ukraine following the Russian military invasion. Defense Minister Jaromír Zůna (SPD) told the Novinky.cz website that the International Criminal Court (ICC) in The Hague \"has shown no interest in further Czech support.\" The army's foreign mission plans for 2027 and 2028 lack a mission to investigate war crimes. The Chamber of Deputies suspended the approval of this plan for the next two years last week at the initiative of the SPD government movement, and no date for further negotiations was set.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 18,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "negotiations"
-        ],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "b5d2fcbb246726d3119b3eb79542c8cffe63fe0d",
-      "fingerprint": "19c01413faee751e5b2d76c27114e1bcc3a7ece7",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesti-vojensti-policiste-nebudou-vysetrovat-zlociny-na-ukrajine-322276",
-      "published_utc": "2026-12-05T16:15:00Z",
-      "collected_at_utc": "2026-12-05T17:49:36Z",
-      "title_raw": "Čeští vojenští policisté nebudou vyšetřovat zločiny na Ukrajině",
-      "lead_raw": "Ministerstvo obrany nepočítá s další účastí vojenských policistů na vyšetřování válečných zločinů na Ukrajině. Podle ministra Zůny o jejich pomoc Mezinárodní trestní soud nestojí.",
-      "title_en": "Czech military police officers will not investigate crimes in Ukraine",
-      "lead_en": "The Ministry of Defense does not plan further participation of military police officers in investigations of war crimes in Ukraine. According to Minister Zůna, the International Criminal Court does not want their help.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "b9b29f47cf083a2fb81fc2f926dfdce652b9b982",
-      "fingerprint": "3b7dece84055c22343789f3abb9ca2725d17463e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/francie-snizi-o-polovinu-pocet-turistickych-viz-pro-rusy-oznamil-barrot-380229",
-      "published_utc": "2026-12-05T14:37:39Z",
-      "collected_at_utc": "2026-12-05T17:49:34Z",
-      "title_raw": "Francie sníží o polovinu počet turistických víz pro Rusy, oznámil Barrot",
-      "lead_raw": "Francie v roce 2027 sníží o polovinu počet turistických víz vydaných ruským občanům, oznámil v sobotu podle agentury AFP francouzský ministr zahraničí Jean-Noël Barrot při návštěvě Estonska. Loni Francie vydala v Rusku druhý největší počet turistických víz mezi státy EU. Barrot dodal, že ruští diplomaté akreditovaní v jeho domovině budou nově před cestami do jiných zemí schengenského prostoru potřebovat souhlas Paříže.",
-      "title_en": "France will halve the number of tourist visas for Russians, Barrot announced",
-      "lead_en": "France will halve the number of tourist visas issued to Russian citizens in 2027, French Foreign Minister Jean-Noël Barrot announced on Saturday during a visit to Estonia, according to AFP. Last year, France issued the second highest number of tourist visas among EU countries in Russia. Barrot added that Russian diplomats accredited in his home country will now need Paris's approval before traveling to other Schengen countries.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "1ef5fd989e08144dc6c84a64f7ad00ac8e1dd8af",
-      "fingerprint": "8979f7d7de34657021a84821a1418de6ed661dfd",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-hruzne-zabery-ze-zaporozi-rusky-dron-dopadl-do-lidi-vedle-vanocniho-stromu-40612246",
-      "published_utc": "2026-12-05T14:12:31Z",
-      "collected_at_utc": "2026-12-05T17:49:35Z",
-      "title_raw": "Hrůzné záběry ze Záporoží. Ruský dron dopadl do lidí vedle vánočního stromu",
-      "lead_raw": "Sobotní ruský útok na Záporoží poškodil dvě budovy a vyžádal si životy tří lidí, informovala oblastní vojenská správa. Rusové na toto ukrajinské město v sobotu nezaútočili poprvé. Již dříve ruský dron udeřil na místním náměstí, kde zranil pět lidí, včetně dvou malých dětí.",
-      "title_en": "Horrifying footage from Zaporizhzhia. A Russian drone fell into people next to a Christmas tree",
-      "lead_en": "Saturday's Russian attack on Zaporizhzhia damaged two buildings and claimed the lives of three people, the regional military administration reported. The Russians have not attacked this Ukrainian city for the first time on Saturday. Earlier, a Russian drone struck a local square, injuring five people, including two small children.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "918c0bcf7a3728ca284eea5e8d41339bf5eb90f2",
-      "fingerprint": "5744b14c2eecba3c7d2aadfe3085694f8bc9f54b",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-cesti-vojensti-policiste-uz-valecne-zlociny-na-ukrajine-vysetrovat-nebudou-40611968",
-      "published_utc": "2026-12-05T13:02:34Z",
-      "collected_at_utc": "2026-12-05T17:49:35Z",
-      "title_raw": "Čeští vojenští policisté už válečné zločiny na Ukrajině vyšetřovat nebudou",
-      "lead_raw": "Čeští vojenští policisté se už nebudou podílet na mezinárodním vyšetřování válečných zločinů na Ukrajině, které probíhá pod Mezinárodním trestním soudem (ICC) v Haagu. Podle ministra obrany Jaromíra Zůny (za SPD) haagský soud o další českou podporu neprojevil zájem a mise tak pokračovat nebude. Opozice by chtěla rozhodnutí ještě zvrátit.",
-      "title_en": "Czech military police will no longer investigate war crimes in Ukraine",
-      "lead_en": "Czech military police officers will no longer participate in the international investigation of war crimes in Ukraine, which is currently underway under the International Criminal Court (ICC) in The Hague. According to Defense Minister Jaromír Zůna (SPD), the Hague court showed no interest in further Czech support, so the mission will not continue. The opposition would like to overturn the decision.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:40Z"
-    },
-    {
-      "id": "5146461d1697dcbb75cf8847de5417800b60ac3f",
-      "fingerprint": "7d144cc488feba1e3087f5160f984b3971487c72",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/evropa-jednani-o-ukrajine-postoj-rusko-valka-peskov.A261205_132924_zahranicni_lupr",
-      "published_utc": "2026-12-05T12:53:00Z",
-      "collected_at_utc": "2026-12-05T17:49:38Z",
-      "title_raw": "Evropa u jednání o Ukrajině? Možná je zbytečná, chce protahovat, zní z Kremlu",
-      "lead_raw": "Evropa musí před jakýmkoli jednáním s Ruskem o Ukrajině vyjasnit svůj postoj, prohlásil mluvčí Kremlu Dmitrij Peskov. Zároveň zpochybnil přínos evropské účasti na mírových rozhovorech a také to, že se Evropané do rozhovorů nakonec skutečně zapojí. „Uvážíme-li deklarovaný záměr Evropanů, jak se ukázalo, jednání pouze protahovat a vytvářet jen iluzi rozhovorů,“ řekl mluvčí.",
-      "title_en": "Europe in negotiations about Ukraine? Maybe it's unnecessary, it wants to drag things out, says the Kremlin",
-      "lead_en": "Europe must clarify its position before any negotiations with Russia on Ukraine, Kremlin spokesman Dmitry Peskov said. At the same time, he questioned the benefits of European participation in peace talks and also the fact that Europeans will ultimately actually engage in the talks. \"Considering the declared intention of Europeans, as it turned out, to only prolong the negotiations and create only the illusion of talks,\" the spokesman said.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "peace_negotiations",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "peace_negotiations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "28797edf564583e31fe176dab86048b7001c3beb",
-      "fingerprint": "905a6e1954d1818deadf316dd1d50a34ebbc2eb1",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/hoste-devadesatky-debatovali-o-evropske-rezoluci-k-financovani-verejnopravnich-medii-380219",
-      "published_utc": "2026-12-05T12:49:08Z",
-      "collected_at_utc": "2026-12-05T17:49:34Z",
-      "title_raw": "Hosté Devadesátky debatovali o evropské rezoluci k financování veřejnoprávních médií",
-      "lead_raw": "Za rezolucí Evropského parlamentu týkající se českých veřejnoprávních médií stojí mimo jiné zkušenosti s vývojem v Maďarsku, uvedla v pořadu 90' ČT24 bývalá místopředsedkyně Evropské komise Věra Jourová. Právník Tomáš Opat upozornil na možný rozpor chystaných změn ve financování médií s evropskými pravidly, zejména pokud jde o předvídatelnost a udržitelnost financování. Členka Rady pro rozhlasové a televizní vysílání Lenka Králová naopak považuje rezoluci především za nástroj politického boje. Diskusi moderovala Nikola Reindlová.",
-      "title_en": "Guests of Devadesátka debated the European resolution on the financing of public service media",
-      "lead_en": "The European Parliament resolution concerning Czech public service media is partly due to experiences with developments in Hungary, said former Vice-President of the European Commission Věra Jourová on the program 90' ČT24. Lawyer Tomáš Opat pointed out a possible conflict between the planned changes in media financing and European rules, especially regarding predictability and sustainability of funding. Lenka Králová, a member of the Council for Radio and Television Broadcasting, on the other hand, considers the resolution primarily a tool of political struggle. The discussion was moderated by Nikola Reindlová.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "public_broadcasting_policy"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "public_broadcasting_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "ab1b43f512f78ed5b9f35f1a81bfeaeeaa729381",
-      "fingerprint": "228e35274673f0355b8ad11a01f09c489268a398",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/eu-approves-72-million-euros-aid-czech-fruit-growers-hit-spring-frosts-8904482",
-      "published_utc": "2026-12-05T12:44:00Z",
-      "collected_at_utc": "2026-12-05T17:49:39Z",
-      "title_raw": "EU approves 7.2 million euros in aid for Czech fruit growers hit by spring frosts",
-      "lead_raw": "EU approves 7.2 million euros in aid for Czech fruit growers hit by spring frosts",
-      "title_en": "EU approves 7.2 million euros in aid for Czech fruit growers hit by spring frosts",
-      "lead_en": "EU approves 7.2 million euros in aid for Czech fruit growers hit by spring frosts",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5
-    },
-    {
-      "id": "a0cc7a31ea25d8c83c3535b08ae7ed9a599c6ba9",
-      "fingerprint": "37cdbb48011ee2f6b25361e9073891fb779cb72f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-kvuli-ruskemu-raketovemu-utoku-sla-do-vzduchu-polska-stihacka-40612237",
-      "published_utc": "2026-12-05T11:26:17Z",
-      "collected_at_utc": "2026-12-05T17:49:35Z",
-      "title_raw": "Kvůli ruskému raketovému útoku šla do vzduchu polská stíhačka",
-      "lead_raw": "Kvůli ruskému raketovému útoku na Ukrajinu šla v sobotu ráno do vzduchu polská stíhačka. Informovaly o tom polské ozbrojené síly. Zároveň byl přerušen provoz na dvou polských letištích.",
-      "title_en": "A Polish fighter jet took to the air due to a Russian missile attack",
-      "lead_en": "Due to a Russian missile attack on Ukraine, a Polish fighter jet was deployed on Saturday morning. This was reported by the Polish armed forces. At the same time, operations were suspended at two Polish airports.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "e90421d4ce867c9817b81f0a614cbd20d55078aa",
-      "fingerprint": "5aa315b607ae42fc06a52c96ebcb5cdc4a3f028a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-ano-s-migranty-plni-program-pred-volbami-slibovalo-privest-sto-tisic-cizincu-40612118",
-      "published_utc": "2026-12-05T11:21:28Z",
-      "collected_at_utc": "2026-12-05T17:49:35Z",
-      "title_raw": "ANO s migranty plní program, před volbami slibovalo přivést sto tisíc cizinců",
-      "lead_raw": "Navýšení kvót pro pracovníky z ciziny mimo Evropskou unii, kdy v pondělí ministři ANO spolu s Motoristy přehlasovali zástupce SPD, je pokračováním dlouhodobějšího rozkolu ve vládě. Už před volbami totiž ANO slibovalo přivést do roku 2030 do Česka sto tisíc kvalifikovaných zaměstnanců z ciziny. Do vládní hospodářské strategie se tento závazek nedostal, nejspíše právě kvůli koaliční SPD, která je k cizincům dlouhodobě kritická. Poslední vývoj však ukazuje, že ANO si své cíle dokáže ve vládě prosadit navzdory nesouhlasu slabšího hnutí.",
-      "title_en": "ANO fulfills its program with migrants, promising to bring one hundred thousand foreigners before the elections",
-      "lead_en": "The increase in quotas for foreign workers from outside the European Union, when on Monday ANO ministers together with Motorists outvoted SPD representatives, is a continuation of a longer-term split in the government. Even before the elections, ANO promised to bring one hundred thousand qualified foreign employees to the Czech Republic by 2030. This commitment was not included in the government's economic strategy, most likely due to the coalition SPD, which has long been critical of foreigners. However, recent developments show that ANO can push through its goals in government despite the opposition of the weaker movement.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 22,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "elections",
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "f955ad71e18a0d9155e26923c0e3df9a34c409b0",
-      "fingerprint": "99e8df8d29c4e87e2aadafa7ccdbb68542971b24",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ukrajina-po-ruskych-utocich-hlasi-mrtve-a-zranene-na-kyjev-dopadly-rakety-322269",
-      "published_utc": "2026-12-05T11:20:30Z",
-      "collected_at_utc": "2026-12-05T17:49:36Z",
-      "title_raw": "Ukrajina po ruských útocích hlásí mrtvé a zraněné, na Kyjev dopadly rakety",
-      "lead_raw": "Rusko v noci na sobotu podniklo další rozsáhlý útok na Ukrajinu. V Kyjevě utrpělo zranění šest lidí, v Charkovské oblasti dva lidé zemřeli. Ukrajinská obrana zneškodnila většinu dronů a střel s plochou dráhou letu.",
-      "title_en": "Ukraine reports dead and injured after Russian attacks, missiles fell on Kyiv",
-      "lead_en": "Russia launched another large-scale attack on Ukraine overnight on Saturday. Six people were injured in Kyiv, and two died in the Kharkiv region. Ukrainian defense neutralized most drones and cruise missiles.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "e43520142876cb36a384db083f2f9bd7881a38c8",
-      "fingerprint": "21a073848e50760c3079c0ae572e77cbd0e8a183",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nsz-potvrdilo-zastaveni-stihani-muze-jenz-vstoupil-do-armady-ukrajiny-pise-irozhlas-380221",
-      "published_utc": "2026-12-05T08:51:11Z",
-      "collected_at_utc": "2026-12-05T17:49:34Z",
-      "title_raw": "NSZ potvrdilo zastavení stíhání muže, jenž vstoupil do armády Ukrajiny, píše iRozhlas",
-      "lead_raw": "Nejvyšší státní zastupitelství (NSZ) potvrdilo zastavení trestního stíhání muže, který navzdory nesouhlasu tehdejšího prezidenta Miloše Zemana vstoupil do ukrajinské armády a bojoval proti Rusku. Kriminalisté ho vinili z nedovolené služby v cizích ozbrojených silách. Žalobce ale uvedl, že riskoval život bojem za správnou věc, píše iRozhlas.cz, podle kterého je to dle dostupných informací první takový verdikt nejvyššího článku soustavy státního zastupitelství.",
-      "title_en": "The NSZ confirmed the discontinuation of the prosecution of the man who joined the Ukrainian army, writes iRozhlas",
-      "lead_en": "The Supreme Public Prosecutor's Office (NSZ) confirmed the discontinuation of the criminal prosecution of a man who, despite the disagreement of then-President Miloš Zeman, joined the Ukrainian army and fought against Russia. Criminal investigators charged him with illegal service in foreign armed forces. However, the prosecutor stated that he risked his life fighting for the right cause, writes iRozhlas.cz, according to which this is, according to available information, the first such verdict by the highest branch of the public prosecutor's system.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership",
-          "municipal_government"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "7ba46d125a8ef2aced05d6a2bf58ada9cf652c27",
-      "fingerprint": "0f8595e8a5de654d5589c87d5028e35df1f7088b",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/nsz-potvrdilo-zastaveni-stihani-muze-jenz-vstoupil-do-armady-ukrajiny/2911167",
-      "published_utc": "2026-12-05T08:09:00Z",
-      "collected_at_utc": "2026-12-05T17:49:32Z",
-      "title_raw": "NSZ potvrdilo zastavení stíhání muže, jenž vstoupil do armády Ukrajiny",
-      "lead_raw": "Praha - Nejvyšší státní zastupitelství (NSZ) potvrdilo zastavení trestního stíhání muže, který navzdory nesouhlasu tehdejšího prezidenta Miloše Zemana vstoupil do ukrajinské armády a bojoval proti Rusku....",
-      "title_en": "The NSZ confirmed the discontinuation of the prosecution of the man who joined the Ukrainian army",
-      "lead_en": "Prague - The Supreme Public Prosecutor's Office (NSZ) confirmed the discontinuation of the criminal prosecution of a man who, despite the disagreement of then-President Miloš Zeman, joined the Ukrainian army and fought against Russia....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership",
-          "municipal_government"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T17:49:41Z"
     }
   ],
   "topic": "foreign_affairs"
