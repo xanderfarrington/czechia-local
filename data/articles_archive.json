@@ -1,9 +1,4846 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-06T23:59:22Z",
-  "count": 3027,
+  "updated_at_utc": "2026-12-07T07:49:59Z",
+  "count": 3106,
   "articles": [
+    {
+      "id": "5b3a8d407049f128edb4c26b2f5b852057cf4d0a",
+      "fingerprint": "9b10af0638b25fdfaa49ce739f9944958bd77fc4",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/praha/zpravy/z-nakladaku-spadla-zdena-garaz-zablokovala-prazsky-okruh.A261207_080411_praha-zpravy_bur",
+      "published_utc": "2026-12-07T07:42:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Z náklaďáku spadla betonová garáž, zablokovala Pražský okruh u Štěrbohol",
+      "lead_raw": "Pražský okruh u Štěrbohol zablokovala nehoda nákladního auta, z něhož spadla rozměrná betonová garáž. Nehoda brzdí dopravu na Jižní spojce ve směru Černý Most.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "08dbf3950287743b0821e4555becad916ad3dc81",
+      "fingerprint": "b01ead67b386123ebc2e1c67df1b7a58e3a53899",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-slozitejsi-nez-ukrajina-trhy-uz-neveri-ze-se-hormuz-uklidni-rika-sef-e-on-322156",
+      "published_utc": "2026-12-07T07:40:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Složitější než Ukrajina. Trhy už nevěří, že se Hormuz uklidní, říká šéf E.ON",
+      "lead_raw": "Ceny energií na trhu už vlastně nepočítají s tím, že by se konflikt na Blízkém východě měl brzy urovnat. „Pokud se konflikt nevyřeší, krize se bude prohlubovat, protože setrvačnost dopadu cen je dlouhá,“ upozorňuje šéf E.ON.",
+      "title_en": "More complicated than Ukraine. Markets no longer believe Hormuz will calm down, says E.ON chief",
+      "lead_en": "Energy prices on the market no longer really expect the conflict in the Middle East to settle soon. \"If the conflict is not resolved, the crisis will deepen because the inertia of the price impact is long,\" warns the head of E.ON.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "energy_prices"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "83516fe514f2f619c3f85c49d0c400774abfddb3",
+      "fingerprint": "9cedab812e789bcc2a16fc439f4825f430669b48",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-nku-satelitni-monitoring-poli-nenaplnil-ocekavani-40612343",
+      "published_utc": "2026-12-07T07:33:48Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "NKÚ: Satelitní monitoring polí nenaplnil očekávání",
+      "lead_raw": "Systém plošného monitoringu zemědělských ploch Area Monitoring System (AMS), založený na vyhodnocování dat z družic provozovaných Evropskou vesmírnou agenturou, nenaplnil veškeré očekávané přínosy, s nimiž operovalo ministerstvo zemědělství.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "2c4401b8d31abe8e47d74cf86d555fe4866b0f25",
+      "fingerprint": "f7e4844685934133ac4336cf49e4b0fc819b4ef2",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/pozadavky-mistnich-ovlivni-budouci-podobu-vesnice-navsi-zacalo-s-pripravou_2612070833_aha",
+      "published_utc": "2026-12-07T07:33:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Požadavky místních ovlivní budoucí podobu vesnice. Návsí začalo s přípravou nového územního plánu",
+      "lead_raw": "Návsí začalo s přípravou nového územního plánu. Dokument má v obci zlepšit například podmínky pro zemědělce. Lidé mohou na radnici podávat požadavky ke změnám, které do budoucna ovlivní podobu celé vesnice.",
+      "title_en": "The demands of the locals will influence the future shape of the village. The village green has begun preparing a new zoning plan",
+      "lead_en": "The village green has begun preparing a new zoning plan. The document aims to improve, for example, conditions for farmers in the village. People can submit requests for changes at the town hall that will affect the appearance of the entire village in the future.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "municipal_government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "000982ad40bab3186ebb6e119eb646fda04e310e",
+      "fingerprint": "507df0e54b531c0451259ff00cb7f5e7e0f1959b",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/auto-pasazeri-tesly-cybercab-se-v-interieru-chovaji-nevhodne-prozradil-musk-40612333",
+      "published_utc": "2026-12-07T07:28:10Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Pasažéři Tesly Cybercab se v interiéru chovají nevhodně, prozradil Musk",
+      "lead_raw": "Někteří zákazníci robotaxi Tesla Cybercab se v interiéru dopouštějí nepřístojností. Elon Musk reagoval, že je třeba zajistit, aby šly potahy sedaček snadno čistit. O jaké nepřístojnosti konkrétně jde, nespecifikoval.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "51a44270dcc1375ed20c35e21dc79c7eccc61dd5",
+      "fingerprint": "3a7a5188c9457eecb5409d04598589bc57875111",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/kultura/hudba/glosa-cely-vecer-rokenrol-nikdy-polovic-kapela-brutus-jede-dal-i-po-bolestne-ztrate.A261205_115051_hudba_nh",
+      "published_utc": "2026-12-07T07:25:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "GLOSA: Celý večer rokenrol, nikdy polovic. Kapela Brutus jede dál i po bolestné ztrátě",
+      "lead_raw": "Skupinu Brutus před několika týdny zasáhla tragédie. Po náhlých srdečních problémech zemřel služebně i věkově nejmladší člen kapely Ivan Igánek Novák. K Brutusu se připojil teprve letos v lednu a pro fanoušky představoval příslib pokračování pravidelných tancovaček do dalších let.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "e6bb4c1d8946454d8448b73f939ab98c7ddc532a",
+      "fingerprint": "9b0429f081c00ba3532db6ce80c4efaf9988de00",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/babis-a-havlicek-chteji-ve-vietnamu-podporit-byznys-hospodarska-komora-se_2612070820_ako",
+      "published_utc": "2026-12-07T07:20:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Babiš a Havlíček chtějí ve Vietnamu podpořit byznys. Hospodářská komora se poohlíží po pracovní síle",
+      "lead_raw": "Premiéra Andreje Babiše a ministra průmyslu a obchodu Karla Havlíčka (oba ANO) doprovází při návštěvě Vietnamu několik desítek podnikatelů. Cílem cesty je podpořit obchod a investice. Podle prezidenta Hospodářské komory Zdeňka Zajíčka z ODS by mohlo do Česka přijít z Vietnamu také více pracovníků.",
+      "title_en": "Babiš and Havlíček want to support business in Vietnam. The Chamber of Commerce is looking for a workforce",
+      "lead_en": "Prime Minister Andrej Babiš and Minister of Industry and Trade Karel Havlíček (both ANO) are accompanied on their visit to Vietnam by several dozen entrepreneurs. The purpose of the trip is to support trade and investment. According to the president of the Chamber of Commerce, Zdeněk Zajíček from ODS, more workers could also come to the Czech Republic from Vietnam.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 17,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "244be7d03b5f9a9d3e16b68cbe8efeeafc74e50f",
+      "fingerprint": "b6622aa0a807faa959707e434199b62e8283f3b5",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vlada-dostane-noveho-ministra-a-zase-to-bude-havlicek-322250",
+      "published_utc": "2026-12-07T07:20:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Vláda dostane nového ministra - a zase to bude Havlíček",
+      "lead_raw": "Proměna ministerstva průmyslu a obchodu v ministerstvo hospodářství je v podání této vlády nudnou formalitou. Místo širších změn se budou přepisovat vizitky.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "1d37ae3b6f5c0b481740dddf250e3e5ee0dea644",
+      "fingerprint": "48e26f2598e4f7e7a536cca5aa42577a429a8daa",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-chtela-zpet-penize-z-kryptopodvodu-podvodnikum-poslala-dalsi-ctyri-miliony-z-uctu-firmy-40611939",
+      "published_utc": "2026-12-07T07:19:43Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Chtěla zpět peníze z kryptopodvodu. Podvodníkům poslala další čtyři miliony z účtu firmy",
+      "lead_raw": "Vidina zbohatnutí investováním do kryptoměn a našeptávání podvodníků přivedla 66letou ženu z Humpolce k zoufalému činu. V září z účtu firmy, pro kterou pracovala, převedla postupně jinam více než čtyři miliony korun. Za zpronevěru jí hrozí až osmiletý trest.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "c7dca15aab57667a8f5c5d32c5e09e873b9000e6",
+      "fingerprint": "42a56ce73a3b6a3c7cac9dcb415fb57d7bad5498",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/krimi-dopravu-na-jizni-spojce-komplikuje-garaz-ktera-spadla-z-nakladniho-vozu-40612342",
+      "published_utc": "2026-12-07T07:17:10Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Dopravu na Jižní spojce komplikuje garáž, která spadla z nákladního vozu",
+      "lead_raw": "Na Jižní spojce v Praze spadla v pondělí ráno z nákladního vozu převážená betonová skořepina garáže. Událost komplikuje dopravu u lanového mostu ve směru na Černý Most.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "5f2399c900c79fdd0f9574f2a62414c749a6b2c6",
+      "fingerprint": "8c527704b1def1112487198f2ee0f2fc701965b2",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/agresivita-u-pacientu-a-jejich-rodinnych-prislusniku-roste-zdravotniky-skoli_2612070812_aha",
+      "published_utc": "2026-12-07T07:12:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Agresivita u pacientů a jejich rodinných příslušníků roste. Zdravotníky školí zakladatelka projektu SAFE",
+      "lead_raw": "Zdravotníci v Česku se velmi často setkávají s agresivitou pacientů nebo jejich rodinných příslušníků. Jde o slovní i fyzické napadání, manipulaci, nátlak nebo vyhrožování. Zakladatelka projektu SAFE Linda Štucbartová školila zdravotníky v semilské a jilemnické nemocnici, jak se proti těmto případům bránit. Obě nemocnice jsou první z několika, kam v rámci projektu školitelka pojede.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "125a5ceebce795b60bf8a4738aa958f32e8a7874",
+      "fingerprint": "32247f088d66efddecadd84def96c172693e3e15",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/krimi-brnensti-hospodsti-kradli-podle-policie-elektrinu-ve-velkem-skoda-desitky-milionu-40612177",
+      "published_utc": "2026-12-07T07:09:42Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Brněnští hospodští kradli podle policie elektřinu ve velkém. Škoda desítky milionů",
+      "lead_raw": "Pořídili si hospodu, ale nechtělo se jim platit za elektřinu. Tak by se dala ve zkratce popsat situace, k níž docházelo v nejedné brněnské restauraci či kavárně. Podle policie tu roky fungoval systém, v němž lidé napojení na distributora elektřiny stáčeli či upravovali elektroměry. Škoda se může vyšplhat až do desítek milionů korun.",
+      "title_en": "According to the police, Brno pub owners stole electricity on a large scale. Damage amounting to tens of millions",
+      "lead_en": "They bought a pub but didn't want to pay for electricity. That's a brief way to describe the situation that occurred in many Brno restaurants and cafes. According to the police, for years there was a system where people connected to the electricity distributor were dispensing or adjusting electricity meters. The damage could reach tens of millions of crowns.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "0bc3e0fa7b9a0fe0ea277380f822e79a1a245ca9",
+      "fingerprint": "e1bdc16d530aaefcbdd35bb4b7c3e25a75e1b9f6",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/vtipy-kemel-zavolame-putinovi-40612339",
+      "published_utc": "2026-12-07T07:01:35Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "KEMEL: Zavoláme Putinovi",
+      "lead_raw": "Pojďme si po té Pavlově kritice spravit náladu. Zavoláme Putinovi…",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "8f3a2c8c346daef6c2d327deec8c67bb5cc01f36",
+      "fingerprint": "5a5bcba215e84742bbde25b088fba0e3332b362a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pracoviste-odhaluje-padelane-doklady-deset-let-narazi-i-na-kuriozity-380246",
+      "published_utc": "2026-12-07T07:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Pracoviště odhaluje padělané doklady deset let, naráží i na kuriozity",
+      "lead_raw": "Už deset let funguje v Česku unikátní pracoviště, které se zabývá kontrolou dokladů a odhalováním jejich padělků. „Zatímco na mezinárodních letištích najdeme zejména (padělané) cestovní doklady, ve vnitrozemí se jedná hlavně o řidičské průkazy,“ popsal mluvčí Ředitelství služby cizinecké policie Josef Urban. Každoročně policisté nebo úředníci odhalí přibližně 1500 padělaných dokladů. Mezi nimi jsou i kuriozity, třeba smyšlené doklady jako řidičské oprávnění státu Evropská Unie, diplomatický pas Antarktidy či průkaz obsluhy motorových vozíků.",
+      "title_en": "The workplace has been uncovering forged documents for ten years, even encountering curiosities",
+      "lead_en": "For ten years now, a unique workplace in the Czech Republic has been operating that deals with document checks and detects their forgeries. \"While international airports mainly contain (forged) travel documents, inland these are mainly driver's licenses,\" described Josef Urban, spokesperson for the Directorate of the Foreign Police Service. Every year, police officers or officials detect approximately 1,500 forged documents. Among them are curiosities, such as fictitious documents such as a European Union driving license, an Antarctic diplomatic passport, or a motor vehicle operator license.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "f287d58196f3a3e6cb781964954ebd56515b7cb6",
+      "fingerprint": "9897a171ffec89346ba3ec2945a3c449c114d77b",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zdravi-plus-zmatenost-i-vypadky-pameti-senior-je-mozna-zavisly-na-lecich-na-spani-jak-to-resit-321977",
+      "published_utc": "2026-12-07T07:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Třetina seniorů bere léky na spaní špatně. Mívá to stejné projevy jako demence",
+      "lead_raw": "Neurol, Stilnox nebo Diazepam jsou běžnou součástí domácích lékárniček. Kvůli nežádoucím účinkům se mají brát jen krátkou dobu. Přesto je řada seniorů užívá celé roky. O to důležitější je poznat varovné signály a včas zasáhnout.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "e3feef9667a408f52422e1fcf10043c4a6044ead",
+      "fingerprint": "06c46704b0fd700b61d29fa43de56a7e34c93298",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nku-nektere-prinosy-satelitniho-monitoringu-poli-se-nepodarilo-naplnit-322329",
+      "published_utc": "2026-12-07T06:50:26Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "NKÚ: Některé přínosy satelitního monitoringu polí se nepodařilo naplnit",
+      "lead_raw": "Určité přínosy satelitního monitoringu polí se nepodařilo naplnit. Důvodem je například omezená kvalita družicových dat nebo také vysoké cíle ministerstva zemědělství neslučitelné s podmínkami v ČR.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "e170f265ebb48d3e759c976cde89288df153cc17",
+      "fingerprint": "c490096571ac2207f8c000b03e1d79a541286bde",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-valka-charkov-boje.A261207_063007_zahranicni_pluh",
+      "published_utc": "2026-12-07T06:50:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Při ruském útoku na Kryvyj Rih zemřel člověk, v Charkově jsou ranění",
+      "lead_raw": "Ruské útoky na průmyslové ukrajinské město Kryvyj Rih, což je rodiště ukrajinského prezidenta Volodymyra Zelenského, si vyžádaly jeden lidský život a dalších šest lidí zranily. Na komunikační platformě Telegram to v pondělí uvedl náčelník městské vojenské správy Oleksandr Vilkul. Ruské ministerstvo obrany tvrdí, že v Kryvém Rihu útočilo na zařízení, v němž se opravují vojenská plavidla. Moskva také bez podrobností informovala o likvidaci desítek ukrajinských dronů nad ruským územím, nad polostrovem Krym a nad Černým mořem.",
+      "title_en": "A person died in a Russian attack on Kryvyi Rih, and there are wounded in Kharkiv",
+      "lead_en": "Russian attacks on the industrial Ukrainian city of Kryvyi Rih, the birthplace of Ukrainian President Volodymyr Zelensky, claimed one human life and injured six others. This was stated on Monday on the communication platform Telegram by the head of the city's military administration, Oleksandr Vilkul. The Russian Ministry of Defense claims it attacked a facility in Kryvyi Rih where military vessels are being repaired. Moscow also reported without details the destruction of dozens of Ukrainian drones over Russian territory, the Crimean Peninsula, and the Black Sea.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 14,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "defense_ministry",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "d1a705095841e23a9159b944f82849fa6a689b16",
+      "fingerprint": "2eaecae89a3d06b91bfccd649aa687b665ec3437",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/rekonstrukce-prazskeho-mostu-obtezuje-mistni-opravy-mely-skoncit-v-rijnu_2612070749_aha",
+      "published_utc": "2026-12-07T06:49:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Rekonstrukce Pražského mostu obtěžuje místní. Opravy měly skončit v říjnu, stavbařům hrozí pokuta",
+      "lead_raw": "Obyvatelé Dalovické ulice v Karlových Varech si opět stěžují na hluk a nadměrnou dopravu kamionů a osobních aut. Ulice je totiž kvůli rekonstrukci blízkého Pražského mostu částí objízdné trasy. Stavební práce na úpravách přemostění měly skončit v závěru října. Pokračují ale dál. Situací se zabýval i karlovarský magistrát.",
+      "title_en": "The reconstruction of the Prague Bridge is bothering locals. Repairs were supposed to be completed in October, construction workers face fines",
+      "lead_en": "Residents of Dalovická Street in Karlovy Vary are once again complaining about noise and excessive truck and car traffic. The street is part of a detour route due to the reconstruction of the nearby Prague Bridge. Construction work on the bridge modifications was supposed to be completed by the end of October. However, it continues. The Karlovy Vary city hall has also addressed the situation.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "municipal_government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "a13d3f8e25ad9c0fcd7d672f410bd7a3add8d726",
+      "fingerprint": "ea796b9f1624441a1580de2e1c8ccb245dcc2dd7",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-pri-ruskem-utoku-na-kryvyj-rih-byl-zabit-clovek-tercem-utoku-byl-i-charkov-322328",
+      "published_utc": "2026-12-07T06:40:46Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Při ruském útoku na Kryvyj Rih zemřel člověk, terčem útoku byl i Charkov",
+      "lead_raw": "Ruské útoky na ukrajinské město Kryvyj Rih nepřežil jeden člověk a dalších šest je zraněných.",
+      "title_en": "A person died in a Russian attack on Kryvyi Rih, and Kharkiv was also targeted",
+      "lead_en": "One person did not survive the Russian attacks on the Ukrainian city of Kryvyi Rih, and six others were injured.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "00c4d7432e8c2ac92ed31989626fcc46635807b5",
+      "fingerprint": "65a32121a84edfe3db46742b46207ae12b62690d",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-dalsi-zapas-o-stredni-skoly-se-blizi-zmapovali-jsme-kde-se-chystaji-zmeny-321996",
+      "published_utc": "2026-12-07T06:40:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Chcete na gymnázium? Vlna je pryč. Kraje už počítají, jak to bude dál",
+      "lead_raw": "Největší demografická vlna se středním školstvím už prohnala. A ačkoliv se dá i příští rok očekávat strastiplný hon rodičů a dětí během přijímacího řízení na střední školy, kraje už začínají pomalu mluvit o poklesu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "0d3270118886f46d78746d6142a5589669cabfff",
+      "fingerprint": "39d140b469f13890e04a9de8aed43600df61eeb5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/pocasi/cesko-ceka-vydatne-snezeni-od-poloviny-tydne-380261",
+      "published_utc": "2026-12-07T06:33:23Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Česko čeká vydatné sněžení od poloviny týdne",
+      "lead_raw": "Česko od poloviny týdne čeká vydatné sněžení, které může zkomplikovat dopravu. Na horách napadne až 25 centimetrů nového sněhu, v úterý ráno a dopoledne se navíc místy může tvořit ledovka. Od víkendu pak výrazně zesílí mrazy a teploty klesnou hluboko pod bod mrazu i přes den. Vyplývá to z týdenní předpovědi Českého hydrometeorologického ústavu (ČHMÚ).",
+      "title_en": "The Czech Republic expects heavy snowfall from midweek",
+      "lead_en": "From midweek, the Czech Republic can expect heavy snowfall, which may complicate traffic. Up to 25 centimeters of new snow will fall in the mountains, and on Tuesday morning and forenoon, ice may form in some places. From the weekend, frosts will intensify significantly, and temperatures will drop well below freezing even during the day. This is according to the weekly forecast from the Czech Hydrometeorological Institute (ČHMÚ).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "emergency_warning"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "emergency_warning",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "24cb3e274154a6474865457fafc859aee8d48d64",
+      "fingerprint": "f720d2486b38c81a2844ef15e1e815e2a9f3310f",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/predpoved-pocasi-na-tyden-cesko-snih-mrazy_2612070729_ako",
+      "published_utc": "2026-12-07T06:29:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Česko čeká vydatné sněžení, na horách napadne až 25 centimetrů. O víkendu přijdou mrazy",
+      "lead_raw": "Česko od poloviny týdne čeká vydatné sněžení, které může zkomplikovat dopravu. Na horách napadne až 25 centimetrů nového sněhu, v úterý ráno a dopoledne se navíc místy může tvořit ledovka. Od víkendu pak výrazně zesílí mrazy a teploty klesnou hluboko pod bod mrazu i přes den. Vyplývá to z týdenní předpovědi Českého hydrometeorologického ústavu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "855e44752326ec91be7116d4be19a17ea2a60953",
+      "fingerprint": "28028ac4a7c72dd64ca59dec62476a2650569592",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zeny-v-iranu-dostanou-ridicske-prukazy-na-motocykly-musi-ale-jezdit-v-hidzabu-322327",
+      "published_utc": "2026-12-07T06:27:11Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Ženy v Íránu dostanou řidičské průkazy na motocykly, musí ale jezdit v hidžábu",
+      "lead_raw": "Íránské úřady začnou ženám vydávat řidičské průkazy na motocykly. Kromě rychlostních limitů budou řidičky také povinny jezdit v hidžábu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "6316bba54491473fcabeb53d08dfb3689393b994",
+      "fingerprint": "be8d7799a21ae39ed10549d68b05e133e275fbe0",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/andrej-babis-karel-havlicek-vietnam-politika.A261207_064316_domaci_pluh",
+      "published_utc": "2026-12-07T06:26:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Babiš u premiéra Vietnamu. Úvodní slovo musel opakovat, přišlo i pozvání do Prahy",
+      "lead_raw": "Od našich zpravodajů ve Vietnamu – Premiér Andrej Babiš (ANO) se v Hanoji setkal se svým vietnamským protějškem Le Minh Hungem. Doprovázela ho česká politická delegace, v níž byl mimo jiné vicepremiér Karel Havlíček. „Jsem rád, že jsme přijali akční plán strategického partnerství na roky 2027 až 2029, který umožní ještě víc posílit vzájemné vztahy a přenést je do konkrétních projektů a výsledků,“ prohlásil po jednání Babiš. Vietnamského premiéra zároveň pozval do Prahy.",
+      "title_en": "Babiš with the Vietnamese Prime Minister. He had to repeat his opening statement, and an invitation to Prague also came",
+      "lead_en": "From our correspondents in Vietnam – Prime Minister Andrej Babiš (ANO) met with his Vietnamese counterpart Le Minh Hung in Hanoi. He was accompanied by a Czech political delegation, which included, among others, Deputy Prime Minister Karel Havlíček. \"I am glad that we have adopted the strategic partnership action plan for 2027 to 2029, which will allow us to further strengthen mutual relations and translate them into concrete projects and results,\" Babiš said after the meeting. He also invited the Vietnamese Prime Minister to Prague.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "e332bf683977be8b790965444d478b32c788d4cd",
+      "fingerprint": "41d63707af09e03d89cb28b1bace3b444dcf6740",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/lifestyle-sex-vztahy-pet-poznavacich-znameni-muzu-kteri-zustavaji-svym-zenam-verni-az-do-smrti-40610999",
+      "published_utc": "2026-12-07T06:21:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Pět poznávacích znamení mužů, kteří zůstávají svým ženám věrní až do smrti",
+      "lead_raw": "Možná byste čekali, že věrný muž musí být čtyřiadvacet hodin denně své ženě nablízku. Dělá všechno, co po něm ona chce, oslňuje ji romantickými gesty a vyznáními lásky. I něco z toho je určitě dobré do dlouholetého vztahu občas zakomponovat, ale samo o sobě to nestačí. Není to ani o tom, že ho nikdy nepřekvapí žádné pokušení. Podle čeho tedy poznat muže, který ženu ani po desítkách let nezradí?",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "867262830744d9eb4fa5127e97d73cef59747b77",
+      "fingerprint": "331d8609109e5b09a2a395ff3f7a95516d6e6391",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-fotbal-mladicky-cech-tuka-na-brany-bayernu-mnichov-bude-slavny-322099",
+      "published_utc": "2026-12-07T06:20:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Mladičký Čech ťuká na brány Bayernu Mnichov. Bude slavný?",
+      "lead_raw": "Na internetu najdete skvělé fotbalové teenagery, o kterých nemáte šajn. Možná patří mezi ně i on. Matouš Srb. Čech, křídlo z Bayernu Mnichov. Čerstvě vyléčený, připravený na zápas se Slavií, která ho vychovala.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "b8eee055468d3cb7de24a50ad6a8bc0e04271d44",
+      "fingerprint": "ea5c07de37a175af2b4320bbd31a96e9697725a9",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/jsou-ekologicke-ale-zaroven-jejich-cena-roste-topeni-v-peletovych-kotlich-se_2612070718_aha",
+      "published_utc": "2026-12-07T06:18:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Jsou ekologické, ale zároveň jejich cena roste. Topení v peletových kotlích se prodražuje",
+      "lead_raw": "Ekologické, ale zároveň drahé je aktuálně topení v peletových kotlích. Důvodů je několik, kromě drahých pohonných hmot, elektřiny a plynu je to i nedostatek pilin, ze kterých se pelety vyrábí. Jen od letošního léta se zvedla cena pelet o několik desítek procent.",
+      "title_en": "They are ecological, but their price is also rising. Heating with pellet boilers is becoming more expensive",
+      "lead_en": "Currently, heating with pellet boilers is ecological but also expensive. There are several reasons; besides expensive fuels, electricity, and gas, there is also a shortage of sawdust, from which pellets are made. Since this summer alone, the price of pellets has increased by several tens of percent.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "00ec1f5a3c8cc9c361851b06c63c43b55e49727a",
+      "fingerprint": "56ba4f9b77267b1bcd3fb166d04a396f5f21b544",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/kultura-posledni-dilo-sklarskeho-vytvarnika-kopeckeho-je-v-pivnim-baru-v-praze-40610727",
+      "published_utc": "2026-12-07T06:12:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Poslední dílo sklářského výtvarníka Kopeckého je v pivním baru v Praze",
+      "lead_raw": "Poslední dílo, na kterém se osobně podílel nedávno zesnulý významný sklářský výtvarník Vladimír Kopecký, ozdobilo interiér pivního baru v pražských Holešovicích. Rozměrná skleněná stěna zde byla instalována 26. listopadu, v den nedožitých umělcových 95. narozenin. Kopecký zemřel letos v říjnu a proslul právě monumentálními realizacemi pro architekturu, v nichž propojoval sklo, malbu a prostor.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "611ea848fa0359537127a8382e221e1b6020ce57",
+      "fingerprint": "9a793513734f0060348bd67e8251106bf4fd4cec",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-stastne-pondeli-babis-ma-ve-vlade-zradce-zatim-se-bez-nej-neobejde-322300",
+      "published_utc": "2026-12-07T06:10:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Šťastné pondělí: Babiš má ve vládě zrádce. Zatím se bez něj neobejde",
+      "lead_raw": "Když se před rokem stal ministrem spravedlnosti v Babišově vládě Jeroným Tejc, bylo to trochu překvapivé. Vždyť ani nebyl členem stínové „lepší vlády“ ANO. Po roce ale vše dostává poměrně jasné kontury.",
+      "title_en": "Happy Monday: Babiš has a traitor in the government. He can't do without him yet",
+      "lead_en": "When Jeroným Tejc became Minister of Justice in Babiš's government a year ago, it was somewhat surprising. After all, he was not even a member of ANO's shadowy \"better government.\" But after a year, everything is taking on fairly clear contours.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 23,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "d7e66abeceea262372db37743954c6058f0f4295",
+      "fingerprint": "2d6e45156be3f5d3ad8ac592e9321cd4ae637358",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/bydleni-temer-pul-milionu-svetylek-uz-zdobi-rodinny-dum-v-libisanech-letos-slavi-10-let-od-prvniho-rozsviceni-40612061",
+      "published_utc": "2026-12-07T06:07:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Téměř půl milionu světýlek už zdobí rodinný dům v Libišanech. Letos slaví 10 let od prvního rozsvícení",
+      "lead_raw": "Rodinný dům v Libišanech na Pardubicku letos rozzářilo neuvěřitelných 472 tisíc světýlek. Manželé Hlouškovi s touto vánoční tradicí začali před deseti lety, velkou část výzdoby si vyrábějí sami.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "fcbb5885f0eb1120a4d221dd4484685807af74b7",
+      "fingerprint": "ce0635dffe27e7c13a3412830855c9c81d2f7fa5",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/koktejl-pumy-dostaly-vlastni-most-pres-desetiproudou-dalnici-v-kalifornii-otevreli-obri-ekodukt-40612236",
+      "published_utc": "2026-12-07T06:02:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Pumy dostaly vlastní most přes desetiproudou dálnici. V Kalifornii otevřeli obří ekodukt",
+      "lead_raw": "V úterý 2. prosince byl oficiálně otevřen nový most pro volně žijící zvířata, který vede přes jednu z nejfrekventovanějších dálnic v jižní Kalifornii. Podle tamních úřadů jde o největší ekodukt svého druhu na světě.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "d5ed02e103eb2972244a975278cefa7424cea589",
+      "fingerprint": "0c7263a3fb26ab72e30a400df92b60f03dc1ce2a",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/feri-opet-pred-soudem-znovu-se-bude-resit-jeho-obzaloba-ze-znasilneni-tehdy_2612070700_pik",
+      "published_utc": "2026-12-07T06:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Feri opět před soudem. Znovu se bude řešit jeho obžaloba ze znásilnění tehdy nezletilé dívky",
+      "lead_raw": "Obvodní soud pro Prahu 3 v pondělí znovu projedná případ bývalého poslance Dominika Feriho. Ten čelí obžalobě ze znásilnění tehdy teprve sedmnáctileté dívky. Obvodní soud Feriho už jednou v tomto případu viny zprostil s tím, že skutek tak, jak je popsaný v obžalobě, nebyl podle tehdejších zákonů trestným činem. Takové odůvodnění ale nestačilo odvolacímu senátu, který verdikt zrušil a případ vrátil obvodnímu soudu k novému projednání.",
+      "title_en": "Feri back in court. His indictment of raping a then minor girl will be heard again.",
+      "lead_en": "The District Court for Prague 3 will reconsider the case of former MP Dominik Feri on Monday. He faces charges of raping a then only seventeen-year-old girl. The district court had already acquitted Feri once in this case, stating that the act as described in the indictment was not a criminal offense under the laws at the time. However, such reasoning was insufficient for the appellate panel, which overturned the verdict and returned the case to the district court for reconsideration.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "legislation"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "5afe0e1a5facb26d6bbdcbaf8b8d20597e7edcd6",
+      "fingerprint": "c47eaaa7be19ed3e53fa722261ebd53111c6d645",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/vydatne-snezeni-muze-zkomplikovat-dopravu-o-vikendu-prijdou-mrazy/2911809",
+      "published_utc": "2026-12-07T06:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:52Z",
+      "title_raw": "Vydatné sněžení může zkomplikovat dopravu, o víkendu přijdou mrazy",
+      "lead_raw": "Praha - Česko od poloviny týdne čeká vydatné sněžení, které může zkomplikovat dopravu. Na horách napadne až 25 centimetrů nového sněhu, v úterý ráno a dopoledne se navíc místy může tvořit ledovka. Od...",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "d34c5ce2ddac6ab83acf0e6a25bf050bcb4353e9",
+      "fingerprint": "0ed251b13476de9b9876340ab842e41121f5b00f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/operace-vivaldi-svjatohirsku-pomohla-ohrozene-je-ale-ukrajinske-mesto-dal-380248",
+      "published_utc": "2026-12-07T06:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Operace Vivaldi Svjatohirsku pomohla, ohrožené je ale ukrajinské město dál",
+      "lead_raw": "Cesta do Svjatohirsku v Doněcké oblasti byla několik let velmi nebezpečná. Na jaře ukrajinské síly zahájily operaci Vivaldi. Zmařily tak ruský plán na zabrání města a postup ke Slovjansku ze severu. Svjatohirsk, v němž stojí známý pravoslavný klášter, je sice teď o něco bezpečnější, ale cesta po jediné přístupové trase je stále „hlídaná“ nepřátelskými drony.",
+      "title_en": "Operation Vivaldi helped Sviatohirsk, but the Ukrainian city remains at risk",
+      "lead_en": "The route to Sviatohirsk in the Donetsk region was very dangerous for several years. In the spring, Ukrainian forces launched Operation Vivaldi. They thwarted the Russian plan to capture the city and advance toward Sloviansk from the north. Sviatohirsk, home to a well-known Orthodox monastery, is now somewhat safer, but the route along the only access route is still \"guarded\" by enemy drones.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "4d18ae4f93caf7f932f06eac4e9ef197f3ac4fe4",
+      "fingerprint": "5ce6882ed940d54a3d447cfd6774a4e183f0aac4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-penta-nabidne-v-londyne-stovky-najemnich-bytu-stavba-prave-zacina-321080",
+      "published_utc": "2026-12-07T06:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Penta nabídne v Londýně stovky nájemních bytů. Stavba právě začíná",
+      "lead_raw": "Realitní divize skupiny Penta – Penta Real Estate – dál posiluje v Londýně. Tentokrát se pouští do nájemních bytů v projektu za miliardy. Jejím partnerem je přední britský developer Related Argent.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "b7b0463cb2e5705679a51bb7fdc685156f499c99",
+      "fingerprint": "10fa3311260014ab6545a9998e77bb72cdf3b46f",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/olomouc-archdiocese-publishes-prayers-victims-abuse-church-8904536",
+      "published_utc": "2026-12-07T05:58:00Z",
+      "collected_at_utc": "2026-12-07T07:49:58Z",
+      "title_raw": "Olomouc Archdiocese publishes prayers for victims of abuse in the Church",
+      "lead_raw": "Olomouc Archdiocese publishes prayers for victims of abuse in the Church",
+      "title_en": "Olomouc Archdiocese publishes prayers for victims of abuse in the Church",
+      "lead_en": "Olomouc Archdiocese publishes prayers for victims of abuse in the Church",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "f3668bc0ccfa454d2cde22f4c15418156728a482",
+      "fingerprint": "938836320b8ff57d76aa8d0ca7b50a805fc09a08",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czechia-and-vietnam-adopt-action-plan-strengthen-bilateral-cooperation-8904535",
+      "published_utc": "2026-12-07T05:56:00Z",
+      "collected_at_utc": "2026-12-07T07:49:58Z",
+      "title_raw": "Czechia and Vietnam adopt action plan to strengthen bilateral cooperation",
+      "lead_raw": "Czechia and Vietnam adopt action plan to strengthen bilateral cooperation",
+      "title_en": "Czechia and Vietnam adopt action plan to strengthen bilateral cooperation",
+      "lead_en": "Czechia and Vietnam adopt action plan to strengthen bilateral cooperation",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "60f7669d2d5505dd62611c051a5ac0e8513627c9",
+      "fingerprint": "e1917750f72c5f25651e90864ef276a51fa9befd",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/aukce-na-podporu-vetrne-energie-letos-nebudou-je-moc-drahe-vysvetluje-havlicek_2612070648_adn",
+      "published_utc": "2026-12-07T05:48:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Aukce na podporu větrné energie letos nebudou. ‚Je to moc drahé,‘ vysvětluje Havlíček",
+      "lead_raw": "Ministerstvo průmyslu a obchodu letos nevypíše aukci na podporu elektřiny z nových větrných elektráren. Českému rozhlasu to potvrdil šéf resortu Karel Havlíček z hnutí ANO.",
+      "title_en": "There will be no auctions supporting wind energy this year. 'It's too expensive,' explains Havlíček",
+      "lead_en": "The Ministry of Industry and Trade will not announce an auction this year to support electricity from new wind farms. This was confirmed to Czech Radio by the head of the ministry, Karel Havlíček from the ANO movement.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 12,
+        "economy": 0,
+        "domestic_politics": 10,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "wind_energy"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "wind_energy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "2ce74eb8ddf5d2c57f72dae068439482c238e452",
+      "fingerprint": "adb1d329cb8b915ed17ff89e083d85225df37ae3",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-v-mnoha-oblastech-rekl-babis-322326",
+      "published_utc": "2026-12-07T05:46:34Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Česko a Vietnam se dohodly na posílení spolupráce v mnoha oblastech, řekl Babiš",
+      "lead_raw": "Podle Andreje Babiše by vzájemný obchod mezi Vietnamem a Českem měl oproti loňsku výrazně posílit. Cílem cesty je mimo jiné vytvořit další příležitosti pro české firmy na vietnamském trhu.",
+      "title_en": "The Czech Republic and Vietnam have agreed to strengthen cooperation in many areas, Babiš said",
+      "lead_en": "According to Andrej Babiš, mutual trade between Vietnam and the Czech Republic should significantly strengthen compared to last year. The aim of the trip is, among other things, to create additional opportunities for Czech companies in the Vietnamese market.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "014e3d74dbbdb24879dee26915825df53f32d778",
+      "fingerprint": "5d00bd43fcb70cc97c868ab88d68feda953e1896",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/oslepl-a-od-te-doby-intenzivne-vnima-hudbu-senior-si-preje-od-jeziskovych_2612070644_aha",
+      "published_utc": "2026-12-07T05:44:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Oslepl a od té doby intenzivně vnímá hudbu. Senior si přeje od Ježíškových vnoučat koncert kapely Olympic",
+      "lead_raw": "Starší lidé mívají většinou skromná vánoční přání. Splnit jim je mohou i letos dárci díky projektu Českého rozhlasu Ježíškova vnoučata. Sen má i 62letý Zdeněk Mrázek z chráněného bydlení v Hodoníně. Před několika lety po vypití metanolem otráveného alkoholu oslepl a od té doby intenzivně vnímá hudbu. Teď by chtěl na koncert své oblíbené kapely Olympic. Přání mu vyplní agentura, která vystoupení Olympiců chystá v dubnu ve Zlíně.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "617a33d33bd7344116faf8b96af071893868d88c",
+      "fingerprint": "9eb1c6cf75c956c5560c55812b8a16ec78097d61",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-zatne-spd-ceske-armadni-mise-ano-mozna-bude-muset-pro-pomoc-za-opozici-322100",
+      "published_utc": "2026-12-07T05:40:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Zatne SPD české armádní mise? ANO možná bude muset pro pomoc za opozicí",
+      "lead_raw": "Nervozita kolem vyslání vojáků na zahraniční mise roste. Sněmovna kvůli SPD odložila hlasování o jejich dalším působení. V armádě se obávají, aby nemuseli být vojáci zcela staženi. Existuje ale i záchranný plán.",
+      "title_en": "Will SPD crack down on Czech military missions? ANO may have to seek help from the opposition",
+      "lead_en": "Nervousness around sending soldiers on foreign missions is growing. The Chamber of Deputies postponed the vote on their further deployment because of SPD. The army fears that soldiers might have to be completely withdrawn. However, there is also a rescue plan.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 24,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "coalition",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "0e892a3a82687d4bcdae0452258174cf4c4abb84",
+      "fingerprint": "8f0458ff9dab690739c2710feaf86b8db7ae7517",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/cestovani-v-anglii-otevrou-muzeum-kde-se-navstevnikum-snadno-obrati-zaludek-40611712",
+      "published_utc": "2026-12-07T05:37:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "V Anglii otevřou muzeum, kde se návštěvníkům snadno obrátí žaludek",
+      "lead_raw": "Sýr s živými larvami, smažené tarantule nebo šťáva z ovčích očí. Nejedná se o menu restaurace, která zoufale touží po michelinské hvězdě, ale jen malou ochutnávku toho, co nabídne návštěvníkům nové muzeum v anglickém hrabství Kent. Na jaře příštího roku tam otevře dočasná výstava osmdesáti jídel, která dokážou citlivějším lidem už jen na pohled obrátit žaludek. Ti odvážnější navíc budou moct některé speciality i ochutnat.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "819a978223abdaf5bb2382a1180eb666de9c6dcf",
+      "fingerprint": "e2012e1a2c00d393648e29e61435e82b9e025b23",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-zbrojari-zazivaji-zlate-casy-vzkvetajici-valecny-byznys-trha-rekordy-v-trzbach-40612337",
+      "published_utc": "2026-12-07T05:36:10Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Zbrojaři zažívají zlaté časy. Vzkvétající válečný byznys trhá rekordy v tržbách",
+      "lead_raw": "Krize a konflikty po celém světě pohánějí obchod se zbraněmi. Stovka největších světových výrobců zbraní v loňském roce opět dosáhla rekordních tržeb. Česká Czechoslovak Group (CSG) přitom byla nejrychleji rostoucí zbrojní firmou v Evropě. Vyplývá to z údajů, které v pondělí zveřejnil Stockholmský mezinárodní ústav pro výzkum míru (SIPRI).",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "5afaa6b561b241942dcc3c6bf75dfebedc09b083",
+      "fingerprint": "e2d672d4c5d5603d4355ca3f31e1c8b8f6c25d15",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/pocasi-cesko-predpoved-snih-dest.A261207_060650_domaci_pluh",
+      "published_utc": "2026-12-07T05:36:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Česko čeká týden plný změn. Sníh a déšť vystřídají o víkendu silnější mrazy",
+      "lead_raw": "Česko čeká proměnlivý týden, během kterého se vystřídají mrznoucí mlhy, sněžení i déšť. Zatímco v úterý a ve středu se teploty dostanou až ke čtyřem stupňům Celsia, v závěru týdne se začne ochlazovat. O víkendu pak meteorologové očekávají návrat výraznějších mrazů, které mohou při malé oblačnosti klesnout až k minus 14 stupňům.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "fb353b707c6d1df8bba5e22f6e194606b2f0ac4d",
+      "fingerprint": "b3f59fdf93ff2b6945692f2519295823b3d11f28",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cast-prodejcu-shanela-predvanocni-vypomoc-mesice-vydelek-brigadnikum-roste-380250",
+      "published_utc": "2026-12-07T05:30:00Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Část prodejců sháněla předvánoční výpomoc měsíce, výdělek brigádníkům roste",
+      "lead_raw": "Před Vánocemi roste zájem o brigádníky. Někteří prodejci je sháněli už od září. Největší poptávka je tradičně v prodejnách, ve skladech, dopravě a gastronomii. Hodinové sazby přitom dle analytiků za rok vzrostly o čtyři procenta. Přivýdělky jsou běžné napříč věkovými skupinami. Víc pracovníků potřebují koncem roku také kurýrní služby. Pozor by si měli dát lidé s více brigádami u jednoho zaměstnavatele. U dohod o provedení práce platí roční limit 300 odpracovaných hodin.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "876832e4990196f547c16d1af0ee359841c45e52",
+      "fingerprint": "015d78861ffc6c4d9ef67238e521d02eec68aa73",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-urady-v-australii-maji-podezreni-na-prvni-mistni-pripad-eboly-322325",
+      "published_utc": "2026-12-07T05:25:16Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Úřady v Austrálii mají podezření na první místní případ eboly",
+      "lead_raw": "U obyvatele australského státu Nový Jižní Wales se po nedávném návratu z Konga objevily příznaky odpovídající ebole. Úřady jej umístily do karantény, zda k nakažení skutečně došlo, dosud nepotvrdily.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "623c941a854d4b2b1890441a0b9e21bf461e7bc6",
+      "fingerprint": "98624f0897f46e48830625eaf671c8d02e07011e",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-a-vietnam-se-dohodly-na-posileni-spoluprace-v-mnoha-oblastech-uvedl-babis-380260",
+      "published_utc": "2026-12-07T05:24:15Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Česko a Vietnam se dohodly na posílení spolupráce v mnoha oblastech, uvedl Babiš",
+      "lead_raw": "Premiéři Česka a Vietnamu přijali akční plán partnerství obou zemí na roky 2027 až 2029. Po jednání s předsedou vietnamské vlády Le Minh Hungem to uvedl šéf české vlády Andrej Babiš (ANO). Plán podle něj počítá s posílením spolupráce v oblastech obchodu, dopravy, investic, bezpečnosti, obrany, vědy, výzkumu a vzdělávání. Babiš je na své první návštěvě této země.",
+      "title_en": "The Czech Republic and Vietnam have agreed to strengthen cooperation in many areas, Babiš stated",
+      "lead_en": "The prime ministers of the Czech Republic and Vietnam adopted an action plan for the partnership between the two countries for 2027 and 2029. This was stated by the Czech Prime Minister Andrej Babiš (ANO) after talks with Vietnamese Prime Minister Le Minh Hung. According to him, the plan includes strengthening cooperation in the areas of trade, transport, investment, security, defense, science, research, and education. Babiš is on his first visit to this country.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 19,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "637648aca85c69610d6bbc3ecf670b977b147672",
+      "fingerprint": "8016a4d22581ec78de7abe4d1e2f3f13ad45da1e",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-volby-v-severnim-kypru-vyhrala-opozice-usilujici-o-znovusjednoceni-ostrova-322324",
+      "published_utc": "2026-12-07T05:24:02Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Volby v Severním Kypru vyhrála opozice usilující o znovusjednocení ostrova",
+      "lead_raw": "Volby v Severokyperské turecké republice vyhrála strana, která prosazuje znovusjednocení. Zlepšují se tím vyhlídky na obnovení jednání o rozděleném ostrově.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "dca180fdee1d95b8bc9ba2cfd61636b19af0f883",
+      "fingerprint": "b3835edcabc525d63db546c586669981bcca0766",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vari-uklizi-a-uci-se-hospodarit-s-penezi-stredoskolaci-z-detskeho-domova-se_2612070622_aha",
+      "published_utc": "2026-12-07T05:22:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Vaří, uklízí a učí se hospodařit s penězi. Středoškoláci z dětského domova se připravují na dospělost",
+      "lead_raw": "Sami si vaří, uklízí a musí si vystačit s přidělenými penězi. Dva středoškoláci z dětského domova v Jemnici se učí samostatnosti ve cvičném bytě. Připravují se tím na svůj dospělý život.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "394b0a423ca1d54434c90745182cda10c54c5657",
+      "fingerprint": "0b5fa7cf6e9c57b82d6a868533ec39be28dd4817",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-cesko-a-vietnam-maji-akcni-plan-40612336",
+      "published_utc": "2026-12-07T05:20:15Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Česko a Vietnam mají akční plán partnerství, oznámil Babiš",
+      "lead_raw": "Premiéři Česka a Vietnamu přijali v pondělí akční plán partnerství na roky 2027 až 2029, řekl po jednání se svým vietnamským protějškem Le Ming Hungem ministerský předseda Andrej Babiš. Projekt počítá s posílením spolupráce v oblastech obchodu, dopravy, investic, bezpečnosti, obrany, vědy, výzkumu a vzdělávání.",
+      "title_en": "The Czech Republic and Vietnam have a partnership action plan, Babiš announced",
+      "lead_en": "The prime ministers of the Czech Republic and Vietnam adopted the partnership action plan for 2027 to 2029 on Monday, said Prime Minister Andrej Babiš after talks with his Vietnamese counterpart Le Ming Hung. The project aims to strengthen cooperation in the areas of trade, transport, investment, security, defense, science, research, and education.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "dd459d291a28f5ce78cb58cf5c392acb04b40619",
+      "fingerprint": "cd468effdec13c8aeb1cd49d918d2190f08135d8",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vedet-kde-je-kryt-a-mit-zasoby-estonsko-se-pripravuje-na-valku-322248",
+      "published_utc": "2026-12-07T05:20:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Vědět, kde je kryt, a mít zásoby. Estonsko se připravuje na válku",
+      "lead_raw": "Pobaltská země posiluje obranu na hranici s Ruskem a na potenciální konflikt připravuje i zbytek společnosti. Hasiči trénují vyprošťování z trosek, úřady hledají vhodné kryty a obyvatelé mají být schopni přežít týden bez pomoci.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "d4270509a1477820adb6b747f1b91b110f840aa2",
+      "fingerprint": "e169a8708439510c79f44deaa288217c1d62e209",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zdravi-co-se-deje-s-ledvinami-kdyz-casto-pijete-kolu-40611768",
+      "published_utc": "2026-12-07T05:10:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Co se děje s ledvinami, když často pijete kolu",
+      "lead_raw": "Tmavé kolové nápoje patří k nejčastěji konzumovaným baleným nápojům. Pokud je však pijeme v nadměrném množství, mohou mít dlouhodobé negativní důsledky pro zdraví ledvin. Zatímco občasná sklenice koly pravděpodobně žádnou újmu nezpůsobí, její pravidelná konzumace může ledviny zatěžovat kvůli obsahu kyseliny fosforečné, kukuřičného sirupu s vysokým obsahem fruktózy a kofeinu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "9ecbb33866149011964cfd045e9c955c465449ef",
+      "fingerprint": "812f11f9efa89913ef0f56eeac7a3a56f16d30e9",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/veda-skoly-cloveka-a-morskou-sasanku-spojuje-prekvapive-evolucni-dedictvi-ukazuje-studie-40611958",
+      "published_utc": "2026-12-07T05:03:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Člověka a mořskou sasanku spojuje překvapivé evoluční dědictví, ukazuje studie",
+      "lead_raw": "Na první pohled se může zdát, že člověk a mořská sasanka toho mnoho společného nemají. Jejich embryonální vývoj však spojují genetické mechanismy, které se podílejí na utváření základního uspořádání těla. Nový výzkum českých vědců naznačuje, že tyto mechanismy mají společné evoluční kořeny sahající až k dávným předkům dnešních živočichů.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "21d386dddef0e53bf10ef4da351c79b710a47931",
+      "fingerprint": "de2cf7b59cafd0cef66da33210dafc47299000a9",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/jeden-email-20-minut-a-falesny-pribeh-novinarky-se-infiltrovaly-mezi-pedofily_2612070600_jkd",
+      "published_utc": "2026-12-07T05:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Jeden email, 20 minut a falešný příběh. Novinářky se infiltrovaly mezi pedofily, důkazy daly policii",
+      "lead_raw": "Tajná říše Pedonie. Novinářky serveru Page Not Found se dostaly na fórum, kde se sdílí dětské porno.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "4bce019b3bddae6dd9e9301ea649611357752d8a",
+      "fingerprint": "aac7b819ce1430b2fa079b9706dcf3d3aa16dc7e",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/situace-je-porad-mizerna-rika-hydrolog-v-husinecke-nadrzi-zacala-v-soucasnem_2612070600_aha",
+      "published_utc": "2026-12-07T05:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Situace je pořád mizerná, říká hydrolog. V husinecké nádrži začala v současném počasí znovu ubývat voda",
+      "lead_raw": "Necelé dva metry vody doposud přibyly díky listopadovým dešťům v nádrži Husinec na Prachaticku. Situace se v době extrémního sucha mírně zlepšila i na dalších jihočeských přehradách. Důvod k větší radosti přesto není. Voda v nich při současném počasí opět začíná ubývat.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "051f54c64531a5b99bf210ea92dbbb47c5a80f3a",
+      "fingerprint": "7cd638c74e161bc2272113766e11920c698ba94c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pojistovny-zacaly-oznacovat-kde-stoji-o-nove-lekare-muze-to-zlepsit-dostupnost-pece-380252",
+      "published_utc": "2026-12-07T05:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Pojišťovny začaly označovat, kde stojí o nové lékaře. Může to zlepšit dostupnost péče",
+      "lead_raw": "Pojišťovny podle nové legislativy začaly konkrétně označovat lokality, kde nabízejí smlouvy novým lékařům, a to až na úroveň spádových měst. Tam, kde je síť dostatečně hustá – obvykle ve velkých městech – nové ordinace neotevřou. Jde o další snahu o zajištění dostupnější zdravotní péče v regionech. V každoročních zprávách také pojišťovny zveřejňují, kolik ambulantních lékařů v jaké odbornosti ubylo. Často chybí praktici a zubaři. Informace o vývoji kapacit péče budou muset pojišťovny aktualizovat alespoň jednou ročně.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "ac626a0f840c81862d820878f61a08196caaf35e",
+      "fingerprint": "b8fb53bcd0c209d57f863171ccdc6cb7e19508b3",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-statni-fond-audiovize-klempir-rozanek-rozhovor-322321",
+      "published_utc": "2026-12-07T05:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Stát na filmu vydělává. Nikdo nechápe, proč se Klempíř staví na zadní",
+      "lead_raw": "Ministr kultury Oto Klempíř se dostal do sporu se šéfkou Státního fondu audiovize. Tu naopak podpořili odborníci. Podle nich kvůli Klempířovi hrozí Česku odchod zahraničních filmových štábů a odliv investic v řádu miliard korun.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 2,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "c89eb94ad03accebfe9035b7588ca65c723ebb5c",
+      "fingerprint": "a1437fa936becf1115e5d7cddf5b575823005566",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/feri-muze-znovu-skoncit-za-mrizemi-soud-otevrel-druhou-vetev-kauzy.A261204_160441_domaci_stvo",
+      "published_utc": "2026-12-07T05:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Feri může znovu skončit za mřížemi. Soud otevřel druhou větev kauzy",
+      "lead_raw": "Soud bude v pondělí opět projednávat případ bývalého poslance Dominika Feriho. Státní zástupkyně ho viní ze znásilnění mladistvé. Feri si měl přes její nesouhlas při původně souhlasném styku sundat prezervativ. Původní osvobozující rozsudek v září zrušil odvolací senát.",
+      "title_en": "Feri may end up behind bars again. The court has opened the second branch of the case",
+      "lead_en": "The court will reconsider the case of former MP Dominik Feri on Monday. The prosecutor accuses him of raping a minor. Despite her objections, Feri allegedly removed his condom during the originally consensual intercourse. The original acquittal was overturned by the appeals panel in September.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "006436c8b1e7dab84468484eae38f538804e0c6e",
+      "fingerprint": "6ec6061ffacc9237e574809e722a8e214c80b6d5",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/polcak-dozimetr-kauza-hlubucek-redl-soud.A261204_160349_domaci_mul",
+      "published_utc": "2026-12-07T05:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Kauza Dozimetr opět u soudu, svědčit bude bývalý europoslanec Polčák",
+      "lead_raw": "V pondělí se k Obvodnímu soudu pro Prahu 9 vrátí kauza Dozimetr, vypovídat má Stanislav Polčák (STAN). Bývalý europoslanec bude u soudu v roli svědka. Opakovaně na sebe upozornil blízkým vztahem s hlavním obžalovaným celého případu – lobbistou Michalem Redlem.",
+      "title_en": "The Dozimetr case back in court, former MEP Polčák will testify",
+      "lead_en": "On Monday, the Dozimetr case will return to the District Court for Prague 9, with Stanislav Polčák (STAN) expected to testify. The former MEP will serve as a witness in court. He repeatedly drew attention due to his close relationship with the main defendant in the entire case – lobbyist Michal Redl.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "296782d986b5f37e53f58fb7eaa6aed39b8dd617",
+      "fingerprint": "f2e7d83d567fdb76dc43d7c9844a9f1ccc120219",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/krimi-obvineny-z-brutalni-sikany-novacka-v-zatci-zustava-vojakem-armada-odmita-verzi-o-prijimacim-ritualu-40612134",
+      "published_utc": "2026-12-07T04:59:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Obviněný z brutální šikany nováčka v Žatci zůstává vojákem. Armáda odmítá verzi o přijímacím rituálu",
+      "lead_raw": "Jeden ze dvou mužů obviněných v případu brutální šikany vojáka v žatecké posádce nadále zůstává v armádě. Velení jej zařadilo do dispozice. Podle dosavadních poznatků armády se nejednalo o přijímací rituál a nadřízení obviněných nepochybili. Vojenská policie letos podle zjištění Novinek prověřovala nejvíce podezření na šikanu za posledních šest let.",
+      "title_en": "Accused of brutal bullying of a newcomer in Žatec, he remains a soldier. The army rejects the version about the recruitment ritual",
+      "lead_en": "One of the two men accused in the case of brutal bullying of a soldier in the Žatec garrison remains in the army. The command placed him at his disposal. According to the army's current knowledge, it was not a recruitment ritual, and the superiors of the accused did not make mistakes. According to Novinky's findings, the military police investigated the most suspicions of bullying in the last six years this year.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "22842098276a7b7b2cf69a35395139655bc9487a",
+      "fingerprint": "f87c864a6409b1dacf5dd00bebbc2b155788ee15",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-problem-se-superdavkou-muze-za-to-jurecka-juchelka-nebo-oba-dva-322201",
+      "published_utc": "2026-12-07T04:59:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Superdávka měla usnadnit životy statisícům lidí. Proč dělá pravý opak?",
+      "lead_raw": "Superdávka měla být milníkem v dějinách českého sociálního státu. Cílem bylo zjednodušit nepřehledný systém vyplácení sociálních dávek a ulehčit život žadatelům. Výsledkem je v řadě případů pravý opak. Proč? A kdo za to může?",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "26d78832c01aa4681b61fb5891dc8536707dbf72",
+      "fingerprint": "3109aba2022159e2e511fedbac1f16dc7da833f6",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-projevy-ruttemu-pisi-nejspis-nemecti-zbrojari-prohlasil-fico-40612268",
+      "published_utc": "2026-12-07T04:50:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Projevy Ruttemu píší nejspíš němečtí zbrojaři, prohlásil Fico",
+      "lead_raw": "Slovenský premiér Robert Fico ostře kritizoval nedávný projev generálního tajemníka Severoatlantické aliance Marka Rutteho, v němž šéf NATO řekl, že země Aliance by se měly připravit na válku. Předseda slovenské vlády obvinil šéfa NATO, že mu projevy píší němečtí zbrojaři.",
+      "title_en": "Rutte's speeches are most likely written by German arms manufacturers, Fico declared",
+      "lead_en": "Slovak Prime Minister Robert Fico sharply criticized a recent speech by NATO Secretary General Mark Rutte, in which the NATO chief said that NATO countries should prepare for war. The Slovak prime minister accused the NATO chief of having German arms manufacturers write his speeches.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "85ca1741dfb9823004640a439b52d1904c982773",
+      "fingerprint": "aff275ce858904275c5042251f11ef2d8ec14358",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/pocasi-snih-dest-i-ledovka-cesko-ceka-zmena-pocasi-40612308",
+      "published_utc": "2026-12-07T04:45:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Sníh, déšť i ledovka. Česko čeká změna počasí",
+      "lead_raw": "Nový týden přinese změnu počasí. Po poměrně jednotvárném týdnu, kdy bylo většinou v nížinách pod nulou a pošmourno, přijde pořádnější sněžení, ale také déšť a nebezpečná ledovka. Padat mohou na některých místech v průběhu týdne srážky všech druhů.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "d8484db3c77a6e58ce49a49e0b187fe4f2aeb9cc",
+      "fingerprint": "49c8e4c9574f115b1b4b694fcc70d0eba55fb329",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-charkov-a-kryvyj-rih-celily-rozsahlemu-ruskemu-dronovemu-utoku-40612335",
+      "published_utc": "2026-12-07T04:43:35Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Charkov a Kryvyj Rih čelily rozsáhlému ruskému dronovému útoku",
+      "lead_raw": "Ruské síly v noci na pondělí podnikly rozsáhlý letecký úder na Charkov a Kryvyj Rih, průmyslové město na jižní Ukrajině v Dněpropetrovské oblasti. Mimo jiné je Kryvyj Rih rodištěm ukrajinského prezidenta Volodymyra Zelenského. První informace hovoří o jednom mrtvém a šesti zraněných. Počty se mohou ale měnit, upozorňuje deník Ukrajinska pravda.",
+      "title_en": "Kharkiv and Kryvyi Rih faced a large-scale Russian drone attack",
+      "lead_en": "Russian forces carried out a large-scale airstrike on Kharkiv and Kryvyi Rih, an industrial city in southern Ukraine in the Dnipropetrovsk region, during the night into Monday. Among other things, Kryvyi Rih is the birthplace of Ukrainian President Volodymyr Zelensky. Initial reports mention one dead and six injured. However, the numbers may change, warns the newspaper Ukrainska Pravda.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 3,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "34aa23290dedec61f5648f973568ee80cc5df930",
+      "fingerprint": "5e0762bfc795c456df81c48b1eefd68a2b2f4a57",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/australske-urady-maji-podezreni-na-prvni-pripad-eboly-v-zemi-380259",
+      "published_utc": "2026-12-07T04:39:42Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Australské úřady mají podezření na první případ eboly v zemi",
+      "lead_raw": "Australské úřady izolovaly místního rezidenta kvůli podezření na první případ eboly v zemi. Obyvatel státu Nový Jižní Wales při letu z Konga neměl příznaky a nebyl infekční, informovala v noci na pondělí agentura Reuters.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "25deb80d8f9e67b5b511f6b8e8a0b51a5c6703df",
+      "fingerprint": "6e00a4e2a886d2c9198d07f1db719a8b34d1c145",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/konice-v-rukou-arboristu-mesto-se-rozhodlo-pokacet-desitky-stromu-a-keru-kvuli_2612070535_aha",
+      "published_utc": "2026-12-07T04:35:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Konice v rukou arboristů. Město se rozhodlo pokácet desítky stromů a keřů, kvůli stáří nebo třeba nemoci",
+      "lead_raw": "Arboristé kácí v těchto dnech v Konici na Prostějovsku a jejích městských částech desítky stromů a keřů. Jedná se o dřeviny, které vyhodnotili jako staré a nemocné. Některé také rostou na nevhodných místech, třeba před bytovkami nebo u pomníků. Vedení města místo nich nechá vysadit jiné.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "0c370c21e7b6c19a87615143ffeb86f0375ad680",
+      "fingerprint": "59e7a74858cbac1e79c53620a35aff06fd36a6fc",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-realitni-skupina-csb-je-pod-tlakem-kvuli-kauze-betfin-322236",
+      "published_utc": "2026-12-07T04:30:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Realitní skupina ČSB je pod tlakem kvůli kauze Betfin",
+      "lead_raw": "Skupina Československá bytová čelí důsledkům spolupráce s Michalem Nebenführem, jednou z hlavních postav kauzy kryptoměnového kasina Betfin. Skupina svěřila Nebenführovým firmám část peněz. Nebenführ je kvůli Betfinu ve vazbě.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "c732eca98c02bbc57368e44d0d792f2aef30d53d",
+      "fingerprint": "acea1a4605a1b0a3bd9fa8e547308c7cf1fe1042",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/nejdrivejsi-zapad-slunce-prosinec-zimni-slunovrat-nejkratsi-den.A261203_115443_domaci_vanky",
+      "published_utc": "2026-12-07T04:30:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Slunce tento týden zapadá nejdřív v celém roce. Nejkratší den přijde později",
+      "lead_raw": "Odpolední tma v těchto dnech vrcholí. Ranní odchody do školy a práce i odpolední návraty jsou často ve tmě. Slunce tento týden zapadá nejdříve z celého roku. V Ostravě už ve tři čtvrtě na čtyři, v Praze minutu před čtvrtou, na samém západě Čech pak osm minut po čtvrté. Nejsou to však nejkratší dny co se světla týká. Ty nastanou o více než týden později, během zimního slunovratu 21. prosince.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "6198cb3eeeed3c82f51ed1eaccce41c5340029fd",
+      "fingerprint": "13364c7495f8314e34ae6b7029ed1decf2bd1a72",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-se-zlobi-pozvanku-na-summit-g20-v-miami-dostal-putin-ukrajina-ne-40612334",
+      "published_utc": "2026-12-07T04:23:22Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Zelenskyj se zlobí: Pozvánku na summit G20 v Miami dostal Putin, Ukrajina ne",
+      "lead_raw": "Pozval Putina a mě nepozval. Proč? ptá se ukrajinský prezident Volodymyr Zelenskyj v reakci na to, že od amerického prezidenta Donalda Trumpa neobdržel pozvánku na nadcházející summit skupiny G20 v Miami. Ukrajinská hlava státu neskrývala rozčarování nad Trumpovým postupem a tvrdí, že Washington ustoupil Moskvě ve snaze zajistit ruskou účast.",
+      "title_en": "Zelensky is angry: Putin received an invitation to the G20 summit in Miami, Ukraine did not",
+      "lead_en": "He invited Putin and did not invite me. Why? asks Ukrainian President Volodymyr Zelenskyy in response to not receiving an invitation from U.S. President Donald Trump to the upcoming G20 summit in Miami. The Ukrainian head of state did not hide her disappointment with Trump's approach and claims that Washington yielded to Moscow in an effort to secure Russian participation.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "6f542b6216b33cd1b188376d8ade8242f56f3e59",
+      "fingerprint": "e494190ca03fef1b19ac9912ca7e0ae39007b8bc",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/kultura-hudba-ales-brichta-a-protheus-uctili-jiriho-schelingera-zpivaji-jeho-hit-40612280",
+      "published_utc": "2026-12-07T04:20:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Aleš Brichta a Protheus uctili Jiřího Schelingera. Zpívají jeho hit",
+      "lead_raw": "Zpěváci Aleš Brichta a Protheus mají stejného oblíbence. Je jím zesnulý zpěvák Jiří Schelinger. Oba mu nyní skládají hold. Vznikla nová verze slavné písně Jsem prý blázen jen, tentokrát jako duet. Videoklip k ní natočila režisérka Marie Grossu. Použity v něm byly raritní snímky Jiřího Schelingera od fotografa Otty Dlaboly.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "95d9c992a3e30a0159c4833167431b4bce0089f6",
+      "fingerprint": "9b9af77c5afe377c9e56215c0d7104bcb307a7aa",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/koktejl-zlodej-zkousel-chytre-bryle-ale-vratil-falesne-omylem-aktivoval-nahravani-na-telefon-40611473",
+      "published_utc": "2026-12-07T04:06:00Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Zloděj zkoušel chytré brýle, ale vrátil falešné. Omylem aktivoval nahrávání na telefon",
+      "lead_raw": "Velmi neopatrně si počínal mladý muž, který u optika v Kanadě ukradl chytré brýle značky Ray-Ban vybavené technologií společnosti Meta. Zloděj při zkoušení u zrcadla nevědomky aktivoval funkci video a nahrál svůj obličej do spárovaného záznamového zařízení.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "0f12b7315ecc58f0eb07f190fa8fc0dbde5ad166",
+      "fingerprint": "59d61e363403a1dbfc5291d37b884ef7032bc50d",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/top-09-se-nechysta-zavrit-kram-sloucenim-s-ods-nic-neziskala-je-pro-ni_2612070500_jgr",
+      "published_utc": "2026-12-07T04:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "TOP 09 se nechystá ‚zavřít krám‘. Sloučením s ODS by nic nezískala, je pro ni výhodnější být nevěstou",
+      "lead_raw": "S proběhlými volbami byli spokojeni, dlouho ale v centrále TOP 09 dobrá nálada nevydržela, rány přišly od přirozených spojenců. Po jihomoravské lidovecké „zradě“ jim mandle nadzvedl i návrh ODS na sloučení. Špičky TOP 09 ujišťují, že rezignace na vlastní existenci u strany nehrozí, dál ale pokračují v přetváření do partaje, jež je partnerem pro všechny, kteří již nevidí budoucnost v sólo postupu.",
+      "title_en": "TOP 09 is not planning to 'close the shop.' Merging with ODS would gain nothing; it is more advantageous for them to be a bride.",
+      "lead_en": "They were satisfied with the elections, but the good mood at TOP 09 headquarters did not last long; blows came from natural allies. After the South Moravian Christian Democrat \"betrayal,\" the ODS proposal for a merger also raised their minds. Top TOP 09 leaders assure that giving up their own existence is not imminent, but they continue reshaping into a party that is a partner for all those who no longer see a future in solo progress.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "elections",
+          "political_parties"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:59Z"
+    },
+    {
+      "id": "47c8dea5938cf360fcbba2ba547b0813cc015166",
+      "fingerprint": "bcd8d6cd1fe096c3bd2fb755515b0cc2d0bd6424",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/nizsi-uroda-a-extremni-sucho-za-bramborovy-salat-si-cesi-letos-nejspis-priplati_2612070500_bod",
+      "published_utc": "2026-12-07T04:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:51Z",
+      "title_raw": "Nižší úroda a extrémní sucho. Za bramborový salát si Češi letos nejspíš připlatí",
+      "lead_raw": "Za letošní vánoční bramborový salát si lidé nejspíš připlatí. Zemědělci po celé Evropě včetně Česka měli totiž výrazně nižší úrodu brambor. Hlavním důvodem podle nich bylo extrémní sucho. Ve středních Čechách pěstují brambory kupříkladu v Semicích na Nymbursku.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "a5acb0ce8be78b0c01eaf43d1458b05380262169",
+      "fingerprint": "84ff35b320336b2aa70d73d089acaace26042fe4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-deset-let-mimo-statistiky-stat-prehlizel-extremni-prasnost-u-dolu-cez-322165",
+      "published_utc": "2026-12-07T04:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Stát rezignoval na kontroly těžařů z ČEZu. Data o imisích dekádu lhala",
+      "lead_raw": "Léta úřady tvrdily, že nejhorší vzduch, co se týče prašnosti, je na Karvinsku. Nebyla to pravda. Do oficiálních statistik se totiž nedostaly údaje z okolí dolu Bílina. Data mizela v bludišti úřadů a nikdo alarmující stav neřešil.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "eedcdd0e22b454bd193df5f4c69aad0ff7477398",
+      "fingerprint": "d07f977c7fb13e64a06b93f73aafbad80a59c01a",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-scientists-study-toxic-soil-contamination-caused-war-ukraine-8904262",
+      "published_utc": "2026-12-07T00:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:58Z",
+      "title_raw": "Czech scientists study toxic soil contamination caused by the war in Ukraine",
+      "lead_raw": "The war in Ukraine is destroying homes and infrastructure, but it is also leaving behind environmental damage that could last long after the fighting ends. Czech scientists are now studying soil contaminated by explosives and other toxic substances from ammunition and looking into ways to clean it up.",
+      "title_en": "Czech scientists study toxic soil contamination caused by the war in Ukraine",
+      "lead_en": "The war in Ukraine is destroying homes and infrastructure, but it is also leaving behind environmental damage that could last long after the fighting ends. Czech scientists are now studying soil contaminated by explosives and other toxic substances from ammunition and looking into ways to clean it up.",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "603767a69f6a931f8ed3db06da94436ac24a1435",
+      "fingerprint": "850ce421073fdd19272e6716cc419906753bb90d",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/klempir-probere-se-slamovou-pobidky-ministr-zada-vysvetleni-dosavadniho-postupu/2911785",
+      "published_utc": "2026-12-06T23:08:00Z",
+      "collected_at_utc": "2026-12-07T07:49:52Z",
+      "title_raw": "Klempíř probere se Slámovou pobídky, ministr žádá vysvětlení dosavadního postupu",
+      "lead_raw": "Praha - O filmových pobídkách budou dnes jednat ministr kultury Oto Klempíř (za Motoristy) a ředitelka Státního fondu audiovize (SFA) Veronika Slámová. Ministr si ji na dnešek předvolal kvůli zastavení...",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 3,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "46758859dff0d6e095c4e7fba0d23221b32b7ef5",
+      "fingerprint": "46f0a8ec91f33217be8c674414df8bb1361c8f74",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/soud-se-vrati-k-pripadu-byvaleho-poslance-feriho-obzalovaneho-ze-znasilneni/2911784",
+      "published_utc": "2026-12-06T23:08:00Z",
+      "collected_at_utc": "2026-12-07T07:49:52Z",
+      "title_raw": "Soud se vrátí k případu bývalého poslance Feriho obžalovaného ze znásilnění",
+      "lead_raw": "Praha - Obvodní soud pro Prahu 3 se dnes vrátí k případu bývalého poslance Dominika Feriho, který čelí obžalobě ze znásilnění tehdy sedmnáctileté dívky. Původně ho osvobodil, rozsudek ale zrušil odvolací...",
+      "title_en": "The court will return to the case of former MP Feri, accused of rape",
+      "lead_en": "Prague - The District Court for Prague 3 will return today to the case of former MP Dominik Feri, who faces charges of raping a then seventeen-year-old girl. He was originally acquitted, but the verdict was overturned by the appeal...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:59Z"
+    },
+    {
+      "id": "c4fcf492e9f44bb9d817b7bcfdc2b0a3fb9aee93",
+      "fingerprint": "23b6e6c5fa9f71a61ba3f5c13b2e82fdc0138edb",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/odvolaci-soud-rozhodne-v-kauze-privatizace-tezebni-spolecnosti-mus/2911781",
+      "published_utc": "2026-12-06T23:07:00Z",
+      "collected_at_utc": "2026-12-07T07:49:52Z",
+      "title_raw": "Odvolací soud rozhodne v kauze privatizace těžební společnosti MUS",
+      "lead_raw": "Praha - Odvolací soud dnes rozhodne v kauze ovládnutí a privatizace Mostecké uhelné společnosti (MUS). Nepravomocný rozsudek poslal někdejší manažery těžební společnosti Antonia Koláčka a Oldřicha Klimeckého...",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "not_relevant",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [],
+      "relevant": false,
+      "primary_topic": null,
+      "classification_version": 5
+    },
+    {
+      "id": "6a6d357658042fc768d82beade4d98269945b4b6",
+      "fingerprint": "11e6f3bd5e4381ed18235952b2d614d30d748a9b",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/csu-zverejni-rijnove-vysledky-stavebnictvi-prumyslu-a-zahranicniho-obchodu/2911782",
+      "published_utc": "2026-12-06T23:07:00Z",
+      "collected_at_utc": "2026-12-07T07:49:52Z",
+      "title_raw": "ČSÚ zveřejní říjnové výsledky stavebnictví, průmyslu a zahraničního obchodu",
+      "lead_raw": "Praha - Český statistický úřad (ČSÚ) dnes bude informovat o tom, jak se v říjnu dařilo domácímu průmyslu, stavebnictví a zahraničnímu obchodu. V září průmyslová i stavební výroba v Česku meziročně vzrostly,...",
+      "title_en": "The Czech Statistical Office will publish the October results for construction, industry, and foreign trade",
+      "lead_en": "Prague - The Czech Statistical Office (ČSÚ) will report today on how domestic industry, construction, and foreign trade performed in October. In September, industrial and construction production in the Czech Republic increased year-on-year,...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "international_trade"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "international_trade",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:59Z"
+    },
     {
       "id": "ca43606d8e0129ab543159dfc9c1e2e365f2034a",
       "fingerprint": "ade1cbd408cf5c50b590dedfe3e3c681ddeefb22",
@@ -341,14 +5178,14 @@
     },
     {
       "id": "7f98b4f7530c19f6e7ab3617c997686143c907a3",
-      "fingerprint": "3cd01855689f6018ca1a152c877aaa664490d83c",
+      "fingerprint": "7f207bc99cb12b0990127d1a078521b33c94d1f2",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/americkou-stihacku-chybne-zameril-jiny-americky-letoun-pripustili-podle-medii-vojaci-380258",
       "published_utc": "2026-12-06T22:47:02Z",
-      "collected_at_utc": "2026-12-06T23:59:16Z",
-      "title_raw": "Americkou stíhačku chybně zaměřil jiný americký letoun, připustili podle médií vojáci",
-      "lead_raw": "Americká stíhačka F-16, která se v pátek zřítila u Hormuzského průlivu, se omylem stala terčem jiného amerického letounu. Podle tiskových agentur to připustili američtí vojáci. Pilot stíhačky se katapultoval a je v dobrém stavu, uvedlo regionální velitelství amerických sil (CENTCOM). Pentagon přestal používat výraz „přátelská palba“ pro případy střelby do vlastních řad, upozornila agentura AP.",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Americkou stíhačku chybně zaměřil jiný americký letoun, připustili vojáci",
+      "lead_raw": "Americká stíhačka F-16, která se v pátek zřítila u Hormuzského průlivu, se omylem stala terčem jiného amerického letounu. Podle tiskových agentur to připustili američtí vojáci. Pilot stíhačky se katapultoval a je v dobrém stavu, uvedlo regionální velitelství amerických sil (CENTCOM). Pentagon přestal používat výraz „friendly fire“ (přátelská palba) pro případy střelby do vlastních řad, upozornila agentura AP.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "not_relevant",

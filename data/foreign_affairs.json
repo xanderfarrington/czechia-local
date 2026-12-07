@@ -1,9 +1,605 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-06T23:59:22Z",
-  "count": 51,
+  "updated_at_utc": "2026-12-07T07:49:59Z",
+  "count": 54,
   "articles": [
+    {
+      "id": "08dbf3950287743b0821e4555becad916ad3dc81",
+      "fingerprint": "b01ead67b386123ebc2e1c67df1b7a58e3a53899",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-slozitejsi-nez-ukrajina-trhy-uz-neveri-ze-se-hormuz-uklidni-rika-sef-e-on-322156",
+      "published_utc": "2026-12-07T07:40:00Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Složitější než Ukrajina. Trhy už nevěří, že se Hormuz uklidní, říká šéf E.ON",
+      "lead_raw": "Ceny energií na trhu už vlastně nepočítají s tím, že by se konflikt na Blízkém východě měl brzy urovnat. „Pokud se konflikt nevyřeší, krize se bude prohlubovat, protože setrvačnost dopadu cen je dlouhá,“ upozorňuje šéf E.ON.",
+      "title_en": "More complicated than Ukraine. Markets no longer believe Hormuz will calm down, says E.ON chief",
+      "lead_en": "Energy prices on the market no longer really expect the conflict in the Middle East to settle soon. \"If the conflict is not resolved, the crisis will deepen because the inertia of the price impact is long,\" warns the head of E.ON.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "energy_prices"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "8f3a2c8c346daef6c2d327deec8c67bb5cc01f36",
+      "fingerprint": "5a5bcba215e84742bbde25b088fba0e3332b362a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pracoviste-odhaluje-padelane-doklady-deset-let-narazi-i-na-kuriozity-380246",
+      "published_utc": "2026-12-07T07:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Pracoviště odhaluje padělané doklady deset let, naráží i na kuriozity",
+      "lead_raw": "Už deset let funguje v Česku unikátní pracoviště, které se zabývá kontrolou dokladů a odhalováním jejich padělků. „Zatímco na mezinárodních letištích najdeme zejména (padělané) cestovní doklady, ve vnitrozemí se jedná hlavně o řidičské průkazy,“ popsal mluvčí Ředitelství služby cizinecké policie Josef Urban. Každoročně policisté nebo úředníci odhalí přibližně 1500 padělaných dokladů. Mezi nimi jsou i kuriozity, třeba smyšlené doklady jako řidičské oprávnění státu Evropská Unie, diplomatický pas Antarktidy či průkaz obsluhy motorových vozíků.",
+      "title_en": "The workplace has been uncovering forged documents for ten years, even encountering curiosities",
+      "lead_en": "For ten years now, a unique workplace in the Czech Republic has been operating that deals with document checks and detects their forgeries. \"While international airports mainly contain (forged) travel documents, inland these are mainly driver's licenses,\" described Josef Urban, spokesperson for the Directorate of the Foreign Police Service. Every year, police officers or officials detect approximately 1,500 forged documents. Among them are curiosities, such as fictitious documents such as a European Union driving license, an Antarctic diplomatic passport, or a motor vehicle operator license.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "e170f265ebb48d3e759c976cde89288df153cc17",
+      "fingerprint": "c490096571ac2207f8c000b03e1d79a541286bde",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-valka-charkov-boje.A261207_063007_zahranicni_pluh",
+      "published_utc": "2026-12-07T06:50:00Z",
+      "collected_at_utc": "2026-12-07T07:49:56Z",
+      "title_raw": "Při ruském útoku na Kryvyj Rih zemřel člověk, v Charkově jsou ranění",
+      "lead_raw": "Ruské útoky na průmyslové ukrajinské město Kryvyj Rih, což je rodiště ukrajinského prezidenta Volodymyra Zelenského, si vyžádaly jeden lidský život a dalších šest lidí zranily. Na komunikační platformě Telegram to v pondělí uvedl náčelník městské vojenské správy Oleksandr Vilkul. Ruské ministerstvo obrany tvrdí, že v Kryvém Rihu útočilo na zařízení, v němž se opravují vojenská plavidla. Moskva také bez podrobností informovala o likvidaci desítek ukrajinských dronů nad ruským územím, nad polostrovem Krym a nad Černým mořem.",
+      "title_en": "A person died in a Russian attack on Kryvyi Rih, and there are wounded in Kharkiv",
+      "lead_en": "Russian attacks on the industrial Ukrainian city of Kryvyi Rih, the birthplace of Ukrainian President Volodymyr Zelensky, claimed one human life and injured six others. This was stated on Monday on the communication platform Telegram by the head of the city's military administration, Oleksandr Vilkul. The Russian Ministry of Defense claims it attacked a facility in Kryvyi Rih where military vessels are being repaired. Moscow also reported without details the destruction of dozens of Ukrainian drones over Russian territory, the Crimean Peninsula, and the Black Sea.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 14,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "defense_ministry",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "a13d3f8e25ad9c0fcd7d672f410bd7a3add8d726",
+      "fingerprint": "ea796b9f1624441a1580de2e1c8ccb245dcc2dd7",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-pri-ruskem-utoku-na-kryvyj-rih-byl-zabit-clovek-tercem-utoku-byl-i-charkov-322328",
+      "published_utc": "2026-12-07T06:40:46Z",
+      "collected_at_utc": "2026-12-07T07:49:55Z",
+      "title_raw": "Při ruském útoku na Kryvyj Rih zemřel člověk, terčem útoku byl i Charkov",
+      "lead_raw": "Ruské útoky na ukrajinské město Kryvyj Rih nepřežil jeden člověk a dalších šest je zraněných.",
+      "title_en": "A person died in a Russian attack on Kryvyi Rih, and Kharkiv was also targeted",
+      "lead_en": "One person did not survive the Russian attacks on the Ukrainian city of Kryvyi Rih, and six others were injured.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "d34c5ce2ddac6ab83acf0e6a25bf050bcb4353e9",
+      "fingerprint": "0ed251b13476de9b9876340ab842e41121f5b00f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/operace-vivaldi-svjatohirsku-pomohla-ohrozene-je-ale-ukrajinske-mesto-dal-380248",
+      "published_utc": "2026-12-07T06:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:53Z",
+      "title_raw": "Operace Vivaldi Svjatohirsku pomohla, ohrožené je ale ukrajinské město dál",
+      "lead_raw": "Cesta do Svjatohirsku v Doněcké oblasti byla několik let velmi nebezpečná. Na jaře ukrajinské síly zahájily operaci Vivaldi. Zmařily tak ruský plán na zabrání města a postup ke Slovjansku ze severu. Svjatohirsk, v němž stojí známý pravoslavný klášter, je sice teď o něco bezpečnější, ale cesta po jediné přístupové trase je stále „hlídaná“ nepřátelskými drony.",
+      "title_en": "Operation Vivaldi helped Sviatohirsk, but the Ukrainian city remains at risk",
+      "lead_en": "The route to Sviatohirsk in the Donetsk region was very dangerous for several years. In the spring, Ukrainian forces launched Operation Vivaldi. They thwarted the Russian plan to capture the city and advance toward Sloviansk from the north. Sviatohirsk, home to a well-known Orthodox monastery, is now somewhat safer, but the route along the only access route is still \"guarded\" by enemy drones.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "d8484db3c77a6e58ce49a49e0b187fe4f2aeb9cc",
+      "fingerprint": "49c8e4c9574f115b1b4b694fcc70d0eba55fb329",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-charkov-a-kryvyj-rih-celily-rozsahlemu-ruskemu-dronovemu-utoku-40612335",
+      "published_utc": "2026-12-07T04:43:35Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Charkov a Kryvyj Rih čelily rozsáhlému ruskému dronovému útoku",
+      "lead_raw": "Ruské síly v noci na pondělí podnikly rozsáhlý letecký úder na Charkov a Kryvyj Rih, průmyslové město na jižní Ukrajině v Dněpropetrovské oblasti. Mimo jiné je Kryvyj Rih rodištěm ukrajinského prezidenta Volodymyra Zelenského. První informace hovoří o jednom mrtvém a šesti zraněných. Počty se mohou ale měnit, upozorňuje deník Ukrajinska pravda.",
+      "title_en": "Kharkiv and Kryvyi Rih faced a large-scale Russian drone attack",
+      "lead_en": "Russian forces carried out a large-scale airstrike on Kharkiv and Kryvyi Rih, an industrial city in southern Ukraine in the Dnipropetrovsk region, during the night into Monday. Among other things, Kryvyi Rih is the birthplace of Ukrainian President Volodymyr Zelensky. Initial reports mention one dead and six injured. However, the numbers may change, warns the newspaper Ukrainska Pravda.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 3,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "6198cb3eeeed3c82f51ed1eaccce41c5340029fd",
+      "fingerprint": "13364c7495f8314e34ae6b7029ed1decf2bd1a72",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-se-zlobi-pozvanku-na-summit-g20-v-miami-dostal-putin-ukrajina-ne-40612334",
+      "published_utc": "2026-12-07T04:23:22Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Zelenskyj se zlobí: Pozvánku na summit G20 v Miami dostal Putin, Ukrajina ne",
+      "lead_raw": "Pozval Putina a mě nepozval. Proč? ptá se ukrajinský prezident Volodymyr Zelenskyj v reakci na to, že od amerického prezidenta Donalda Trumpa neobdržel pozvánku na nadcházející summit skupiny G20 v Miami. Ukrajinská hlava státu neskrývala rozčarování nad Trumpovým postupem a tvrdí, že Washington ustoupil Moskvě ve snaze zajistit ruskou účast.",
+      "title_en": "Zelensky is angry: Putin received an invitation to the G20 summit in Miami, Ukraine did not",
+      "lead_en": "He invited Putin and did not invite me. Why? asks Ukrainian President Volodymyr Zelenskyy in response to not receiving an invitation from U.S. President Donald Trump to the upcoming G20 summit in Miami. The Ukrainian head of state did not hide her disappointment with Trump's approach and claims that Washington yielded to Moscow in an effort to secure Russian participation.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
+    {
+      "id": "eedcdd0e22b454bd193df5f4c69aad0ff7477398",
+      "fingerprint": "d07f977c7fb13e64a06b93f73aafbad80a59c01a",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-scientists-study-toxic-soil-contamination-caused-war-ukraine-8904262",
+      "published_utc": "2026-12-07T00:00:00Z",
+      "collected_at_utc": "2026-12-07T07:49:58Z",
+      "title_raw": "Czech scientists study toxic soil contamination caused by the war in Ukraine",
+      "lead_raw": "The war in Ukraine is destroying homes and infrastructure, but it is also leaving behind environmental damage that could last long after the fighting ends. Czech scientists are now studying soil contaminated by explosives and other toxic substances from ammunition and looking into ways to clean it up.",
+      "title_en": "Czech scientists study toxic soil contamination caused by the war in Ukraine",
+      "lead_en": "The war in Ukraine is destroying homes and infrastructure, but it is also leaving behind environmental damage that could last long after the fighting ends. Czech scientists are now studying soil contaminated by explosives and other toxic substances from ammunition and looking into ways to clean it up.",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
     {
       "id": "0314c65e8c01db965e752f9e3ed2c204a32cc755",
       "fingerprint": "14c81fcdd9f4aab30e464cc65ee710d6febf8126",
@@ -3955,372 +4551,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "54da7e2ce5b9204f0f6ec8b2ec9a5f36cdffa790",
-      "fingerprint": "a7dc561fd74090bb9d96423f86f0075d690d8bc5",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-tiskovym-mluvcim-bileho-domu-bude-americky-velvyslanec-pri-osn-mike-waltz-322262",
-      "published_utc": "2026-12-05T06:18:43Z",
-      "collected_at_utc": "2026-12-05T06:38:55Z",
-      "title_raw": "Tiskovým mluvčím Bílého domu bude americký velvyslanec při OSN Mike Waltz",
-      "lead_raw": "Mike Waltz se vrací do Trumpovy administrativy, tentokrát na pozici mluvčího. Loni přitom musel opustit funkci poradce pro národní bezpečnost kvůli skandálu s přidáním novináře do neveřejné skupinové konverzace.",
-      "title_en": "The White House press secretary will be the U.S. Ambassador to the UN, Mike Waltz",
-      "lead_en": "Mike Waltz is returning to the Trump administration, this time as a spokesperson. Last year, he had to leave his role as National Security Advisor due to a scandal involving the addition of a journalist to a private group conversation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "83c7d1bc9c4018dd0dafea2bd4c4c5673dd5c31a",
-      "fingerprint": "4dd3fe44fb162e86151c5a9edcf9f3a8d67194ce",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/rlp-od-ledna-zlevni-sluzby-prijde-o-stovky-milionu/2911132",
-      "published_utc": "2026-12-05T05:15:00Z",
-      "collected_at_utc": "2026-12-05T06:38:52Z",
-      "title_raw": "ŘLP od ledna zlevní služby, přijde o stovky milionů",
-      "lead_raw": "Praha - Státní podnik Řízení letového provozu ČR (ŘLP) od příštího roku na základě regulace Evropské unie sníží cenu za traťové služby pro letecké dopravce o 12,9 procenta. Cena za servisní jednotku,...",
-      "title_en": "Air Traffic Forces will reduce service prices starting in January, losing hundreds of millions",
-      "lead_en": "Prague - The state enterprise Air Traffic Control of the Czech Republic (ATM) will reduce the price for route services for air carriers by 12.9 percent starting next year based on European Union regulations. Price per service unit,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "98d1553684bb09a6afb8867d4e7b2b4a4e847810",
-      "fingerprint": "8233145972fe2babf7272862f5e5efd8fad04128",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/stedry-vecer-v-polsku-litve-a-na-ukrajine-se-dostal-na-seznam-unesco-380215",
-      "published_utc": "2026-12-05T05:00:00Z",
-      "collected_at_utc": "2026-12-05T06:38:53Z",
-      "title_raw": "Štědrý večer v Polsku, Litvě a na Ukrajině se dostal na seznam UNESCO",
-      "lead_raw": "Na seznam nehmotného kulturního dědictví UNESCO se letos dostal Štědrý večer slavený v Litvě, Polsku a na Ukrajině včetně tradice nechat u štědrovečerního stolu jedno místo prázdné, upozornila agentura Reuters. O zápis vánočních oslav na seznam požádaly Vilnius, Varšava a Kyjev společně.",
-      "title_en": "Christmas Eve in Poland, Lithuania, and Ukraine was added to the UNESCO list",
-      "lead_en": "This year, Christmas Eve celebrated in Lithuania, Poland, and Ukraine, including the tradition of leaving one seat empty at the Christmas Eve table, was added to the UNESCO list of intangible cultural heritage, Reuters noted. Vilnius, Warsaw, and Kyiv jointly applied to inscribe Christmas celebrations on the list.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "86c827b81882f8c3f0f9e3935d59df2c1b74fafc",
-      "fingerprint": "480cf216d87dc8e619fdfe6f2f10515fa6502840",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-ostre-zkousky-ukrajinci-testuji-novou-strelu-na-skutecnych-cilech-v-rusku-40611984",
-      "published_utc": "2026-12-05T04:40:00Z",
-      "collected_at_utc": "2026-12-05T06:38:54Z",
-      "title_raw": "Ostré zkoušky. Ukrajinci testují novou střelu na skutečných cílech v Rusku",
-      "lead_raw": "Ukrajina testuje svou balistickou střelu „Sapsan“ domácí výroby tím, že ji odpaluje na skutečné cíle na ruském území. Potvrdil plukovník Serhij Musijenko, velitel raketových vojsk a dělostřelectva Ukrajiny.",
-      "title_en": "Intense tests. Ukrainians are testing a new missile on real targets in Russia",
-      "lead_en": "Ukraine is testing its domestically produced \"Sapsan\" ballistic missile by launching it at real targets on Russian territory. Confirmed Colonel Serhiy Musiyenko, commander of Ukraine's missile forces and artillery.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
-    },
-    {
-      "id": "9af0bc27d537a10059dfb0efb40139c15d97859e",
-      "fingerprint": "a19b3ec5d4b859bd8a89c1012d67668af2f1d647",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/dobrovolnik-bojoval-proti-rusum-navzdory-zakazu-prezidenta-trestny-cin-nespachal_2612050500_hrk",
-      "published_utc": "2026-12-05T04:00:00Z",
-      "collected_at_utc": "2026-12-05T06:38:52Z",
-      "title_raw": "Dobrovolník bojoval proti Rusům navzdory zákazu prezidenta. Trestný čin nespáchal, rozhodl úřad Bradáčové",
-      "lead_raw": "Před Nejvyšším státním zastupitelstvím obstálo rozhodnutí o zastavení trestního stíhání muže, který bez povolení prezidenta republiky bojoval na Ukrajině proti ruským okupantům. Tento závěr redakci iROZHLAS.cz potvrdil úřad nejvyšší žalobkyně Lenky Bradáčové. Podle dostupných informací jde o první takový verdikt nejvyššího článku soustavy státního zastupitelství.",
-      "title_en": "The volunteer fought against the Russians despite the president's ban. He did not commit a crime, Bradáčová's office decided",
-      "lead_en": "The decision to discontinue the criminal prosecution of a man who fought in Ukraine against Russian occupiers without the president's permission has upheld the Supreme Public Prosecutor's Office before the Supreme Public Prosecutor's Office. This conclusion was confirmed to the editorial office of the iROZHLAS.cz by the office of the Supreme Prosecutor Lenka Bradáčová. According to available information, this is the first such verdict by the highest branch of the public prosecutor's system.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership",
-          "municipal_government"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          },
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
     }
   ],
   "topic": "foreign_affairs"

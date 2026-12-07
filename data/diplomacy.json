@@ -1,9 +1,93 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-06T23:59:22Z",
+  "updated_at_utc": "2026-12-07T07:49:59Z",
   "count": 7,
   "articles": [
+    {
+      "id": "6198cb3eeeed3c82f51ed1eaccce41c5340029fd",
+      "fingerprint": "13364c7495f8314e34ae6b7029ed1decf2bd1a72",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-se-zlobi-pozvanku-na-summit-g20-v-miami-dostal-putin-ukrajina-ne-40612334",
+      "published_utc": "2026-12-07T04:23:22Z",
+      "collected_at_utc": "2026-12-07T07:49:54Z",
+      "title_raw": "Zelenskyj se zlobí: Pozvánku na summit G20 v Miami dostal Putin, Ukrajina ne",
+      "lead_raw": "Pozval Putina a mě nepozval. Proč? ptá se ukrajinský prezident Volodymyr Zelenskyj v reakci na to, že od amerického prezidenta Donalda Trumpa neobdržel pozvánku na nadcházející summit skupiny G20 v Miami. Ukrajinská hlava státu neskrývala rozčarování nad Trumpovým postupem a tvrdí, že Washington ustoupil Moskvě ve snaze zajistit ruskou účast.",
+      "title_en": "Zelensky is angry: Putin received an invitation to the G20 summit in Miami, Ukraine did not",
+      "lead_en": "He invited Putin and did not invite me. Why? asks Ukrainian President Volodymyr Zelenskyy in response to not receiving an invitation from U.S. President Donald Trump to the upcoming G20 summit in Miami. The Ukrainian head of state did not hide her disappointment with Trump's approach and claims that Washington yielded to Moscow in an effort to secure Russian participation.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-07T07:49:58Z"
+    },
     {
       "id": "8442f3b8186f3f3b5d909a673c4dea7bdd516453",
       "fingerprint": "d0adc288c706c0efeec310a31a6b1a0b7dc75343",
@@ -517,82 +601,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-05T17:49:41Z"
-    },
-    {
-      "id": "54da7e2ce5b9204f0f6ec8b2ec9a5f36cdffa790",
-      "fingerprint": "a7dc561fd74090bb9d96423f86f0075d690d8bc5",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-tiskovym-mluvcim-bileho-domu-bude-americky-velvyslanec-pri-osn-mike-waltz-322262",
-      "published_utc": "2026-12-05T06:18:43Z",
-      "collected_at_utc": "2026-12-05T06:38:55Z",
-      "title_raw": "Tiskovým mluvčím Bílého domu bude americký velvyslanec při OSN Mike Waltz",
-      "lead_raw": "Mike Waltz se vrací do Trumpovy administrativy, tentokrát na pozici mluvčího. Loni přitom musel opustit funkci poradce pro národní bezpečnost kvůli skandálu s přidáním novináře do neveřejné skupinové konverzace.",
-      "title_en": "The White House press secretary will be the U.S. Ambassador to the UN, Mike Waltz",
-      "lead_en": "Mike Waltz is returning to the Trump administration, this time as a spokesperson. Last year, he had to leave his role as National Security Advisor due to a scandal involving the addition of a journalist to a private group conversation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-05T06:38:58Z"
     }
   ],
   "topic": "diplomacy"
