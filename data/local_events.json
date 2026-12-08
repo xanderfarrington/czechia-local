@@ -1,9 +1,82 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-08T10:14:16Z",
-  "count": 5,
+  "updated_at_utc": "2026-12-08T23:16:50Z",
+  "count": 4,
   "articles": [
+    {
+      "id": "af79271bca46260b9fd597d3af84964776063682",
+      "fingerprint": "d688f553fb2a27307d95bda0e574ada78384507b",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/pocasi/meteorologove-varuji-pred-silnym-snezenim-podivejte-se-na-vizualizaci-380309",
+      "published_utc": "2026-12-08T15:56:02Z",
+      "collected_at_utc": "2026-12-08T23:16:43Z",
+      "title_raw": "Meteorologové varují před silným sněžením. Podívejte se na vizualizaci",
+      "lead_raw": "Český hydrometeorologický ústav (ČHMÚ) v úterý prodloužil výstrahu před ledovkou a kluzkými silnicemi i chodníky. Trvat má až do středečního dopoledne. Výstraha platí pro většinu území kromě Prahy a části Středočeského kraje. Varují v dalších dnech i před sněžením, a to hlavně během středy, kdy by mohlo do večera napadnout místy až 15 centimetrů mokrého sněhu. V úterý dopoledne nejvíc sněžilo na Klatovsku, Jihlavsku, Táborsku a Karlovarsku. ČHMÚ očekává omezení provozu na cestách, zpoždění spojů i dopravní nehody. Pro předpověď kumulativního sněžení v příštích dnech se podívejte níže.",
+      "title_en": "Meteorologists warn of heavy snowfall. See the visualization",
+      "lead_en": "The Czech Hydrometeorological Institute (ČHMÚ) extended the warning for ice and slippery roads and sidewalks on Tuesday. It is expected to last until Wednesday morning. The warning applies to most areas except Prague and part of the Central Bohemian Region. They also warn of snowfall in the coming days, especially on Wednesday, when up to 15 centimeters of wet snow could fall in some places by evening. On Tuesday morning, the heaviest snowfall occurred in the Klatovy, Jihlava, Tábor, and Karlovy Vary regions. CHMI expects traffic restrictions on roads, delayed services, and traffic accidents. For the forecast of cumulative snowfall in the coming days, see below.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 15
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "severe_weather",
+          "emergency_warning"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "severe_weather",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "emergency_warning",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-08T23:16:49Z"
+    },
     {
       "id": "c1ba6191b0bf57bbe35f4ef9244588a524b1b494",
       "fingerprint": "c7b4aef83192502774c2edbca9b074a0255efa78",
@@ -54,71 +127,6 @@
         "local_events": [
           {
             "concept": "public_transport",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "69b82b145b1ca3be7486a31a411a8bf447bfffd1",
-      "fingerprint": "5425c9a43eca3f17d68fd55546d8c10ea20d5c8b",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/tvori-se-ledovka-380297",
-      "published_utc": "2026-12-08T09:02:06Z",
-      "collected_at_utc": "2026-12-08T10:14:08Z",
-      "title_raw": "Ledovka komplikuje dopravu ve středních Čechách",
-      "lead_raw": "Na řadě míst prší, sněží nebo padá déšť se sněhem a na promrzlých silnicích a chodnících se vytváří ledovka, někde i náledí a zmrazky. Situaci v dopravě navíc místy komplikuje mlha, vyplývá z informací Českého hydrometeorologického ústavu (ČHMÚ) a webu dopravních nehod.",
-      "title_en": "Hail complicates traffic in Central Bohemia",
-      "lead_en": "In many places, it is raining, snowing, or falling with sleet, and icy patches are forming on frozen roads and sidewalks, with ice and frost in some places. Fog is also complicating traffic conditions in some places, according to information from the Czech Hydrometeorological Institute (ČHMÚ) and the traffic accident website.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
             "strength": 3,
             "headline": false,
             "lead": true,
@@ -263,71 +271,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-12-07T22:37:31Z"
-    },
-    {
-      "id": "42d0ed11fc76ce688637e6c036d6f5df6584f4e3",
-      "fingerprint": "d14bd77e5faf574acb7d180d2c6b73a39577b1e0",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/soubeh-uzavirek-zpusobil-na-severu-prahy-kolony-tohle-uz-se-opravdu-nestane_2612061800_med",
-      "published_utc": "2026-12-06T17:00:00Z",
-      "collected_at_utc": "2026-12-06T17:42:28Z",
-      "title_raw": "Souběh uzavírek způsobil na severu Prahy kolony. Tohle už se opravdu nestane, slibuje Hájek z TSK",
-      "lead_raw": "Souběh několika uzavírek na severu Prahy ochromil dopravu a některé autobusy MHD nabíraly až hodinová zpoždění. Generální ředitel Technické správy komunikací Filip Hájek přiznává, že situace byla složitější, než očekávali. „V tomto případě jsme dostali velkou bídu a myslím, že částečně zaslouženě,“ říká.",
-      "title_en": "The simultaneous closures caused traffic jams in northern Prague. This really won't happen again, promises Hájek from TSK",
-      "lead_en": "A combination of several closures in northern Prague paralyzed traffic, and some public buses experienced delays of up to an hour. Filip Hájek, CEO of the Technical Road Administration, admits the situation was more complicated than expected. \"In this case, we suffered great misery, and I think partly deservedly,\" he says.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "public_transport"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "public_transport",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-06T17:42:34Z"
     }
   ],
   "topic": "local_events"
