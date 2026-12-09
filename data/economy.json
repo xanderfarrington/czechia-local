@@ -1,9 +1,599 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-08T23:16:50Z",
-  "count": 33,
+  "updated_at_utc": "2026-12-09T10:17:02Z",
+  "count": 39,
   "articles": [
+    {
+      "id": "1f649b83c4f9e482d7fac37763a37a65f6608927",
+      "fingerprint": "94c165fdd670ea383a7a9d2353c123d0fdee3bac",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/investice-trhy-a-finance-inflace-nechce-ustoupit-fed-se-pretahuje-o-to-jak-moc-tvrde-zakrocit-322406",
+      "published_utc": "2026-12-09T09:30:00Z",
+      "collected_at_utc": "2026-12-09T10:15:58Z",
+      "title_raw": "Inflace nechce ustoupit. Fed se přetahuje o to, jak moc tvrdě zakročit",
+      "lead_raw": "Americká centrální banka ve středu zřejmě podruhé v letošním roce zvýší úrokové sazby. Pozornost investorů se však upírá především k výhledu na příští rok, na jehož podobě se centrální bankéři stále obtížněji shodují.",
+      "title_en": "Inflation refuses to retreat. The Fed is struggling over how hard to intervene",
+      "lead_en": "The US central bank is expected to raise interest rates for the second time this year on Wednesday. However, investors' attention is mainly focused on the outlook for next year, on which central bankers are increasingly struggling to agree.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 21,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation",
+          "interest_rates",
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "interest_rates",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:16:01Z"
+    },
+    {
+      "id": "8b3599ee3ebc412c841717315dc43cbe2356d4e6",
+      "fingerprint": "0fd6cd2f5bb240e8f0b045130ac2dcf2c4e6d46b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/poslanecka-snemovna-mimoradna-schuze-predlohy-zmeny-podpora-v-nezamestnanosti.A261208_161606_domaci_ikro",
+      "published_utc": "2026-12-09T09:14:00Z",
+      "collected_at_utc": "2026-12-09T10:15:59Z",
+      "title_raw": "Méně peněz pro nezaměstnané? Poslanci jednají o změně podpor",
+      "lead_raw": "Poslanci ve středu na mimořádné schůzi Sněmovny rozhodují o několika legislativních předlohách. Na programu je například zákon o platformové práci, novela zákoníku práce, která počítá se snížením podpory v nezaměstnanosti, nebo změny v penzijním připojištění. Zabývat se budou také ústavní novelou, která by rozšířila pravomoci Nejvyššího kontrolního úřadu o kontrolu hospodaření České televize a Českého rozhlasu.",
+      "title_en": "Less money for the unemployed? MPs discuss changes to benefits",
+      "lead_en": "On Wednesday, deputies are deciding on several legislative proposals at an extraordinary session of the Chamber. On the agenda are, for example, the Platform Work Act, an amendment to the Labor Code that provides for a reduction in unemployment benefits, and changes in pension insurance. They will also address a constitutional amendment that would expand the powers of the Supreme Audit Office to include oversight of the finances of Czech Television and Czech Radio.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 15,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "unemployment",
+          "labor_market"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "legislation"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "labor_market",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:16:01Z"
+    },
+    {
+      "id": "e22d4493c89dda65a2ed8ffb97a8f4d83ce2fa5a",
+      "fingerprint": "c87357c6065d9e603fc6273df680cba01965ff05",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/hypoindex-prumerna-sazba-hypotek-v-prosinci-klesla-na-581-procenta_2612090955_cen",
+      "published_utc": "2026-12-09T08:55:00Z",
+      "collected_at_utc": "2026-12-09T10:15:54Z",
+      "title_raw": "Hypoindex: Průměrná sazba hypoték v prosinci klesla na 5,81 procenta",
+      "lead_raw": "Průměrná úroková sazba hypoték na počátku prosince činila 5,81 procenta, proti listopadu klesla o 0,15 procentního bodu. Hypotéky zlevnily po růstu osm měsíců v řadě. Vyplývá to z údajů Swiss Life Hypoindexu, který se zpracovává na základě nabídkových sazeb na začátku každého měsíce. Metodika odráží aktuální průměrnou nabídkovou sazbu hypotečního úvěru pro 80 procent hodnoty nemovitosti.",
+      "title_en": "Hypoindex: The average mortgage rate fell to 5.81 percent in December",
+      "lead_en": "The average mortgage interest rate at the beginning of December was 5.81 percent, down by 0.15 percentage points compared to November. Mortgages became cheaper after eight consecutive months of growth. This is according to data from the Swiss Life Hypoindex, which is compiled based on offer rates at the beginning of each month. The methodology reflects the current average offered mortgage rate for 80 percent of the property value.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "interest_rates"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "interest_rates",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:16:02Z"
+    },
+    {
+      "id": "3f92fbd2b4b4d916b64df095150edfa31dc57f24",
+      "fingerprint": "f1412b894cef40ab6039a51806af631f773dee8c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/martin-kupka-ods-predseda-andrej-babis-vlada-hodnoceni.A261209_085537_domaci_ikro",
+      "published_utc": "2026-12-09T08:55:00Z",
+      "collected_at_utc": "2026-12-09T10:15:59Z",
+      "title_raw": "Odklon od liberální demokracie, cupuje Kupka první rok Babišova kabinetu",
+      "lead_raw": "První rok vlády Andreje Babiše (ANO) podle předsedy ODS Martina Kupky ukázal odklon od principů liberální ekonomiky i demokracie. Kabinet podle něj posiluje vliv státu, více reguluje, zadlužuje se a připravuje nové daně. Mezi problematické kroky zařadil například plán na vznik státní banky, záměr zavést sektorové daně nebo snahy ovlivňovat Českou národní banku.",
+      "title_en": "A shift away from liberal democracy, Kupka is tearing up the first year of Babiš's cabinet",
+      "lead_en": "According to ODS chairman Martin Kupka, the first year of Andrej Babiš's (ANO) government showed a departure from the principles of liberal economy and democracy. According to him, the cabinet is strengthening state influence, regulating more, taking on debt, and preparing new taxes. Among the problematic steps, he included the plan to establish a state bank, the intention to introduce sectoral taxes, and efforts to influence the Czech National Bank.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 19,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "central_banking",
+          "taxation"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:16:02Z"
+    },
+    {
+      "id": "c5c687dff2f93fb1bb08a6b9e540665e59f1fb92",
+      "fingerprint": "50085c853489152786e75c60f8c196b66b68707a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesi-od-europarlamentu-ocekavaji-reseni-inflace-ci-obrany-ukazal-pruzkum-380312",
+      "published_utc": "2026-12-09T06:00:00Z",
+      "collected_at_utc": "2026-12-09T10:15:56Z",
+      "title_raw": "Češi od europarlamentu očekávají řešení inflace či obrany, ukázal průzkum",
+      "lead_raw": "Češi chtějí, aby se Evropský parlament zabýval především rostoucími životními náklady, bezpečností Evropské unie a její energetickou a průmyslovou nezávislostí. Jejich důraz na obranu a bezpečnost, a zejména pak na hospodářskou suverenitu, je výrazně vyšší než u ostatních obyvatel Evropské unie. Ukázal to nový průzkum Eurobarometru, který probíhal od konce září do poloviny října. Podle něj jsou Češi optimističtější ohledně budoucnosti své země, než je běžné u ostatních Evropanů.",
+      "title_en": "Czechs expect the European Parliament to address inflation and defense, a survey has shown.",
+      "lead_en": "Czechs want the European Parliament to focus primarily on rising living costs, the security of the European Union, and its energy and industrial independence. Their emphasis on defense and security, and especially on economic sovereignty, is significantly higher than that of other EU citizens. This was shown by a new Eurobarometer survey conducted from the end of September to mid-October. According to it, Czechs are more optimistic about their country's future than is common among other Europeans.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 6,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation",
+          "currency"
+        ],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:17:02Z"
+    },
+    {
+      "id": "2a29cd58f776182a2b60008cdcc1c971f57d7a95",
+      "fingerprint": "4244c4d79f8020bf174fa9007bf1e0c9311183fd",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/americke-akcie-posilily-investori-se-vratili-k-technologickym-titulum.A261209_060848_eko-zahranicni_ijan",
+      "published_utc": "2026-12-09T05:16:00Z",
+      "collected_at_utc": "2026-12-09T10:15:59Z",
+      "title_raw": "Americké akcie se zotavily. Investoři se vracejí k technologickým titulům",
+      "lead_raw": "Americké akcie posílily. Po nedávných výprodejích se investoři opět vrátili k technologickým akciím, zatímco vyhlížejí středeční rozhodnutí americké centrální banky (Fed) o úrokových sazbách. Index technologického trhu Nasdaq Composite přidal 0,84 procenta a uzavřel na 24 026,11 bodu.",
+      "title_en": "U.S. stocks have recovered. Investors are returning to technology stocks",
+      "lead_en": "U.S. stocks strengthened. After recent sell-offs, investors returned to technology stocks as they await Wednesday's U.S. central bank (Fed) interest rate decision. The Nasdaq Composite technology market index gained 0.84 percent to close at 24,026.11 points.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "interest_rates",
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "interest_rates",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:17:02Z"
+    },
+    {
+      "id": "dbcd06d66dcc292964019e566b556c7e04f3150a",
+      "fingerprint": "02ee086b38e7094650a9b1edf20371e830bc082f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-snizeni-podpor-v-nezamestnanosti-380320",
+      "published_utc": "2026-12-09T04:18:41Z",
+      "collected_at_utc": "2026-12-09T10:15:56Z",
+      "title_raw": "Poslanci mají na programu snížení podpor v nezaměstnanosti",
+      "lead_raw": "Poslanci mají ve středu na programu snížení podpor v nezaměstnanosti a změny v doplňkovém penzijním spoření. V plánu mimořádné schůze svolané z koaličního podnětu je v závěrečném kole také návrh zákona o platformové práci a senátní ústavní novela o rozšíření pravomocí Nejvyššího kontrolního úřadu o možnost prověřování hospodaření České televize a Českého rozhlasu.",
+      "title_en": "MPs have a program to reduce unemployment benefits",
+      "lead_en": "On Wednesday, MPs have on their agenda a reduction in unemployment benefits and changes in supplementary pension savings. Also planned for an extraordinary session convened at the coalition's initiative is in the final round a draft law on platform work and a Senate constitutional amendment expanding the powers of the Supreme Audit Office to include the possibility of auditing the financial management of Czech Television and Czech Radio.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "unemployment"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "legislation"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:17:02Z"
+    },
     {
       "id": "ed03b5889c35a62025b31a85f777b82619e0913d",
       "fingerprint": "b94eae603e81a9fbe1a9729ed747566df505df36",
@@ -2327,71 +2917,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-07T22:36:31Z"
-    },
-    {
-      "id": "27b142c2f75793ecbcb4ab4d92b6a22a30811829",
-      "fingerprint": "b5c21e8f8f4a6039fb2ee0404e9f2c4ead762a17",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/prumysl-v-rijnu-kvuli-poklesu-vyroby-aut-zpomalil-rust-stavebnictvi-zrychlil/2911782",
-      "published_utc": "2026-12-07T08:28:00Z",
-      "collected_at_utc": "2026-12-07T22:36:25Z",
-      "title_raw": "Průmysl v říjnu kvůli poklesu výroby aut zpomalil, růst stavebnictví zrychlil",
-      "lead_raw": "Praha - Průmyslová i stavební výroba v ČR v říjnu v meziročním srovnání opět stouply, nicméně v průmyslu, který je motorem české ekonomiky, růst zpomalil na 3,6 procenta ze zářijových 6,7 procenta. Důvodem...",
-      "title_en": "Industry slowed down in October due to a drop in car production, while construction growth accelerated",
-      "lead_en": "Prague - Industrial and construction production in the Czech Republic rose again year-on-year in October, but in industry, which is the engine of the Czech economy, growth slowed to 3.6 percent from 6.7 percent in September. The reason...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "gdp_growth"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "gdp_growth",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-07T22:37:31Z"
     }
   ],
   "topic": "economy"

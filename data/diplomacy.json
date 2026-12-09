@@ -1,9 +1,158 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-08T23:16:50Z",
-  "count": 7,
+  "updated_at_utc": "2026-12-09T10:17:02Z",
+  "count": 8,
   "articles": [
+    {
+      "id": "82b9c5611fd382e5c3108554402ba66fadd06303",
+      "fingerprint": "194dad3012cb31f0edbaae96ba6a043ca0149cdf",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-brit-s-iranskym-obcanstvim-stane-pred-soudem-za-spionaz-pro-teheran-322516",
+      "published_utc": "2026-12-09T09:27:42Z",
+      "collected_at_utc": "2026-12-09T10:15:58Z",
+      "title_raw": "Brit s íránským občanstvím stane před soudem za špionáž pro Teherán",
+      "lead_raw": "Muž s britským i íránským občanstvím měl podle soudu sledovat zaměstnance ministerstva zahraničních věcí. Ministr zahraničí Ed Miliband si předvolal íránského velvyslance.",
+      "title_en": "A Brit with Iranian citizenship will stand trial for espionage for Tehran",
+      "lead_en": "The man, with both British and Iranian citizenship, was allegedly allegedly monitoring Foreign Office employees, according to the court. Foreign Secretary Ed Miliband summoned the Iranian ambassador.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 12,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors",
+          "foreign_ministers"
+        ],
+        "military": [
+          "intelligence"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:16:01Z"
+    },
+    {
+      "id": "58737f84f7251016f40d7473ad7aa3db0864ea19",
+      "fingerprint": "de56b34bba20d1c84434afe00710bfecb45006db",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-stravi-na-floride-vice-nez-tri-tydny-nejvice-za-obe-sva-funkcni-obdobi-322505",
+      "published_utc": "2026-12-09T05:25:31Z",
+      "collected_at_utc": "2026-12-09T10:15:58Z",
+      "title_raw": "Trump stráví na Floridě více než tři týdny, nejvíce za obě svá funkční období",
+      "lead_raw": "Letošní vánoční svátky stráví americký prezident Donald Trump opět ve svém floridském útočišti Mar-a-Lago. Příští týden se navíc v jeho golfovém resortu v Miami bude konat summit G20.",
+      "title_en": "Trump will spend more than three weeks in Florida, the most in both of his terms",
+      "lead_en": "This Christmas holidays, U.S. President Donald Trump will once again spend at his Florida retreat Mar-a-Lago. Next week, the G20 summit will also be held at his golf resort in Miami.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-09T10:17:02Z"
+    },
     {
       "id": "5cd7a741e4f3dde34b441e2da888f8a590368163",
       "fingerprint": "d50f7da362a01994b36b979867679224872a55e8",
@@ -542,90 +691,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "6198cb3eeeed3c82f51ed1eaccce41c5340029fd",
-      "fingerprint": "13364c7495f8314e34ae6b7029ed1decf2bd1a72",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-se-zlobi-pozvanku-na-summit-g20-v-miami-dostal-putin-ukrajina-ne-40612334",
-      "published_utc": "2026-12-07T04:23:22Z",
-      "collected_at_utc": "2026-12-07T07:49:54Z",
-      "title_raw": "Zelenskyj se zlobí: Pozvánku na summit G20 v Miami dostal Putin, Ukrajina ne",
-      "lead_raw": "Pozval Putina a mě nepozval. Proč? ptá se ukrajinský prezident Volodymyr Zelenskyj v reakci na to, že od amerického prezidenta Donalda Trumpa neobdržel pozvánku na nadcházející summit skupiny G20 v Miami. Ukrajinská hlava státu neskrývala rozčarování nad Trumpovým postupem a tvrdí, že Washington ustoupil Moskvě ve snaze zajistit ruskou účast.",
-      "title_en": "Zelensky is angry: Putin received an invitation to the G20 summit in Miami, Ukraine did not",
-      "lead_en": "He invited Putin and did not invite me. Why? asks Ukrainian President Volodymyr Zelenskyy in response to not receiving an invitation from U.S. President Donald Trump to the upcoming G20 summit in Miami. The Ukrainian head of state did not hide her disappointment with Trump's approach and claims that Washington yielded to Moscow in an effort to secure Russian participation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-07T07:49:58Z"
     }
   ],
   "topic": "diplomacy"
