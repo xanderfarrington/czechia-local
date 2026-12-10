@@ -1,9 +1,556 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-09T10:17:02Z",
-  "count": 8,
+  "updated_at_utc": "2026-12-10T02:37:21Z",
+  "count": 15,
   "articles": [
+    {
+      "id": "705af23bc202a72b62dd2b3b8918783251ace0f6",
+      "fingerprint": "8320dbd9bc63c9efa4e9220052e3401fbd0fb2ec",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/eisenkot-vybira-ministry-strana-oznamila-sefy-diplomacie-ci-obrany-380350",
+      "published_utc": "2026-12-09T22:30:59Z",
+      "collected_at_utc": "2026-12-10T02:36:14Z",
+      "title_raw": "Eisenkot skládá vládu, jeho strana oznámila šéfy diplomacie či obrany",
+      "lead_raw": "Gadi Eisenkot, který je pověřený sestavením nové izraelské vlády, si jako budoucího ministra obrany vybral nacionalistu Avigdora Liebermana. Šéfem diplomacie pak bude centrista a expremiér Ja'ir Lapid a ministerstvo vnitřní bezpečnosti povede liberál a levicový lídr Ja'ir Golan. Podle agentury AFP to vyplývá z dokumentu, který zveřejnila Eisenkotova centristická strana Jašar. Izraelský parlament Kneset bude hlasovat o důvěře nové vládě ve čtvrtek.",
+      "title_en": "Eisenkot is forming a government, his party announced foreign and defense chiefs",
+      "lead_en": "Gadi Eisenkot, who is tasked with forming the new Israeli government, has chosen nationalist Avigdor Lieberman as his future defense minister. The foreign minister will be centrist and former prime minister Yair Lapid, and the Ministry of Internal Security will be led by liberal and left-wing leader Yair Golan. According to AFP, this is according to a document published by Eisenkot's centrist Yashar party. The Israeli parliament, the Knesset, will vote confidence in the new government on Thursday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:36:20Z"
+    },
+    {
+      "id": "95f90997198b2d2032a21d8ebddc7291805a2aa7",
+      "fingerprint": "7c221f6336f4de8bceef6314e23e07835559263d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rubio-zelensky-spojene-staty-ukrajina-pomoc-valka-rusko.A261209_214729_zahranicni_linh",
+      "published_utc": "2026-12-09T21:14:00Z",
+      "collected_at_utc": "2026-12-10T02:36:18Z",
+      "title_raw": "Bez nás by Ukrajina neexistovala, káral Rubio Zelenského za slova „nevděku“",
+      "lead_raw": "Americký ministr zahraničí Marco Rubio obvinil ukrajinského prezidenta Volodymyra Zelenského z nevděku. Zelenský ve středu uvedl, že si vláda Donalda Trumpa nepřeje vítězství Ukrajiny ve válce s Ruskem. Bez podporu Spojených států by dnes Ukrajina jako suverénní stát neexistovala, kontroval Rubio na tiskové konferenci ve Washingtonu.",
+      "title_en": "Without us, Ukraine would not exist, Rubio reprimanded Zelensky for the words of \"ingratitude\"",
+      "lead_en": "U.S. Secretary of State Marco Rubio accused Ukrainian President Volodymyr Zelensky of ingratitude. On Wednesday, Zelensky said that Donald Trump's administration does not want Ukraine to win the war with Russia. Without the support of the United States, Ukraine would not exist today as a sovereign state, Rubio countered at a press conference in Washington.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:36:20Z"
+    },
+    {
+      "id": "569000f04a98fdacaf564788289acd82ee0c6b95",
+      "fingerprint": "9231c3ffc66380c115e098c4d1d127d3016660eb",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/svoboda-mluvi-za-vladu-ne-za-lidovce-rekl-grolich-macinkova-cilena-provokace-mini.A261209_191719_domaci_linh",
+      "published_utc": "2026-12-09T19:09:00Z",
+      "collected_at_utc": "2026-12-10T02:36:18Z",
+      "title_raw": "„Macinkova provokace.“ Grolich kritizuje vyslání exministra Svobody do Ženevy",
+      "lead_raw": "Lidovci se distancují od výroků bývalého ministra zahraničních věcí Cyrila Svobody k zahraniční politice. Šéf strany Jan Grolich to napsal na Facebooku poté, co šéf diplomacie Petr Macinka (Motoristé) pověřil Svobodu vedením české delegace na zasedání Rady Mezinárodní organizace pro migraci v Ženevě. Vedení KDU-ČSL se podle Grolicha o pověření dozvědělo z médií.",
+      "title_en": "\"Macinek's provocation.\" Grolich criticizes the sending of former Svoboda minister to Geneva",
+      "lead_en": "The Christian Democrats distance themselves from the statements of former Foreign Minister Cyril Svoboda regarding foreign policy. Party leader Jan Grolich wrote this on Facebook after Foreign Minister Petr Macinka (Motorists) entrusted Svoboda with leading the Czech delegation at the International Organization for Migration Council meeting in Geneva. According to Grolich, the KDU-ČSL leadership learned about the appointment from the media.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 12,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations",
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:36:20Z"
+    },
+    {
+      "id": "7a17e1562bf2cbff2986351be300e027732e236f",
+      "fingerprint": "afc5173b44ee04a2fe8bdc239585244eae8d84a1",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-drony-nad-hlavou-miny-skryte-v-listi-stab-ct-natacel-v-nejnebezpecnejsich-castech-chersonu-380341",
+      "published_utc": "2026-12-09T19:04:21Z",
+      "collected_at_utc": "2026-12-10T02:36:14Z",
+      "title_raw": "Ruské drony nad hlavou, miny skryté v listí. Štáb ČT natáčel v nejnebezpečnějších částech Chersonu",
+      "lead_raw": "Během listopadu zabily ruské útoky v Chersonské oblasti šest lidí, dalších 51 zranily. Údery pokračují i v prosinci. Krátké příměří v nedalekých Oleškách přineslo na konci října jen několik dní klidu, místní nadále žijí pod hrozbou dronů a min. Štáb České televize natáčel, jak vypadá život v jedné z nejnebezpečnějších částí města, kam se mnoho místních už roky neodvážilo.",
+      "title_en": "Russian drones overhead, mines hidden in the leaves. The Czech Television crew filmed in the most dangerous parts of Kherson",
+      "lead_en": "During November, Russian attacks in the Kherson region killed six people and injured another 51. The strikes continued into December. A brief ceasefire in nearby Oleshky brought only a few days of calm at the end of October; locals continue to live under the threat of drones and mines. A Czech Television crew filmed what life looks like in one of the most dangerous parts of the city, where many locals have not dared to go for years.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:36:20Z"
+    },
+    {
+      "id": "f27c38f103bd3e80969834e8921a510f04876fae",
+      "fingerprint": "24f411b68c4ce80f7fb707128aef5a665b4fabdf",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-je-nevdecny-40613036",
+      "published_utc": "2026-12-09T18:08:44Z",
+      "collected_at_utc": "2026-12-10T02:36:16Z",
+      "title_raw": "Zelenskyj je nevděčný, tvrdí šéf americké diplomacie Rubio",
+      "lead_raw": "Tvrzení ukrajinského prezidenta Volodymyra Zelenského, že Trumpova administrativa nechce, aby Ukrajina vyhrála válku, označil šéf americké diplomacie Marco Rubio za projev nevděčnosti.",
+      "title_en": "Zelensky is ungrateful, says US Secretary of State Rubio",
+      "lead_en": "The claim by Ukrainian President Volodymyr Zelensky that the Trump administration does not want Ukraine to win the war was described by U.S. Secretary of State Marco Rubio as a sign of ingratitude.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:36:21Z"
+    },
+    {
+      "id": "668466a7ef867e8f4a5a21f20f67d25b9077a3f0",
+      "fingerprint": "63dfacd4dd25069635a3b0bb425ed230c12e31dc",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/armenie-usporada-referendum-o-vyberu-mezi-unii-vedenou-ruskem-a-eu-380338",
+      "published_utc": "2026-12-09T13:59:59Z",
+      "collected_at_utc": "2026-12-10T02:36:14Z",
+      "title_raw": "Arménie uspořádá referendum o výběru mezi unií vedenou Ruskem a EU, řekl premiér",
+      "lead_raw": "Arménie příští rok uspořádá referendum, ve kterém voliči vyberou, zda má země setrvat v Euroasijské hospodářské unii (EAHU) vedené Ruskem, anebo vstoupit do Evropské unie. V parlamentu to podle ruských médií uvedl arménský premiér Nikol Pašinjan. Souběžně se má konat další referendum o nové ústavě. Tu požaduje Ázerbájdžán v rámci mírových rozhovorů, které mají ukončit desítky let trvající konflikt mezi oběma státy, poznamenala agentura Reuters.",
+      "title_en": "Armenia will hold a referendum on the choice between a union led by Russia and the EU, said the prime minister",
+      "lead_en": "Armenia will hold a referendum next year in which voters will choose whether the country should remain in the Eurasian Economic Union (EAHU) led by Russia or join the European Union. According to Russian media, Armenian Prime Minister Nikol Pashinyan stated this in parliament. At the same time, another referendum on the new constitution is to be held. Azerbaijan is demanding it as part of peace talks aimed at ending the decades-long conflict between the two states, Reuters noted.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "peace_negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "peace_negotiations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:37:21Z"
+    },
+    {
+      "id": "df2107160005c26dea2faf27d4835713205a6f89",
+      "fingerprint": "2e7213159d5ab118b3f4ac2ecacdc7c38a3c957d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trumpova-administrativa-si-nepreje-vitezstvi-ukrajiny-mini-zelenskyj-380331",
+      "published_utc": "2026-12-09T11:57:49Z",
+      "collected_at_utc": "2026-12-10T02:36:14Z",
+      "title_raw": "Trumpova administrativa si nepřeje vítězství Ukrajiny, míní Zelenskyj",
+      "lead_raw": "Administrativa amerického prezidenta Donalda Trumpa si nepřeje vítězství Kyjeva ve válce s Moskvou, prohlásil ukrajinský prezident Volodymyr Zelenskyj. Nestálá podpora ze strany Washingtonu stála Ukrajinu životy civilistů, jelikož bylo období, kdy od Spojených států nedostávala rakety, uvedl rovněž v úterním rozhovoru, který ve středu zveřejnil server Politico. Americký ministr zahraničí Marco Rubio Zelenského prohlášení označil za projev nevděku.",
+      "title_en": "The Trump administration does not want Ukraine to win, Zelensky believes",
+      "lead_en": "The administration of U.S. President Donald Trump does not want Kyiv to win the war against Moscow, said Ukrainian President Volodymyr Zelenskyy. The inconsistent support from Washington has cost Ukraine civilian lives, as there was a period when it did not receive missiles from the United States, he also said in a Tuesday interview published by Politico. U.S. Secretary of State Marco Rubio called Zelensky's statement a sign of ingratitude.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:37:21Z"
+    },
     {
       "id": "82b9c5611fd382e5c3108554402ba66fadd06303",
       "fingerprint": "194dad3012cb31f0edbaae96ba6a043ca0149cdf",

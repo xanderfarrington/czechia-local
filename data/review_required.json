@@ -1,9 +1,336 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-09T10:17:02Z",
-  "count": 6,
+  "updated_at_utc": "2026-12-10T02:37:21Z",
+  "count": 7,
   "articles": [
+    {
+      "id": "8f2f7729d5fb632cf8b60de737989dbc02cbaf2b",
+      "fingerprint": "268e9932804134a54edba8022cfd73499b4a6729",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/fed-zakladni-urokova-sazba-menovy-vybor-rozhodnuti-usa.A261209_203348_zahranicni_linh",
+      "published_utc": "2026-12-09T19:48:00Z",
+      "collected_at_utc": "2026-12-10T02:36:18Z",
+      "title_raw": "Fed zvýšil úroky o čtvrt procentního bodu. Pro hlasovalo všech 12 členů výboru",
+      "lead_raw": "Americká centrální banka (Fed) ve středu podle očekávání přikročila ke zvýšení základní úrokové sazby o čtvrt procentního bodu do pásma 4,0 až 4,25 procenta. Rozhodnutí podpořilo všech 12 členů měnového výboru, uvedl Fed. Ekonomická aktivita roste silným tempem, dodala banka.",
+      "title_en": "The Fed raised interest rates by a quarter of a percentage point. All 12 committee members voted in favor",
+      "lead_en": "The U.S. central bank (Fed) on Wednesday proceeded with a quarter-point increase in the key interest rate to a range of 4.0 to 4.25 percent. The decision was supported by all 12 members of the monetary committee, the Fed said. Economic activity is growing at a strong pace, the bank added.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:missing_percentage_reference"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "interest_rates",
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "interest_rates",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:36:20Z"
+    },
+    {
+      "id": "e0339081a20e18f43288a8d4b7583cfe25fcd4b5",
+      "fingerprint": "b7aa6e4a7b47a4d066d23e7b3611c451f15b10ee",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/cesko-ma-v-protivzdusne-obrane-co-dohanet-prohlasil-pavel-dulezite-je-podle-nej_2612091523_ako",
+      "published_utc": "2026-12-09T14:23:00Z",
+      "collected_at_utc": "2026-12-10T02:36:12Z",
+      "title_raw": "Česko má v protivzdušné obraně co dohánět, prohlásil Pavel. Důležité je podle něj sladit se s NATO",
+      "lead_raw": "Česko má v souvislosti s protivzdušnou obranou podle prezidenta Petra Pavla co dohánět, ale nemělo by nakupovat to, co nedokáže využít. Nejdříve by se Česko mělo soustředit na správné nastavení systému s palebnými prostředky v návaznosti na systém Severoatlantické aliance (NATO), řekl ve středu prezident při své návštěvě 25. protiletadlového raketového pluku ve Strakonicích.",
+      "title_en": "The Czech Republic has a lot of catching up to do in air defense, Pavel stated. According to him, it is important to align with NATO",
+      "lead_en": "According to President Petr Pavel, the Czech Republic has catching up to do in air defense, but it should not buy what it cannot utilize. First, the Czech Republic should focus on properly setting up the system with firearms in connection with the NATO system, the president said on Wednesday during his visit to the 25th Anti-Aircraft Missile Regiment in Strakonice.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato",
+          "air_defense"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:37:21Z"
+    },
+    {
+      "id": "68b886fe63b977d1f59c1a0b39e2221120651acc",
+      "fingerprint": "d03b98ad1c887ac2b99d87166cfaf94629aa3921",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/na-useku-dalnice-d3-bude-dal-povolena-stopadesatka-ministerstvo-prodlouzilo_2612091435_tez",
+      "published_utc": "2026-12-09T13:35:00Z",
+      "collected_at_utc": "2026-12-10T02:36:12Z",
+      "title_raw": "Na úseku dálnice D3 bude dál povolená ‚stopadesátka‘. Ministerstvo prodloužilo zkušební provoz",
+      "lead_raw": "Na dálnici D3 mezi Planou nad Lužnicí a Úsilným na jihu Čech bude možné jezdit maximální rychlostí 150 kilometrů za hodinu až do konce roku 2028. O prodloužení pilotního projektu informoval ve středu ministr dopravy Ivan Bednárik (SPD) na síti X. Rozšíření na další úseky dálnic ministerstvo dopravy nyní nepřipravuje. Jinde platí na českých dálnicích nejvyšší povolená rychlost 130 kilometrů v hodině.",
+      "title_en": "The '150' motorway section will still be allowed on the D3 motorway section. The ministry has extended trial operation",
+      "lead_en": "On the D3 motorway between Planá nad Lužnicí and Úsilné in South Bohemia, it will be possible to drive at a maximum speed of 150 kilometers per hour until the end of 2028. The extension of the pilot project was announced on Wednesday by Transport Minister Ivan Bednárik (SPD) on the X network. The Ministry of Transport is currently not preparing to expand it to other motorway sections. Elsewhere, the maximum permitted speed on Czech motorways is 130 kilometers per hour.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:37:21Z"
+    },
+    {
+      "id": "1f649b83c4f9e482d7fac37763a37a65f6608927",
+      "fingerprint": "6b502105ec79e7ea558515284dcec7e66fb4d7e9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/investice-trhy-a-finance-inflace-nechce-ustoupit-fed-se-pretahuje-o-to-jak-moc-tvrde-zakrocit-322406",
+      "published_utc": "2026-12-09T09:30:00Z",
+      "collected_at_utc": "2026-12-10T02:36:17Z",
+      "title_raw": "Fed nepřekvapil, základní úrokovou sazbu zvýšil o čtvrt procentního bodu",
+      "lead_raw": "Americká centrální banka podruhé v letošním roce zvýšila úrokové sazby. Zlepšila také výhled americké ekonomiky.",
+      "title_en": "The Fed did not surprise, raising the base interest rate by a quarter of a percentage point",
+      "lead_en": "The US central bank raised interest rates for the second time this year. It also improved the outlook for the US economy.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:missing_percentage_reference"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 15,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "interest_rates",
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "interest_rates",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T02:37:21Z"
+    },
     {
       "id": "61ba4a49dce8b9422abbeaacd1eaa6278e64ce0a",
       "fingerprint": "3b1a6be045e1aac438e7538a56f294abaaf5fdd6",
@@ -230,216 +557,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-08T23:16:50Z"
-    },
-    {
-      "id": "780a650d066026e2f906f8a6d407344d340b705f",
-      "fingerprint": "782bf93bc922e859674ec6439ea0d950bab5ff27",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/krimi-v-budejovicich-hledaji-trinactiletou-divku-v-patek-odesla-z-domu-a-zatim-se-nevratila-40612554",
-      "published_utc": "2026-12-07T18:56:30Z",
-      "collected_at_utc": "2026-12-07T22:36:27Z",
-      "title_raw": "V Budějovicích hledají třináctiletou dívku. V pátek odešla z domu a zatím se nevrátila",
-      "lead_raw": "Policisté pátrají po 13leté Karině Hnativ, která žije s rodinou u Českých Budějovic. Dívka ukrajinské národnosti odešla v pátek za kamarády a dosud se nevrátila. O pátrání informoval mluvčí jihočeské policie Milan Bajcura.",
-      "title_en": "In Budějovice, they are searching for a thirteen-year-old girl. She left home on Friday and has not yet returned",
-      "lead_en": "Police are searching for 13-year-old Karina Hnativ, who lives with her family near České Budějovice. The Ukrainian girl left on Friday to visit friends and has not yet returned. The search was reported by Milan Bajcura, spokesperson for the South Bohemian police.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-07T22:36:30Z"
-    },
-    {
-      "id": "ff1c06346d032c42edf6589880a4af3dec5901ec",
-      "fingerprint": "423d0f33011887ef158f41243de6c0edfc7a0934",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/hasici-zasahuji-u-pozaru-haly-na-berounsku-v-plamenech-je-prumyslovy-areal_2612071722_jos",
-      "published_utc": "2026-12-07T16:22:00Z",
-      "collected_at_utc": "2026-12-07T22:36:24Z",
-      "title_raw": "‚Oheň se dál nešíří.‘ Stovka hasičů zasahovala u požáru bývalého pivovaru na Berounsku",
-      "lead_raw": "V Osově na Berounsku od pondělního odpoledne hořela hala v průmyslovém areálu, zasahovalo kolem 100 hasičů. Ve 21.00 dostali hasiči požár pod kontrolu. Dohašování bude pokračovat v noci. Nikdo se nezranil. Budou se redukovat síly a prostředky, řekl před 21.30 mluvčí krajských hasičů Tomáš Bakalář. Mluvčí středočeské policie Vlasta Suchánková i nezávislá starostka Marcela Čabounová uvedly, že evakuace nebyla nutná.",
-      "title_en": "'The fire is no longer spreading.' A hundred firefighters responded to the fire at the former brewery in the Beroun region",
-      "lead_en": "In Osov in the Beroun district, a hall in an industrial area caught fire since Monday afternoon, with around 100 firefighters involved. At 9:00 p.m., firefighters brought the fire under control. Firefighting efforts will continue throughout the night. No one was injured. Forces and resources will be reduced, said Tomáš Bakalář, spokesperson for the regional firefighters, before 9:30 p.m. Central Bohemian police spokesperson Vlasta Suchánková and independent mayor Marcela Čabounová stated that evacuation was not necessary.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values",
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "public_emergency"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "public_emergency",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-07T22:36:30Z"
-    },
-    {
-      "id": "097e70111e07d6cffaa3095eda08be3410e75bac",
-      "fingerprint": "875882cb847ca18c443a2dff4533800501760b7c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ferimu-za-znasilneni-zalobkyne-znovu-navrhla-navyseni-trileteho-trestu-380267",
-      "published_utc": "2026-12-07T10:27:26Z",
-      "collected_at_utc": "2026-12-07T22:36:26Z",
-      "title_raw": "Soud znovu zprostil Feriho obžaloby z dalšího znásilnění",
-      "lead_raw": "Obvodní soud pro Prahu 3 v pondělí opětovně zprostil bývalého poslance Dominika Feriho obžaloby z dalšího znásilnění. Skutek popsaný v obžalobě podle soudu nebyl trestným činem. Státní zástupkyně Feriho viní z toho, že si v roce 2015 v jeho bytě při styku s tehdy sedmnáctiletou dívkou tajně sundal kondom a i přes její nesouhlas styk dokončil. Pro případné odvolání si ponechala zákonnou lhůtu. Třicetiletý exposlanec vinu popírá. Pondělní rozsudek není pravomocný.",
-      "title_en": "The court again acquitted Feri of charges of further rape",
-      "lead_en": "The District Court for Prague 3 on Monday once again acquitted former MP Dominik Feri of charges of further rape. According to the court, the act described in the indictment was not a criminal offense. The prosecutor accuses Feri of secretly removing a condom in 2015 in his apartment during contact with a then seventeen-year-old girl and, despite her objection, completing the encounter. She reserved a legal deadline for any possible appeal. The 30-year-old former MP denies guilt. Monday's verdict is not final.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "legislation"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-07T22:37:31Z"
     }
   ]
 }
