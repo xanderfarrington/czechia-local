@@ -1,9 +1,1978 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-10T02:37:21Z",
-  "count": 66,
+  "updated_at_utc": "2026-12-10T17:51:57Z",
+  "count": 60,
   "articles": [
+    {
+      "id": "7b81947b9162cda3000e78f9819113a2ce9b65ef",
+      "fingerprint": "d8c188509d2f26dd60231a98c99b25921776de30",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kadernictvi-i-dalnice-ctyrhodinova-debata-putina-s-obcany-ovladla-ruske-obrazovky.A261210_154305_zahranicni_tmps/foto",
+      "published_utc": "2026-12-10T17:40:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Kadeřnictví i dálnice. Čtyřhodinová debata Putina s občany ovládla ruské obrazovky",
+      "lead_raw": "Ruský prezident Vladimir Putin během tradiční debaty s národem několik hodin odpovídal na otázky běžných obyvatel Ruska. Přímý přenos se promítal na obrazovkách po celé zemi. Někteří lidé upozornili na jeho zdravotní stav s tím, že prezident nevypadal ve své kůži. Ohledně války proti Ukrajině se nicméně vyjadřoval suverénně a pochlubil se také jaderným arzenálem.",
+      "title_en": "Hairdressing and highways. Putin's four-hour debate with citizens dominated Russian screens",
+      "lead_en": "Russian President Vladimir Putin spent several hours during his traditional debate with the nation answering questions from ordinary Russian residents. The live broadcast was shown on screens across the country. Some people pointed out his health condition, saying the president did not look himself. However, regarding the war against Ukraine, he spoke confidently and also boasted about his nuclear arsenal.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "ab10e1e4099f290937b5b0269bff41c7feb99f41",
+      "fingerprint": "3b8b575ccd74129853b14828dac4c608fd4cccd8",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-putin-posle-do-kaliningradu-40-000-vojaku-40613256",
+      "published_utc": "2026-12-10T17:01:59Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Putin pošle do Kaliningradu 40 000 vojáků",
+      "lead_raw": "Rusko hodlá posílit svou vojenskou přítomnost v Kaliningradské oblasti. Podle ukrajinského prezidenta Volodymyra Zelenského tam chce poslat armádu o síle 40 000 vojáků vybavených letadly, drony i těžkou vojenskou technikou.",
+      "title_en": "Putin will send 40,000 soldiers to Kaliningrad",
+      "lead_en": "Russia intends to strengthen its military presence in the Kaliningrad region. According to Ukrainian President Volodymyr Zelensky, it wants to send an army of 40,000 soldiers equipped with aircraft, drones, and heavy military equipment.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 17,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "884a21ba2c8ebc9c137e52a4bcc3d8e1e97502fc",
+      "fingerprint": "253d5488baf509acb475f6dbc668fb6253d5b9ff",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/francie-planuje-sest-novych-reaktoru-dalsich-osm-chce-mit-v-provozu-do-roku-2050.A261209_153612_eko-zahranicni_jla",
+      "published_utc": "2026-12-10T17:00:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Francie plánuje šest nových reaktorů. Dalších osm chce mít v provozu do roku 2050",
+      "lead_raw": "Francie se pouští do výstavby dalších jaderných elektráren. Evropská komise předběžně schválila státní podporu výstavby šesti nových reaktorů, která má vyjít na 72,8 miliardy eur (1,75 bilionu korun). První z nich by měl začít dodávat elektřinu v roce 2038. Do poloviny století chce francouzská vláda zprovoznit ještě dalších osm bloků.",
+      "title_en": "France plans six new reactors. It wants to have another eight operational by 2050",
+      "lead_en": "France is starting to build more nuclear power plants. The European Commission has preliminarily approved state aid for the construction of six new reactors, which is expected to cost 72.8 billion euros (1.75 trillion CZK). The first of these is expected to start supplying electricity in 2038. By mid-century, the French government wants to commission another eight units.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 12,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "nuclear_energy",
+          "electricity"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "nuclear_energy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "7abdb8b692b751ca5d16a4961bf6a4fe13bcce20",
+      "fingerprint": "9a093059d3e796d63e646fa3772acb9f41f94f99",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-ukrajina-chce-s-ceskem-sdilet-zkusenosti-s-drony-o-dohode-jednal-zelenskyj-s-vystrcilem-40613255",
+      "published_utc": "2026-12-10T16:59:41Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Ukrajina chce s Českem sdílet zkušenosti s drony. O dohodě jednal Zelenskyj s Vystrčilem",
+      "lead_raw": "Jak přiblížit podpis obranné dohody mezi Prahou a Kyjevem, o tom ve čtvrtek jednal ukrajinský prezident Volodymyr Zelenskyj s předsedou českého Senátu Milošem Vystrčilem (ODS). Dohoda má Česku umožnit využít zkušenosti, které Ukrajina získala při obraně proti Rusku.",
+      "title_en": "Ukraine wants to share experiences with drones with the Czech Republic. Zelensky negotiated the agreement with Vystrčil",
+      "lead_en": "How to approach the signing of the defense agreement between Prague and Kyiv was discussed on Thursday by Ukrainian President Volodymyr Zelensky and the Chairman of the Czech Senate, Miloš Vystrčil (ODS). The agreement is intended to allow the Czech Republic to use the experience Ukraine has gained in defending against Russia.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 3,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "bd2401d14f4edd692fdbec0d6ab87ff6af14b142",
+      "fingerprint": "546591545212164fef5b82ee8dac5dd32bb3e145",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-polsko-chtelo-branit-aliancni-nebe-uz-nad-ukrajinou-narazilo-322643",
+      "published_utc": "2026-12-10T16:30:00Z",
+      "collected_at_utc": "2026-12-10T17:50:52Z",
+      "title_raw": "Polsko chtělo bránit alianční nebe už nad Ukrajinou. Narazilo",
+      "lead_raw": "Z nové debaty o sestřelování ruských střel nad Ukrajinou zatím nic konkrétního nevzešlo. Uniklý dopis polského generála mezitím otevřel otázku, nakolik je Polsko i NATO připravené bránit samotné alianční území.",
+      "title_en": "Poland wanted to defend the alliance's airspace already over Ukraine. It hit a stumble",
+      "lead_en": "Nothing concrete has emerged so far from the new debate about shooting down Russian missiles over Ukraine. Meanwhile, a leaked letter from a Polish general has raised the question of how prepared Poland and NATO are to defend the alliance territory itself.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "6b23e16240f51abec142c57f34e1de37b069a6ec",
+      "fingerprint": "5a970e2ac368ba096a712e5810cd807a9c8eb69c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-parlament-rozpoctet-valka-rusko-obrana.A261210_154841_zahranicni_dtt",
+      "published_utc": "2026-12-10T15:43:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Dvě třetiny peněz na obranu. Ukrajina schválila válečný rozpočet na příští rok",
+      "lead_raw": "Ukrajinský parlament ve čtvrtek schválil rozpočet na příští rok. Vzhledem k válce s Ruskem obranné výdaje dosahují rekordní výše 43,5 procenta hrubého domácího produktu (HDP). Na obranu a bezpečnost má být vynaloženo 67 procent ze všech státních výdajů, tedy 4,9 bilionu hřiven (asi 2,45 bilionu korun).",
+      "title_en": "Two-thirds of the money for defense. Ukraine approved the war budget for next year",
+      "lead_en": "The Ukrainian parliament approved the budget for next year on Thursday. Due to the war with Russia, defense spending reaches a record level of 43.5 percent of gross domestic product (GDP). Defense and security are to be spent on 67 percent of all state expenditures, that is, 4.9 trillion hryvnias (about 2.45 trillion crowns).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "macroeconomics",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "macroeconomics",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "bcea4ef949df3206e5f232ce66ddd2f0d62f10dd",
+      "fingerprint": "44396c48310016fedbcd2e48014a687972647a4b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/antonio-costa-summit-eu-pedro-sanchez-spanelsko-rozpocet.A261210_140201_zahranicni_aya",
+      "published_utc": "2026-12-10T15:37:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Šéf Evropské rady Costa odložil na žádost Španělů klíčový summit o rozpočtu EU",
+      "lead_raw": "Předseda Evropské rady António Costa se rozhodl přesunout summit o příštím dlouhodobém rozpočtu EU z prosince na druhou polovinu ledna, informovala jeho mluvčí. Vyhověl tak žádosti španělského premiéra Pedra Sáncheze, který navrhl odklad schůzky nejvyšších unijních představitelů až na dobu, kdy bude mít Španělsko novou vládu.",
+      "title_en": "European Council President Costa postponed a key EU budget summit at the request of the Spanish",
+      "lead_en": "European Council President António Costa decided to postpone the summit on the next long-term EU budget from December to the second half of January, his spokesperson announced. He thus responded to the request of Spanish Prime Minister Pedro Sánchez, who proposed postponing the meeting of the highest EU leaders until Spain has a new government.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "eu_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "eu_budget",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "8f364a1032b508b41a3cf20817e15df76fe20e86",
+      "fingerprint": "a8657111c4cc574bf6496905986821413c4ab8f5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/znecisteni-zivotniho-prostredi-stoji-eu-stovky-miliard-eur-rocne-uvadi-studie-380370",
+      "published_utc": "2026-12-10T15:20:00Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Znečištění životního prostředí stojí EU stovky miliard eur ročně, uvádí studie",
+      "lead_raw": "Evropská unie každoročně vynakládá stovky miliard eur na řešení dopadů znečištění životního prostředí, zejména v oblasti zdravotní péče. Vyplývá to ze studie Evropské agentury pro životní prostředí (EEA). Podle ní by důsledné dodržování evropských předpisů zaměřených na omezování znečištění mohlo tyto náklady výrazně snížit. Unie by tak mohla ročně ušetřit až 58 miliard eur (1,42 bilionu korun).",
+      "title_en": "Environmental pollution costs the EU hundreds of billions of euros annually, according to a study",
+      "lead_en": "The European Union spends hundreds of billions of euros annually on addressing the impacts of environmental pollution, especially in healthcare. This is according to a study by the European Environment Agency (EEA). According to it, strict compliance with European regulations aimed at reducing pollution could significantly reduce these costs. The Union could thus save up to 58 billion euros (1.42 trillion CZK) annually.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "5eb11aa95e4718c30b11a74c0aa1551959601b32",
+      "fingerprint": "e4cab21dd322e775efe3d171b91c7dea97ebe39d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/predseda-senatu-vystrcil-prijel-s-nekolika-senatory-na-pracovni-navstevu-kyjeva.A261210_085250_domaci_aoc",
+      "published_utc": "2026-12-10T14:50:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Nabídněme Ukrajině L-159, řekl Vystrčil v Kyjevě. Se senátory uctí i Havlův odkaz",
+      "lead_raw": "Předseda Senátu Miloš Vystrčil (ODS) dnes přicestoval spolu s dalšími čtyřmi senátory na pracovní návštěvu Kyjeva. Setkají se s vysoce postavenými ukrajinskými představiteli, uctí památku obětí války a připomenou také odkaz Václava Havla.",
+      "title_en": "Let's offer Ukraine the L-159, Vystrčil said in Kyiv. Senators will also honor Havel's legacy",
+      "lead_en": "Senate Chairman Miloš Vystrčil (ODS) arrived today along with four other senators for a working visit to Kyiv. They will meet with high-ranking Ukrainian officials, honor the memory of war victims, and also recall the legacy of Václav Havel.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 15,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "political_parties"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "16fba6a4fcea00f5d15fc5d0e32a62b033bcb1b1",
+      "fingerprint": "65cf0d7bd2f9a4ef8f2b79799709244b62d7e310",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/kultura-filmy-serialy-hit-avengers-doomsday-vstoupi-do-ceskych-kin-i-v-ukrajinstine-40612360",
+      "published_utc": "2026-12-10T14:42:00Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Hit Avengers: Doomsday vstoupí do českých kin i v ukrajinštině",
+      "lead_raw": "V Česku dnes žijí stovky tisíc Ukrajinců, a tak se není co divit, že na ně čím dál častěji myslí také zdejší pořadatelé nejrůznějších kulturních akcí. Například řetězec kin Cinema City od 17. listopadu promítá divácký hit Avengers: Doomsday také v ukrajinštině.",
+      "title_en": "The hit Avengers: Doomsday will enter Czech cinemas in Ukrainian as well",
+      "lead_en": "Hundreds of thousands of Ukrainians live in the Czech Republic today, so it's no surprise that local organizers of various cultural events are increasingly thinking of them. For example, the Cinema City chain has been screening the audience hit Avengers: Doomsday in Ukrainian since November 17.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "7910784d920f67a6cf184aab6ecd609083d690c9",
+      "fingerprint": "dd282de486fa92a1d58030211ee3d4a8e6eb8867",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-politico-zelenskyj-je-nejvlivnejsi-osobnosti-evropske-politiky-pro-rok-2027-40613102",
+      "published_utc": "2026-12-10T14:40:51Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Politico: Zelenskyj je nejvlivnější osobností evropské politiky pro rok 2027",
+      "lead_raw": "List Politico označil ukrajinského prezidenta Volodymyra Zelenského jako vůbec nejvlivnější osobnost, která bude v následujícím roce utvářet evropskou politiku. Druhé místo obsadil papež Lev XIV. a třetí krajně pravicová francouzská politička Marine Le Penová. Ruský vůdce Vladimir Putin, který před téměř pěti lety nařídil útok na Ukrajinu, se umístil na šestém místě. Z českých politiků či osobností se do osmadvacetičlenného žebříčku nedostal nikdo.",
+      "title_en": "Politico: Zelensky is the most influential figure in European politics for 2027",
+      "lead_en": "The newspaper Politico named Ukrainian President Volodymyr Zelensky as the most influential figure shaping European politics in the coming year. Second place went to Pope Leo XIV, and third to far-right French politician Marine Le Pen. Russian leader Vladimir Putin, who ordered the attack on Ukraine nearly five years ago, ranked sixth. None of the Czech politicians or personalities made it into the twenty-eight-member list.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 2,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "4a901beb163afea263ea08b0c1b5faa5814324df",
+      "fingerprint": "07ff65e00d6da9366cc1e43274d55290d32f9907",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinsky-parlament-schvalil-rozpocet-s-rekordnimi-vydaji-na-obranu-40613216",
+      "published_utc": "2026-12-10T14:33:30Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Ukrajinský parlament schválil rozpočet s rekordními výdaji na obranu",
+      "lead_raw": "Ukrajinský parlament ve čtvrtek schválil rozpočet na příští rok, který počítá s rekordními výdaji na obranu ve výši 43,5 procenta hrubého domácího produktu (HDP). Na obranu a bezpečnost má být vynaloženo 67 procent ze všech státních výdajů, tedy 4,9 bilionu hřiven (asi 2,45 bilionu korun), uvedl podle tiskových agentur ministr financí Serhij Marčenko.",
+      "title_en": "The Ukrainian parliament approved a budget with record defense spending",
+      "lead_en": "On Thursday, the Ukrainian parliament approved the budget for next year, which includes record defense spending of 43.5 percent of gross domestic product (GDP). Defense and security are to be spent on 67 percent of all state expenditures, that is, 4.9 trillion hryvnias (about 2.45 trillion crowns), Finance Minister Serhiy Marchenko said, according to news agencies.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_spending"
+        ],
+        "energy": [],
+        "economy": [
+          "macroeconomics",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_spending",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "macroeconomics",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "669ed792a029259c4a607ff4882f37f848ec3ed7",
+      "fingerprint": "19da6d0e923bb1a01615ae90c4a4d93b9bd9932d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-modi-miri-do-prahy-cesky-vyvoz-do-indie-by-se-mohl-zdvojnasobit-40613197",
+      "published_utc": "2026-12-10T14:16:17Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Módí míří do Prahy. Český vývoz do Indie by se mohl zdvojnásobit",
+      "lead_raw": "Českým firmám se otevírají nové příležitosti v Indii, jedné z nejrychleji rostoucích velkých ekonomik světa. Díky dohodě o volném obchodu mezi Evropskou unií a Indií by se mohl český vývoz zboží do této asijské země do pěti let zdvojnásobit a vzrůst zhruba o 30 miliard korun ročně, uvedla Česko-indická obchodní komora u příležitosti návštěvy indického premiéra Naréndry Módího v Praze.",
+      "title_en": "Modi heads to Prague. Czech exports to India could double",
+      "lead_en": "New opportunities are opening up for Czech companies in India, one of the fastest-growing major economies in the world. Thanks to the free trade agreement between the European Union and India, Czech exports of goods to this Asian country could double within five years, increasing by approximately 30 billion CZK annually, stated the Czech-Indian Chamber of Commerce on the occasion of Indian Prime Minister Narendra Modi's visit to Prague.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 2,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports",
+          "currency"
+        ],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "123903fcf5e86466e61a000b322cc7523c9bfd12",
+      "fingerprint": "9a61d3e5487c0a91ac009b6ed6969af6bd5ce294",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-bude-dnes-odpovidat-na-otazky-beznych-rusu-v-tradicni-debate.A261210_090734_zahranicni_iluj",
+      "published_utc": "2026-12-10T14:16:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Kaliningrad opevníme, jadernou silou převyšujeme NATO. Putin bilancoval",
+      "lead_raw": "Ruský prezident Vladimir Putin během tradiční debaty s národem v přímém přenosu několik hodin odpovídal na otázky běžných obyvatel Ruska. Na začátku Putin prohlásil, že hlavním cílem Ruska na Ukrajině je osvobození Doněcké republiky. Výsledky války zhodnotil pozitivně a chválil si i jadernou sílu Ruska. Uvedl také, že chce posílit obranu ruské exklávy Kallingradu.",
+      "title_en": "We will fortify Kaliningrad, and with nuclear power we surpass NATO. Putin took stock",
+      "lead_en": "Russian President Vladimir Putin answered questions from ordinary Russian residents live for several hours during his traditional live debate with the nation. At the beginning, Putin stated that Russia's main goal in Ukraine is the liberation of the Donetsk Republic. He assessed the results of the war positively and praised Russia's nuclear power. He also stated that he wants to strengthen the defense of the Russian exclave of Kallingrad.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "9c9dff751b140f3c46d5a49676ebb7cc2194fe04",
+      "fingerprint": "cdb5f29af90ddec591806b286938867591dfa463",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kldr-severni-korea-usa-japonsko-propaganda-deti-pohadka.A261210_140614_zahranicni_dtt",
+      "published_utc": "2026-12-10T14:14:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Sebevražední ježci a krutí šakalové. KLDR po letech oživila brutální pohádku",
+      "lead_raw": "Veverky, ježci a kachny brání svou vlast před zákeřnými lasičkami a krvelačnými šakaly. Na obrazovky KLDR se po dvanácti letech vrací s novými díly animovaná pohádka, která v podobě zvířátek vykresluje nepřátele z USA, Japonska a Jižní Koreje. Dětem servíruje propagandu, geopolitické narážky i pořádnou dávku násilí.",
+      "title_en": "Suicidal hedgehogs and cruel jackals. North Korea revived a brutal fairy tale after years",
+      "lead_en": "Squirrels, hedgehogs, and ducks defend their homeland from treacherous weasels and bloodthirsty jackals. After twelve years, the animated fairy tale returns to North Korea screens with new episodes, portraying enemies from the USA, Japan, and South Korea as animals. It serves children propaganda, geopolitical allusions, and a hefty dose of violence.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_security"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_security",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "c8060d12ed84cf7f7743078dffbd2df183e8a7d0",
+      "fingerprint": "51265a81e7893844bbba50a14b392ceb20518e97",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-sef-evropske-rady-costa-odlozil-na-zadost-sancheze-summit-o-rozpoctu-eu-na-leden-322637",
+      "published_utc": "2026-12-10T13:06:41Z",
+      "collected_at_utc": "2026-12-10T17:50:52Z",
+      "title_raw": "Šéf Evropské rady Costa odložil na žádost Sáncheze summit o rozpočtu EU na leden",
+      "lead_raw": "Summit EU o rozpočtu na roky 2028–2032 proběhne až v lednu. Předseda Evropské rady António Costa tak vyhověl žádosti španělského premiéra Pedra Sáncheze, který navrhl odklad jednání do doby, než v jeho zemi vznikne nová vláda.",
+      "title_en": "European Council President Costa postponed the EU budget summit to January at Sánchez's request",
+      "lead_en": "The EU budget summit for 2028–2032 will take place only in January. European Council President António Costa thus complied with the request of Spanish Prime Minister Pedro Sánchez, who proposed postponing negotiations until a new government is formed in his country.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 11,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "eu_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "eu_budget",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "c96eb4319e34a850c74a0cfc4b21dac6a1d881e4",
+      "fingerprint": "97ca0850704b7e666b138add80fe0010580513b5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/nejde-proud-nejde-odjet-na-krymu-si-stezuji-na-vypadky-elektriny-i-vysoke-ceny-380345",
+      "published_utc": "2026-12-10T10:38:11Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "„Nejde proud. Nejde odjet.“ Na Krymu si stěžují na výpadky elektřiny i vysoké ceny",
+      "lead_raw": "Rusko odmítá zveřejnit časový harmonogram pro obnovu částečně zničeného Krymského mostu, nicméně tvrdí, že „stavitelé pracují na plné obrátky“. Experti však uvádějí, že práce zřejmě nebude možné zcela dokončit, dokud boje neskončí. Mnozí obyvatelé okupovaného ukrajinského Krymu si mezitím stěžují, že zřícení mostu ještě zhoršilo už tak v mnoha ohledech špatnou tamní situaci – ceny benzinu i potravin rostou, elektřina jde někde jen pár hodin týdně a z poloostrova je velmi složité se dostat.",
+      "title_en": "\"The power is out. I can't leave.\" In Crimea, they complain about power outages and high prices",
+      "lead_en": "Russia refuses to release a timeline for the restoration of the partially destroyed Crimean Bridge, but claims that \"the builders are working at full capacity.\" Experts say, however, that the work will likely not be fully completed until the fighting ends. Meanwhile, many residents of occupied Ukrainian Crimea complain that the collapse of the bridge has worsened the already poor situation there in many respects – gasoline and food prices are rising, electricity is only available for a few hours a week, and it is very difficult to get from the peninsula.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "fuel_prices"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "d78fbb77eaad7a0d0a15c3b2c7860e67a433322c",
+      "fingerprint": "e4d611712ee936bae446d1fa1620cfec3fe43967",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/evropska-komise-chce-ucinneji-branit-dovozu-nebezpecnych-vyrobku-do-eu/2913537",
+      "published_utc": "2026-12-10T10:03:00Z",
+      "collected_at_utc": "2026-12-10T17:50:49Z",
+      "title_raw": "Evropská komise chce účinněji bránit dovozu nebezpečných výrobků do EU",
+      "lead_raw": "Brusel - Evropská komise (EK) chce účinněji bránit tomu, aby se na unijní trh dostávaly nebezpečné výrobky a zboží, které nesplňuje evropské předpisy, zejména prostřednictvím internetového prodeje. Počítá...",
+      "title_en": "The European Commission wants to more effectively prevent the import of dangerous products into the EU",
+      "lead_en": "Brussels - The European Commission (EC) wants to more effectively prevent dangerous products and goods that do not comply with European regulations from entering the EU market, especially through online sales. It counts...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "806b1d32940c0e134cd4eb8abf53fa11bd938fc5",
+      "fingerprint": "6c30f4e7bdc14946db4c37d8ff57bd39d8653ef5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/filmove-premiery-bulvar-kamenakovi-ci-drazi-spoluobcane-380363",
+      "published_utc": "2026-12-10T09:59:18Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Filmové premiéry: Bulvár, Kameňákovi či Drazí spoluobčané",
+      "lead_raw": "Celovečerní debut Martina Kuby Tři týdny pod mořem je dramatickým příběhem mladíka, který se po anexi Krymu vrací do rodného města na Ukrajině a snaží se odhalit pravdu o zmizení svého otce. Animovaní Kameňákovi seznámí diváky s jednou pravěkou rodinkou. Dramatický snímek Bulvár v režii Dannyho Boylea pojednává o zrodu moderního bulváru. Romantické drama Poslední sezóna vypráví o boxerovi, který tráví osamělé léto s rodinnými kolotoči. Dokument Drazí spoluobčané nabízí politický experiment, v němž náhodně vylosovaní Evropané a Evropanky dostanou šanci rozhodovat v Evropském parlamentu.",
+      "title_en": "Film premieres: Tabloid, Kameňáks, and Dear Fellow Citizens",
+      "lead_en": "Martin Kuba's feature film debut Three Weeks Under the Sea is a dramatic story of a young man who, after the annexation of Crimea, returns to his hometown in Ukraine and tries to uncover the truth about his father's disappearance. The animated Kameňáks introduce viewers to a prehistoric family. The dramatic film Tabloids, directed by Danny Boyle, deals with the birth of modern tabloid journalism. The romantic drama The Last Season tells the story of a boxer who spends a lonely summer with family carousels. The documentary Dear Fellow Citizens offers a political experiment in which randomly selected Europeans get a chance to decide in the European Parliament.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "89279cf74f4b9fdd62d9341e7d6751a0125ca1a2",
+      "fingerprint": "6afc59214ff7470e70816da9c56632ce8176d2e8",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/predseda-senatu-vystrcil-prijel-s-nekolika-senatory-do-kyjeva-380359",
+      "published_utc": "2026-12-10T08:16:21Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Vystrčil se v Kyjevě vyslovil pro poskytnutí letounů L-159 Ukrajině",
+      "lead_raw": "Předseda Senátu Miloš Vystrčil (ODS) se během své návštěvy Kyjeva vyslovil pro poskytnutí bojových letounů L-159 Ukrajině k obraně proti ruským dronům. Do ukrajinského hlavního města ve čtvrtek přicestoval spolu s dalšími čtyřmi senátory na pracovní návštěvu. Vystrčil jednal s předsedou ukrajinského parlamentu Ruslanem Stefančukem i prezidentem Volodymyrem Zelenským. Delegace také uctila památku padlých v ruské válce a měla by rovněž připomenout odkaz Václava Havla.",
+      "title_en": "Vystrčil expressed support in Kyiv for providing L-159 aircraft to Ukraine",
+      "lead_en": "Senate Chairman Miloš Vystrčil (ODS) expressed support during his visit to Kyiv in favor of providing L-159 fighter jets to Ukraine for defense against Russian drones. On Thursday, he arrived in the Ukrainian capital along with four other senators for a working visit. Vystrčil held talks with the Speaker of the Ukrainian Parliament, Ruslan Stefanchuk, and President Volodymyr Zelenskyy. The delegation also honored the memory of those fallen in the Russian war and should also recall the legacy of Václav Havel.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "feeb1e8fdee9647c0492957dee9fe81796fa5332",
+      "fingerprint": "d362966b2c1bd6ad9b47a716a53a4a0b1a32a88d",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-predseda-senatu-vystrcil-prijel-s-nekolika-senatory-na-pracovni-navstevu-kyjeva-322605",
+      "published_utc": "2026-12-10T08:03:03Z",
+      "collected_at_utc": "2026-12-10T17:50:52Z",
+      "title_raw": "Předseda Senátu Vystrčil přijel s několika senátory na pracovní návštěvu Kyjeva",
+      "lead_raw": "„Chceme podpořit Ukrajince v jejich boji za svobodu a demokracii, potkáme se s nejvyššími představiteli Ukrajiny, a to vše v Mezinárodní den lidských práv,“ uvedl předseda Senátu Vystrčil. Přicestoval na pracovní návštěvu Kyjeva.",
+      "title_en": "Senate Chairman Vystrčil arrived with several senators on a working visit to Kyiv",
+      "lead_en": "\"We want to support Ukrainians in their fight for freedom and democracy; we will meet with the highest representatives of Ukraine, all on International Human Rights Day,\" said Senate President Vystrčil. He arrived for a working visit to Kyiv.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "b994e88f4c5a3ef8f7bc52bf890eb416d998ecea",
+      "fingerprint": "7990ec37d4a4e6b64a5dc5e7ec179c9500f3291e",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/unijni-instituce-se-dohodly-na-pravidlech-zrychleneho-presunu-vojsk-380353",
+      "published_utc": "2026-12-10T04:48:03Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Unijní instituce se dohodly na pravidlech zrychleného přesunu vojsk",
+      "lead_raw": "Rada Evropské unie (EU) a Evropský parlament se v noci na čtvrtek předběžně dohodly na pravidlech pro zrychlený přesun vojsk a vojenského vybavení napříč evropským blokem. Irská ministryně zahraničí a obchodu Helen McEnteeová, jejíž země do konce roku předsedá EU, dohodu označila za „jasný signál o evropské solidaritě a jednotě v nynější nepředvídatelné době“. Shoda panuje i na vytvoření digitálního eura.",
+      "title_en": "EU institutions have agreed on rules for accelerated troop transfers",
+      "lead_en": "The Council of the European Union (EU) and the European Parliament provisionally agreed overnight on Thursday on rules for the accelerated movement of troops and military equipment across the European bloc. Irish Foreign and Trade Minister Helen McEntee, whose country holds the EU presidency until the end of the year, called the agreement \"a clear signal of European solidarity and unity in these unpredictable times.\" There is also consensus on creating a digital euro.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:57Z"
+    },
+    {
+      "id": "c1aec00efa252109c01fe1d952ed7ae541947621",
+      "fingerprint": "40264d7bf8fb8f0797c5b7edc5aa6ec43b75761c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/listopad-poprve-o-vic-nez-dva-stupne-prekrocil-predindustrialni-dobu-uvadi-copernicus-380352",
+      "published_utc": "2026-12-10T03:23:51Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Listopad poprvé o víc než dva stupně překročil předindustriální dobu, potvrdil Copernicus",
+      "lead_raw": "Letošní listopad byl prvním měsícem v historii měření, kdy celosvětová průměrná teplota o více než dva stupně Celsia překročila úroveň z předprůmyslového období. Byla o 2,05 stupně Celsia nad listopadovým průměrem z let 1850 až 1900. Informovala o tom služba klimatických změn programu Evropské unie Copernicus. Také globální průměrná teplota povrchu moře dosáhla v listopadu rekordní hodnoty, a to 20,92 stupně.",
+      "title_en": "November exceeded pre-industrial times by more than two degrees for the first time, confirmed Copernicus",
+      "lead_en": "This November was the first month in the history of measurements when the global average temperature exceeded pre-industrial levels by more than two degrees Celsius. It was 2.05 degrees Celsius above the November average from 1850 to 1900. This was reported by the European Union's Copernicus climate change service. The global average sea surface temperature also reached a record value of 20.92 degrees in November.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:57Z"
+    },
     {
       "id": "ef4e757f1b343f59619a9ca3574d5b78b22e6499",
       "fingerprint": "5ac628a1e63684cb8831f6120191d70443353754",
@@ -2741,2278 +4710,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "391d036fbb163174b1506948c7d85f209356548d",
-      "fingerprint": "c53c886e1fa5fd9b161d36801c53a1a79f382294",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-skupina-d-ziska-zpet-zablokovane-ucty-policie-ani-po-roce-nevycislila-skodu-322492",
-      "published_utc": "2026-12-08T17:46:15Z",
-      "collected_at_utc": "2026-12-08T23:16:45Z",
-      "title_raw": "Skupina D získá zpět zablokované účty. Policie ani po roce nevyčíslila škodu",
-      "lead_raw": "Státní zastupitelství zrušilo zajištění peněz na bankovních účtech spolku Skupina D, který vybírá peníze na drony pro Ukrajinu. Zajištění podle něj už nebylo přiměřené, prověřování však pokračuje.",
-      "title_en": "Group D will recover blocked accounts. The police have not assessed the damage even after a year.",
-      "lead_en": "The public prosecutor's office canceled the seizure of money in the bank accounts of the group D, which collects money for drones for Ukraine. According to them, the seizure was no longer adequate, but the investigation continues.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "e2911beb12c57a93bb8d9622e8632ab98c96e867",
-      "fingerprint": "938b617ac2b06d5b0b627d50ddffd71dccd87104",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-brusel-posle-na-slovensko-auditory-40612078",
-      "published_utc": "2026-12-08T17:41:59Z",
-      "collected_at_utc": "2026-12-08T23:16:44Z",
-      "title_raw": "Brusel pošle na Slovensko auditory",
-      "lead_raw": "Evropská komise pošle na Slovensko auditory, kteří už v prosinci začnou prověřovat IT projekty financované z eurofondů. Prověrka se týká i projektů, které realizuje Ministerstvo investic, regionálního rozvoje a informatizace (MIRRI).",
-      "title_en": "Brussels will send auditors to Slovakia",
-      "lead_en": "The European Commission will send auditors to Slovakia who will begin reviewing IT projects funded by EU funds as early as December. The review also covers projects implemented by the Ministry of Investments, Regional Development and Informatization (MIRRI).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "ade1146823ea5e2fa2a52cd3484b3b770b77cc54",
-      "fingerprint": "3adb2d8ab964b2aa35f4c17cecc9755664285762",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-hlavac-se-chysta-na-ukrajinu-zuna-mu-to-schvalil-40612788",
-      "published_utc": "2026-12-08T17:39:19Z",
-      "collected_at_utc": "2026-12-08T23:16:44Z",
-      "title_raw": "Hlaváč se chystá na Ukrajinu. Zůna mu to schválil",
-      "lead_raw": "Armáda už připravuje cestu náčelníka generálního štábu Miroslava Hlaváče na Ukrajinu. Podle šéfa armády je důležité získávat zkušenosti, které ukrajinská armáda má. Hlaváč už se na Ukrajinu chystal dřív, ale vždy z cesty sešlo. Po kritice od prezidenta Petra Pavla, že ministr obrany Jaromír Zůna (za SPD) brání Hlaváčovi vyjet, premiér Andrej Babiš (ANO) řekl, že šéf generálního štábu na Ukrajinu pojede.",
-      "title_en": "Hlaváč is preparing for Ukraine. Zůna approved it for him",
-      "lead_en": "The army is already preparing the trip of Chief of the General Staff Miroslav Hlaváč to Ukraine. According to the army chief, it is important to gain the experience that the Ukrainian army has. Hlaváč had planned to go to Ukraine before, but the trip always fell through. After criticism from President Petr Pavel that Defense Minister Jaromír Zůna (SPD) is preventing Hlaváč from traveling, Prime Minister Andrej Babiš (ANO) said that the Chief of the General Staff will go to Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "8f6d981ade9f85b7e08fa418a026946224f34e9b",
-      "fingerprint": "0d6511091d1d13f55192c1eb82c9ba61f30e47a2",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-ukrajinci-osvobodili-klicove-lozisko-lithia-40612783",
-      "published_utc": "2026-12-08T17:06:23Z",
-      "collected_at_utc": "2026-12-08T23:16:44Z",
-      "title_raw": "Ukrajinci osvobodili klíčové ložisko lithia",
-      "lead_raw": "Ukrajinské síly vytlačily ruské okupanty z klíčového ložiska lithiové rudy Ševčenkivske v Doněcké oblasti. Rusové jej měli pod kontrolou od června 2025. Zmíněné ložisko patří z hlediska obsahu suroviny k těm nejkvalitnějším. Je také patrně nejlépe prozkoumané, a to ještě z dob Sovětského svazu.",
-      "title_en": "Ukrainians have liberated a key lithium deposit",
-      "lead_en": "Ukrainian forces pushed Russian occupiers out of the key lithium ore deposit Shevchenkivske in the Donetsk region. The Russians controlled it from June 2025. This deposit is among the highest quality in terms of raw material content. It is probably the best explored, dating back to Soviet times.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "critical_minerals"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "critical_minerals",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "ac7f2465c42b1056dfaf1d87069d64fd532ea875",
-      "fingerprint": "f5a75fed7e9fe0ac60a904a63402451786e55dcc",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-deti-v-ruskych-skolach-se-budou-povinne-ucit-o-lidech-kteri-padli-na-ukrajine-322484",
-      "published_utc": "2026-12-08T16:03:34Z",
-      "collected_at_utc": "2026-12-08T23:16:45Z",
-      "title_raw": "Děti v ruských školách se budou povinně učit o lidech, kteří padli na Ukrajině",
-      "lead_raw": "Od ledna se bude v ruských školách vyučovat nový povinný předmět Duchovní a mravní kultura Ruska. Má předat dětem „mravní vzory“.",
-      "title_en": "Children in Russian schools will be required to learn about people who fell in Ukraine",
-      "lead_en": "From January, a new compulsory subject, Spiritual and Moral Culture of Russia, will be taught in Russian schools. It is intended to teach children \"moral role models.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "3a19c13be7dd2aad0492c61dd597e0ec85a1a718",
-      "fingerprint": "d68c6d06e83fd6799f6a2d306518fdcb9fa53782",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vladni-dokument-priznava-ze-cesky-postoj-vuci-ukrajine-poskodi-firmy-322470",
-      "published_utc": "2026-12-08T15:49:43Z",
-      "collected_at_utc": "2026-12-08T23:16:45Z",
-      "title_raw": "Vláda nechce ručit za půjčku Ukrajině. Sama ale varuje před riziky pro firmy",
-      "lead_raw": "Ve vládním stanovisku se píše, že rozhodnutí Česka neručit za evropskou půjčku na Ukrajině může mít negativní dopady pro český obranný průmysl. Vyplývá to z dokumentu, který mají Seznam Zprávy k dispozici.",
-      "title_en": "The government does not want to guarantee the loan to Ukraine. However, it itself warns of risks for companies",
-      "lead_en": "The government statement says that the Czech Republic's decision not to guarantee the European loan in Ukraine could have negative impacts on the Czech defense industry. This is according to a document available to Seznam Zprávy.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_policy"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "1cd1ffe5297524db641c816e57d4ad85be96ad13",
-      "fingerprint": "214b319649be71772fa29a522c4fc08a8b5525fa",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zbrojovky-hlasi-rekordni-trzby-roli-ma-rusko-ukrajinska-valka-i-prezbrojovani-evropy-380304",
-      "published_utc": "2026-12-08T15:34:41Z",
-      "collected_at_utc": "2026-12-08T23:16:43Z",
-      "title_raw": "Zbrojovky hlásí rekordní tržby. Roli má rusko-ukrajinská válka i přezbrojování Evropy",
-      "lead_raw": "Tržby evropských zbrojních společností dosahují rekordních hodnot. K jejich růstu přispívá válka na Ukrajině i přezbrojování Evropy. Vyplývá to z nejnovější zprávy Stockholmského mezinárodního ústavu pro výzkum míru (SIPRI), podle níž se evropské zbrojovky podílejí na téměř čtvrtině celosvětových tržeb odvětví. Jednoznačně nejvýznamnějším hráčem na trhu však nadále zůstávají Spojené státy.",
-      "title_en": "Arms manufacturers report record revenues. The Russia-Ukraine war and the rearmament of Europe play a role",
-      "lead_en": "Revenues of European arms companies are reaching record levels. The war in Ukraine and Europe's rearmament are contributing to their growth. This is according to the latest report from the Stockholm International Peace Research Institute (SIPRI), according to which European arms manufacturers account for nearly a quarter of the sector's global revenues. However, the United States remains clearly the most significant player in the market.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "48de1dcd4848204fb9a73a6984074e715a111e69",
-      "fingerprint": "972fdd00a4035635fe3a9264d7ab3ab2a6707951",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/trolejbusy-skoda-14tr-po-43-letech-provozu-konci-posledni-vyjedou-v-litve/2912678",
-      "published_utc": "2026-12-08T15:33:00Z",
-      "collected_at_utc": "2026-12-08T23:16:42Z",
-      "title_raw": "Trolejbusy Škoda 14Tr po 43 letech provozu končí, poslední vyjedou v Litvě",
-      "lead_raw": "Plzeň - Legendární trolejbusy Škoda 14Tr po 43 letech končí pravidelný provoz v zemích EU. Poslední vyjedou 12. prosince do ulic litevského Vilniusu. Trolejbusy vyráběné v západočeském Ostrově nad Ohří...",
-      "title_en": "Škoda 14Tr trolleybuses are ending their service after 43 years of operation, with the last ones running in Lithuania",
-      "lead_en": "Plzeň - The legendary Škoda 14Tr trolleybuses are ending regular service in EU countries after 43 years. The last ones will hit the streets of Vilnius, Lithuania, on December 12. Trolleybuses manufactured in Ostrov nad Ohří in western Bohemia...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "17059e228d09cd71190304d9433e8a524b8cf4b3",
-      "fingerprint": "0a35e23084ff682ff9d055a830d81db16745c660",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-zadrzelo-podezrele-ukrajina-spiknuti-terorismus-fsb.A261208_150853_zahranicni_fohl",
-      "published_utc": "2026-12-08T15:29:00Z",
-      "collected_at_utc": "2026-12-08T23:16:46Z",
-      "title_raw": "Zabránili jsme teroristickému spiknutí, tvrdí Moskva. Zadržené viní z vazby na Kyjev",
-      "lead_raw": "Ruská tajná služba FSB v úterý informovala o zmaření teroristického činu ze strany ukrajinské tajné služby. V souvislosti s případem zadržela šest osob z Krasnodarského kraje ve věku 19 až 22 let. Dotyční měli připravovat útoky na vojenský personál. Na událost upozornil deník Kyiv Post.",
-      "title_en": "We prevented a terrorist conspiracy, Moscow claims. Detainees accused of detention in Kyiv",
-      "lead_en": "The Russian secret service FSB reported on Tuesday that the Ukrainian secret service had foiled a terrorist act. In connection with the case, six people from Krasnodar Krai aged 19 to 22 were detained. They were allegedly preparing attacks on military personnel. The Kyiv Post reported on the incident.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "16d4a69fe21a381c821a33cd3e32040e19ff80c3",
-      "fingerprint": "85b64452a40c2bb26ebc97064ae4c33b2dfb9a64",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-muj-domov-se-meni-v-mesto-duchu-sveruje-se-ukrajinka-322069",
-      "published_utc": "2026-12-08T13:20:00Z",
-      "collected_at_utc": "2026-12-08T23:16:45Z",
-      "title_raw": "„I cesta na nákup začíná být děsivá.“ Ukrajinka lituje návratu domů",
-      "lead_raw": "„Nic se pořádně neopravuje, protože lidé nevidí smysl investovat peníze do něčeho, co může být v kterémkoli okamžiku znovu zničeno,“ říká Nadija Turnerová, která vyrostla v Kryvém Rihu a dnes zvažuje, že z něj znovu odejde.",
-      "title_en": "\"Even the trip to the store is starting to be scary.\" Ukrainian woman regrets returning home",
-      "lead_en": "\"Nothing is properly repaired because people don't see the point in investing money in something that could be destroyed again at any moment,\" says Nadija Turner, who grew up in Kryvyi Rih and is now considering leaving it again.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:50Z"
-    },
-    {
-      "id": "f41c00f2645379dd23043ae0935f62de5e8fe678",
-      "fingerprint": "8ad37c6f6cb7e925c2d30b0aa66dea24ca2a3afe",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/macron-ek-schvalila-francii-plan-financovani-jadernych-reaktoru/2912570",
-      "published_utc": "2026-12-08T12:54:00Z",
-      "collected_at_utc": "2026-12-08T23:16:42Z",
-      "title_raw": "Macron: EK schválila Francii plán financování jaderných reaktorů",
-      "lead_raw": "Paříž - Evropská komise (EK) schválila Francii státní podporu na výstavbu šesti nových jaderných bloků, řekl prezident Emmanuel Macron. Ten dnes také představil čtyři lokality pro výstavbu dalších osmi...",
-      "title_en": "Macron: The EC approved France's nuclear reactor financing plan",
-      "lead_en": "Paris - The European Commission (EC) has approved state aid for France to build six new nuclear units, said President Emmanuel Macron. He also presented four locations today for the construction of another eight...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "nuclear_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "nuclear_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:50Z"
-    },
-    {
-      "id": "c86c295cd1c5d5ca7a70e6bd0acdbe58e773fe23",
-      "fingerprint": "9adc022dad5c1cbb3b90a1067e164ebfb9026de2",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/letiste-praha-ceka-pred-vanoci-delsi-kontroly-kvuli-vetsimu-poctu-lidi-mimo-eu/2912551",
-      "published_utc": "2026-12-08T12:33:00Z",
-      "collected_at_utc": "2026-12-08T23:16:42Z",
-      "title_raw": "Letiště Praha čeká před Vánoci delší kontroly kvůli většímu počtu lidí mimo EU",
-      "lead_raw": "Praha - Ruzyňské letiště v předvánočním období očekává delší čekání na pasové hraniční kontrole. To se týká cestujících ze zemí mimo Evropskou unii a schengenský prostor, kteří přilétají na krátkodobý...",
-      "title_en": "Prague Airport faces longer checks before Christmas due to a larger number of people outside the EU",
-      "lead_en": "Prague - Ruzyně Airport expects longer waiting times at passport border control during the pre-Christmas period. This applies to travelers from countries outside the European Union and the Schengen area who arrive on short-term...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:50Z"
-    },
-    {
-      "id": "2201019e1627f27e1851d894c42943d05ee498a8",
-      "fingerprint": "114f4856dff4dcebeedfd1392652766b32665986",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cloudove-sluzby-amazonu-a-microsoftu-budou-v-eu-podlehat-prisnejsim-regulacim-380299",
-      "published_utc": "2026-12-08T10:17:48Z",
-      "collected_at_utc": "2026-12-08T23:16:43Z",
-      "title_raw": "Cloudové služby Amazonu a Microsoftu budou v EU podléhat přísnějším regulacím",
-      "lead_raw": "Evropská komise (EK) zařadila cloudové služby Amazon Web Services (AWS) a Microsoft Azure mezi takzvané „strážce přístupu“, anglicky gatekeepers. Obě firmy tak budou v Evropské unii (EU) podléhat přísnějším pravidlům, jejichž cílem je omezit vliv velkých technologických firem a usnadnit konkurenci na digitálních trzích. Komise tak potvrdila své předběžné rozhodnutí z letošního června. Firmy teď mají šest měsíců na to, aby se přizpůsobily požadavkům unijního zákona o digitálních trzích (DMA).",
-      "title_en": "Amazon and Microsoft cloud services will be subject to stricter regulations in the EU",
-      "lead_en": "The European Commission (EC) has classified the Amazon Web Services (AWS) cloud services and Microsoft Azure among so-called \"gatekeepers.\" Both companies will thus be subject to stricter rules in the European Union (EU) aimed at limiting the influence of large tech firms and facilitating competition in digital markets. The Commission thus confirmed its preliminary decision from this June. Companies now have six months to comply with the requirements of the EU Digital Markets Act (DMA).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:50Z"
-    },
-    {
-      "id": "8c678a394643b26451f41f885f8715c3cc0c91b1",
-      "fingerprint": "ec96cdbb7e25bc2198e32f2a291f6921dca4a6ee",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajinsky-premier-se-zameril-na-vyjimky-z-mobilizace-vojaky-nema-kdo-stridat-380262",
-      "published_utc": "2026-12-08T09:13:54Z",
-      "collected_at_utc": "2026-12-08T10:14:08Z",
-      "title_raw": "Vojáky nemá kdo střídat. Ukrajina ruší výjimky z mobilizace",
-      "lead_raw": "Ukrajinský premiér Serhij Koreckyj oznámil, že dojde k revizi výjimek z mobilizace, jelikož je v armádě problém se střídáním vojáků. V souvislosti s tím by měly tisíce podniků přijít o „kriticky důležitý status“, který jejich zaměstnance před odvodem chrání. Mezi nimi jsou také některá tamní média včetně serveru Ukrajinska pravda, který se ve své investigativní práci zaměřuje na vládní strany.",
-      "title_en": "There is no one to rotate the soldiers. Ukraine is revoking exemptions from mobilization",
-      "lead_en": "Ukrainian Prime Minister Serhiy Koretskyi announced that there will be a review of exemptions from mobilization due to the army's problem with troop rotation. In connection with this, thousands of businesses are expected to lose the \"critically important status\" that protects their employees from conscription. Among them are some local media, including the website Ukrainska Pravda, which focuses its investigative work on government parties.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "mobilization"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "mobilization",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "49a950a63d761177de83f0402223d99c1635075a",
-      "fingerprint": "920e1c23d1edc347b0a4887b0c38b3386eecdab0",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-cloudove-sluzby-amazonu-a-microsoftu-budou-v-eu-celit-prisnejsim-pravidlum-322422",
-      "published_utc": "2026-12-08T09:09:31Z",
-      "collected_at_utc": "2026-12-08T10:14:11Z",
-      "title_raw": "Cloudové služby Amazonu a Microsoftu budou v EU čelit přísnějším pravidlům",
-      "lead_raw": "Cloudové služby Amazon Web Services a Microsoft Azure byly Evropskou komisí zařazeny mezi takzvané strážce přístupu, anglicky gatekeepers. Obě firmy se musí do 6 měsíců přizpůsobit požadavkům unijního zákona o digitálních trzích.",
-      "title_en": "Amazon and Microsoft cloud services will face stricter rules in the EU",
-      "lead_en": "The cloud services Amazon Web Services and Microsoft Azure have been classified by the European Commission as so-called gatekeepers. Both companies must adapt to the requirements of the EU Digital Markets Act within 6 months.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "cbae37ee677fd4b7060dfae80ead0d5e32b9e9a2",
-      "fingerprint": "64d6ceccd9d5d3a890e73770525fe0a437601eb4",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/eu-chysta-obchodni-vypinac-chce-se-branit-tlaku-usa-i-ciny.A261208_094533_eko-zahranicni_ven",
-      "published_utc": "2026-12-08T09:03:00Z",
-      "collected_at_utc": "2026-12-08T10:14:13Z",
-      "title_raw": "EU chystá obchodní „vypínač“. Chce se bránit tlaku USA i Číny",
-      "lead_raw": "Evropská unie připravuje nový nástroj, který jí umožní rychle a razantně reagovat na ekonomický nátlak ze zahraničí. Plán nazvaný ReadyEU počítá s možností zavádět cla, blokovat vývoz nebo omezovat poskytování služeb, a to i vůči evropským pobočkám zahraničních společností. Brusel chce tímto způsobem posílit svou vyjednávací pozici vůči mocnostem, jako jsou Spojené státy a Čína.",
-      "title_en": "The EU is preparing a trade \"switch.\" It wants to resist pressure from the USA and China",
-      "lead_en": "The European Union is preparing a new tool that will enable it to respond quickly and decisively to economic pressure from abroad. The plan called ReadyEU includes the possibility of imposing tariffs, blocking exports, or restricting the provision of services, including towards European branches of foreign companies. Brussels wants to strengthen its negotiating position vis-à-vis powers such as the United States and China in this way.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 2,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "tariffs",
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "tariffs",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "20660c667660358c76a7c3e61b4b50d6061f280b",
-      "fingerprint": "e6218891a3cb6804c5b911b5aa9ce0cca146d90e",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-az-ukonci-valku-pozvu-ho-na-g20-jako-prvniho-vzkazal-trump-zelenskemu-40612595",
-      "published_utc": "2026-12-08T09:00:17Z",
-      "collected_at_utc": "2026-12-08T10:14:09Z",
-      "title_raw": "Až ukončí válku, pozvu ho na G20 jako prvního, vzkázal Trump Zelenskému",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj dostane od amerického prezidenta Donalda Trumpa pozvání na summit G20, až pokud podle Trumpových slov „ukončí válku“. Šéf Bílého domu to uvedl v pondělí před galavečerem Kennedy Center Honors ve Washingtonu.",
-      "title_en": "When he ends the war, I will invite him to the G20 first, Trump told Zelensky",
-      "lead_en": "Ukrainian President Volodymyr Zelensky will receive an invitation from U.S. President Donald Trump to the G20 summit only if, according to Trump, he \"ends the war.\" The White House chief said this on Monday before the Kennedy Center Honors gala in Washington.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "cceb777052086d53f69af59df9c10515093bc4b9",
-      "fingerprint": "6c54fcdbecdbd381b1049a5bf614cf2c2875badd",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/donald-trump-evropa-rozpocet-kongres-usa-ukrajina.A261208_091125_zahranicni_ptac",
-      "published_utc": "2026-12-08T08:49:00Z",
-      "collected_at_utc": "2026-12-08T10:14:13Z",
-      "title_raw": "Schvalte mi finance, nebo stáhnu vojáky z Evropy i Asie, hrozí Trump Kongresu",
-      "lead_raw": "Americký prezident Donald Trump v úterý pohrozil, že pokud Kongres neschválí zákon prodlužující financování vlády, nechá stáhnout americké vojáky z Asie a Evropy a dále omezí pomoc pro Ukrajinu. Informují o tom agentury. Zákonodárcům zbývá čas do sobotních časných ranních hodin SEČ na to, aby prodloužili financování vlády a zabránili omezení chodu federálních úřadů přes vánoční svátky.",
-      "title_en": "\"Approve my finances, or I will withdraw troops from Europe and Asia,\" Trump threatens Congress",
-      "lead_en": "On Tuesday, U.S. President Donald Trump threatened that if Congress does not approve a law extending government funding, he will withdraw American troops from Asia and Europe and further cut aid to Ukraine. This was reported by agencies. Lawmakers have until the early hours of Saturday CET to extend government funding and prevent restrictions on federal government operations over the Christmas holidays.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "b067fcb1139a223c17f76bd39bce1797b0308d8e",
-      "fingerprint": "d3a1772fb1887718308d924f686bd0c3d3439c99",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/nagyova-podala-dovolani-proti-odsuzujicimu-rozsudku-v-kauze-capi-hnizdo.A261208_091235_domaci_aoc",
-      "published_utc": "2026-12-08T08:38:00Z",
-      "collected_at_utc": "2026-12-08T10:14:13Z",
-      "title_raw": "Europoslankyně Nagyová podala dovolání v kauze Čapí hnízdo",
-      "lead_raw": "Europoslankyně Jana Nagyová (ANO) podala dovolání v kauze Čapí hnízdo, ve které jí soudy uložily podmíněný a peněžitý trest za dotační podvod a poškození finančních zájmů Evropské unie. Případem se tak bude zabývat Nejvyšší soud. Informaci z justiční databáze potvrdila mluvčí pražského městského soudu Kateřina Eliášová.",
-      "title_en": "MEP Nagyová filed an appeal in the Čapí hnízdo case",
-      "lead_en": "MEP Jana Nagyová (ANO) filed a cassation appeal in the Čapí hnízdo case, in which courts imposed a suspended and a fine for subsidy fraud and damage to the financial interests of the European Union. The case will therefore be handled by the Supreme Court. The information from the judicial database was confirmed by the spokesperson of the Prague Municipal Court, Kateřina Eliášová.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "9a2cf9cd0ea9d81c2b63c208904e0738be73c1e2",
-      "fingerprint": "9d97ea573c735f7a4295d7da7f7a1adccef3b892",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-pocet-nasich-ztrat-klesl-o-ctvrtinu-ruske-vyrazne-stouply-rika-velitel-ukrajinskych-sil-40612579",
-      "published_utc": "2026-12-08T08:32:25Z",
-      "collected_at_utc": "2026-12-08T10:14:09Z",
-      "title_raw": "Naše ztráty klesly o čtvrtinu, říká velitel ukrajinských sil",
-      "lead_raw": "Nový nejvyšší velitel ukrajinských ozbrojených sil Mychajlo Drapatyj oznámil na tiskové konferenci, že od jeho nástupu do funkce v červenci 2026 klesl počet ztrát o čtvrtinu. Ukrajinské jednotky přitom vedly několik ofenzivních operací, při nichž ztráty bývají vyšší.",
-      "title_en": "Our losses have dropped by a quarter, says the commander of the Ukrainian forces",
-      "lead_en": "The new Supreme Commander of the Ukrainian Armed Forces, Mykhailo Drapatyi, announced at a press conference that since taking office in July 2026, the number of losses has decreased by a quarter. Ukrainian units have conducted several offensive operations, during which losses tend to be higher.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "11b37031dee0b933646e6aefe3bebeeafa3ba4e4",
-      "fingerprint": "40d58421205fd15958e04d6e9a5e558dc8118df5",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cloudove-sluzby-amazonu-a-microsoftu-budou-v-eu-podlehat-prisnejsim-pravidlum/2843411",
-      "published_utc": "2026-12-08T08:28:00Z",
-      "collected_at_utc": "2026-12-08T10:14:07Z",
-      "title_raw": "Cloudové služby Amazonu a Microsoftu budou v EU podléhat přísnějším pravidlům",
-      "lead_raw": "Brusel - Evropská komise (EK) zařadila cloudové služby Amazon Web Services (AWS) a Microsoft Azure mezi takzvané strážce přístupu, anglicky gatekeepers. Obě firmy tak budou v Evropské unii podléhat přísnějším...",
-      "title_en": "Amazon and Microsoft cloud services will be subject to stricter rules in the EU",
-      "lead_en": "Brussels - The European Commission (EC) has classified the Amazon Web Services (AWS) and Microsoft Azure cloud services among so-called gatekeepers. Both companies will thus be subject to stricter measures in the European Union...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "be08747565125b6939ecb2bf18ef3427d1751a82",
-      "fingerprint": "6aa7de8cd83354f0215c1c41a5b8968e204b72bb",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/internet-a-pc-novi-gatekeeperi-40612593",
-      "published_utc": "2026-12-08T08:22:48Z",
-      "collected_at_utc": "2026-12-08T10:14:09Z",
-      "title_raw": "Brusel označil nové gatekeepery. Amazon a Microsoft čekají přísnější pravidla",
-      "lead_raw": "Evropská komise poprvé rozšířila přísnější pravidla pro technologické giganty na cloudové služby. V úterý označila Amazon a Microsoft za takzvané strážce přístupu pro jejich cloudové služby Amazon Web Services (AWS) a Microsoft Azure. Obě firmy mají šest měsíců na to, aby své cloudy přizpůsobily unijnímu aktu o digitálních trzích.",
-      "title_en": "Brussels has named new gatekeepers. Amazon and Microsoft expect stricter rules",
-      "lead_en": "The European Commission has for the first time extended stricter rules for tech giants to cloud services. On Tuesday, it designated Amazon and Microsoft as so-called gatekeepers for their cloud services Amazon Web Services (AWS) and Microsoft Azure. Both companies have six months to adapt their clouds to the EU Digital Markets Act.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "715c7324aa82dfd90fd7c826a07a65478e9ee97a",
-      "fingerprint": "ab1d3f2aff1f59d631bf0911fd93a8e8a56596f9",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-nagyova-podala-dovolani-proti-trestu-v-kauze-capi-hnizdo-40612583",
-      "published_utc": "2026-12-08T08:22:26Z",
-      "collected_at_utc": "2026-12-08T10:14:09Z",
-      "title_raw": "Nagyová podala dovolání proti trestu v kauze Čapí hnízdo",
-      "lead_raw": "Někdejší místopředsedkyně společnosti Farma Čapí hnízdo a nyní europoslankyně Jana Nagyová (ANO) podala dovolání k Nejvyššímu soudu proti rozsudku, kterým ji pražský městský soud uložil tříletou podmínku a půlmilionový peněžitý trest za dotační podvod a poškozování zájmů Evropské unie. V případu figuruje i premiér Andrej Babiš (ANO), jehož stíhání bylo kvůli poslanecké imunitě přerušeno.",
-      "title_en": "Nagyová filed an appeal against the sentence in the Čapí hnízdo case",
-      "lead_en": "Former vice-chairwoman of the company Farma Čapí hnízdo and now MEP Jana Nagyová (ANO) filed an appeal to the Supreme Court against the verdict by which the Prague Municipal Court imposed a three-year suspended sentence and a half-million fine for subsidy fraud and damaging the interests of the European Union. The case also involves Prime Minister Andrej Babiš (ANO), whose prosecution was suspended due to parliamentary immunity.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 14,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "e22f56eb461036a14336ed47d51a843c60067478",
-      "fingerprint": "1837a365540e982682bef42b591bcddc393b1c56",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nagyova-podala-dovolani-proti-odsuzujicimu-rozsudku-v-kauze-capi-hnizdo-322420",
-      "published_utc": "2026-12-08T08:22:25Z",
-      "collected_at_utc": "2026-12-08T10:14:11Z",
-      "title_raw": "Nagyová podala dovolání proti odsuzujícímu rozsudku v kauze Čapí hnízdo",
-      "lead_raw": "Za dotační podvod a poškození finančních zájmů EU uložil pražský vrchní soud europoslankyni Janě Nagyové (ANO) podmíněný trest a pokutu půl milionu korun. Nagyová nyní podala dovolání, a kauza tak zamíří k Nejvyššímu soudu.",
-      "title_en": "Nagyová filed an appeal against the guilty verdict in the Čapí hnízdo case",
-      "lead_en": "For subsidy fraud and damage to the financial interests of the EU, the Prague High Court imposed a suspended sentence and a fine of half a million crowns on MEP Jana Nagyová (ANO). Nagyová has now filed a cassation appeal, and the case will therefore be directed to the Supreme Court.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "4a67c2ac656bc2a5a0a8f7ceca30dede555c1e44",
-      "fingerprint": "ba88cef5075a468b4a6cfe2bf7fda8ed27bab631",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/nagyova-podala-dovolani-proti-rozsudku-v-kauze-capi-hnizdo/2912364",
-      "published_utc": "2026-12-08T08:09:00Z",
-      "collected_at_utc": "2026-12-08T10:14:07Z",
-      "title_raw": "Nagyová podala dovolání proti rozsudku v kauze Čapí hnízdo",
-      "lead_raw": "Praha - Europoslankyně Jana Nagyová (ANO) podala dovolání v kauze Čapí hnízdo, ve které jí soudy uložily podmíněný a peněžitý trest za dotační podvod a poškození finančních zájmů Evropské unie. Případem...",
-      "title_en": "Nagyová filed an appeal against the verdict in the Čapí hnízdo case",
-      "lead_en": "Prague - MEP Jana Nagyová (ANO) has filed an appeal in the Čapí hnízdo case, in which courts imposed a suspended and a fine for subsidy fraud and damage to the financial interests of the European Union. The case...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "b87c97c264526ddcbe944a5042bdea97d34e8248",
-      "fingerprint": "4d768108f0b994d20aae52eb6f25040782bf3970",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/nagyova-se-brani-odsouzeni-v-kauze-capi-hnizdo-podala-dovolani-k-nejvyssimu_2612080856_mst",
-      "published_utc": "2026-12-08T07:56:00Z",
-      "collected_at_utc": "2026-12-08T10:14:05Z",
-      "title_raw": "Nagyová se brání odsouzení v kauze Čapí hnízdo. Podala dovolání k Nejvyššímu soudu",
-      "lead_raw": "Europoslankyně Jana Nagyová (ANO) podala dovolání v kauze Čapí hnízdo, ve které jí soudy uložily podmíněný a peněžitý trest za dotační podvod a poškození finančních zájmů Evropské unie. Případem se tak bude zabývat Nejvyšší soud. Informaci z justiční databáze ČTK v úterý potvrdila mluvčí pražského městského soudu Kateřina Eliášová.",
-      "title_en": "Nagyová defends herself against conviction in the Čapí hnízdo case. She filed a cassation appeal to the Supreme Court",
-      "lead_en": "MEP Jana Nagyová (ANO) filed a cassation appeal in the Čapí hnízdo case, in which courts imposed a suspended and a fine for subsidy fraud and damage to the financial interests of the European Union. The Supreme Court will therefore deal with the case. The information from the Czech News Agency judicial database was confirmed on Tuesday by the spokesperson of the Prague Municipal Court, Kateřina Eliášová.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "c39db18a1d7f0db098e52648cdf8f3ab2b021e12",
-      "fingerprint": "ff3b89d7f278776f000109b04e7b16ba7b4edd2d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-usa-volodymyr-zelenskyj-donald-trump-rusko.A261208_063653_zahranicni_pluh",
-      "published_utc": "2026-12-08T05:54:00Z",
-      "collected_at_utc": "2026-12-08T10:14:13Z",
-      "title_raw": "Zelenskyj nepovažuje Trumpa za přítele. Vyčetl mu nadržování Moskvě",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj uvedl, že amerického prezidenta Donalda Trumpa nepovažuje za svého přítele. Washingtonu vyčetl, že při jednáních o ukončení rusko-ukrajinské války straní Moskvě.",
-      "title_en": "Zelensky does not consider Trump a friend. He reproached him for siding with Moscow",
-      "lead_en": "Ukrainian President Volodymyr Zelensky said he does not consider U.S. President Donald Trump his friend. He accused Washington of siding with Moscow in negotiations to end the Russia-Ukraine war.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "f134b10ded015a8b569fd520deba955894a704f4",
-      "fingerprint": "0bca2f5e20b684c65ead1b4ecb25f5a5e420ef50",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-mluvi-o-stazeni-vojaku-z-evropy-pokud-kongres-neschvali-financovani-vlady-322408",
-      "published_utc": "2026-12-08T05:24:17Z",
-      "collected_at_utc": "2026-12-08T10:14:11Z",
-      "title_raw": "Trump mluví o stažení vojáků z Evropy, pokud Kongres neschválí financování vlády",
-      "lead_raw": "Buď americký Kongres do soboty ráno prodlouží financování vlády Donalda Trumpa, nebo prezident nechá stáhnout americké vojáky z Asie, Evropy a dalších částí světa a zároveň omezí svou pomoc Ukrajině. Pohrozil Trump v pondělí.",
-      "title_en": "Trump talks about withdrawing troops from Europe if Congress does not approve government funding",
-      "lead_en": "Either the U.S. Congress extends funding for Donald Trump's administration until Saturday morning, or the president allows American troops to withdraw from Asia, Europe, and other parts of the world while simultaneously limiting his aid to Ukraine. Trump threatened on Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "12989893eeb78298d392af9ead36bda60e8ed7bf",
-      "fingerprint": "5d1467cb94c575042e3f7afdf26be9a45ef506b3",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-mluvi-o-stazeni-vojaku-z-evropy-pokud-kongres-neschvali-financovani-vlady-380292",
-      "published_utc": "2026-12-08T04:40:42Z",
-      "collected_at_utc": "2026-12-08T10:14:08Z",
-      "title_raw": "Trump hrozí stažením vojáků z Evropy, pokud Kongres neschválí financování vlády",
-      "lead_raw": "Americký prezident Donald Trump v pondělí pohrozil, že pokud Kongres neschválí zákon prodlužující financování vlády, nechá stáhnout americké vojáky z Asie a Evropy a dále omezí pomoc pro Ukrajinu.",
-      "title_en": "Trump threatens to withdraw troops from Europe if Congress does not approve government funding",
-      "lead_en": "On Monday, U.S. President Donald Trump threatened that if Congress does not pass a law extending government funding, he will withdraw American troops from Asia and Europe and further cut aid to Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
     }
   ],
   "topic": "foreign_affairs"

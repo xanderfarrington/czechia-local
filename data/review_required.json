@@ -1,9 +1,87 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-10T02:37:21Z",
-  "count": 7,
+  "updated_at_utc": "2026-12-10T17:51:57Z",
+  "count": 6,
   "articles": [
+    {
+      "id": "f37a58e4a057e47e8656d73fbe9eef6e8aa83bf6",
+      "fingerprint": "85af28b357cf287d20c4a5eaededc41d41e3256b",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/zivotni-uroven-v-cr-loni-vzrostla-na-92-prumeru-eu-je-na-urovni-spanelska/2913556",
+      "published_utc": "2026-12-10T10:22:00Z",
+      "collected_at_utc": "2026-12-10T17:50:49Z",
+      "title_raw": "Životní úroveň v ČR loni vzrostla na 92 % průměru EU, je na úrovni Španělska",
+      "lead_raw": "Praha - Životní úroveň v Česku se loni mírně přiblížila průměru Evropské unie. Hrubý domácí produkt (HDP) na obyvatele vyjádřený ve standardech kupní síly se meziročně zvýšil o dva procentní body na 92...",
+      "title_en": "The standard of living in the Czech Republic rose last year to 92% of the EU average, at the level of Spain",
+      "lead_en": "Prague - The standard of living in the Czech Republic slightly approached the European Union average last year. Gross domestic product (GDP) per capita, expressed in purchasing power standards, increased year-on-year by two percentage points to 92...",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_percentage_reference"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "macroeconomics"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "macroeconomics",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
     {
       "id": "8f2f7729d5fb632cf8b60de737989dbc02cbaf2b",
       "fingerprint": "268e9932804134a54edba8022cfd73499b4a6729",
@@ -397,166 +475,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-09T10:16:02Z"
-    },
-    {
-      "id": "b4453dc09744b1847555a26da8a4a23676710c9b",
-      "fingerprint": "e334c4396d8274980b0b682b88a2e9d0faa5724f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-tri-teenageri-v-newyorskem-metru-brutalne-ubili-cinskeho-imigranta-40612647",
-      "published_utc": "2026-12-08T16:21:18Z",
-      "collected_at_utc": "2026-12-08T23:16:44Z",
-      "title_raw": "Tři teenageři v newyorském metru brutálně ubili čínského imigranta",
-      "lead_raw": "Tři newyorští teenageři byli obžalováni kvůli vraždě dvaačtyřicetiletého čínského imigranta Jie Cai Lianga, kterého na konci listopadu napadli v metru. Muž posléze v nemocnici svým zraněním podlehl. Hrůzný případ v New Yorku vyvolal protesty a ohradila se proti němu i čínská diplomacie.",
-      "title_en": "Three teenagers brutally beat a Chinese immigrant in the New York subway",
-      "lead_en": "Three New York teenagers have been charged with the murder of 42-year-old Chinese immigrant Jie Cai Liang, who was attacked in the subway at the end of November. The man later died in the hospital from his injuries. The horrific case in New York sparked protests and was also opposed by Chinese diplomacy.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "0ae448be48ab0cbf4d30a8f03834c07ca4b2b06b",
-      "fingerprint": "4aa173f4385fbf49108fd9d43f17b5f0b0f1dfa6",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/veda/panek-doufa-v-navyseni-rozpoctu-akademie-ved-pavel-ma-podfinancovani-za-chybu-380300",
-      "published_utc": "2026-12-08T11:26:19Z",
-      "collected_at_utc": "2026-12-08T23:16:43Z",
-      "title_raw": "Pánek doufá v navýšení rozpočtu Akademie věd. Pavel má podfinancování za chybu",
-      "lead_raw": "Rozpočet Akademie věd (AV ČR) by se mohl v příštím roce navýšit o přibližně 700 milionů korun, řekl na 68. zasedání Akademického sněmu AV ČR předseda instituce Radomír Pánek. Podle návrhu rozpočtu na rok 2027, který minulý týden schválila sněmovna, by se měl rozpočet Akademie věd v příštím roce navýšit zhruba o 462 milionů na 8,51 miliardy korun. Prezident Petr Pavel na sněmu řekl, že považuje dlouhodobé podfinancování vědy a výzkumu za strategickou chybu.",
-      "title_en": "Pánek hopes for an increase in the budget of the Academy of Sciences. Pavel considers underfunding a mistake",
-      "lead_en": "The budget of the Academy of Sciences (CAS) could increase by approximately 700 million CZK next year, said the institution's chairman, Radomír Pánek, at the 68th session of the Academic Assembly of the CAS. According to the 2027 budget proposal, which the chamber approved last week, the budget of the Academy of Sciences should increase by approximately 462 million CZK next year to 8.51 billion CZK. President Petr Pavel said at the congress that he considers the long-term underfunding of science and research a strategic mistake.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 5,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:50Z"
     }
   ]
 }

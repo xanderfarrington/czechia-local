@@ -1,9 +1,1528 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-10T02:37:21Z",
-  "count": 42,
+  "updated_at_utc": "2026-12-10T17:51:57Z",
+  "count": 44,
   "articles": [
+    {
+      "id": "b0d9aa03cfc073a632e551a6e792d806e3f96f06",
+      "fingerprint": "51a5a90bd8eb36f1816383683abc9831b8e4eaab",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/narendra-modi-premier-babis-strakova-akademie-vlada-jednani.A261209_175309_domaci_linh",
+      "published_utc": "2026-12-10T17:28:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Babiš v Praze přivítal indického premiéra. Proberou obchod i obranný průmysl",
+      "lead_raw": "Indický premiér Naréndra Módí dorazil do Strakovy akademie. Na Úřadu vlády jedná s českým premiérem Andrejem Babišem. Hovoří spolu mimo jiné o tom, jak rozšířit vzájemný obchod a spolupráci v obranném průmyslu. Módí je prvním šéfem indické vlády, který od vzniku samostatného Česka přijíždí na bilaterální návštěvu. Setká se také s prezidentem Petrem Pavlem.",
+      "title_en": "Babiš welcomed the Indian Prime Minister in Prague. They will discuss trade and the defense industry",
+      "lead_en": "Indian Prime Minister Narendra Modi arrived at the Straka Academy. At the Government Office, he is meeting with Czech Prime Minister Andrej Babiš. Among other things, they discuss how to expand mutual trade and cooperation in the defense industry. Modi is the first head of the Indian government to come on a bilateral visit since the establishment of independent Czechia. He will also meet with President Petr Pavel.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 16,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "bilateral_relations"
+        ],
+        "military": [
+          "defense_policy"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "bilateral_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "ab10e1e4099f290937b5b0269bff41c7feb99f41",
+      "fingerprint": "3b8b575ccd74129853b14828dac4c608fd4cccd8",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-putin-posle-do-kaliningradu-40-000-vojaku-40613256",
+      "published_utc": "2026-12-10T17:01:59Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Putin pošle do Kaliningradu 40 000 vojáků",
+      "lead_raw": "Rusko hodlá posílit svou vojenskou přítomnost v Kaliningradské oblasti. Podle ukrajinského prezidenta Volodymyra Zelenského tam chce poslat armádu o síle 40 000 vojáků vybavených letadly, drony i těžkou vojenskou technikou.",
+      "title_en": "Putin will send 40,000 soldiers to Kaliningrad",
+      "lead_en": "Russia intends to strengthen its military presence in the Kaliningrad region. According to Ukrainian President Volodymyr Zelensky, it wants to send an army of 40,000 soldiers equipped with aircraft, drones, and heavy military equipment.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 17,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "bd2401d14f4edd692fdbec0d6ab87ff6af14b142",
+      "fingerprint": "546591545212164fef5b82ee8dac5dd32bb3e145",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-polsko-chtelo-branit-aliancni-nebe-uz-nad-ukrajinou-narazilo-322643",
+      "published_utc": "2026-12-10T16:30:00Z",
+      "collected_at_utc": "2026-12-10T17:50:52Z",
+      "title_raw": "Polsko chtělo bránit alianční nebe už nad Ukrajinou. Narazilo",
+      "lead_raw": "Z nové debaty o sestřelování ruských střel nad Ukrajinou zatím nic konkrétního nevzešlo. Uniklý dopis polského generála mezitím otevřel otázku, nakolik je Polsko i NATO připravené bránit samotné alianční území.",
+      "title_en": "Poland wanted to defend the alliance's airspace already over Ukraine. It hit a stumble",
+      "lead_en": "Nothing concrete has emerged so far from the new debate about shooting down Russian missiles over Ukraine. Meanwhile, a leaked letter from a Polish general has raised the question of how prepared Poland and NATO are to defend the alliance territory itself.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "6051cb2e40a01f68a8f09429c63a8c686d7fa3ce",
+      "fingerprint": "b6881206583fe7526110f1120cdc101b7641e851",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/v-sarove-zemreli-vedci-kteri-pro-putina-vyvijeli-experimentalni-zbrane-odhalily-nekrology.A261210_154055_zahranicni_kha",
+      "published_utc": "2026-12-10T16:04:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "V Sarově zemřeli přední vědci, odhalily nekrology. Vyráběli experimentální zbraně",
+      "lead_raw": "Při nedávném výbuchu v tajném jaderném výzkumném centru v ruském Sarově nezemřelo pět lidí, ale šest. A dva z nich byli přední vědci, kteří posledních pět let vyvíjeli experimentální systémy pro ruské ministerstvo obrany, píše agentura Reuters, jejíž reportéři měli možnost vidět snímky nekrologů vyvěšených u vchodu do tohoto centra. Úřady ještě identitu zesnulých oficiálně nezveřejnily.",
+      "title_en": "Leading scientists died in Sarov, obituaries were revealed. They produced experimental weapons",
+      "lead_en": "In a recent explosion at a secret nuclear research center in Sarov, Russia, six people did not die, but six. Two of them were leading scientists who have been developing experimental systems for the Russian Ministry of Defense for the past five years, writes Reuters, whose reporters had the opportunity to see images of obituaries posted at the entrance to this center. Authorities have not yet officially released the identities of the deceased.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "dea4df52eee717a6849b2d79eb748f579c5bf409",
+      "fingerprint": "3acd0d9e4984f505163796a16095a9cf530d4539",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/nato/gripeny-dostanou-novou-vyzbroj-strely-iris-t-doleti-dal-a-jsou-nebezpecnejsi.A261210_161842_zpr_nato_inc",
+      "published_utc": "2026-12-10T15:55:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Gripeny dostanou novou výzbroj. Střely IRIS-T doletí dál a jsou nebezpečnější",
+      "lead_raw": "Ministerstvo obrany podepsalo smlouvu na dodávku řízených střel IRIS-T pro nadzvukové letouny JAS-39 Gripen. Střely vzduch-vzduch krátkého dosahu postupně od roku 2029 nahradí dosud používané střely Sidewinder. Obrana za dodávky zaplatí 1,4 miliardy korun.",
+      "title_en": "The Gripens will receive new armament. IRIS-T missiles will travel farther and are more dangerous",
+      "lead_en": "The Ministry of Defense has signed a contract for the delivery of IRIS-T guided missiles for supersonic JAS-39 Gripen aircraft. From 2029, the Sidewinder missiles will gradually replace the previously used air-to-air missiles. The defense will pay 1.4 billion CZK for the deliveries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "20277e2654f6a0367ff28025c12fc791adb123a4",
+      "fingerprint": "3de04612abdff4055f993513b93ae13ef9ca9313",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/zuna-citi-babisovu-podporu-ministerstvo-plni-programove-prohlaseni-rekl/2913794",
+      "published_utc": "2026-12-10T15:26:00Z",
+      "collected_at_utc": "2026-12-10T17:50:49Z",
+      "title_raw": "Zůna cítí Babišovu podporu, ministerstvo plní programové prohlášení, řekl",
+      "lead_raw": "Praha - Ministr obrany Jaromír Zůna (za SPD) cítí důvěru premiéra Andreje Babiše (ANO), ministerstvo podle něj plní programové prohlášení a financování nákupů pro armádu má pod kontrolou. Zůna to dnes...",
+      "title_en": "Zůna feels Babiš's support, the ministry is fulfilling the program declaration, he said",
+      "lead_en": "Prague - Defense Minister Jaromír Zůna (SPD) feels the trust of Prime Minister Andrej Babiš (ANO); according to him, the ministry is fulfilling its program statement and has the financing of military purchases under control. Zůna is today...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 23,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "52289b87e2fd813c2fe87855b3cb34d5c4f2775f",
+      "fingerprint": "f2e0fd11d1634b61a7a4f52def52bcc83bfb8287",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-pri-vybuchu-v-ruskem-sarove-zemreli-dva-elitni-vyvojari-experimentalnich-zbrani-40613227",
+      "published_utc": "2026-12-10T14:47:42Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Při výbuchu v ruském Sarově zemřeli dva elitní vývojáři experimentálních zbraní",
+      "lead_raw": "Dvě z obětí exploze v ruském jaderném zařízení v Sarově pracovaly na projektu experimentálních zbraní pro ruskou armádu. Podle listu Independent šlo o Dmitrije Gorkajeva (49) a Ilju Gaina (47). Na projektu pro ruské ministerstvo obrany pracovali od roku 2022. Podle nekrologů se počet obětí výbuchu zvýšil z pěti na šest, uvedl deník.",
+      "title_en": "Two elite experimental weapons developers died in an explosion in Sarov, Russia",
+      "lead_en": "Two of the victims of the explosion at the Russian nuclear facility in Sarov were working on an experimental weapons project for the Russian army. According to the Independent, they were Dmitry Gorkayev (49) and Ilya Gaina (47). They had been working on the project for the Russian Ministry of Defense since 2022. According to obituaries, the death toll from the explosion rose from five to six, the newspaper reported.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "4a901beb163afea263ea08b0c1b5faa5814324df",
+      "fingerprint": "07ff65e00d6da9366cc1e43274d55290d32f9907",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinsky-parlament-schvalil-rozpocet-s-rekordnimi-vydaji-na-obranu-40613216",
+      "published_utc": "2026-12-10T14:33:30Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Ukrajinský parlament schválil rozpočet s rekordními výdaji na obranu",
+      "lead_raw": "Ukrajinský parlament ve čtvrtek schválil rozpočet na příští rok, který počítá s rekordními výdaji na obranu ve výši 43,5 procenta hrubého domácího produktu (HDP). Na obranu a bezpečnost má být vynaloženo 67 procent ze všech státních výdajů, tedy 4,9 bilionu hřiven (asi 2,45 bilionu korun), uvedl podle tiskových agentur ministr financí Serhij Marčenko.",
+      "title_en": "The Ukrainian parliament approved a budget with record defense spending",
+      "lead_en": "On Thursday, the Ukrainian parliament approved the budget for next year, which includes record defense spending of 43.5 percent of gross domestic product (GDP). Defense and security are to be spent on 67 percent of all state expenditures, that is, 4.9 trillion hryvnias (about 2.45 trillion crowns), Finance Minister Serhiy Marchenko said, according to news agencies.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_spending"
+        ],
+        "energy": [],
+        "economy": [
+          "macroeconomics",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_spending",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "macroeconomics",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "6a58cafaebfad1e767462af929034ea2a145c002",
+      "fingerprint": "1b2ed49a9c44fdbe7fef247ce3d46ec8028793af",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/obrana-podepsala-smlouvu-na-nakup-strel-pro-gripeny/2909216",
+      "published_utc": "2026-12-10T14:33:00Z",
+      "collected_at_utc": "2026-12-10T17:50:49Z",
+      "title_raw": "Obrana podepsala smlouvu na nákup střel pro Gripeny",
+      "lead_raw": "Praha - Ministerstvo obrany dnes podepsalo smlouvu na nákup řízených střel IRIS-T pro bojové letouny JAS-39 Gripen za zhruba 1,4 miliardy korun. Úřad to dnes uvedl na webu. Německá firma Diehl Defence...",
+      "title_en": "The defense signed a contract to purchase missiles for the Gripens",
+      "lead_en": "Prague - The Ministry of Defense today signed a contract for the purchase of IRIS-T guided missiles for JAS-39 Gripen fighter jets worth approximately 1.4 billion CZK. The office announced this on its website today. The German company Diehl Defence...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "fdd4b9e96d6dc9f1501d456acb8045660372605d",
+      "fingerprint": "49399c6a9988df92cc6c37ef99fcae605d402c3f",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-nove-strely-pro-gripeny-40613222",
+      "published_utc": "2026-12-10T14:26:02Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Vojáci dostanou nové střely pro gripeny",
+      "lead_raw": "Zástupci ministerstva obrany ve čtvrtek podepsali s představiteli společnosti Diehl Defence smlouvu na dodávku řízených střel IRIS-T, které ve výzbroji nadzvukových letounů JAS-39 Gripen postupně nahradí americké střely Sidewinder.",
+      "title_en": "Soldiers will receive new missiles for Gripens",
+      "lead_en": "Representatives of the Ministry of Defense signed a contract on Thursday with representatives of Diehl Defence for the delivery of IRIS-T guided missiles, which will gradually replace American Sidewinder missiles in the arsenal of supersonic JAS-39 Gripen aircraft.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "2fc6a0e76bfe3a2688c5626f08113e9d6d633c88",
+      "fingerprint": "c37509585306d2c1b140469bbccc9740691bdbfb",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/historie-tank-svobody-ktery-v-roce-1953-prorazil-zeleznou-oponu-se-vratil-do-ceska-40613164",
+      "published_utc": "2026-12-10T14:16:17Z",
+      "collected_at_utc": "2026-12-10T17:50:51Z",
+      "title_raw": "Tank svobody, který v roce 1953 prorazil železnou oponu, se vrátil do Česka",
+      "lead_raw": "Unikátní obrněný kolopásový transportér, s nímž Václav Uhlík v roce 1953 prorazil železnou oponu a dostal se i s rodinou a známými do Bavorska, se po desetiletích vrátil do Česka. Do sbírek ho získal Vojenský historický ústav Praha, který ho ve čtvrtek 10. prosince u příležitosti Dne lidských práv představil novinářům.",
+      "title_en": "The Freedom Tank that broke through the Iron Curtain in 1953 has returned to the Czech Republic",
+      "lead_en": "The unique armored wheel-belted personnel carrier with which Václav Uhlík broke through the Iron Curtain in 1953 and reached Bavaria with his family and acquaintances, has returned to the Czech Republic after decades. It was acquired by the Military History Institute Prague, which presented it to journalists on Thursday, December 10, on the occasion of Human Rights Day.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "123903fcf5e86466e61a000b322cc7523c9bfd12",
+      "fingerprint": "9a61d3e5487c0a91ac009b6ed6969af6bd5ce294",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-bude-dnes-odpovidat-na-otazky-beznych-rusu-v-tradicni-debate.A261210_090734_zahranicni_iluj",
+      "published_utc": "2026-12-10T14:16:00Z",
+      "collected_at_utc": "2026-12-10T17:50:53Z",
+      "title_raw": "Kaliningrad opevníme, jadernou silou převyšujeme NATO. Putin bilancoval",
+      "lead_raw": "Ruský prezident Vladimir Putin během tradiční debaty s národem v přímém přenosu několik hodin odpovídal na otázky běžných obyvatel Ruska. Na začátku Putin prohlásil, že hlavním cílem Ruska na Ukrajině je osvobození Doněcké republiky. Výsledky války zhodnotil pozitivně a chválil si i jadernou sílu Ruska. Uvedl také, že chce posílit obranu ruské exklávy Kallingradu.",
+      "title_en": "We will fortify Kaliningrad, and with nuclear power we surpass NATO. Putin took stock",
+      "lead_en": "Russian President Vladimir Putin answered questions from ordinary Russian residents live for several hours during his traditional live debate with the nation. At the beginning, Putin stated that Russia's main goal in Ukraine is the liberation of the Donetsk Republic. He assessed the results of the war positively and praised Russia's nuclear power. He also stated that he wants to strengthen the defense of the Russian exclave of Kallingrad.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:50:55Z"
+    },
+    {
+      "id": "afa2f38cc4973a4e06f8050a929acf7b7153c7c2",
+      "fingerprint": "597012136bf03390e73907ea80ba867b84489af4",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/initiative-calls-babis-dismiss-defence-minister-zuna-8904889",
+      "published_utc": "2026-12-10T10:25:00Z",
+      "collected_at_utc": "2026-12-10T17:50:54Z",
+      "title_raw": "Initiative calls on Babiš to dismiss Defence Minister Zůna",
+      "lead_raw": "Initiative calls on Babiš to dismiss Defence Minister Zůna",
+      "title_en": "Initiative calls on Babiš to dismiss Defence Minister Zůna",
+      "lead_en": "Initiative calls on Babiš to dismiss Defence Minister Zůna",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "e44760190627950842eaf09d70822513e40c7924",
+      "fingerprint": "3e49d18ad2c8c0a6bafc808dff5babb7dfac9133",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/iniciativa-vyzvala-premiera-babise-aby-odvolal-ministra-obrany-zunu/2913539",
+      "published_utc": "2026-12-10T10:05:00Z",
+      "collected_at_utc": "2026-12-10T17:50:49Z",
+      "title_raw": "Iniciativa vyzvala premiéra Babiše, aby odvolal ministra obrany Zůnu",
+      "lead_raw": "Praha - Iniciativa Braňme se vyzvala premiéra Andreje Babiše (ANO), aby odvolal ministra obrany Jaromíra Zůnu (za SPD) a prosadil do vedení resortu odborníka bez vazeb na SPD. Výzvu, kterou podpořili...",
+      "title_en": "The initiative called on Prime Minister Babiš to dismiss Defense Minister Zůna",
+      "lead_en": "Prague - The Defend Initiative has called on Prime Minister Andrej Babiš (ANO) to dismiss Defense Minister Jaromír Zůna (for SPD) and to appoint an expert without ties to SPD into the leadership of the ministry. The call, which was supported by...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 27,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership",
+          "appointments"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "appointments",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "67cdfaf6ec23304852d00cc21c8cbdf1c88cc8e9",
+      "fingerprint": "c8933dfc2f17636b3c4e9cd8d2edf7be6c04777a",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/ministr-vojtech-chce-sloucit-dve-zdravotni-pojistovny-zmena-se-ma-dotknout-vice_2612101051_mst",
+      "published_utc": "2026-12-10T09:51:00Z",
+      "collected_at_utc": "2026-12-10T17:50:48Z",
+      "title_raw": "Ministr Vojtěch chce sloučit dvě zdravotní pojišťovny. Změna se má dotknout více než milionu lidí",
+      "lead_raw": "Ministr zdravotnictví Adam Vojtěch (za ANO) navrhuje od 1. ledna 2028 sloučit Zdravotní pojišťovnu ministerstva vnitra s menší Vojenskou zdravotní pojišťovnou. Radiožurnál to vyčetl z návrhu novely zákona, kterou Vojtěch poslal do připomínkového řízení.",
+      "title_en": "Minister Vojtěch wants to merge two health insurance companies. The change is expected to affect more than a million people",
+      "lead_en": "Health Minister Adam Vojtěch (for ANO) proposes to merge the Ministry of the Interior's Health Insurance Company with the smaller Military Health Insurance Company starting January 1, 2028. Radiožurnál read this from the draft amendment to the law, which Vojtěch sent for commenting.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 19,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "legislation",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "ebec560aac0bc5cc73fc89009cfb8c36b8c9f771",
+      "fingerprint": "6935fe83738e9840f960d21e025d112f75c53d11",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-pokracuje-v-bilancnich-schuzkach-s-ministry-sejde-se-se-zunou-ci-macinkou-380358",
+      "published_utc": "2026-12-10T08:17:37Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Daňové změny probere koalice po Novém roce, řekla Schillerová po schůzce s Babišem",
+      "lead_raw": "Návrh daňových změn probere koalice až po Novém roce, řekla ministryně financí Alena Schillerová (ANO) po schůzce s premiérem Andrejem Babišem (ANO). Předseda vlády ve čtvrtek pokračuje ve schůzkách s ministry k hodnocení prvního roku od nástupu vlády. Již hovořil také s ministry obrany Jaromírem Zůnou (za SPD), práce a sociálních věcí Alešem Juchelkou (ANO) a školství Robertem Plagou (za ANO).",
+      "title_en": "The coalition will discuss tax changes after the New Year, Schillerová said after a meeting with Babiš",
+      "lead_en": "The coalition will discuss the proposed tax changes only after the New Year, said Finance Minister Alena Schillerová (ANO) after a meeting with Prime Minister Andrej Babiš (ANO). On Thursday, the Prime Minister continues meetings with ministers to evaluate the first year since the government took office. He has also spoken with Defense Ministers Jaromír Zůna (SPD), Labor and Social Affairs Aleš Juchelka (ANO), and Education Robert Plaga (ANO).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 30,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:56Z"
+    },
+    {
+      "id": "b994e88f4c5a3ef8f7bc52bf890eb416d998ecea",
+      "fingerprint": "7990ec37d4a4e6b64a5dc5e7ec179c9500f3291e",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/unijni-instituce-se-dohodly-na-pravidlech-zrychleneho-presunu-vojsk-380353",
+      "published_utc": "2026-12-10T04:48:03Z",
+      "collected_at_utc": "2026-12-10T17:50:50Z",
+      "title_raw": "Unijní instituce se dohodly na pravidlech zrychleného přesunu vojsk",
+      "lead_raw": "Rada Evropské unie (EU) a Evropský parlament se v noci na čtvrtek předběžně dohodly na pravidlech pro zrychlený přesun vojsk a vojenského vybavení napříč evropským blokem. Irská ministryně zahraničí a obchodu Helen McEnteeová, jejíž země do konce roku předsedá EU, dohodu označila za „jasný signál o evropské solidaritě a jednotě v nynější nepředvídatelné době“. Shoda panuje i na vytvoření digitálního eura.",
+      "title_en": "EU institutions have agreed on rules for accelerated troop transfers",
+      "lead_en": "The Council of the European Union (EU) and the European Parliament provisionally agreed overnight on Thursday on rules for the accelerated movement of troops and military equipment across the European bloc. Irish Foreign and Trade Minister Helen McEntee, whose country holds the EU presidency until the end of the year, called the agreement \"a clear signal of European solidarity and unity in these unpredictable times.\" There is also consensus on creating a digital euro.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-10T17:51:57Z"
+    },
     {
       "id": "7c35d04e5c7aa63fd6ac084c1e52eab2922fcc16",
       "fingerprint": "579f5b06c05fd02cc4ad0c1ffd98ed0ea86bff32",
@@ -2140,1299 +3659,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "ade1146823ea5e2fa2a52cd3484b3b770b77cc54",
-      "fingerprint": "3adb2d8ab964b2aa35f4c17cecc9755664285762",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-hlavac-se-chysta-na-ukrajinu-zuna-mu-to-schvalil-40612788",
-      "published_utc": "2026-12-08T17:39:19Z",
-      "collected_at_utc": "2026-12-08T23:16:44Z",
-      "title_raw": "Hlaváč se chystá na Ukrajinu. Zůna mu to schválil",
-      "lead_raw": "Armáda už připravuje cestu náčelníka generálního štábu Miroslava Hlaváče na Ukrajinu. Podle šéfa armády je důležité získávat zkušenosti, které ukrajinská armáda má. Hlaváč už se na Ukrajinu chystal dřív, ale vždy z cesty sešlo. Po kritice od prezidenta Petra Pavla, že ministr obrany Jaromír Zůna (za SPD) brání Hlaváčovi vyjet, premiér Andrej Babiš (ANO) řekl, že šéf generálního štábu na Ukrajinu pojede.",
-      "title_en": "Hlaváč is preparing for Ukraine. Zůna approved it for him",
-      "lead_en": "The army is already preparing the trip of Chief of the General Staff Miroslav Hlaváč to Ukraine. According to the army chief, it is important to gain the experience that the Ukrainian army has. Hlaváč had planned to go to Ukraine before, but the trip always fell through. After criticism from President Petr Pavel that Defense Minister Jaromír Zůna (SPD) is preventing Hlaváč from traveling, Prime Minister Andrej Babiš (ANO) said that the Chief of the General Staff will go to Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "1034f152ee02a8b0fc39f7ae4d6c733e43163e18",
-      "fingerprint": "381d2240e5c2f7c05e0c6b91c4917d8455149fbf",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-hlavac-kdo-chce-a-spolupracuje-dostane-se-do-armady-za-dva-mesice-322485",
-      "published_utc": "2026-12-08T17:11:27Z",
-      "collected_at_utc": "2026-12-08T23:16:45Z",
-      "title_raw": "Hlaváč: Kdo chce a spolupracuje, dostane se do armády za dva měsíce",
-      "lead_raw": "Armádě se podle nového šéfa generálního štábu Miroslava Hlaváče povedlo zkrátit rekrutační proces. Pokud zájemce o službu v uniformě spolupracuje, dostane se podle něj na základní výcvik dva měsíce po podání přihlášky.",
-      "title_en": "Hlaváč: Those who want to and cooperate will join the army in two months",
-      "lead_en": "According to the new Chief of the General Staff, Miroslav Hlaváč, the army has managed to shorten the recruitment process. If a candidate for service in uniform cooperates, he says they will be admitted to basic training two months after submitting the application.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "3a19c13be7dd2aad0492c61dd597e0ec85a1a718",
-      "fingerprint": "d68c6d06e83fd6799f6a2d306518fdcb9fa53782",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vladni-dokument-priznava-ze-cesky-postoj-vuci-ukrajine-poskodi-firmy-322470",
-      "published_utc": "2026-12-08T15:49:43Z",
-      "collected_at_utc": "2026-12-08T23:16:45Z",
-      "title_raw": "Vláda nechce ručit za půjčku Ukrajině. Sama ale varuje před riziky pro firmy",
-      "lead_raw": "Ve vládním stanovisku se píše, že rozhodnutí Česka neručit za evropskou půjčku na Ukrajině může mít negativní dopady pro český obranný průmysl. Vyplývá to z dokumentu, který mají Seznam Zprávy k dispozici.",
-      "title_en": "The government does not want to guarantee the loan to Ukraine. However, it itself warns of risks for companies",
-      "lead_en": "The government statement says that the Czech Republic's decision not to guarantee the European loan in Ukraine could have negative impacts on the Czech defense industry. This is according to a document available to Seznam Zprávy.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_policy"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "17059e228d09cd71190304d9433e8a524b8cf4b3",
-      "fingerprint": "0a35e23084ff682ff9d055a830d81db16745c660",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-zadrzelo-podezrele-ukrajina-spiknuti-terorismus-fsb.A261208_150853_zahranicni_fohl",
-      "published_utc": "2026-12-08T15:29:00Z",
-      "collected_at_utc": "2026-12-08T23:16:46Z",
-      "title_raw": "Zabránili jsme teroristickému spiknutí, tvrdí Moskva. Zadržené viní z vazby na Kyjev",
-      "lead_raw": "Ruská tajná služba FSB v úterý informovala o zmaření teroristického činu ze strany ukrajinské tajné služby. V souvislosti s případem zadržela šest osob z Krasnodarského kraje ve věku 19 až 22 let. Dotyční měli připravovat útoky na vojenský personál. Na událost upozornil deník Kyiv Post.",
-      "title_en": "We prevented a terrorist conspiracy, Moscow claims. Detainees accused of detention in Kyiv",
-      "lead_en": "The Russian secret service FSB reported on Tuesday that the Ukrainian secret service had foiled a terrorist act. In connection with the case, six people from Krasnodar Krai aged 19 to 22 were detained. They were allegedly preparing attacks on military personnel. The Kyiv Post reported on the incident.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "35992e2fa682b472e70dcf3044dc448962f80cf7",
-      "fingerprint": "e1726e624f749b2854401688b972606809e76517",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/v-zadnem-pripade-nezvazuji-rezignaci-uvedl-ministr-zuna-v-reakci-na-prezidentovu_2612081545_elv",
-      "published_utc": "2026-12-08T14:45:00Z",
-      "collected_at_utc": "2026-12-08T23:16:40Z",
-      "title_raw": "V žádném případě nezvažuji rezignaci, uvedl ministr Zůna v reakci na prezidentovu kritiku",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) v žádném případě nezvažuje odstoupení v souvislosti s kritikou prezidenta Petra Pavla. Řekl to v úterý novinářům na sněmovním výboru pro obranu. Odmítl také tvrzení, že ministerstvo obrany řídí náměstek za SPD Radovan Vích. Náměstek má podle něj jen vliv, který mu je dán, a úřad řídí ministr.",
-      "title_en": "I am by no means considering resignation, Minister Zůna said in response to the president's criticism",
-      "lead_en": "Defense Minister Jaromír Zůna (SPD) is in no way considering resigning in connection with criticism of President Petr Pavel. He said this to journalists on Tuesday at the parliamentary defense committee. He also rejected claims that the Ministry of Defense is headed by SPD deputy Radovan Vích. According to him, the deputy only has the influence given to him, and the office is managed by the minister.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 25,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "4f17927307ac5f4ba52dc19d495c4e1c1f0a4935",
-      "fingerprint": "590b03e16e967a68819368e3872782b636db8605",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/zuna-v-zadnem-pripade-nezvazuje-odstoupeni-kvuli-prezidentove-kritice/2912650",
-      "published_utc": "2026-12-08T14:42:00Z",
-      "collected_at_utc": "2026-12-08T23:16:42Z",
-      "title_raw": "Zůna v žádném případě nezvažuje odstoupení kvůli prezidentově kritice",
-      "lead_raw": "Praha - Ministr obrany Jaromír Zůna (za SPD) v žádném případě nezvažuje odstoupení v souvislosti s kritikou prezidenta Petra Pavla. Řekl to dnes novinářům na sněmovním výboru pro obranu. Odmítl také tvrzení,...",
-      "title_en": "Zůna is by no means considering resigning because of the president's criticism",
-      "lead_en": "Prague - Defense Minister Jaromír Zůna (SPD) is in no way considering resigning in connection with criticism of President Petr Pavel. He said this to journalists today at the parliamentary defense committee. He also denied the claim,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 21,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "42e2a81d1e1a69946ec25d45f1ce32e16cead070",
-      "fingerprint": "fd66c970fe21a4c8aec207fb9da86bd9d458e40c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-neplni-vetsinu-cilu-vnitrni-dluh-roste-380302",
-      "published_utc": "2026-12-08T14:17:54Z",
-      "collected_at_utc": "2026-12-08T23:16:43Z",
-      "title_raw": "Armáda neplní většinu cílů, vnitřní dluh roste, zkoumala Bilance ČT",
-      "lead_raw": "Česko ani v roce 2026 nesplní alianční závazek vydávat na obranu nejméně dvě procenta HDP a jeho vnitřní dluh v obranyschopnosti se bude dále prohlubovat. Vyplývá to z podkladů ministerstva obrany, které získal pořad Bilance, jenž mapoval dopady podfinancování české armády.",
-      "title_en": "The army is not meeting most of its goals, internal debt is rising, investigated by ČT's Bilance",
-      "lead_en": "The Czech Republic will not fulfill its alliance commitment to spend at least two percent of GDP on defense even in 2026, and its internal debt in defense capability will continue to deepen. This is according to materials from the Ministry of Defense, obtained by the program Bilance, which mapped the impacts of underfunding the Czech army.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics"
-        ],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "46140e6872760538b1fb538ca6a188c316d277e7",
-      "fingerprint": "f52e659ca645b975049218040c19d772b10cef88",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/macinka-o-odvolani-stehlika-vedel-predem-klempiruv-krok-podporuje-/2912428",
-      "published_utc": "2026-12-08T12:31:00Z",
-      "collected_at_utc": "2026-12-08T23:16:42Z",
-      "title_raw": "Macinka o odvolání Stehlíka věděl předem, Klempířův krok podporuje",
-      "lead_raw": "Praha - Ministr zahraničí Petr Macinka (Motoristé) o odvolání vojenského historika Eduarda Stehlíka z čela Památníku Lidice věděl předem. Krok ministra kultury Oty Klempíře (za Motoristy) podporuje. Podle...",
-      "title_en": "Macinka knew about Stehlík's dismissal in advance, supports Klempíř's move",
-      "lead_en": "Prague - Foreign Minister Petr Macinka (Motorists) knew in advance about the dismissal of military historian Eduard Stehlík from the head of the Lidice Memorial. He supports the move by Minister of Culture Ota Klempíř (for Motorists). According to...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:50Z"
-    },
-    {
-      "id": "8c678a394643b26451f41f885f8715c3cc0c91b1",
-      "fingerprint": "ec96cdbb7e25bc2198e32f2a291f6921dca4a6ee",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajinsky-premier-se-zameril-na-vyjimky-z-mobilizace-vojaky-nema-kdo-stridat-380262",
-      "published_utc": "2026-12-08T09:13:54Z",
-      "collected_at_utc": "2026-12-08T10:14:08Z",
-      "title_raw": "Vojáky nemá kdo střídat. Ukrajina ruší výjimky z mobilizace",
-      "lead_raw": "Ukrajinský premiér Serhij Koreckyj oznámil, že dojde k revizi výjimek z mobilizace, jelikož je v armádě problém se střídáním vojáků. V souvislosti s tím by měly tisíce podniků přijít o „kriticky důležitý status“, který jejich zaměstnance před odvodem chrání. Mezi nimi jsou také některá tamní média včetně serveru Ukrajinska pravda, který se ve své investigativní práci zaměřuje na vládní strany.",
-      "title_en": "There is no one to rotate the soldiers. Ukraine is revoking exemptions from mobilization",
-      "lead_en": "Ukrainian Prime Minister Serhiy Koretskyi announced that there will be a review of exemptions from mobilization due to the army's problem with troop rotation. In connection with this, thousands of businesses are expected to lose the \"critically important status\" that protects their employees from conscription. Among them are some local media, including the website Ukrainska Pravda, which focuses its investigative work on government parties.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "mobilization"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "mobilization",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "cceb777052086d53f69af59df9c10515093bc4b9",
-      "fingerprint": "6c54fcdbecdbd381b1049a5bf614cf2c2875badd",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/donald-trump-evropa-rozpocet-kongres-usa-ukrajina.A261208_091125_zahranicni_ptac",
-      "published_utc": "2026-12-08T08:49:00Z",
-      "collected_at_utc": "2026-12-08T10:14:13Z",
-      "title_raw": "Schvalte mi finance, nebo stáhnu vojáky z Evropy i Asie, hrozí Trump Kongresu",
-      "lead_raw": "Americký prezident Donald Trump v úterý pohrozil, že pokud Kongres neschválí zákon prodlužující financování vlády, nechá stáhnout americké vojáky z Asie a Evropy a dále omezí pomoc pro Ukrajinu. Informují o tom agentury. Zákonodárcům zbývá čas do sobotních časných ranních hodin SEČ na to, aby prodloužili financování vlády a zabránili omezení chodu federálních úřadů přes vánoční svátky.",
-      "title_en": "\"Approve my finances, or I will withdraw troops from Europe and Asia,\" Trump threatens Congress",
-      "lead_en": "On Tuesday, U.S. President Donald Trump threatened that if Congress does not approve a law extending government funding, he will withdraw American troops from Asia and Europe and further cut aid to Ukraine. This was reported by agencies. Lawmakers have until the early hours of Saturday CET to extend government funding and prevent restrictions on federal government operations over the Christmas holidays.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "9a2cf9cd0ea9d81c2b63c208904e0738be73c1e2",
-      "fingerprint": "9d97ea573c735f7a4295d7da7f7a1adccef3b892",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-pocet-nasich-ztrat-klesl-o-ctvrtinu-ruske-vyrazne-stouply-rika-velitel-ukrajinskych-sil-40612579",
-      "published_utc": "2026-12-08T08:32:25Z",
-      "collected_at_utc": "2026-12-08T10:14:09Z",
-      "title_raw": "Naše ztráty klesly o čtvrtinu, říká velitel ukrajinských sil",
-      "lead_raw": "Nový nejvyšší velitel ukrajinských ozbrojených sil Mychajlo Drapatyj oznámil na tiskové konferenci, že od jeho nástupu do funkce v červenci 2026 klesl počet ztrát o čtvrtinu. Ukrajinské jednotky přitom vedly několik ofenzivních operací, při nichž ztráty bývají vyšší.",
-      "title_en": "Our losses have dropped by a quarter, says the commander of the Ukrainian forces",
-      "lead_en": "The new Supreme Commander of the Ukrainian Armed Forces, Mykhailo Drapatyi, announced at a press conference that since taking office in July 2026, the number of losses has decreased by a quarter. Ukrainian units have conducted several offensive operations, during which losses tend to be higher.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:15Z"
-    },
-    {
-      "id": "3bfc0c8b18ffb19262c9ec4a4d60330236d28463",
-      "fingerprint": "0f540d2b996260d54e124a42b40160a89e3579d5",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-planuji-vyradit-kanadskou-armadu-z-casti-spolecnych-vojenskych-cviceni-pisi-nyt-380293",
-      "published_utc": "2026-12-08T07:01:17Z",
-      "collected_at_utc": "2026-12-08T10:14:08Z",
-      "title_raw": "USA plánují vyřadit kanadskou armádu z části společných vojenských cvičení, píší NYT",
-      "lead_raw": "Americké ministerstvo obrany připravilo plány na vyřazení kanadských ozbrojených sil z některých vojenských cvičení, která povedou Spojené státy. Vyplývá to z interní komunikace, na niž se odkazují The New York Times (NYT). Podle listu „odhaluje prohlubující se rozkol mezi dvěma armádami, které po desetiletí úzce spolupracovaly“.",
-      "title_en": "The USA plans to withdraw the Canadian army from some joint military exercises, reports the NYT",
-      "lead_en": "The U.S. Department of Defense has prepared plans to withdraw Canadian armed forces from some military exercises led by the United States. This is according to internal communication cited by The New York Times (NYT). According to the paper, \"it reveals a deepening rift between two armies that have closely cooperated for decades.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 33,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "defense_ministry",
-          "military_exercises"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_exercises",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "1f08066ec49bafc21d1fc1bdd214f0136ef5431f",
-      "fingerprint": "8b07a3545fa6475d2df5e210d25389f042a26722",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-australska-policie-zatkla-muze-podezreleho-ze-spionaze-pro-cinu-322409",
-      "published_utc": "2026-12-08T05:50:00Z",
-      "collected_at_utc": "2026-12-08T10:14:11Z",
-      "title_raw": "Australská policie zatkla muže podezřelého ze špionáže pro Čínu",
-      "lead_raw": "Čtyřicetiletý australský účetní údajně shromažďoval informace pro čínské ministerstvo státní bezpečnosti. Policie ho v úterý zadržela pro podezření ze špionáže a následně obvinila .",
-      "title_en": "Australian police arrested a man suspected of spying for China",
-      "lead_en": "The forty-year-old Australian accountant allegedly gathered information for the Chinese Ministry of State Security. On Tuesday, the police detained him on suspicion of espionage and subsequently charged him.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "intelligence"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "intelligence",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "f134b10ded015a8b569fd520deba955894a704f4",
-      "fingerprint": "0bca2f5e20b684c65ead1b4ecb25f5a5e420ef50",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-mluvi-o-stazeni-vojaku-z-evropy-pokud-kongres-neschvali-financovani-vlady-322408",
-      "published_utc": "2026-12-08T05:24:17Z",
-      "collected_at_utc": "2026-12-08T10:14:11Z",
-      "title_raw": "Trump mluví o stažení vojáků z Evropy, pokud Kongres neschválí financování vlády",
-      "lead_raw": "Buď americký Kongres do soboty ráno prodlouží financování vlády Donalda Trumpa, nebo prezident nechá stáhnout americké vojáky z Asie, Evropy a dalších částí světa a zároveň omezí svou pomoc Ukrajině. Pohrozil Trump v pondělí.",
-      "title_en": "Trump talks about withdrawing troops from Europe if Congress does not approve government funding",
-      "lead_en": "Either the U.S. Congress extends funding for Donald Trump's administration until Saturday morning, or the president allows American troops to withdraw from Asia, Europe, and other parts of the world while simultaneously limiting his aid to Ukraine. Trump threatened on Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
-    },
-    {
-      "id": "12989893eeb78298d392af9ead36bda60e8ed7bf",
-      "fingerprint": "5d1467cb94c575042e3f7afdf26be9a45ef506b3",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-mluvi-o-stazeni-vojaku-z-evropy-pokud-kongres-neschvali-financovani-vlady-380292",
-      "published_utc": "2026-12-08T04:40:42Z",
-      "collected_at_utc": "2026-12-08T10:14:08Z",
-      "title_raw": "Trump hrozí stažením vojáků z Evropy, pokud Kongres neschválí financování vlády",
-      "lead_raw": "Americký prezident Donald Trump v pondělí pohrozil, že pokud Kongres neschválí zákon prodlužující financování vlády, nechá stáhnout americké vojáky z Asie a Evropy a dále omezí pomoc pro Ukrajinu.",
-      "title_en": "Trump threatens to withdraw troops from Europe if Congress does not approve government funding",
-      "lead_en": "On Monday, U.S. President Donald Trump threatened that if Congress does not pass a law extending government funding, he will withdraw American troops from Asia and Europe and further cut aid to Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T10:14:16Z"
     }
   ],
   "topic": "military"
