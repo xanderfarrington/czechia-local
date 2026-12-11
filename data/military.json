@@ -1,21 +1,21 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-10T17:51:57Z",
-  "count": 44,
+  "updated_at_utc": "2026-12-11T08:59:17Z",
+  "count": 41,
   "articles": [
     {
-      "id": "b0d9aa03cfc073a632e551a6e792d806e3f96f06",
-      "fingerprint": "51a5a90bd8eb36f1816383683abc9831b8e4eaab",
-      "source": "iDNES.cz",
+      "id": "a2bbabef6a90a274967c2ca37939ecc8058a4cbc",
+      "fingerprint": "b87751eedd1a3ddfa10881a9909125564efbf59b",
+      "source": "Novinky",
       "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/narendra-modi-premier-babis-strakova-akademie-vlada-jednani.A261209_175309_domaci_linh",
-      "published_utc": "2026-12-10T17:28:00Z",
-      "collected_at_utc": "2026-12-10T17:50:53Z",
-      "title_raw": "Babiš v Praze přivítal indického premiéra. Proberou obchod i obranný průmysl",
-      "lead_raw": "Indický premiér Naréndra Módí dorazil do Strakovy akademie. Na Úřadu vlády jedná s českým premiérem Andrejem Babišem. Hovoří spolu mimo jiné o tom, jak rozšířit vzájemný obchod a spolupráci v obranném průmyslu. Módí je prvním šéfem indické vlády, který od vzniku samostatného Česka přijíždí na bilaterální návštěvu. Setká se také s prezidentem Petrem Pavlem.",
-      "title_en": "Babiš welcomed the Indian Prime Minister in Prague. They will discuss trade and the defense industry",
-      "lead_en": "Indian Prime Minister Narendra Modi arrived at the Straka Academy. At the Government Office, he is meeting with Czech Prime Minister Andrej Babiš. Among other things, they discuss how to expand mutual trade and cooperation in the defense industry. Modi is the first head of the Indian government to come on a bilateral visit since the establishment of independent Czechia. He will also meet with President Petr Pavel.",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-uderili-na-nejvetsi-rusky-pristav-v-baltskem-mori-40613291",
+      "published_utc": "2026-12-11T07:03:41Z",
+      "collected_at_utc": "2026-12-11T08:59:12Z",
+      "title_raw": "Ukrajinci udeřili na největší ruský přístav v Baltském moři",
+      "lead_raw": "Ukrajinská armáda v noci na pátek zaútočila na největší ruský přístav v Baltském moři Usť-Luga. Informoval o tom gubernátor Leningradské oblasti Alexandr Drozděnko, podle něhož v přístavu vypukl požár. Kyjev v noci zasáhl také obří chemický komplex ve Velikém Novgorodu, ve kterém Rusové vyrábí chemické látky do výbušnin.",
+      "title_en": "Ukrainians struck the largest Russian port on the Baltic Sea",
+      "lead_en": "The Ukrainian army attacked the largest Russian port on the Baltic Sea, Ust-Luga, on Friday night. This was reported by the governor of the Leningrad region, Alexander Drozdenko, who said a fire broke out in the port. Kyiv was also hit overnight by a huge chemical complex in Veliky Novgorod, where Russians produce chemicals for explosives.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -25,48 +25,451 @@
       "translation_error": null,
       "translation_warnings": [],
       "topic_scores": {
-        "diplomacy": 6,
-        "military": 9,
+        "diplomacy": 0,
+        "military": 6,
         "energy": 0,
         "economy": 0,
-        "domestic_politics": 16,
-        "foreign_affairs": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
         "local_events": 0
       },
       "matched_keywords": {
-        "diplomacy": [
-          "bilateral_relations"
-        ],
+        "diplomacy": [],
         "military": [
-          "defense_policy"
+          "armed_forces"
         ],
         "energy": [],
         "economy": [],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
         ],
-        "foreign_affairs": [],
         "local_events": []
       },
       "classification_details": {
-        "diplomacy": [
+        "diplomacy": [],
+        "military": [
           {
-            "concept": "bilateral_relations",
+            "concept": "armed_forces",
             "strength": 3,
             "headline": false,
             "lead": true,
             "points": 6
           }
         ],
-        "military": [
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
           {
-            "concept": "defense_policy",
+            "concept": "ukraine",
             "strength": 3,
             "headline": true,
             "lead": true,
             "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "dff7e96952f5ff74b6b56319d03a4126aa1e6964",
+      "fingerprint": "5dfbbfde00bcbb1e38f76a806578f9cd554b871d",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/patrani-po-hrobech-vojaku-z-prvni-svetove-valky-pomahaji-k-tomu-nove_2612110749_eml",
+      "published_utc": "2026-12-11T06:49:00Z",
+      "collected_at_utc": "2026-12-11T08:59:09Z",
+      "title_raw": "Pátrání po hrobech vojáků z první světové války. Pomáhají k tomu nové digitalizované dokumenty",
+      "lead_raw": "V Královéhradeckém kraji pokračuje pátrání po vojácích, kteří zemřeli během první světové války a byli pohřbeni na místních hřbitovech. Pomáhá s tím digitalizace historických dokumentů z Vojenského historického archivu. Díky nim se daří nacházet i hroby, které dosud nebyly vedeny v oficiální evidenci.",
+      "title_en": "Searching for the graves of soldiers from the First World War. New digitized documents help with this",
+      "lead_en": "In the Hradec Králové Region, the search continues for soldiers who died during World War I and were buried in local cemeteries. This is aided by the digitization of historical documents from the Military Historical Archive. Thanks to these, it is now possible to find graves that were not previously recorded in official records.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "6418af23b01fdb23037c3dc06090352573d5d90e",
+      "fingerprint": "8afe0f26c213fd3593f36bb9606a5dd3f93185be",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-rusku-meni-naborove-prispevky-do-armady-mene-dostavaji-i-rodiny-padlych-380298",
+      "published_utc": "2026-12-11T06:00:00Z",
+      "collected_at_utc": "2026-12-11T08:59:11Z",
+      "title_raw": "V Rusku mění náborové příspěvky do armády. Méně dostávají i rodiny padlých",
+      "lead_raw": "Ruské regiony začaly upravovat jednorázové výplaty za podepsání smlouvy s ministerstvem obrany, píše server Meduza s tím, že částky se oblast od oblasti liší. V průměru klesly, i když někde je zvýšili. Oblasti musí naverbovat určitý počet mužů, přičemž o ně mezi s sebou soupeří. Zároveň se v Rusku snižují výplaty rodinám za padlého v bojích na Ukrajině. Některé oblasti musí pracovat s napjatými rozpočty.",
+      "title_en": "In Russia, recruitment bonuses for the army are changing. Families of the fallen also receive less",
+      "lead_en": "Russian regions have started adjusting one-time payments for signing contracts with the Ministry of Defense, writes the Meduza website, adding that amounts vary from region to region. On average, they have decreased, although some have increased. Regions must recruit a certain number of men, competing for them among themselves. At the same time, payments to families for those killed in fighting in Ukraine are being reduced in Russia. Some regions have to work with tight budgets.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "79bd0c83657953572b787abb1bab8486d95cf761",
+      "fingerprint": "90ebde2e576e0a8ac7df0cd1e74991ce08e58762",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vysetrovali-ho-kvuli-vice-pripadum-psalo-o-generalovi-ministerstvo-obrany_2612110500_hrk",
+      "published_utc": "2026-12-11T04:00:00Z",
+      "collected_at_utc": "2026-12-11T08:59:09Z",
+      "title_raw": "Vyšetřovali ho kvůli více případům, zpochybňovalo generála ministerstvo obrany. Další trest už však nedostal",
+      "lead_raw": "Bývalý velitel informačních a kybernetických sil, brigádní generál Radek Haratek, se tento měsíc stal poradcem náčelníka generálního štábu Miroslava Hlaváče. Jeho odvolání z velitelské pozice provázelo prohlášení ministerstva obrany, že se v souvislosti s jeho velením vedlo šetření kvůli „více případům“. Redakce iROZHLAS.cz zjistila, jak dopadlo. Generál se nedopustil ani kázeňského provinění. Celkem dostal jediný trest.",
+      "title_en": "He was investigated for multiple cases, the Ministry of Defense questioned the general. However, he did not receive any further punishment",
+      "lead_en": "Former commander of the information and cyber forces, Brigadier General Radek Haratek, became an advisor to the Chief of the General Staff Miroslav Hlaváč this month. His dismissal from the command position was accompanied by a statement from the Ministry of Defense that an investigation was conducted in connection with his command due to \"multiple cases.\" The editorial office iROZHLAS.cz find out how it turned out. The general did not commit any disciplinary offense. He received only one penalty in total.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "c051f1a8cae2c5b0c4dfdf7e7cc84cf874551ba2",
+      "fingerprint": "f6ba9c0716fabe2a090cdd2750dafb69f96f153c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-udery-zabijely-na-ukrajine-utokum-udajne-celila-i-ruska-brjanska-oblast-380390",
+      "published_utc": "2026-12-11T01:32:15Z",
+      "collected_at_utc": "2026-12-11T08:59:11Z",
+      "title_raw": "Ruské údery zabíjely na Ukrajině, útoky hlásí i ruská Brjanská oblast",
+      "lead_raw": "Ruské invazní jednotky podnikly raketový útok v Makarivu nedaleko Kyjeva. Úder podle místních úřadů nepřežili dva lidé. Další dva lidé zahynuli při ruských dronových útocích na ukrajinské město Dnipro. Gubernátor ruské Brjanské oblasti Jegor Kovalčuk naopak tvrdí, že Ukrajinci zasáhli v Brjansku šestnáctipodlažní obytný dům, zranění údajně utrpělo pět lidí. Tvrzení nelze bezprostředně nezávisle ověřit.",
+      "title_en": "Russian strikes have killed in Ukraine, attacks also reported in Russia's Bryansk region",
+      "lead_en": "Russian invasion forces launched a missile strike in Makariv near Kyiv. According to local authorities, two people did not survive the strike. Two more people died in Russian drone attacks on the Ukrainian city of Dnipro. Governor of Russia's Bryansk region, Yegor Kovalchuk, on the other hand, claims that Ukrainians hit a sixteen-story residential building in Bryansk, with five people reportedly injured. The claim cannot be independently verified immediately.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "128fa68cfafdb032cefeba0035c7cee251505398",
+      "fingerprint": "13abedd3ac1ef550acdc65c9b81ce9595c20918c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/utoky-na-me-pavel-brani-sve-lidi-zuna-o-tlaku-od-prezidenta-i-stavu-armady.A261210_181413_domaci_kton",
+      "published_utc": "2026-12-10T23:00:00Z",
+      "collected_at_utc": "2026-12-11T08:59:14Z",
+      "title_raw": "Útoky na mě? Pavel brání své lidi. Zůna o tlaku od prezidenta i stavu armády",
+      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) odmítá kritiku prezidenta Petra Pavla ohledně personálních změn, armády i pomoci Ukrajině. „Cítím, že kromě personálií je jádrem kritiky, že je ministerstvo spravováno SPD,“ říká v rozhovoru pro iDNES.cz. Komentuje i odvolání Eduarda Stehlíka z čela Památníku Lidice.",
+      "title_en": "Attacks on me? Pavel defends his people. He talks about pressure from the president and the state of the army",
+      "lead_en": "Defense Minister Jaromír Zůna (for SPD) rejects President Petr Pavel's criticism regarding personnel changes, the army, and aid to Ukraine. \"I feel that besides personnel matters, the core of the criticism is that the ministry is managed by SPD,\" he says in an interview with iDNES.cz. He also comments on the dismissal of Eduard Stehlík from the head of the Lidice Memorial.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 19,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
           }
         ],
         "energy": [],
@@ -80,11 +483,18 @@
             "points": 4
           },
           {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
             "concept": "czech_leaders",
             "strength": 3,
-            "headline": true,
+            "headline": false,
             "lead": true,
-            "points": 9
+            "points": 6
           },
           {
             "concept": "leadership",
@@ -94,18 +504,268 @@
             "points": 3
           }
         ],
-        "foreign_affairs": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
         "local_events": []
       },
       "topics": [
-        "diplomacy",
         "military",
-        "domestic_politics"
+        "domestic_politics",
+        "foreign_affairs"
       ],
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "635fbedec5f5b7306d96fa3b79683989d1496a19",
+      "fingerprint": "ae7881e64d1e9da431341c9683d121d172b02137",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-chce-v-kaliningradske-oblasti-vybudovat-40tisicove-vojsko-varuje-zelenskyj.A261210_204250_zahranicni_kha",
+      "published_utc": "2026-12-10T20:09:00Z",
+      "collected_at_utc": "2026-12-11T08:59:14Z",
+      "title_raw": "Rusko chce mít v Kaliningradské oblasti 40 tisíc vojáků, varuje Zelenskyj",
+      "lead_raw": "Rusko plánuje v Kaliningradské oblasti vybudovat vojsko o síle 40 tisíc mužů, napsal ve čtvrtek na sociální síti X ukrajinský prezident Volodymyr Zelenskyj po schůzce se šéfem vojenské rozvědky (HUR) Olehem Ivaščenkem.",
+      "title_en": "Russia wants to have 40,000 troops in the Kaliningrad region, warns Zelenskyy",
+      "lead_en": "Russia plans to build an army of 40,000 men in the Kaliningrad region, Ukrainian President Volodymyr Zelenskyy wrote on the social network X on Thursday after a meeting with the head of military intelligence (HUR), Oleh Ivashchenko.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:17Z"
+    },
+    {
+      "id": "71501fd0538bf07e902f766ee83862ec82790c92",
+      "fingerprint": "b87fa00099111063ca84289b417b871bea290c5f",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-chce-v-kaliningradske-oblasti-vybudovat-40tisicove-vojsko-rekl-zelenskyj-322681",
+      "published_utc": "2026-12-10T20:08:25Z",
+      "collected_at_utc": "2026-12-11T08:59:13Z",
+      "title_raw": "Rusko chce v Kaliningradské oblasti vybudovat 40tisícové vojsko, řekl Zelenskyj",
+      "lead_raw": "Dle Zelenského chce Rusko v Kaliningradské oblasti zavést posílený protiteroristický režim, což by znamenalo zahájení vojenských operací. V současnosti je v oblasti rozmístěno 3000 vojáků.",
+      "title_en": "Russia wants to build a 40,000-strong army in the Kaliningrad region, Zelensky said",
+      "lead_en": "According to Zelensky, Russia wants to establish a strengthened counterterrorism regime in the Kaliningrad region, which would mean launching military operations. Currently, 3,000 soldiers are deployed in the area.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:17Z"
+    },
+    {
+      "id": "385e04648fa83ea80f5195b927857b493798322a",
+      "fingerprint": "97bf956c4dcc818cc26886eca2b57615ccbb2127",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-chce-kvuli-usporam-od-roku-2028-sloucit-dve-zdravotni-pojistovny/2890010",
+      "published_utc": "2026-12-10T19:02:00Z",
+      "collected_at_utc": "2026-12-11T08:59:10Z",
+      "title_raw": "Ministerstvo chce kvůli úsporám od roku 2028 sloučit dvě zdravotní pojišťovny",
+      "lead_raw": "Praha - Ministerstvo zdravotnictví (MZd) navrhuje od 1. ledna 2028 sloučit Zdravotní pojišťovnu Ministerstva vnitra ČR (ZPMV) a Vojenskou zdravotní pojišťovnu (VoZP). Mohly by se tím podle něj ušetřit...",
+      "title_en": "The ministry wants to merge two health insurance companies from 2028 to save money",
+      "lead_en": "Prague - The Ministry of Health (MZd) proposes to merge the Health Insurance Company of the Ministry of the Interior of the Czech Republic (ZPMV) and the Military Health Insurance Company (VoZP) starting January 1, 2028. According to him, this could save...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:17Z"
     },
     {
       "id": "ab10e1e4099f290937b5b0269bff41c7feb99f41",
@@ -2808,857 +3468,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-09T10:16:01Z"
-    },
-    {
-      "id": "bc060360435ff26e355f4d6d4be31749114a854e",
-      "fingerprint": "36088904eb91381b7b2c7f6ceb28fdaa849bc9f9",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-trump-meni-terminologii-sestreleni-vlastni-stihacky-uz-americane-nebudou-rikat-pratelska-palba-40612648",
-      "published_utc": "2026-12-09T08:49:15Z",
-      "collected_at_utc": "2026-12-09T10:15:57Z",
-      "title_raw": "Trump mění terminologii. Sestřelení vlastní stíhačky už Američané nebudou říkat „přátelská palba“",
-      "lead_raw": "Americké ministerstvo obrany přestane používat výraz „přátelská palba“ (friendly fire) pro označení neúmyslných útoků na vlastní či spojenecké síly. Místo něj zavádí termín „chybné zacílení“ (mistargeting, incorrect targeting), oznámil v úterý mluvčí Pentagonu Sean Parnell. Podle něj rozhodnutí padlo „po konzultaci s americkým prezidentem Donaldem Trumpem“.",
-      "title_en": "Trump is changing terminology. Americans will no longer call shooting down their own fighter jet \"friendly fire.\"",
-      "lead_en": "The U.S. Department of Defense will stop using the term \"friendly fire\" to refer to unintentional attacks on its own or allied forces. Instead, it is introducing the term \"mistargeting,\" Pentagon spokesman Sean Parnell announced on Tuesday. According to him, the decision was made \"after consultation with U.S. President Donald Trump.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:16:02Z"
-    },
-    {
-      "id": "b5699d28a32ba1293199944c4067a042572f29a3",
-      "fingerprint": "0ca2eec0e2267ac432a5fb62f2cdbb270813483a",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/polak-myslel-ze-informuje-rusy-polska-tajna-sluzba-rusko.A261209_091610_domaci_lupr",
-      "published_utc": "2026-12-09T08:36:00Z",
-      "collected_at_utc": "2026-12-09T10:15:59Z",
-      "title_raw": "Polák si myslel, že vynáší Rusům. Ve skutečnosti naletěl polské kontrarozvědce",
-      "lead_raw": "Na tři roky do vězení poslal polský soud muže, který se domníval, že informace o průmyslovém podniku či vojenském objektu předává ruským tajným službám. Ve skutečnosti je ale poskytoval zástupci polské kontrarozvědky (ABW), který se vydával za důstojníka ruské rozvědky.",
-      "title_en": "The Pole thought he was exposing himself to the Russians. In reality, he fell for the Polish counterintelligence",
-      "lead_en": "A Polish court sentenced a man to three years in prison who believed he was passing information about an industrial enterprise or military facility to Russian secret services. In reality, however, he provided it to a representative of the Polish counterintelligence service (ABW), who posed as a Russian intelligence officer.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:16:02Z"
-    },
-    {
-      "id": "66fa499ef2e1fdad6d20b32b5d500df2b8c44e54",
-      "fingerprint": "ea3257e5f4821b6298937e10672cedf80fbb10ca",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/hutiove-vzdusnym-uderem-poskodili-mrakodrap-kingdom-tower-380321",
-      "published_utc": "2026-12-09T07:20:20Z",
-      "collected_at_utc": "2026-12-09T10:15:56Z",
-      "title_raw": "Hútíové zasáhli mrakodrap Kingdom Tower v Rijádu",
-      "lead_raw": "Při vzdušném úderu hútíů byl poškozen mrakodrap Kingdom Tower v Rijádu. Podle zpravodaje agentury AFP budovu zasáhl blíže neurčený projektil. O útoku na síti X informoval Turkí Málikí, mluvčí vojenské koalice vedené Rijádem, která podporuje jemenskou mezinárodně uznávanou vládu v boji proti povstaleckým hútíům. Při incidentu bylo zraněno sedm občanů Saúdské Arábie a šest cizinců, oznámila později civilní obrana. Hútíové v úterý vydali varování před útokem a vyzvali k evakuaci tohoto mrakodrapu a jeho okolí.",
-      "title_en": "Houthis hit the Kingdom Tower skyscraper in Riyadh",
-      "lead_en": "The Kingdom Tower skyscraper in Riyadh was damaged in an airstrike by the Houthis. According to an AFP correspondent, the building was hit by an unspecified projectile. The attack was reported on the X network by Turki Maliki, spokesperson for the military coalition led by Riyadh, which supports the internationally recognized Yemeni government in its fight against the Houthi rebels. Seven Saudi citizens and six foreigners were injured in the incident, civil defense later reported. On Tuesday, the Houthis issued a warning of an attack and called for the evacuation of the skyscraper and its surroundings.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "fab3aff21c1fd448034cbc7358e4b008eeaad59e",
-      "fingerprint": "036ddf904a19f39b4ac88395c57132d12fe9909a",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cina-predvedla-nejmodernejsi-stihacky-i-roboty-s-raketami-380319",
-      "published_utc": "2026-12-09T07:12:13Z",
-      "collected_at_utc": "2026-12-09T10:15:56Z",
-      "title_raw": "Čína předvedla nejmodernější stíhačky i roboty s raketami",
-      "lead_raw": "Čína dává na odiv rostoucí vojenskou sílu. Na zbrojním veletrhu v Ču-chaji představuje nejmodernější stíhačky s technologií stealth, tanky a roboty vyzbrojené raketami. Přehlídka se koná v době, kdy nejvyšší velení armády oslabuje rozsáhlá protikorupční kampaň.",
-      "title_en": "China showcased the most advanced fighter jets and rocket robots",
-      "lead_en": "China is showcasing its growing military strength. At the Zhuhai Arms Fair, it showcases state-of-the-art stealth fighter jets, tanks, and rocket-armed robots. The show takes place at a time when the army's highest command is weakened by an extensive anti-corruption campaign.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "427ef17ebb4a05bb8ffcdf7d5f742a78f5de170d",
-      "fingerprint": "9cfa6a134236fb305defab51cc0f757ab85a2f94",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/klempirovi-chybi-rozvojova-vize-jako-kdyby-prisel-ministerstvo-rozrezat_2612090800_ako",
-      "published_utc": "2026-12-09T07:00:00Z",
-      "collected_at_utc": "2026-12-09T10:15:54Z",
-      "title_raw": "Klempířovi chybí rozvojová vize, jako kdyby přišel ministerstvo rozřezat, přibližuje komentátor Fischer",
-      "lead_raw": "Odvolání Eduarda Stehlíka z funkce ředitele Památníku Lidice vyvolalo vlnu reakcí. Ministr kultury za Motoristy Oto Klempíř ho zprostil funkce poté, co historik ostře kritizoval některé členy vlády kvůli postojům ohledně ministerstva obrany. „Trestat ho za občanské postoje je trochu přehnané. Ze strany pana ministra mi to přijde spíše na hraně,“ řekl pro Radiožurnál Petr Fischer, šéfredaktor časopisu Přítomnost a komentátor magazínu Euro.",
-      "title_en": "Klempíř lacks a development vision, as if he came to cut up the ministry, explains commentator Fischer",
-      "lead_en": "The dismissal of Eduard Stehlík from the position of director of the Lidice Memorial sparked a wave of reactions. The Minister of Culture for Motorists, Oto Klempíř, relieved him of his position after the historian sharply criticized some government members over their stance regarding the Ministry of Defense. \"Punishing him for civic stances is a bit excessive. From the minister's side, it seems rather borderline,\" Petr Fischer, editor-in-chief of the magazine Přítomnost and commentator for Euro magazine, told Radiožurnál.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "5c2abf14aaac4dbd58cbefda804957d5bd5e3093",
-      "fingerprint": "86d1476a52adbfdef1309b29bbb147583cc965b5",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-libanonu-pokracuji-protesty-hizballahu-islamiste-nesouhlasi-s-odzbrojenim-380314",
-      "published_utc": "2026-12-09T07:00:00Z",
-      "collected_at_utc": "2026-12-09T10:15:56Z",
-      "title_raw": "V Libanonu pokračují protesty Hizballáhu, islamisté nesouhlasí s odzbrojením",
-      "lead_raw": "Ani po týdnu neutichají v Libanonu protesty hnutí Hizballáh proti trestnímu stíhání jeho příslušníků za pašování výbušnin. Demonstrace opakovaně přerůstají v násilnosti, armáda a policie hlásí přes sto zraněných. Islamisté tím dávají stále otevřeněji najevo odpor proti svému odzbrojení a také proti směřování libanonské vlády a armády, které usilují o odpoutání této země od vlivu Íránu. Ve stejné době, kdy proíránský Hizballáh vyvíjí tlak na vládu a armádu, roste i aktivita jemenských hútíů, kteří ostřelují Saúdskou Arábii, včetně mrakodrapů v Rijádu.",
-      "title_en": "Hezbollah protests continue in Lebanon, Islamists oppose disarmament",
-      "lead_en": "Even after a week, protests by the Hezbollah movement against the prosecution of its members for smuggling explosives have not subsided. Demonstrations repeatedly escalate into violence, with the army and police reporting over a hundred injured. Islamists are increasingly openly expressing their resistance to disarmament and also to the direction of the Lebanese government and army, which seek to detach the country from Iranian influence. At the same time that pro-Iranian Hezbollah is putting pressure on the government and army, the activity of Yemeni Houthis is also increasing, shelling Saudi Arabia, including skyscrapers in Riyadh.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "19eac9c9333ac4e1fe219b792d55a5722a8304fe",
-      "fingerprint": "113287c86fe09d7813d1324a82c0ac654e02d256",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-fico-se-dal-odvraci-od-evropske-unie-a-slovensko-tahne-s-sebou-322458",
-      "published_utc": "2026-12-09T06:40:00Z",
-      "collected_at_utc": "2026-12-09T10:15:58Z",
-      "title_raw": "Fico se dál odvrací od Západu. A Slovensko táhne s sebou",
-      "lead_raw": "Před několika lety patřil Robert Fico k zastáncům evropské integrace. Teď stále intenzivněji zpochybňuje samotné setrvání Slovenska v Evropské unii a NATO. Co se změnilo?",
-      "title_en": "Fico continues to turn away from the West. And Slovakia is dragging it down with him",
-      "lead_en": "A few years ago, Robert Fico was among the supporters of European integration. Now he increasingly questions Slovakia's very continued membership in the European Union and NATO. What has changed?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "c6d3ad344c4f769a3ab3c126e71a159013be8ea6",
-      "fingerprint": "f6a2319faf662a5b4df151597b89008d644e2aa9",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-indonesie-celi-krvavym-nepokojum-armada-jiz-evakuovala-tisice-lidi-322507",
-      "published_utc": "2026-12-09T06:17:41Z",
-      "collected_at_utc": "2026-12-09T10:15:58Z",
-      "title_raw": "Indonéská armáda letecky evakuovala tisíce lidí z nepokoji zmítaného města",
-      "lead_raw": "Z města Wamena v indonéské Papui armáda evakuovala více než pět tisíc lidí. Nepokoje vyvolaly zvěsti, že minulý týden na demonstraci při výročí vyhlášení nezávislosti Západní Nové Guineje zemřeli papuánští studenti.",
-      "title_en": "The Indonesian army airlifted thousands of people from the unrest city",
-      "lead_en": "More than five thousand people were evacuated from the city of Wamena in Papua, Indonesia. The riots sparked rumors that Papuan students died last week at a demonstration marking the anniversary of Western New Guinea's independence.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "93de706aa218b5ea3f8d7980f0ea2669fc8f70f3",
-      "fingerprint": "ae9fc97f75e69dc82218e2e71d7eb456a19f7015",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-huthiove-pri-vzdusnem-uderu-poskodili-mrakodrap-kingdom-tower-322506",
-      "published_utc": "2026-12-09T05:41:55Z",
-      "collected_at_utc": "2026-12-09T10:15:58Z",
-      "title_raw": "Húthíové při vzdušném úderu poškodili mrakodrap Kingdom Tower",
-      "lead_raw": "Protivzdušná obrana zneškodnila dvě balistické střely, samotný mrakodrap Kingdom Tower však nebyl zasažen přímo, projektil zasáhl těsné okolí přízemní části. Den před útokem vyzvali Húthíové k jeho evakuaci.",
-      "title_en": "Houthis damaged the Kingdom Tower skyscraper during an airstrike",
-      "lead_en": "Air defense neutralized two ballistic missiles, but the Kingdom Tower skyscraper itself was not hit directly; the projectile hit the immediate vicinity of the ground floor. The day before the attack, the Houthis called for its evacuation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles",
-          "air_defense"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "5cd7a741e4f3dde34b441e2da888f8a590368163",
-      "fingerprint": "d50f7da362a01994b36b979867679224872a55e8",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315",
-      "published_utc": "2026-12-08T19:30:00Z",
-      "collected_at_utc": "2026-12-08T23:16:43Z",
-      "title_raw": "Zůna rezignaci nezvažuje, odmítá i výtky premiéra",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) odmítl kritiku premiéra Andreje Babiše (ANO), že by měl věnovat víc času vnitřnímu řízení svého resortu a méně času trávit na zahraničních cestách a ambasádách. Pro Českou televizi se vyjádřil, že řízení ministerstva věnuje veškerý svůj pracovní čas, zbytečné výjezdy prý nepodniká. Zůna zároveň po jednání sněmovního výboru pro obranu doplnil, že kvůli prezidentovi, který jeho působení vnímá jako „destruktivní“, odstoupit „v žádném případě“ nehodlá.",
-      "title_en": "Zůna is not considering resignation and rejects the prime minister's criticisms",
-      "lead_en": "Defense Minister Jaromír Zůna (SPD) rejected criticism from Prime Minister Andrej Babiš (ANO) that he should devote more time to internal management of his ministry and less time on foreign trips and embassies. He told Czech Television that he devotes all his working time to managing the ministry and says he does not undertake unnecessary trips. Zůna also added after the parliamentary defense committee meeting that he does not intend to resign \"under any circumstances\" because of the president, who perceives his actions as \"destructive.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 25,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "embassies",
-          "negotiations"
-        ],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
-    },
-    {
-      "id": "09f19013815ba649fcb3c3d5567508018fbaddfc",
-      "fingerprint": "5a30fd0c371ab1bfa61d2eb2adb486c80445dd98",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/brusel-jednani-polvalecne-usporadani-usa-ukrajina-nato-eu.A261208_192800_zahranicni_balu",
-      "published_utc": "2026-12-08T18:55:00Z",
-      "collected_at_utc": "2026-12-08T23:16:46Z",
-      "title_raw": "Představitelé USA, Ukrajiny, EU a NATO budou jednat o poválečném uspořádání",
-      "lead_raw": "Vojenští zástupci USA, Ukrajiny, EU, NATO a dalších pěti evropských států budou jednat v Bruselu o poválečném bezpečnostním uspořádání. Informoval o tom Jared Kushner, americký vyjednavač a zeť amerického prezidenta Donalda Trumpa.",
-      "title_en": "Representatives of the USA, Ukraine, EU, and NATO will discuss the post-war arrangement",
-      "lead_en": "Military representatives of the USA, Ukraine, the EU, NATO, and five other European countries will discuss the post-war security arrangement in Brussels. This was reported by Jared Kushner, the American negotiator and son-in-law of US President Donald Trump.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 18,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy",
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
     }
   ],
   "topic": "military"

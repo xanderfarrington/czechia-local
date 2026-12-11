@@ -1,21 +1,21 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-10T17:51:57Z",
-  "count": 15,
+  "updated_at_utc": "2026-12-11T08:59:17Z",
+  "count": 16,
   "articles": [
     {
-      "id": "b0d9aa03cfc073a632e551a6e792d806e3f96f06",
-      "fingerprint": "51a5a90bd8eb36f1816383683abc9831b8e4eaab",
+      "id": "1608995fca17193be2362b931500eb568b08b877",
+      "fingerprint": "03771b8a0003121daa54c30110b32246f4ac6633",
       "source": "iDNES.cz",
       "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/narendra-modi-premier-babis-strakova-akademie-vlada-jednani.A261209_175309_domaci_linh",
-      "published_utc": "2026-12-10T17:28:00Z",
-      "collected_at_utc": "2026-12-10T17:50:53Z",
-      "title_raw": "Babiš v Praze přivítal indického premiéra. Proberou obchod i obranný průmysl",
-      "lead_raw": "Indický premiér Naréndra Módí dorazil do Strakovy akademie. Na Úřadu vlády jedná s českým premiérem Andrejem Babišem. Hovoří spolu mimo jiné o tom, jak rozšířit vzájemný obchod a spolupráci v obranném průmyslu. Módí je prvním šéfem indické vlády, který od vzniku samostatného Česka přijíždí na bilaterální návštěvu. Setká se také s prezidentem Petrem Pavlem.",
-      "title_en": "Babiš welcomed the Indian Prime Minister in Prague. They will discuss trade and the defense industry",
-      "lead_en": "Indian Prime Minister Narendra Modi arrived at the Straka Academy. At the Government Office, he is meeting with Czech Prime Minister Andrej Babiš. Among other things, they discuss how to expand mutual trade and cooperation in the defense industry. Modi is the first head of the Indian government to come on a bilateral visit since the establishment of independent Czechia. He will also meet with President Petr Pavel.",
+      "url": "https://www.idnes.cz/zpravy/domaci/macinka-s-babisem-resili-ktera-velvyslanectvi-posilit-a-ktera-presunout-jinam.A261211_083504_domaci_mikp",
+      "published_utc": "2026-12-11T08:21:00Z",
+      "collected_at_utc": "2026-12-11T08:59:14Z",
+      "title_raw": "Macinka chce měnit síť českých ambasád. Některé posílit, jiné přesunout",
+      "lead_raw": "Ministr zahraničí Petr Macinka (Motoristé) na čtvrteční bilanční schůzce s premiérem Andrejem Babišem (ANO) jednal i o budoucnosti českých velvyslanectví. V některých zemích by se měly zastupitelské úřady zřídit nebo posílit, někde vláda uvažuje o jejich přesunu.",
+      "title_en": "Macinka wants to change the network of Czech embassies. Some strengthened, others relocated",
+      "lead_en": "Foreign Minister Petr Macinka (Motorists) also discussed the future of Czech embassies at Thursday's review meeting with Prime Minister Andrej Babiš (ANO). In some countries, diplomatic missions are expected to be established or strengthened, while in others the government is considering relocating them.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -25,25 +25,26 @@
       "translation_error": null,
       "translation_warnings": [],
       "topic_scores": {
-        "diplomacy": 6,
-        "military": 9,
+        "diplomacy": 21,
+        "military": 0,
         "energy": 0,
         "economy": 0,
-        "domestic_politics": 16,
+        "domestic_politics": 18,
         "foreign_affairs": 0,
         "local_events": 0
       },
       "matched_keywords": {
         "diplomacy": [
-          "bilateral_relations"
+          "ambassadors",
+          "embassies",
+          "foreign_ministers"
         ],
-        "military": [
-          "defense_policy"
-        ],
+        "military": [],
         "energy": [],
         "economy": [],
         "domestic_politics": [
           "government",
+          "political_parties",
           "czech_leaders",
           "leadership"
         ],
@@ -53,22 +54,28 @@
       "classification_details": {
         "diplomacy": [
           {
-            "concept": "bilateral_relations",
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "foreign_ministers",
             "strength": 3,
             "headline": false,
             "lead": true,
             "points": 6
           }
         ],
-        "military": [
-          {
-            "concept": "defense_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
+        "military": [],
         "energy": [],
         "economy": [],
         "domestic_politics": [
@@ -80,6 +87,276 @@
             "points": 4
           },
           {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "bcab37d1d0419d1ec69e9f89f97ff0baad178bf6",
+      "fingerprint": "132c40dbc15058e8c95e9f9371ddb23e7271fee8",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-rubio-by-mohl-brzy-skoncit-jako-ministr-zahranici-a-zahajit-prezidentskou-kampan-40613306",
+      "published_utc": "2026-12-11T08:09:26Z",
+      "collected_at_utc": "2026-12-11T08:59:12Z",
+      "title_raw": "Rubio by mohl brzy skončit jako ministr zahraničí a zahájit prezidentskou kampaň",
+      "lead_raw": "Americký ministr zahraničí Marco Rubio by mohl v prvních měsících příštího roku opustit administrativu Donalda Trumpa a zahájit prezidentskou kampaň. Informovala o tom americká stanice ABC.",
+      "title_en": "Rubio could soon step down as foreign minister and start a presidential campaign",
+      "lead_en": "U.S. Secretary of State Marco Rubio could leave the Donald Trump administration in the first months of next year and start his presidential campaign. This was reported by the American network ABC.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "fe82d62905d81f4896bca05aecd09b6a94101b84",
+      "fingerprint": "e4a7582f81a3f636d4ade734596cf62ac327db70",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-government-considering-changes-its-network-embassies-8904958",
+      "published_utc": "2026-12-11T07:31:00Z",
+      "collected_at_utc": "2026-12-11T08:59:15Z",
+      "title_raw": "Czech government considering changes to its network of embassies",
+      "lead_raw": "Czech government considering changes to its network of embassies",
+      "title_en": "Czech government considering changes to its network of embassies",
+      "lead_en": "Czech government considering changes to its network of embassies",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "embassies"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5
+    },
+    {
+      "id": "b18c850dccbbdc1ebc964ae0fb772df3a887af4e",
+      "fingerprint": "2846d969eb38ed4822c35d0e1106a03ae1040537",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-macinka-s-babisem-jednali-o-budoucnosti-ceskych-velvyslanectvi-40613297",
+      "published_utc": "2026-12-11T07:26:39Z",
+      "collected_at_utc": "2026-12-11T08:59:12Z",
+      "title_raw": "Macinka s Babišem jednali o budoucnosti českých velvyslanectví",
+      "lead_raw": "Ministr zahraničí Petr Macinka (Motoristé) na čtvrteční bilanční schůzce s premiérem Andrejem Babišem (ANO) jednal i o budoucnosti českých velvyslanectví. V některých zemích by se měly zastupitelské úřady zřídit nebo posílit, někde vláda uvažuje o jejich přesunu. Šéf české diplomacie to řekl novinářům před pátečním odletem do Maďarska, kde se zúčastní setkání ministrů zahraničí pěti středoevropských zemí.",
+      "title_en": "Macinka and Babiš discussed the future of Czech embassies",
+      "lead_en": "Foreign Minister Petr Macinka (Motorists) also discussed the future of Czech embassies at Thursday's review meeting with Prime Minister Andrej Babiš (ANO). In some countries, diplomatic missions are expected to be established or strengthened, while in others the government is considering relocating them. The head of Czech diplomacy told reporters this before his Friday departure to Hungary, where he will attend a meeting of foreign ministers from five Central European countries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 30,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations",
+          "ambassadors",
+          "embassies",
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
             "concept": "czech_leaders",
             "strength": 3,
             "headline": true,
@@ -89,9 +366,9 @@
           {
             "concept": "leadership",
             "strength": 1,
-            "headline": true,
+            "headline": false,
             "lead": true,
-            "points": 3
+            "points": 2
           }
         ],
         "foreign_affairs": [],
@@ -99,13 +376,12 @@
       },
       "topics": [
         "diplomacy",
-        "military",
         "domestic_politics"
       ],
       "relevant": true,
-      "primary_topic": "domestic_politics",
+      "primary_topic": "diplomacy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
+      "translated_at_utc": "2026-12-11T08:59:16Z"
     },
     {
       "id": "bcea4ef949df3206e5f232ce66ddd2f0d62f10dd",
@@ -1132,198 +1408,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-09T10:16:01Z"
-    },
-    {
-      "id": "58737f84f7251016f40d7473ad7aa3db0864ea19",
-      "fingerprint": "de56b34bba20d1c84434afe00710bfecb45006db",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-stravi-na-floride-vice-nez-tri-tydny-nejvice-za-obe-sva-funkcni-obdobi-322505",
-      "published_utc": "2026-12-09T05:25:31Z",
-      "collected_at_utc": "2026-12-09T10:15:58Z",
-      "title_raw": "Trump stráví na Floridě více než tři týdny, nejvíce za obě svá funkční období",
-      "lead_raw": "Letošní vánoční svátky stráví americký prezident Donald Trump opět ve svém floridském útočišti Mar-a-Lago. Příští týden se navíc v jeho golfovém resortu v Miami bude konat summit G20.",
-      "title_en": "Trump will spend more than three weeks in Florida, the most in both of his terms",
-      "lead_en": "This Christmas holidays, U.S. President Donald Trump will once again spend at his Florida retreat Mar-a-Lago. Next week, the G20 summit will also be held at his golf resort in Miami.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:17:02Z"
-    },
-    {
-      "id": "5cd7a741e4f3dde34b441e2da888f8a590368163",
-      "fingerprint": "d50f7da362a01994b36b979867679224872a55e8",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315",
-      "published_utc": "2026-12-08T19:30:00Z",
-      "collected_at_utc": "2026-12-08T23:16:43Z",
-      "title_raw": "Zůna rezignaci nezvažuje, odmítá i výtky premiéra",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) odmítl kritiku premiéra Andreje Babiše (ANO), že by měl věnovat víc času vnitřnímu řízení svého resortu a méně času trávit na zahraničních cestách a ambasádách. Pro Českou televizi se vyjádřil, že řízení ministerstva věnuje veškerý svůj pracovní čas, zbytečné výjezdy prý nepodniká. Zůna zároveň po jednání sněmovního výboru pro obranu doplnil, že kvůli prezidentovi, který jeho působení vnímá jako „destruktivní“, odstoupit „v žádném případě“ nehodlá.",
-      "title_en": "Zůna is not considering resignation and rejects the prime minister's criticisms",
-      "lead_en": "Defense Minister Jaromír Zůna (SPD) rejected criticism from Prime Minister Andrej Babiš (ANO) that he should devote more time to internal management of his ministry and less time on foreign trips and embassies. He told Czech Television that he devotes all his working time to managing the ministry and says he does not undertake unnecessary trips. Zůna also added after the parliamentary defense committee meeting that he does not intend to resign \"under any circumstances\" because of the president, who perceives his actions as \"destructive.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 25,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "embassies",
-          "negotiations"
-        ],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-08T23:16:49Z"
     }
   ],
   "topic": "diplomacy"
