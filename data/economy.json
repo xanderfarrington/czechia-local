@@ -1,9 +1,558 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-12T02:23:40Z",
-  "count": 23,
+  "updated_at_utc": "2026-12-12T17:51:09Z",
+  "count": 14,
   "articles": [
+    {
+      "id": "9d0efa056212d46794ca3426a05bfe315a48e1bf",
+      "fingerprint": "2efa531e1f6759c774b1f6aaee4ee03f85b8defd",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/andrej-babis-vlada-rok-petr-pavel-prezident-volby.A261211_105100_domaci_ikro",
+      "published_utc": "2026-12-12T16:04:00Z",
+      "collected_at_utc": "2026-12-12T17:51:07Z",
+      "title_raw": "První rok Babišovy vlády: spory s Hradem, protesty, debakl i splněné sliby",
+      "lead_raw": "Návrat Andreje Babiše do Strakovy akademie přinesl řadu politických střetů, demonstrací i výrazných zvratů. Vláda se přela s prezidentem Petrem Pavlem, prosazovala změny ve financování veřejnoprávních médií, řešila podobu státního rozpočtu i podporu Ukrajiny. První volební vysvědčení pak přineslo smíšené výsledky. Připomeňte si vybrané klíčové momenty prvního roku Babišovy vlády.",
+      "title_en": "The first year of Babiš's government: disputes with the Castle, protests, debacle, and fulfilled promises",
+      "lead_en": "Andrej Babiš's return to the Straka Academy brought a number of political clashes, demonstrations, and significant twists. The government clashed with President Petr Pavel, pushed for changes in the financing of public media, addressed the state budget, and supported Ukraine. The first election report card then yielded mixed results. Recall selected key moments from the first year of Babiš's government.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 29,
+        "foreign_affairs": 6,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "czech_leaders",
+          "leadership",
+          "public_broadcasting_policy"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "public_broadcasting_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "economy",
+        "domestic_politics",
+        "foreign_affairs",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T17:51:08Z"
+    },
+    {
+      "id": "a8a48085d2d097bcc5fa82d0c9b3ec32847e2c0a",
+      "fingerprint": "2617b25154fdeaca144bbf66cc21cc367d27481d",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-trendy-analyzy-svet-poprve-vice-utraci-za-kremik-nez-za-ropu-a-zemni-plyn-322523",
+      "published_utc": "2026-12-12T14:30:00Z",
+      "collected_at_utc": "2026-12-12T17:51:06Z",
+      "title_raw": "Svět poprvé více utrácí za křemík než za ropu a zemní plyn",
+      "lead_raw": "Hodnota mezinárodně obchodovaných čipů poprvé předstihla hodnotu obchodu s ropou a zemním plynem. Ovšem zatímco ropu je zapotřebí „jen“ najít a vytěžit, čipy jsou arcidílo týmové spolupráce, ve které kompletní recept nikdo nezná.",
+      "title_en": "For the first time, the world is spending more on silicon than on oil and natural gas",
+      "lead_en": "The value of internationally traded chips has surpassed the value of oil and natural gas trade for the first time. However, while oil only needs to be found and extracted, chips are a masterpiece of team collaboration where no one knows the complete recipe.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 18,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "natural_gas"
+        ],
+        "economy": [
+          "international_trade"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_trade"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "international_trade",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_trade",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T17:51:08Z"
+    },
+    {
+      "id": "de378d433008756cd500ed7f44e0e12f22247bb2",
+      "fingerprint": "e5a59cee141d6fdf290e7e4dd2a8183b208d76b7",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/elektrina-spotreba-zemni-plyn-praha-energie-cena-lampy.A261212_993860_domaci_aya",
+      "published_utc": "2026-12-12T10:39:00Z",
+      "collected_at_utc": "2026-12-12T17:51:07Z",
+      "title_raw": "Městská firma nakupuje elektřinu o tisíc korun dráž a odmítá vysvětlovat od koho a proč",
+      "lead_raw": "Praha a její organizace zaplatí v příštím roce výrazně více za elektřinu a plyn než letos. V přepočtu budou energie dražší až o čtvrt miliardy korun. Společnost Technologie hlavního města Prahy v roli městského obchodníka s energiemi totiž stanovila ceny elektřiny a zemního plynu pro příští rok na úrovni 3 780 korun za megawatthodinu elektřiny bez daně a 1 588 za plyn. Polovinu elektřiny spolknou pouliční lampy.",
+      "title_en": "The municipal company is buying electricity for a thousand crowns more and refuses to explain from whom and why",
+      "lead_en": "Prague and its organizations will pay significantly more for electricity and gas next year than this year. In terms of conversion, energy will be up to a quarter of a billion crowns more expensive. The company Technology of the Capital City of Prague, acting as the city energy trader, has set electricity and natural gas prices for next year at 3,780 crowns per megawatt-hour of electricity excluding tax and 1,588 crowns per gas. Half of the electricity will be consumed by street lamps.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 21,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "energy_prices",
+          "natural_gas"
+        ],
+        "economy": [
+          "taxation",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T17:51:09Z"
+    },
+    {
+      "id": "3cd6989da4f80d479f293cafc8cc26ae50656eb7",
+      "fingerprint": "58ccff24b2318b3aaec45b39031cecf19a78868c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/pozitivni-obraz-ceska-v-eu-se-zacina-otrasat-mini-eurokomisar-sikela-380408",
+      "published_utc": "2026-12-12T07:00:00Z",
+      "collected_at_utc": "2026-12-12T17:51:01Z",
+      "title_raw": "Pozitivní obraz Česka v EU se začíná otřásat, míní eurokomisař Síkela",
+      "lead_raw": "Jozef Síkela je ve funkci eurokomisaře pro mezinárodní partnerství již dva roky. Obává se, že se během té doby pozice Česka v Evropské unii změnila k horšímu. Podle něj se pozitivní obraz tuzemska začíná třást, nebo dokonce rozplývat. „Já vstupoval do Evropské komise v době, kdy Česko bylo respektovaným, důvěryhodným, ale zároveň i silným a sebevědomým partnerem pro ostatní členské země,“ řekl v Interview ČT24. EU si prý vážila hlavně tuzemské reakce na ruskou invazi na Ukrajinu. Tu ale nyní překrývá ústup od podpory Kyjeva nebo různé výroky premiéra Andreje Babiše (ANO), které jsou dle Síkely „populární v ruských médiích“. Je třeba se na věc dívat z pohledu zemí, pro které je podpora Ukrajiny otázkou jejich vlastní národní bezpečnosti, řekl eurokomisař. V rozhovoru s moderátorkou Barborou Maxovou dále mluvil o návrhu unijního rozpočtu či o financování veřejnoprávních médií.",
+      "title_en": "The positive image of the Czech Republic in the EU is beginning to shake, says Commissioner Síkela",
+      "lead_en": "Jozef Síkela has been serving as the European Commissioner for International Partnerships for two years. He fears that during that time the Czech Republic's position in the European Union has worsened. According to him, the positive image of the country is beginning to shake or even dissolve. \"I joined the European Commission at a time when the Czech Republic was a respected, trustworthy, but also strong and confident partner for other member states,\" he said in an interview with ČT24. The EU reportedly valued the domestic response to the Russian invasion of Ukraine above all. However, this is now overshadowed by the retreat from support for Kyiv or various statements by Prime Minister Andrej Babiš (ANO), which, according to Síkela, are \"popular in Russian media.\" The matter must be viewed from the perspective of countries for whom supporting Ukraine is a matter of their own national security, said the European Commissioner. In an interview with host Barbora Maxová, he also spoke about the proposed EU budget and the financing of public media.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 20,
+        "foreign_affairs": 21,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "eu_budget",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership",
+          "public_broadcasting_policy"
+        ],
+        "foreign_affairs": [
+          "eu_policy",
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "eu_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "public_broadcasting_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T17:51:09Z"
+    },
+    {
+      "id": "c8d0e71902bbc809ac4f2c404f61035334957235",
+      "fingerprint": "ea30ae7fe20aa460b1b558f224fab5cc2ddfb3b9",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prumerna-mzda-406-tisic-korun-soud-naridil-prazskym-sluzbam-presne-reknou-kdo-z_2612120500_hrk",
+      "published_utc": "2026-12-12T04:00:00Z",
+      "collected_at_utc": "2026-12-12T17:50:59Z",
+      "title_raw": "Průměrná mzda 406 tisíc korun. Soud nařídil Pražským službám, ať přesně řeknou, kdo z vedení bere kolik",
+      "lead_raw": "Pražské služby, jednu ze dvou největších firem ve vlastnictví hlavního města, s velkou pravděpodobností čeká finanční a majetkové odhalení. Jak zjistil iROZHLAS.cz, Městský soud v Praze jim nařídil zveřejnit podrobné informace o mzdách a odměnách managementu. Městská firma prohrála spor s Úřadem pro ochranu osobních údajů. Úřad i soud výši odměňování členů vedení firmy považuje za legitimní součást veřejné diskuse.",
+      "title_en": "The average salary is 406,000 crowns. The court ordered Prague Services to specify exactly who from management takes how much",
+      "lead_en": "Pražské služby, one of the two largest companies owned by the capital city, is very likely facing financial and asset disclosures. As iROZHLAS.cz found out, the Municipal Court in Prague ordered them to publish detailed information about the salaries and remuneration of management. The municipal company lost a lawsuit against the Office for Personal Data Protection. Both the office and the court consider the level of remuneration for company management members a legitimate part of public discussion.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "wages",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "wages",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T17:51:09Z"
+    },
     {
       "id": "ed7d5bc734edc54f872f641f5eced8936ac0118a",
       "fingerprint": "35946aae55850db077b0b2f79ec3f360674fcf67",
@@ -662,1229 +1211,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "2632f20e1f865f7f113c507fe1262b8ea637b33c",
-      "fingerprint": "db748b777475021f2fbfca41103897f92236c2ad",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-po-dvou-rustech-za-sebou-klesla-koruna-oslabila/2913829",
-      "published_utc": "2026-12-10T16:19:00Z",
-      "collected_at_utc": "2026-12-10T17:50:49Z",
-      "title_raw": "Pražská burza po dvou růstech za sebou klesla, koruna oslabila",
-      "lead_raw": "Praha - Pražská burza po dvou růstech za sebou dnes klesla. Index PX se snížil o 0,3 procenta na 2578,72 bodu. Dolů burzu táhly akcie bank, rostly cenné papíry výrobců zbraní a energetické společnosti...",
-      "title_en": "The Prague Stock Exchange fell after two consecutive gains, the koruna weakened",
-      "lead_en": "Prague - The Prague Stock Exchange fell today after two consecutive gains. The PX index fell by 0.3 percent to 2578.72 points. Bank stocks dragged the stock market down, while securities of arms manufacturers and energy companies rose...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "capital_markets",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "capital_markets",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "6579768983ea2a56b95a212c2bf2b51430d92c53",
-      "fingerprint": "f5914d0ab5d1e1b6568c37a7e646eaaf5e435a74",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-navrh-danovych-zmen-predstavi-schillerova-v-lednu-k-debate-je-i-zdravotni-pojisteni-40613225",
-      "published_utc": "2026-12-10T16:03:52Z",
-      "collected_at_utc": "2026-12-10T17:50:51Z",
-      "title_raw": "Návrh daňových změn představí Schillerová v lednu. K debatě je i zdravotní pojištění",
-      "lead_raw": "Návrh daňových změn probere koalice hnutí ANO, SPD a Motoristů až po Novém roce. Řekla to ministryně financí Alena Schillerová po schůzce s premiérem Andrejem Babišem (oba ANO).",
-      "title_en": "Schillerová will present the proposed tax changes in January. Health insurance is also up for discussion",
-      "lead_en": "The tax change proposal will be discussed by the coalition of ANO, SPD, and Motorists only after the New Year. This was stated by Finance Minister Alena Schillerová after a meeting with Prime Minister Andrej Babiš (both ANO).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 20,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "6b23e16240f51abec142c57f34e1de37b069a6ec",
-      "fingerprint": "5a970e2ac368ba096a712e5810cd807a9c8eb69c",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-parlament-rozpoctet-valka-rusko-obrana.A261210_154841_zahranicni_dtt",
-      "published_utc": "2026-12-10T15:43:00Z",
-      "collected_at_utc": "2026-12-10T17:50:53Z",
-      "title_raw": "Dvě třetiny peněz na obranu. Ukrajina schválila válečný rozpočet na příští rok",
-      "lead_raw": "Ukrajinský parlament ve čtvrtek schválil rozpočet na příští rok. Vzhledem k válce s Ruskem obranné výdaje dosahují rekordní výše 43,5 procenta hrubého domácího produktu (HDP). Na obranu a bezpečnost má být vynaloženo 67 procent ze všech státních výdajů, tedy 4,9 bilionu hřiven (asi 2,45 bilionu korun).",
-      "title_en": "Two-thirds of the money for defense. Ukraine approved the war budget for next year",
-      "lead_en": "The Ukrainian parliament approved the budget for next year on Thursday. Due to the war with Russia, defense spending reaches a record level of 43.5 percent of gross domestic product (GDP). Defense and security are to be spent on 67 percent of all state expenditures, that is, 4.9 trillion hryvnias (about 2.45 trillion crowns).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 11,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "macroeconomics",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "bcea4ef949df3206e5f232ce66ddd2f0d62f10dd",
-      "fingerprint": "44396c48310016fedbcd2e48014a687972647a4b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/antonio-costa-summit-eu-pedro-sanchez-spanelsko-rozpocet.A261210_140201_zahranicni_aya",
-      "published_utc": "2026-12-10T15:37:00Z",
-      "collected_at_utc": "2026-12-10T17:50:53Z",
-      "title_raw": "Šéf Evropské rady Costa odložil na žádost Španělů klíčový summit o rozpočtu EU",
-      "lead_raw": "Předseda Evropské rady António Costa se rozhodl přesunout summit o příštím dlouhodobém rozpočtu EU z prosince na druhou polovinu ledna, informovala jeho mluvčí. Vyhověl tak žádosti španělského premiéra Pedra Sáncheze, který navrhl odklad schůzky nejvyšších unijních představitelů až na dobu, kdy bude mít Španělsko novou vládu.",
-      "title_en": "European Council President Costa postponed a key EU budget summit at the request of the Spanish",
-      "lead_en": "European Council President António Costa decided to postpone the summit on the next long-term EU budget from December to the second half of January, his spokesperson announced. He thus responded to the request of Spanish Prime Minister Pedro Sánchez, who proposed postponing the meeting of the highest EU leaders until Spain has a new government.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "eu_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "eu_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "4a901beb163afea263ea08b0c1b5faa5814324df",
-      "fingerprint": "07ff65e00d6da9366cc1e43274d55290d32f9907",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinsky-parlament-schvalil-rozpocet-s-rekordnimi-vydaji-na-obranu-40613216",
-      "published_utc": "2026-12-10T14:33:30Z",
-      "collected_at_utc": "2026-12-10T17:50:51Z",
-      "title_raw": "Ukrajinský parlament schválil rozpočet s rekordními výdaji na obranu",
-      "lead_raw": "Ukrajinský parlament ve čtvrtek schválil rozpočet na příští rok, který počítá s rekordními výdaji na obranu ve výši 43,5 procenta hrubého domácího produktu (HDP). Na obranu a bezpečnost má být vynaloženo 67 procent ze všech státních výdajů, tedy 4,9 bilionu hřiven (asi 2,45 bilionu korun), uvedl podle tiskových agentur ministr financí Serhij Marčenko.",
-      "title_en": "The Ukrainian parliament approved a budget with record defense spending",
-      "lead_en": "On Thursday, the Ukrainian parliament approved the budget for next year, which includes record defense spending of 43.5 percent of gross domestic product (GDP). Defense and security are to be spent on 67 percent of all state expenditures, that is, 4.9 trillion hryvnias (about 2.45 trillion crowns), Finance Minister Serhiy Marchenko said, according to news agencies.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 11,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_spending"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "12bad2633abfa9b77a4fd4b83d96e58090270037",
-      "fingerprint": "6b7aff7b8202a0c3e9a421f717637e95728a6250",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-koruna-z-kazde-sazky-vlada-chysta-dalsi-danovou-zatez-pro-hazard-322619",
-      "published_utc": "2026-12-10T14:30:00Z",
-      "collected_at_utc": "2026-12-10T17:50:52Z",
-      "title_raw": "Koruna z každé sázky. Vláda chystá další daňovou zátěž pro hazard",
-      "lead_raw": "Mezi byznysy, které chce vláda více zdanit, má být i hazard. Ministerstvo financí podle zdrojů SZ Byznys připravuje sektorovou daň na sázkové a loterijní firmy. Mají odvést korunu z každého tiketu a čeká je i vyšší sazba daně.",
-      "title_en": "A crown from every bet. The government is preparing another tax burden for gambling",
-      "lead_en": "Among the businesses the government wants to tax more is also gambling. According to sources from SZ Byznys, the Ministry of Finance is preparing a sectoral tax on betting and lottery companies. They are to pay one crown from every ticket and face a higher tax rate.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "669ed792a029259c4a607ff4882f37f848ec3ed7",
-      "fingerprint": "19da6d0e923bb1a01615ae90c4a4d93b9bd9932d",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-modi-miri-do-prahy-cesky-vyvoz-do-indie-by-se-mohl-zdvojnasobit-40613197",
-      "published_utc": "2026-12-10T14:16:17Z",
-      "collected_at_utc": "2026-12-10T17:50:51Z",
-      "title_raw": "Módí míří do Prahy. Český vývoz do Indie by se mohl zdvojnásobit",
-      "lead_raw": "Českým firmám se otevírají nové příležitosti v Indii, jedné z nejrychleji rostoucích velkých ekonomik světa. Díky dohodě o volném obchodu mezi Evropskou unií a Indií by se mohl český vývoz zboží do této asijské země do pěti let zdvojnásobit a vzrůst zhruba o 30 miliard korun ročně, uvedla Česko-indická obchodní komora u příležitosti návštěvy indického premiéra Naréndry Módího v Praze.",
-      "title_en": "Modi heads to Prague. Czech exports to India could double",
-      "lead_en": "New opportunities are opening up for Czech companies in India, one of the fastest-growing major economies in the world. Thanks to the free trade agreement between the European Union and India, Czech exports of goods to this Asian country could double within five years, increasing by approximately 30 billion CZK annually, stated the Czech-Indian Chamber of Commerce on the occasion of Indian Prime Minister Narendra Modi's visit to Prague.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 11,
-        "domestic_politics": 2,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports",
-          "currency"
-        ],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "608707fa0894c6db6ab7a8e950d67e184abbc1ec",
-      "fingerprint": "1fc2af75432362e7a08d208978d625aaafc90398",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/navrh-danovych-zmen-predstavi-schillerova-v-lednu-mluvi-o-potrebe-solidarity/2913732",
-      "published_utc": "2026-12-10T14:14:00Z",
-      "collected_at_utc": "2026-12-10T17:50:49Z",
-      "title_raw": "Návrh daňových změn představí Schillerová v lednu, mluví o potřebě solidarity",
-      "lead_raw": "Praha - Návrh daňových změn probere koalice hnutí ANO, SPD a Motoristů až po Novém roce. Novinářům to řekla ministryně financí Alena Schillerová po dnešní schůzce s premiérem Andrejem Babišem (oba ANO)....",
-      "title_en": "Schillerová will present a proposal for tax changes in January, speaking about the need for solidarity",
-      "lead_en": "Prague - The proposed tax changes will be discussed by the coalition of ANO, SPD, and Motorists only after the New Year. Finance Minister Alena Schillerová told journalists this after today's meeting with Prime Minister Andrej Babiš (both ANO)....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 20,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "c8060d12ed84cf7f7743078dffbd2df183e8a7d0",
-      "fingerprint": "51265a81e7893844bbba50a14b392ceb20518e97",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-sef-evropske-rady-costa-odlozil-na-zadost-sancheze-summit-o-rozpoctu-eu-na-leden-322637",
-      "published_utc": "2026-12-10T13:06:41Z",
-      "collected_at_utc": "2026-12-10T17:50:52Z",
-      "title_raw": "Šéf Evropské rady Costa odložil na žádost Sáncheze summit o rozpočtu EU na leden",
-      "lead_raw": "Summit EU o rozpočtu na roky 2028–2032 proběhne až v lednu. Předseda Evropské rady António Costa tak vyhověl žádosti španělského premiéra Pedra Sáncheze, který navrhl odklad jednání do doby, než v jeho zemi vznikne nová vláda.",
-      "title_en": "European Council President Costa postponed the EU budget summit to January at Sánchez's request",
-      "lead_en": "The EU budget summit for 2028–2032 will take place only in January. European Council President António Costa thus complied with the request of Spanish Prime Minister Pedro Sánchez, who proposed postponing negotiations until a new government is formed in his country.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 11,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "eu_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "eu_budget",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "f546f939650c77f261bffbbe2832afe7ef3b0da7",
-      "fingerprint": "5aa33b436e6f8c461710d8fb2440cb1aee231304",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cena-zlata-smeruje-k-nejhorsimu-rocnimu-vyvoji-za-vice-nez-10-let-pise-cnbc/2913649",
-      "published_utc": "2026-12-10T12:21:00Z",
-      "collected_at_utc": "2026-12-10T17:50:49Z",
-      "title_raw": "Cena zlata směřuje k nejhoršímu ročnímu vývoji za více než 10 let, píše CNBC",
-      "lead_raw": "Londýn - Cena zlata od ledna do konce listopadu klesla o 16,4 procenta, a je tak na cestě vykázat nejhorší výkon od roku 2013, kdy se propadla o 27 procent. Cena v lednu překročila hranici 5500 USD (123.900...",
-      "title_en": "The price of gold is heading towards its worst annual trend in more than 10 years, CNBC reports",
-      "lead_en": "London - The price of gold fell by 16.4 percent from January to the end of November, marking its worst performance since 2013, when it dropped by 27 percent. In January, the price surpassed the 5,500 USD mark (123,900...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "commodities"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "commodities",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:50:55Z"
-    },
-    {
-      "id": "149b8d36ffb6b3bca984bb9f3aa1fda0cd7e1253",
-      "fingerprint": "ccee5f617bf23f6dd55b459852ed216a19a3d947",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ceske-drahy-zdrazi-jizdenky-o-inflaci-a-zvysi-prirazku-za-jizdu-bez-dokladu/2913619",
-      "published_utc": "2026-12-10T11:36:00Z",
-      "collected_at_utc": "2026-12-10T17:50:49Z",
-      "title_raw": "České dráhy zdraží jízdenky o inflaci a zvýší přirážku za jízdu bez dokladu",
-      "lead_raw": "Praha - České dráhy (ČD) s novým jízdním řádem, který začne platit v neděli, zvýší stejně jako loni cenu jízdenek v průměru o inflaci, letos konkrétně o 2,1 procenta. Dopravce zároveň zruší kilometrické...",
-      "title_en": "Czech Railways will raise ticket prices due to inflation and increase the surcharge for travel without a document",
-      "lead_en": "Prague - Czech Railways (ČD), with the new timetable effective on Sunday, will increase ticket prices on average by inflation, this year specifically by 2.1 percent. The carrier will also abolish the kilometer fee...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "inflation"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "inflation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:51:56Z"
-    },
-    {
-      "id": "d78fbb77eaad7a0d0a15c3b2c7860e67a433322c",
-      "fingerprint": "e4d611712ee936bae446d1fa1620cfec3fe43967",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/evropska-komise-chce-ucinneji-branit-dovozu-nebezpecnych-vyrobku-do-eu/2913537",
-      "published_utc": "2026-12-10T10:03:00Z",
-      "collected_at_utc": "2026-12-10T17:50:49Z",
-      "title_raw": "Evropská komise chce účinněji bránit dovozu nebezpečných výrobků do EU",
-      "lead_raw": "Brusel - Evropská komise (EK) chce účinněji bránit tomu, aby se na unijní trh dostávaly nebezpečné výrobky a zboží, které nesplňuje evropské předpisy, zejména prostřednictvím internetového prodeje. Počítá...",
-      "title_en": "The European Commission wants to more effectively prevent the import of dangerous products into the EU",
-      "lead_en": "Brussels - The European Commission (EC) wants to more effectively prevent dangerous products and goods that do not comply with European regulations from entering the EU market, especially through online sales. It counts...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:51:56Z"
-    },
-    {
-      "id": "ebec560aac0bc5cc73fc89009cfb8c36b8c9f771",
-      "fingerprint": "6935fe83738e9840f960d21e025d112f75c53d11",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-pokracuje-v-bilancnich-schuzkach-s-ministry-sejde-se-se-zunou-ci-macinkou-380358",
-      "published_utc": "2026-12-10T08:17:37Z",
-      "collected_at_utc": "2026-12-10T17:50:50Z",
-      "title_raw": "Daňové změny probere koalice po Novém roce, řekla Schillerová po schůzce s Babišem",
-      "lead_raw": "Návrh daňových změn probere koalice až po Novém roce, řekla ministryně financí Alena Schillerová (ANO) po schůzce s premiérem Andrejem Babišem (ANO). Předseda vlády ve čtvrtek pokračuje ve schůzkách s ministry k hodnocení prvního roku od nástupu vlády. Již hovořil také s ministry obrany Jaromírem Zůnou (za SPD), práce a sociálních věcí Alešem Juchelkou (ANO) a školství Robertem Plagou (za ANO).",
-      "title_en": "The coalition will discuss tax changes after the New Year, Schillerová said after a meeting with Babiš",
-      "lead_en": "The coalition will discuss the proposed tax changes only after the New Year, said Finance Minister Alena Schillerová (ANO) after a meeting with Prime Minister Andrej Babiš (ANO). On Thursday, the Prime Minister continues meetings with ministers to evaluate the first year since the government took office. He has also spoken with Defense Ministers Jaromír Zůna (SPD), Labor and Social Affairs Aleš Juchelka (ANO), and Education Robert Plaga (ANO).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 30,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "government",
-          "coalition",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:51:56Z"
-    },
-    {
-      "id": "3cf62b1415d1c040e2be1d2b1bb066505855bc6c",
-      "fingerprint": "9c1beb191ee3a1288cc7576638d6c6046d45621d",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/inflace-v-listopadu-zustala-na-24-analytici-ale-ocekavaji-jeji-zrychleni-/2913374",
-      "published_utc": "2026-12-10T08:14:00Z",
-      "collected_at_utc": "2026-12-10T17:50:49Z",
-      "title_raw": "Inflace v listopadu zůstala na 2,4 %, analytici ale očekávají její zrychlení",
-      "lead_raw": "Praha - Spotřebitelské ceny v Česku v listopadu meziročně vzrostly o 2,4 procenta, stejně jako v říjnu. V meziměsíčním srovnání se snížily o 0,3 procenta. Uvedl to Český statistický úřad (ČSÚ), který...",
-      "title_en": "Inflation remained at 2.4% in November, but analysts expect it to accelerate",
-      "lead_en": "Prague - Consumer prices in the Czech Republic rose by 2.4 percent year-on-year in November, the same as in October. Month-on-month, they decreased by 0.3 percent. This was reported by the Czech Statistical Office (ČSÚ), which...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "inflation"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "inflation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T17:51:56Z"
     }
   ],
   "topic": "economy"
