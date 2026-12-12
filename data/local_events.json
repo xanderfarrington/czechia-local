@@ -1,9 +1,857 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-11T08:59:17Z",
-  "count": 9,
+  "updated_at_utc": "2026-12-12T02:23:40Z",
+  "count": 13,
   "articles": [
+    {
+      "id": "79e5785a3c4468b51f5716c26d1db33192e63e59",
+      "fingerprint": "27beaa9e5f2851b2e49868c81f018ef814fb103d",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/spojka-mezi-regiony-je-otevrena-ridici-opet-projedou-mezi-zlatymi-horami-a_2612111911_aha",
+      "published_utc": "2026-12-11T18:11:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Spojka mezi regiony je otevřená. Řidiči opět projedou mezi Zlatými Horami a Heřmanovicemi",
+      "lead_raw": "Řidičům na Bruntálsku se konečně ulevilo. Po dlouhých týdnech objíždění se znovu otevřela silnice mezi Zlatými Horami a Heřmanovicemi, která je důležitou spojnicí obou regionů. Cesta je tak pro místní obyvatele opět výrazně dostupnější. Uzavírka jim totiž komplikovala cestování do práce i k lékaři.",
+      "title_en": "The connection between the regions is open. Drivers will again pass between Zlaté Hory and Heřmanovice",
+      "lead_en": "Drivers in the Bruntál district have finally felt relief. After long weeks of detours, the road between Zlaté Hory and Heřmanovice, an important link between the two regions, has reopened. The road is now significantly more accessible for local residents once again. The closure complicated their commuting to work and to the doctor.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "transport_disruption"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "transport_disruption",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "0d0419f0eb2d08b0eff1e6d36c0d61fc10427275",
+      "fingerprint": "d5a3f7023d26754e9c4ed18dc974b3209907b2c8",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/klempir-demonstrace-ministerstvo-kultury-zuna-milion-chvilek.A261211_122311_domaci_sahu",
+      "published_utc": "2026-12-11T17:23:00Z",
+      "collected_at_utc": "2026-12-12T02:22:37Z",
+      "title_raw": "„Česko není Rusko!“ Stovky lidí před ministerstvy žádaly konec Klempíře i Zůny",
+      "lead_raw": "Za znění české a evropské hymny skončila po šesté hodině před pražským ministerstvem obrany druhá páteční demonstrace, na kterou dorazily zhruba tři stovky lidí. Protest proti Jaromíru Zůnovi a SPD podpořil i odvolaný ředitel Památníku Lidice Eduard Stehlík, který v projevu přirovnal SPD k henleinovcům z roku 1938. Předtím vyšší stovky lidí demonstrovaly proti Otovi Klempířovi.",
+      "title_en": "\"Czechia is not Russia!\" Hundreds of people in front of ministries demanded the end of Klempíř and Zůna",
+      "lead_en": "The second Friday demonstration ended after six o'clock in front of the Prague Ministry of Defense to the sound of the Czech and European anthems, with about three hundred people attending. The protest against Jaromír Zůn and SPD was also supported by the dismissed director of the Lidice Memorial, Eduard Stehlík, who compared SPD to the Henlein followers of 1938 in his speech. Previously, several hundred people demonstrated against Ota Klempíř.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 6,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties"
+        ],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "3cd6866ba10e3b970ab7d71a018537a5aedda47c",
+      "fingerprint": "635c6cada650737b9cbddc0b437c760858d7f69d",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/pred-ministerstvem-demonstrovaly-stovky-lidi-proti-spd-a-zunovi/2914351",
+      "published_utc": "2026-12-11T16:50:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Před ministerstvem demonstrovaly stovky lidí proti SPD a Zůnovi",
+      "lead_raw": "Praha - Stovky lidí se dnes vpodvečer sešly na demonstraci před ministerstvem obrany. Protestovali proti politice SPD a ministra Jaromíra Zůny (za SPD). Byl mezi nimi mimo jiné i vojenský historik a bývalý...",
+      "title_en": "Hundreds of people demonstrated in front of the ministry against SPD and Zůna.",
+      "lead_en": "Prague - Hundreds of people gathered this evening for a demonstration in front of the Ministry of Defense. They protested against the policies of SPD and Minister Jaromír Zůna (for SPD). Among them was, among others, a military historian and former...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 17,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "b66d0224fd2d1fe6c1c4a262c4ef99d479870408",
+      "fingerprint": "fbf624205e4af92a606f769069c887902b5df9e4",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/jine-casy-zruseni-a-navrat-linek-nebo-nove-nazvy-zastavek-pardubickou-mhd-cekaji_2612111743_vsn",
+      "published_utc": "2026-12-11T16:43:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Jiné časy, zrušení a návrat linek nebo nové názvy zastávek. Pardubickou MHD čekají změny",
+      "lead_raw": "Od neděle 13. prosince začnou platit nové jízdní řády autobusů i vlaků. Změny se dotknou také pardubické MHD. Dopravní podnik upraví u části linek odjezdy, jinde pozmění vedení tras a jednu linku zcela zruší. Zároveň má také v plánu přejmenovat několik zastávek městské dopravy.",
+      "title_en": "Different times, cancellations and returns of lines, or new stop names. Changes await Pardubice public transport",
+      "lead_en": "From Sunday, December 13, new bus and train timetables will come into effect. The changes will also affect Pardubice public transport. The transport company will adjust departures on some lines, alter route routing elsewhere, and completely cancel one line. At the same time, it plans to rename several city transport stops.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 9
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "public_transport"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "public_transport",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "b54202a9fec2c8808f75fcefd96e491d456a2dc3",
+      "fingerprint": "fcecec3fec2e9bd786f697e2a1e718ad4d7d7a97",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-oto-zabal-to-stovky-lidi-burcuji-proti-ministrovi-ne-kultury-322701",
+      "published_utc": "2026-12-11T16:20:19Z",
+      "collected_at_utc": "2026-12-12T02:22:36Z",
+      "title_raw": "„Oto, zabal to!“ Stovky lidí burcují proti „ministrovi nekultury“",
+      "lead_raw": "Lidé se v pátek shromáždili před ministerstvem kultury, žádají konec ministra Oty Klempíře (Motoristé). Demonstraci svolal spolek Milion chvilek v reakci na odvolání ředitele Památníku Lidice Eduarda Stehlíka.",
+      "title_en": "\"Oto, give it up!\" Hundreds of people are rallying against the \"Minister of Culture\"",
+      "lead_en": "People gathered on Friday in front of the Ministry of Culture, demanding the end of Minister Ota Klempíř (Motoristé). The demonstration was called by the Milion chvilek association in response to the dismissal of the director of the Lidice Memorial, Eduard Stehlík.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 13,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "aa593f91e80fd2f23434073eaab4b0ac996c01de",
+      "fingerprint": "526c3c05634efd0b9f356c95fc1c539b9ffa3344",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/otot-klempir-ministr-kultury-mijular-minar-eduard-stehlik-demise.A261211_162226_domaci_ikro",
+      "published_utc": "2026-12-11T15:48:00Z",
+      "collected_at_utc": "2026-12-12T02:22:37Z",
+      "title_raw": "Mohu si vybrat, s kým budu spolupracovat, reagoval Klempíř na „Minářův byznys“",
+      "lead_raw": "Ministr kultury Oto Klempíř (za Motoristy) odmítl kritiku svého postupu v kauze odvolaného ředitele Památníku Lidice Eduarda Stehlíka. Reagoval tak na páteční demonstraci před jeho úřadem, kde vyšší stovky lidí požadovaly jeho demisi. Ve vyjádření pro IDNES.cz pořádající spolek Milion chvilek pro demokracii označil za „aktivistický byznys“. Zároveň hájil své právo rozhodovat o tom, s kým bude spolupracovat.",
+      "title_en": "I can choose whom I will collaborate with, Klempíř responded to \"Minář's business\"",
+      "lead_en": "Minister of Culture Oto Klempíř (for the Motorists) rejected criticism of his actions in the case of the dismissed director of the Lidice Memorial, Eduard Stehlík. He was responding to Friday's demonstration in front of his office, where hundreds of people demanded his resignation. In a statement to IDNES.cz organizing association Million Moments for Democracy, he called it \"activist business.\" At the same time, he defended his right to decide with whom he will cooperate.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 2,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "c8c78bb2a760d16a1e4b508b02a424f3528af289",
+      "fingerprint": "cb52d0c6cd79b6f87e0a59e54da5f0742538776a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/lide-protestuji-pred-ministerstvem-kultury-chteji-klempiruv-odchod-380403",
+      "published_utc": "2026-12-11T15:45:39Z",
+      "collected_at_utc": "2026-12-12T02:22:34Z",
+      "title_raw": "Lidé protestovali před ministerstvy kultury a obrany",
+      "lead_raw": "Na demonstraci Dost bylo nekultury!, kterou svolal spolek Milion chvilek před ministerstvo kultury, se v pátek odpoledne sešel dav lidí. Zaplnili Maltézské náměstí před úřadem. Vadí jim odvolání Eduarda Stehlíka z čela Památníku Lidice, ale i Kateřiny Churtajevy z čela Národního institutu pro kulturu. Předseda spolku Mikuláš Minář vyzval ministra kultury Otu Klempíře (za Motoristy) k odchodu. Vpodvečer se dav shromáždil i před resortem obrany na protest proti politice SPD a ministru Jaromíru Zůnovi (za SPD).",
+      "title_en": "People protested in front of the ministries of culture and defense",
+      "lead_en": "At the demonstration Enough Of Lack of Culture!, organized by the Milion chvilek association in front of the Ministry of Culture, a crowd gathered on Friday afternoon. They filled Maltézské Square in front of the office. They are upset about the dismissal of Eduard Stehlík from the head of the Lidice Memorial, as well as Kateřina Churtajeva from the head of the National Institute for Culture. The chairman of the association, Mikuláš Minář, called on Minister of Culture Ota Klempíř (from the Motorists) to leave. In the early evening, the crowd also gathered in front of the Ministry of Defense to protest against SPD policies and Minister Jaromír Zůň (from SPD).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "50146a6d237c357603456e17facf85b05e802725",
+      "fingerprint": "6f6a94bebc3340fae0c0bf4047751006671f80e1",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/stovky-lidi-protestuji-pred-ministerstvem-kultury-chteji-klempiruv-odchod/2914301",
+      "published_utc": "2026-12-11T15:14:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Stovky lidí protestují před ministerstvem kultury, chtějí Klempířův odchod",
+      "lead_raw": "Praha - Na demonstraci Dost bylo nekultury!, kterou svolal spolek Milion chvilek před ministerstvo kultury, se dnes odpoledne sešly stovky lidí. Zaplnili Maltézské náměstí před úřadem. Vadí jim odvolání...",
+      "title_en": "Hundreds of people protest in front of the Ministry of Culture, demanding Klempíř's departure",
+      "lead_en": "Prague - Hundreds of people gathered this afternoon at the demonstration Enough of Lack of Culture!, organized by the Milion chvilek association in front of the Ministry of Culture. They filled Maltézské Square in front of the office. They are bothered by the dismissal...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "66bdb2cda24be6bd896236ee1514633905f5d730",
+      "fingerprint": "db3347905def39c96eda5d91455e693352b867bd",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-oto-zabal-to-pred-ministerstvem-kultury-se-demonstruje-40613469",
+      "published_utc": "2026-12-11T14:57:35Z",
+      "collected_at_utc": "2026-12-12T02:22:35Z",
+      "title_raw": "„Oto, zabal to“. Před ministerstvem kultury se demonstrovalo",
+      "lead_raw": "Stovky lidí se sešly v pátek odpoledne na demonstraci před budovu ministerstva kultury na Maltézském náměstí v Praze. Vadí jim odvolání historika Eduarda Stehlíka z postu ředitele Památníku Lidice i další kroky ministra kultury Oto Klempíře (za Motoristy), jehož odvolání požadují. Protest svolal spolek Milion chvilek pro demokracii. Před ministerstvem obrany se zase sešli lidé protestující proti ministrovi Jaromírovi Zůnovi (za SPD).",
+      "title_en": "\"Oto, pack it up.\" There was a demonstration in front of the Ministry of Culture",
+      "lead_en": "Hundreds of people gathered on Friday afternoon for a demonstration in front of the Ministry of Culture building at Maltézské náměstí in Prague. They are upset by the dismissal of historian Eduard Stehlík from the position of director of the Lidice Memorial and the further steps taken by Minister of Culture Oto Klempíř (for Motoristy), whose dismissal they demand. The protest was organized by the association Million Moments for Democracy. In front of the Ministry of Defense, people protesting against Minister Jaromír Zůn (for SPD) gathered.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:22:39Z"
+    },
+    {
+      "id": "3a91040ebb6f68b8cd77bcbd5c717317ffaebd31",
+      "fingerprint": "5883978541ed1a97c1eb2aa307f70b5bd4c8bffc",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/jizerske-hory-a-krkonose-zasype-az-60-centimetru-snehu-podle-meteorologu-hrozi_2612111239_tkp",
+      "published_utc": "2026-12-11T11:39:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Jizerské hory a Krkonoše zasype až 60 centimetrů sněhu. Podle meteorologů hrozí sněhové jazyky",
+      "lead_raw": "Až 60 centimetrů sněhu by mohlo od pátečního večera napadnout do noci na pondělí v Jizerských horách a Krkonoších. Vyplývá to z výstrahy, kterou v pátek zveřejnil Český hydrometeorologický ústav (ČHMÚ). Mohou se pak tvořit sněhové jazyky.",
+      "title_en": "Up to 60 centimeters of snow will cover the Jizera Mountains and the Krkonoše Mountains. According to meteorologists, snowdrifts are a threat",
+      "lead_en": "Up to 60 centimeters of snow could fall from Friday evening until Monday night in the Jizera Mountains and the Krkonoše Mountains. This is according to a warning issued on Friday by the Czech Hydrometeorological Institute (ČHMÚ). Snow drifts may then form.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "emergency_warning"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "emergency_warning",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:23:40Z"
+    },
     {
       "id": "987099acb41dbbc7e68b407ccbc8245160feae11",
       "fingerprint": "1dff90eccb0fc793489c31dd6a28712e87a04caa",
@@ -209,396 +1057,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-12-10T17:51:56Z"
-    },
-    {
-      "id": "778a018b2fbf6f98a955dd42153afb2c1d515dee",
-      "fingerprint": "76194d24210aaa2ca440c569d7a2378b15493284",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-v-brne-testuji-chytre-vyhybky-s-ai-samy-se-zkontroluji-i-nahlasi-poruchu-40612953",
-      "published_utc": "2026-12-09T23:17:00Z",
-      "collected_at_utc": "2026-12-10T02:36:16Z",
-      "title_raw": "V Brně testují chytré výhybky s AI. Samy se zkontrolují i nahlásí poruchu",
-      "lead_raw": "Méně havárií na železničních tratích a s tím spojených výluk, které umí dost nahněvat cestující, zajistí chytré výhybky z Brna. V běžném provozu by se měly objevit nejpozději do roku 2030. Výhybky budou na nejvytíženějších místech díky senzorům a umělé inteligenci sledovat svůj technický stav a správě železnic nahlásí opotřebení či hrozící závadu.",
-      "title_en": "In Brno, they are testing smart switches with AI. They check themselves and report faults",
-      "lead_en": "Smart switches from Brno will ensure fewer accidents on railway lines and the associated closures, which can anger passengers. They should appear in regular operation by 2030 at the latest. At the busiest locations, switches will monitor their technical condition thanks to sensors and artificial intelligence and report wear or impending faults to the railway administration.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "transport_disruption"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "transport_disruption",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:20Z"
-    },
-    {
-      "id": "06f9fdc06b03794718651954a36310c089328040",
-      "fingerprint": "cfd3d743e2d3e8f095a4210f168f9f970e6be67c",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/dopravu-na-jihu-moravy-komplikovalo-snezeni-pribylo-nehod.A261209_203904_jihlava-zpravy_mikp",
-      "published_utc": "2026-12-09T20:18:00Z",
-      "collected_at_utc": "2026-12-10T02:36:18Z",
-      "title_raw": "Zácpy, zpoždění a hodně nehod. Sněžení potrápilo celé Česko",
-      "lead_raw": "Silné sněžení v Česku ve středu odpoledne a večer zkomplikovalo dopravu. Přibylo dopravních nehod, některé uzavřely i dálnice, dvě nehody byly tragické. Sníh také omezil třeba ve středních Čechách či na jihu Moravy provoz hromadné dopravy. Už v úterý sněžilo a místy se objevila ledovka, dnes ráno bylo na některých místech náledí a během dne začalo hustě sněžit.",
-      "title_en": "Traffic jams, delays, and many accidents. Snowfall troubled the entire Czech Republic",
-      "lead_en": "Heavy snowfall in the Czech Republic on Wednesday afternoon and evening complicated traffic. There were more traffic accidents, some of which closed highways, and two accidents were tragic. Snow also limited public transport traffic in Central Bohemia and South Moravia. It snowed already on Tuesday and icy patches appeared in some places; this morning there was ice in some places, and heavy snowfall began during the day.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "severe_weather"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "severe_weather",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:20Z"
-    },
-    {
-      "id": "7bb5f0bb5f0bd083d06a24683021d14241cd96fd",
-      "fingerprint": "0df4ee8291d28da82b8a9c4b6a8b268fb7a30e66",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/snih-komplikuje-dopravu-na-vysocine-a-jihu-moravy-pribyva-nehod-i-zranenych_2612091803_brz",
-      "published_utc": "2026-12-09T17:03:00Z",
-      "collected_at_utc": "2026-12-10T02:36:12Z",
-      "title_raw": "Sníh zkomplikoval nejen silniční dopravu po celém Česku. Přibylo nehod i zraněných, kolabovaly spoje",
-      "lead_raw": "Silné sněžení v Česku ve středu večer zkomplikovalo dopravu. Přibylo dopravních nehod, některé uzavřely i dálnice, dvě nehody byly tragické. Sníh také omezil třeba ve středních Čechách či na jihu Moravy provoz hromadné dopravy. Už v úterý sněžilo a místy se objevila ledovka, ve středu ráno bylo na některých místech náledí a během dne začalo hustě sněžit.",
-      "title_en": "Snow complicated not only road traffic across the Czech Republic. There were more accidents and injuries, and connections collapsed",
-      "lead_en": "Heavy snowfall in the Czech Republic on Wednesday evening complicated traffic. There were more traffic accidents, some of which closed highways, and two accidents were tragic. Snow also limited public transport operations in Central Bohemia and South Moravia. It was already snowing on Tuesday and icy patches appeared in some places; on Wednesday morning there was ice in some places, and heavy snowfall began during the day.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "severe_weather"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "severe_weather",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:21Z"
-    },
-    {
-      "id": "427390ce262e1748af57b2bbd0cf4d871f45b457",
-      "fingerprint": "3a6ae2284c9d3beb4f284b3e4f47a9314d60dada",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/silne-snezeni-v-cesku-odpoledne-a-vecer-zkomplikovalo-dopravu/2912508",
-      "published_utc": "2026-12-09T16:07:00Z",
-      "collected_at_utc": "2026-12-10T02:36:13Z",
-      "title_raw": "Silné sněžení v Česku odpoledne a večer zkomplikovalo dopravu",
-      "lead_raw": "Praha - Silné sněžení v Česku večer zkomplikovalo dopravu. Přibylo dopravních nehod, některé uzavřely i dálnice, dvě nehody byly tragické. Sníh také omezil třeba ve středních Čechách či na jihu Moravy...",
-      "title_en": "Heavy snowfall in the Czech Republic complicated traffic in the afternoon and evening",
-      "lead_en": "Prague - Heavy snowfall in the Czech Republic complicated traffic this evening. There were more traffic accidents, some of which even closed highways, and two accidents were tragic. Snow also limited conditions such as Central Bohemia and South Moravia...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 9
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "severe_weather"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "severe_weather",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:21Z"
-    },
-    {
-      "id": "c3d168d4369148515911954ce1fd18587c21ce0d",
-      "fingerprint": "834f965528f36d6b11c85e697e806134369e897e",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-zpravy-plzensky-kraj-v-plzni-podrazi-predevsim-najemne-v-obecnich-bytech-jizdne-zustane-na-letosni-urovni-40612424",
-      "published_utc": "2026-12-09T09:51:56Z",
-      "collected_at_utc": "2026-12-09T10:15:57Z",
-      "title_raw": "V Plzni podraží především nájemné v obecních bytech, jízdné zůstane na letošní úrovni",
-      "lead_raw": "Jak budou vypadat v roce 2027 ceny městských služeb v Plzni? Nebude o moc hůř než letos. Mírně podraží teplo, voda, nájemné, naopak se nezmění sazby jízdného městské hromadné dopravy ani poplatky za svoz odpadu nebo za psy.",
-      "title_en": "In Plzeň, rents in municipal apartments will mainly increase, while fares will remain at this year's level",
-      "lead_en": "What will the prices of city services in Plzeň look like in 2027? It won't be much worse than this year. Heating, water, and rent will slightly increase in prices, while public transport fares and fees for waste collection or dogs will remain unchanged.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "public_transport"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "public_transport",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:16:01Z"
-    },
-    {
-      "id": "2d7810135ef81ab5bcf69b45d9e7cfcd03833823",
-      "fingerprint": "34e21395eb9686b61a544fc8349c029641d6de8d",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-podzemni-chodba-jako-prvni-krok-vystavba-prehrady-nove-herminovy-se-blizi-40612721",
-      "published_utc": "2026-12-09T09:51:11Z",
-      "collected_at_utc": "2026-12-09T10:15:57Z",
-      "title_raw": "Podzemní chodba jako první krok. Výstavba přehrady Nové Heřminovy se blíží",
-      "lead_raw": "První stavební práce na místě budoucí přehrady Nové Heřminovy na Bruntálsku zahájil státní podnik Povodí Odry. Jde o výstavbu injekční chodby, která bude pod přehradou. Přehrada je součástí série protipovodňových opatření na horním toku řeky Opavy, před stoletou povodní má chránit desítky obcí a měst dál po proudu.",
-      "title_en": "An underground tunnel as the first step. The construction of the Nová Heřminova dam is approaching",
-      "lead_en": "The state enterprise Povodí Odry has started the first construction work on the site of the future Nové Heřminovy dam in the Bruntál district. It involves the construction of an injection corridor that will be beneath the dam. The dam is part of a series of flood protection measures on the upper course of the Opava River and is intended to protect dozens of villages and towns further downstream from a century-long flood.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "natural_disasters"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "natural_disasters",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:16:01Z"
     }
   ],
   "topic": "local_events"

@@ -1,21 +1,206 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-11T08:59:17Z",
-  "count": 25,
+  "updated_at_utc": "2026-12-12T02:23:40Z",
+  "count": 19,
   "articles": [
     {
+      "id": "2c349cdb88876cfaa91c46fb1afeae6980be6dd8",
+      "fingerprint": "203000fcf598e755f1e93de055be3d4cd930394c",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/maximalni-cena-nafty-klesne-i-o-vikendu-benzin-naopak-mirne-zdrazi/2912031",
+      "published_utc": "2026-12-11T13:15:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Maximální cena nafty klesne i o víkendu, benzin naopak mírně zdraží",
+      "lead_raw": "Praha - Pokles maximální ceny nafty bude pokračovat i o víkendu, oproti dnešku se státem určovaná cena sníží o 22 haléřů na 41,37 koruny za litr. Nejvyšší přípustná cena benzinu naopak opět vzroste, a...",
+      "title_en": "The maximum diesel price will also drop over the weekend, while gasoline will slightly increase in price",
+      "lead_en": "Prague - The drop in the maximum diesel price will continue over the weekend, with the state-set price dropping by 22 haléřů to 41.37 crowns per liter compared to today. On the other hand, the highest allowable price of gasoline will rise again, and...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:23:40Z"
+    },
+    {
+      "id": "21d588f0b95735c495993cabfae0b7b0b2e7d384",
+      "fingerprint": "0800d6b37f937690b504b49bdc37b4ea4178b92a",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/budeme-mit-zajistenou-vyrobu-i-ve-tricatych-letech-rika-havlicek-po-jednani-s_2612111405_elev",
+      "published_utc": "2026-12-11T13:05:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Budeme mít zajištěnou výrobu i ve třicátých letech, říká Havlíček po jednání s firmou Hyundai",
+      "lead_raw": "Korejská automobilka Hyundai investuje do roku 2030 v Česku skoro 21 miliard korun do modernizace závodu v Nošovicích. Firma uvedla, že chce v České republice vyrábět elektromobily nové generace. Tématem jednání v Koreji byla také stavba nových bloků jaderné elektrárny Dukovany. Hostem Radiožurnálu byl přímo ze Soulu vicepremiér, ministr průmyslu a obchodu a místopředseda hnutí ANO Karel Havlíček.",
+      "title_en": "We will have production secured even in the 1930s, says Havlíček after talks with Hyundai",
+      "lead_en": "Korean automaker Hyundai is investing nearly 21 billion CZK in the modernization of its Nošovice plant in the Czech Republic by 2030. The company stated that it wants to produce next-generation electric cars in the Czech Republic. The topic of talks in Korea also included the construction of new units of the Dukovany nuclear power plant. The guest of Radiožurnál directly from Seoul was the Deputy Prime Minister, Minister of Industry and Trade, and Deputy Chairman of the ANO movement, Karel Havlíček.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 18,
+        "economy": 2,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "nuclear_energy",
+          "czech_nuclear_plants",
+          "electricity"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "nuclear_energy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:23:40Z"
+    },
+    {
       "id": "9a0df7361a0469d19a1e42f250b8f662832d9745",
-      "fingerprint": "81a6c6562599c1526573a5be0463c3c69adf14a3",
+      "fingerprint": "ab67707bbb80133c6d3d792b7cfedbd60684b263",
       "source": "České noviny / ČTK - Economy",
       "source_language": "cs",
       "url": "https://www.ceskenoviny.cz/zpravy/ceny-ropy-se-propadly-nejnize-od-srpna-brent-ztraci-temer-pet-procent/2914059",
       "published_utc": "2026-12-11T08:19:00Z",
-      "collected_at_utc": "2026-12-11T08:59:10Z",
+      "collected_at_utc": "2026-12-12T02:22:34Z",
       "title_raw": "Ceny ropy se propadly nejníže od srpna, Brent ztrácí téměř pět procent",
-      "lead_raw": "Londýn - Ceny ropy dnes prudce klesají, sestoupily tak na nejnižší úrovně od srpna. Za poklesem stojí změna vlády v Izraeli a rezoluce americké Sněmovny reprezentantů usilující o konec války s Íránem....",
+      "lead_raw": "Londýn - Ceny ropy dnes prudce klesají, sestoupily tak nejníže od srpna. Za poklesem stojí podle analytiků změna vlády v Izraeli a rezoluce americké Sněmovny reprezentantů usilující o konec války s Íránem....",
       "title_en": "Oil prices have fallen to their lowest level since August, Brent is down nearly five percent",
-      "lead_en": "London - Oil prices are falling sharply today, dropping to their lowest levels since August. The decline is due to a change of government in Israel and a resolution by the U.S. House of Representatives aiming to end the war with Iran....",
+      "lead_en": "London - Oil prices are sharply falling today, their lowest since August. According to analysts, the decline is due to a change of government in Israel and a resolution by the U.S. House of Representatives aiming to end the war with Iran....",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -67,7 +252,7 @@
       "relevant": true,
       "primary_topic": "energy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
+      "translated_at_utc": "2026-12-12T02:23:40Z"
     },
     {
       "id": "89b0415a0becd5cbb084270d94b67b452566b9bd",
@@ -221,17 +406,17 @@
       "translated_at_utc": "2026-12-11T08:59:16Z"
     },
     {
-      "id": "b3bc5993051064d517af86ab72618cdb84a95fd0",
-      "fingerprint": "cd6bbfc932e60ff4c7e498c6275ae87f715d5998",
-      "source": "iDNES.cz",
+      "id": "4cea2d63fc1fd18b01743a13f6e660d6b41dd72e",
+      "fingerprint": "5f6efcef29de68dd9ed449c512a714088eaba95c",
+      "source": "ČT24",
       "source_language": "cs",
-      "url": "https://www.idnes.cz/ceske-budejovice/zpravy/vitr-silny-noc-energeticka-spolecnost-pad-stromu-proud-dodavka.A261211_080901_budejovice-zpravy_khr",
-      "published_utc": "2026-12-11T07:19:00Z",
-      "collected_at_utc": "2026-12-11T08:59:14Z",
-      "title_raw": "Po nočním silném větru je na jihu Čech bez proudu sedm tisíc domácností",
-      "lead_raw": "Zhruba sedm tisíc domácností v Jihočeském kraji zůstalo v pátek ráno bez dodávek elektřiny kvůli pádům stromů a větví do vedení. Region totiž zasáhl v noci na pátek silný vítr. Hasiči měli 50 výjezdů, především k popadaným stromům.",
-      "title_en": "After the strong night wind, seven thousand households in South Bohemia are without power",
-      "lead_en": "About seven thousand households in the South Bohemian Region were left without electricity on Friday morning due to fallen trees and branches affecting power lines. The region was hit by strong winds on Friday night. Firefighters had 50 calls, mainly to fallen trees.",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/kvuli-silnemu-vetru-je-v-jihoceskem-kraji-sedm-tisic-domacnosti-bez-proudu-380394",
+      "published_utc": "2026-12-11T07:30:54Z",
+      "collected_at_utc": "2026-12-12T02:22:34Z",
+      "title_raw": "V Jihočeském a Středočeském kraji byly kvůli větru tisíce domácností bez proudu",
+      "lead_raw": "Zhruba sedm tisíc domácností v Jihočeském kraji bylo v pátek bez dodávek elektřiny. Výpadky způsobily stromy a větve, které v důsledku nočního silného větru spadly do vedení. Energetici postupně přes den všechny poruchy odstranili. Ve středních Čechách bylo v pátek brzy ráno bez elektřiny šest tisíc domácností a odběrných míst, před 18:00 už se jednalo maximálně o jednotlivé domácnosti.",
+      "title_en": "In the South Bohemian and Central Bohemian regions, thousands of households were without power due to the wind",
+      "lead_en": "About seven thousand households in the South Bohemian Region were without electricity supply on Friday. The outages were caused by trees and branches that fell onto power lines due to the strong night wind. Energy workers gradually fixed all the faults during the day. In Central Bohemia, six thousand households and supply points were without electricity early Friday morning; before 6 p.m., it was mostly individual households.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -283,7 +468,7 @@
       "relevant": true,
       "primary_topic": "energy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
+      "translated_at_utc": "2026-12-12T02:23:40Z"
     },
     {
       "id": "f8b50c3788bc3cbf83797f9bc4c2efee2454e1f2",
@@ -414,6 +599,71 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-11T08:59:16Z"
+    },
+    {
+      "id": "59ee872cb97e35caee3bba1d383f25a3d2db3710",
+      "fingerprint": "22cfaac170ee08de91f5dce167efd6ae71873783",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/kvuli-vetru-byly-na-jihu-cech-mista-bez-elektriny-energetici-poruchy-odstranili/2913574",
+      "published_utc": "2026-12-11T07:06:00Z",
+      "collected_at_utc": "2026-12-12T02:22:33Z",
+      "title_raw": "Kvůli větru byly na jihu Čech místa bez elektřiny, energetici poruchy odstranili",
+      "lead_raw": "Praha - Kvůli silnému větru bylo dnes ráno na jihu Čech bez elektřiny přibližně 7000 domácností. Energetici postupně přes den všechny poruchy odstranili. Mluvčí energetické společnosti EG.D Roman Šperňák...",
+      "title_en": "Due to the wind, places in South Bohemia were without electricity, but the power workers fixed the faults.",
+      "lead_en": "Prague - Due to strong winds, approximately 7,000 households in South Bohemia were without electricity this morning. Energy workers gradually fixed all the faults throughout the day. Spokesperson for the energy company EG. D. Roman Šperňák...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-12T02:23:40Z"
     },
     {
       "id": "7ed501ad09dd85c819387ea772c9fc97c24b637b",
@@ -1297,671 +1547,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-10T17:51:57Z"
-    },
-    {
-      "id": "69fa4de7ed9de752a07908a03516de2ad51d8ce2",
-      "fingerprint": "7e9875fecd2e91c04c12e703c64724fd9b0ff4ed",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/vojtech-bahensky-ukrajina-valka-rozhovor.A261209_102104_zahranicni_aha",
-      "published_utc": "2026-12-09T19:00:00Z",
-      "collected_at_utc": "2026-12-10T02:36:18Z",
-      "title_raw": "Kaliningrad je zranitelný. Vědí to Rusové a víme to i my, říká vojenský analytik",
-      "lead_raw": "Fronta se už téměř nehýbe. Ukrajinci sice předvedli pár úspěšných operací, ale válka se asi rozhodne někde jinde. Při útocích na mosty a rafinerie v hlubokém týlu? Nebo v Baltu a u břehů Libye? A nestala se Evropa tak trochu rukojmím svého ukrajinského spojence? O tom všem a mnohém dalším jsme si povídali s bezpečnostním analytikem Vojtěchem Bahenským.",
-      "title_en": "Kaliningrad is vulnerable. The Russians know this and so do we, says a military analyst",
-      "lead_en": "The front is almost silent now. The Ukrainians have indeed demonstrated a few successful operations, but the war will probably be decided elsewhere. During attacks on bridges and refineries deep in the rear? Or in the Baltic and off the coast of Libya? And hasn't Europe become somewhat a hostage to its Ukrainian ally? We talked about all this and much more with security analyst Vojtěch Bahenský.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:20Z"
-    },
-    {
-      "id": "6dd3b1abd24915ebee2da265c2c30db4cdcda485",
-      "fingerprint": "b750d5924cb9af325326e64e2702f10d255a1d75",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-chorusice-neuspely-se-zalobou-proti-akceleracni-zone-pro-vetrne-elektrarny-322583",
-      "published_utc": "2026-12-09T16:11:16Z",
-      "collected_at_utc": "2026-12-10T02:36:17Z",
-      "title_raw": "Chorušice neuspěly se žalobou proti akcelerační zóně pro větrné elektrárny",
-      "lead_raw": "Nejvyšší správní soud se poprvé zabýval žalobou obce kvůli vymezení akceleračních zón. Podle soudce vláda postupovala transparentně.",
-      "title_en": "Chorušice failed in their lawsuit against the acceleration zone for wind farms",
-      "lead_en": "The Supreme Administrative Court dealt for the first time with a municipal lawsuit over the designation of acceleration zones. According to the judge, the government acted transparently.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "wind_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:21Z"
-    },
-    {
-      "id": "842f3a3315b6ca7cef51d537c6d6e7d727553e5f",
-      "fingerprint": "109c7dc1c0d46078c4f179bafec026b462f701ff",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/akceleracni-zony-obnovitelnych-zdroju-chorusice-nechtely-podaly-zalobu-soud-ji_2612091651_brz",
-      "published_utc": "2026-12-09T15:51:00Z",
-      "collected_at_utc": "2026-12-10T02:36:12Z",
-      "title_raw": "Akcelerační zóny obnovitelných zdrojů Chorušice nechtěly, podaly žalobu. Soud ji ale zamítl",
-      "lead_raw": "Nejvyšší správní soud (NSS) ve středu nevyhověl žalobě Chorušic na Mělnicku proti vládnímu vymezení akcelerační zóny pro rozvoj obnovitelných zdrojů energie. V odůvodnění rozsudku soudce zpravodaj Jan Kratochvíl uvedl, že jde o zásah do práva obce na samosprávu, protože vymezení zón omezuje prostor pro využití území. Nicméně veřejný zájem v tomto případě převyšuje právo obce.",
-      "title_en": "Chorušice did not want the renewable energy acceleration zones and filed a lawsuit. However, the court dismissed it",
-      "lead_en": "On Wednesday, the Supreme Administrative Court (SAC) rejected Chorušice's lawsuit in the Mělník district against the government's designation of an acceleration zone for the development of renewable energy sources. In the reasoning of the judgment, reporting judge Jan Kratochvíl stated that this is an interference with the municipality's right to self-government because the definition of zones limits the space for land use. However, the public interest in this case outweighs the municipality's right.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "renewable_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "renewable_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:36:21Z"
-    },
-    {
-      "id": "70b62bd62728ca7b42630e8574fc0d666d9d5f93",
-      "fingerprint": "e3d5158e0a7f9a9de7c86692b93673e10dfbc76f",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/nss-zamitl-zalobu-chorusic-proti-vymezeni-akceleracnich-zon-pro-zdroje-energie/2912818",
-      "published_utc": "2026-12-09T15:16:00Z",
-      "collected_at_utc": "2026-12-10T02:36:13Z",
-      "title_raw": "NSS zamítl žalobu Chorušic proti vymezení akceleračních zón pro zdroje energie",
-      "lead_raw": "Brno - Nejvyšší správní soud dnes zamítl žalobu Chorušic na Mělnicku proti vládnímu vymezení akcelerační zóny pro rozvoj obnovitelných zdrojů energie. V odůvodnění rozsudku soudce zpravodaj Jan Kratochvíl...",
-      "title_en": "The Supreme Administrative Court dismissed Chorušice's lawsuit against the designation of acceleration zones for energy sources",
-      "lead_en": "Brno - The Supreme Administrative Court today dismissed the lawsuit filed by Chorušice in the Mělník district against the government's designation of an acceleration zone for the development of renewable energy sources. In the reasoning of the verdict, reporting judge Jan Kratochvíl...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "renewable_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "renewable_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:37:21Z"
-    },
-    {
-      "id": "cab015eeacfa64c75b8bb0416e2cdde86cecb172",
-      "fingerprint": "343e3b1c2ff8270f064503b260514fff18271da6",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/nejvyssi-cena-nafty-ve-ctvrtek-klesne-pod-42-kc-benzin-zlevni-poprve-v-prosinci/2912031",
-      "published_utc": "2026-12-09T13:14:00Z",
-      "collected_at_utc": "2026-12-10T02:36:14Z",
-      "title_raw": "Nejvyšší cena nafty ve čtvrtek klesne pod 42 Kč, benzin zlevní poprvé v prosinci",
-      "lead_raw": "Praha - Cenové stropy na pohonné hmoty ve čtvrtek klesnou. Maximální cena nafty se sníží pod úroveň 42 korun, oproti dnešku zlevní o 41 haléřů na 41,87 koruny za litr. Poprvé v prosinci klesne i nejvyšší...",
-      "title_en": "The highest diesel price will fall below 42 CZK on Thursday, gasoline will drop for the first time in December",
-      "lead_en": "Prague - Price caps on fuels will be lowered on Thursday. The maximum diesel price will drop below 42 crowns, falling by 41 haléřů compared to today to 41.87 crowns per liter. For the first time in December, the highest... will also fall.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:37:21Z"
-    },
-    {
-      "id": "e859722f2c7d62d2c291b7d73777a780f4a56106",
-      "fingerprint": "bafdf2195761d7ed785a888d50d26bd8558e922d",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/policie-odhalila-rozsahle-kradeze-energii-pocet-obvinenych-muze-presahnout-stovku-380333",
-      "published_utc": "2026-12-09T13:02:00Z",
-      "collected_at_utc": "2026-12-10T02:36:14Z",
-      "title_raw": "Policie odhalila rozsáhlé krádeže energií. Počet obviněných může přesáhnout stovku",
-      "lead_raw": "Brněnští kriminalisté se zabývají rozsáhlým případem neoprávněných odběrů elektřiny a plynu v gastronomických provozech či rodinných domech. Z podvodu zatím obvinili tři lidi, které soud poslal do vazby. Policie očekává, že počet obviněných přesáhne stovku. Škoda bude zřejmě v desítkách milionů korun.",
-      "title_en": "Police uncovered extensive energy thefts. The number of accused may exceed one hundred",
-      "lead_en": "Brno criminal investigators are investigating a large case of unauthorized electricity and gas consumption in gastronomic establishments and family houses. So far, three people have been charged with fraud, whom the court has sent to custody. The police expect the number of accused to exceed one hundred. The damage will likely amount to tens of millions of crowns.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:37:21Z"
-    },
-    {
-      "id": "574db56ff72ec2fc82c461c4c7c667966cf6b56a",
-      "fingerprint": "b50fb1e288989610b48693b4592f511c1cef3575",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/krimi-bral-elektrinu-za-70-tisic-mesicne-na-zalohach-platil-dva-tisice-policiste-rekli-jak-si-doslapli-na-cerne-odbery-40612852",
-      "published_utc": "2026-12-09T10:12:32Z",
-      "collected_at_utc": "2026-12-09T10:15:57Z",
-      "title_raw": "Bral elektřinu za 70 tisíc měsíčně, na zálohách platil dva tisíce. Policisté řekli, jak si došlápli na černé odběry",
-      "lead_raw": "Žádné natažené prodlužovačky někde na ubytovně, ale sofistikované zásahy přímo do měřidel nebo odborná technická řešení. Tak vypadalo řádění při černých odběrech elektřiny, kterému udělali v těchto dnech přítrž brněnští policisté. Ti zatím obvinili tři lidi, kteří skončili ve vazbě, ale čekají, že obviněných může být i stovka.",
-      "title_en": "He was paying 70,000 CZK for electricity per month and paying two thousand in advances. Police officers explained how they dealt with illegal consumption",
-      "lead_en": "No stretched extension cords somewhere in a dormitory, but sophisticated interventions directly into meters or expert technical solutions. This was the chaos during the illegal electricity withdrawals that Brno police put to a halt these days. So far, they have charged three people who ended up in custody but expect there could be as many as a hundred accused.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:16:01Z"
-    },
-    {
-      "id": "f8582b56b67bd5208b21ca351cad6aaf8dfeab76",
-      "fingerprint": "bd23de1b28ebc5ab7fb60b68dd66bed25c1192bc",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/policie-ocekava-v-kauze-neopravnenych-odberu-energii-pres-100-obvinenych/2912979",
-      "published_utc": "2026-12-09T10:09:00Z",
-      "collected_at_utc": "2026-12-10T02:36:13Z",
-      "title_raw": "Policie očekává v kauze neoprávněných odběrů energií přes 100 obviněných",
-      "lead_raw": "Brno - Brněnská policie se zabývá rozsáhlým případem neoprávněných odběrů elektřiny a plynu v gastro podnicích či rodinných domech, očekává, že počet obviněných přesáhne stovku. Zatím kriminalisté obvinili...",
-      "title_en": "The police expect over 100 defendants in the case of unauthorized energy consumption",
-      "lead_en": "Brno - The Brno police are dealing with a large case of unauthorized electricity and gas consumption in gastronomy businesses and family houses, expecting the number of accused to exceed one hundred. So far, criminal investigators have charged...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-10T02:37:21Z"
-    },
-    {
-      "id": "500f1ae73f5f3f07ea8e7da6db10e3bd71f4d320",
-      "fingerprint": "2529db343a71bb8bd4c1500b8fc6a7e1700c8ad5",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/klimaticke-zmeny-zasahuji-do-podminek-pro-vyrobu-energie-z-obnovitelnych-zdroju-380307",
-      "published_utc": "2026-12-09T09:42:00Z",
-      "collected_at_utc": "2026-12-09T10:15:56Z",
-      "title_raw": "Klimatické změny zasahují do podmínek pro výrobu energie z obnovitelných zdrojů",
-      "lead_raw": "Dlouhotrvající sucha, vlny veder a bouře mění podmínky pro výrobu energie z obnovitelných zdrojů ve Švýcarsku i ve světě. Jak může země zajistit čistý a spolehlivý energetický systém v podmínkách stále méně předvídatelného klimatu?",
-      "title_en": "Climate change is affecting conditions for renewable energy production",
-      "lead_en": "Prolonged droughts, heatwaves, and storms are changing conditions for renewable energy production in Switzerland and worldwide. How can the country ensure a clean and reliable energy system under conditions of an increasingly unpredictable climate?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "renewable_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "renewable_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-09T10:16:01Z"
     }
   ],
   "topic": "energy"
