@@ -1,9 +1,503 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-12T17:51:09Z",
-  "count": 37,
+  "updated_at_utc": "2026-12-13T07:24:25Z",
+  "count": 34,
   "articles": [
+    {
+      "id": "a5fc3327224dbb08a741e6a1ee87e6d90d170165",
+      "fingerprint": "e5a7a21d573ca43f652acecff4651003588d0525",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-exkluzivni-pruzkum-macinka-a-klempir-na-dne-obcane-hodnotili-ministry-40613452",
+      "published_utc": "2026-12-13T07:02:23Z",
+      "collected_at_utc": "2026-12-13T07:24:20Z",
+      "title_raw": "Exkluzivní průzkum: Macinka a Klempíř na dně. Občané hodnotili ministry",
+      "lead_raw": "Jen necelá třetina občanů je spokojena s prací ministra kultury Oty Klempíře (za Motoristy), je tak nejhůře hodnoceným členem vlády, ukázal exkluzivní průzkum agentury NMS pro Novinky. Na dně spokojenosti s ním skončili i ministr zahraničí Petr Macinka a ministr životního prostředí Igor Červený (oba Motoristé). O moc lépe si nevede ani ministr obrany Jaromír Zůna (za SPD).",
+      "title_en": "Exclusive survey: Macinka and Klempíř at rock bottom. Citizens evaluated the ministers",
+      "lead_en": "Only just under a third of citizens are satisfied with the work of Minister of Culture Ota Klempíř (for Motoristy), making him the lowest-rated member of the government, according to an exclusive survey by the NMS agency for Novinky. Foreign Minister Petr Macinka and Environment Minister Igor Červený (both Motorists) also ended up at the bottom of his satisfaction. Defense Minister Jaromír Zůna (SPD) is not doing much better either.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 13,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-13T07:24:24Z"
+    },
+    {
+      "id": "8918c2fe2b40347689054b46c72c888925a65f46",
+      "fingerprint": "63a60b238d26b1f0da211cf64982c9fecb5cab45",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-za-nekterymi-organizatory-evropskych-protestu-proti-zbrojeni-stoji-rusko-40613568",
+      "published_utc": "2026-12-13T06:24:32Z",
+      "collected_at_utc": "2026-12-13T07:24:20Z",
+      "title_raw": "Za některými organizátory evropských protestů proti zbrojení stojí Rusko",
+      "lead_raw": "Některé skupiny zapojené do listopadových evropských protestů proti zbrojení a povinné vojenské službě mají vazby na osoby a instituce napojené na ruský stát. Vyplývá to ze studie ukrajinského Centra pro obranné reformy, o níž informoval server Kyiv Independent.",
+      "title_en": "Russia stands behind some of the organizers of European protests against armaments",
+      "lead_en": "Some groups involved in the November European protests against armament and compulsory military service have ties to individuals and institutions connected to the Russian state. This is according to a study by the Ukrainian Center for Defense Reforms, reported by the Kyiv Independent website.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-13T07:24:24Z"
+    },
+    {
+      "id": "7bab2bc31f1efc4212da7b1d051a3cebf37242d1",
+      "fingerprint": "0ac81abcfec1bc53a39c6994559584f265ef1fda",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-rusti-naborari-lovi-alkoholiky-zavisle-i-nemocne-vsichni-mizi-na-fronte-40613432",
+      "published_utc": "2026-12-13T04:54:00Z",
+      "collected_at_utc": "2026-12-13T07:24:20Z",
+      "title_raw": "Ruští náboráři loví alkoholiky, závislé i nemocné. Všichni mizí na frontě",
+      "lead_raw": "Ruský prezident Vladimir Putin vynakládá miliardy na vyhledávání mužů, kteří se nechají naverbovat do armády. Náboráři si vybírají své oběti ve chvílích, kdy jsou nejzranitelnější – často pod vlivem alkoholu či jiných návykových látek – a bijí je tak dlouho, dokud nesouhlasí s podpisem smlouvy s armádou. Do srpna letošního roku vyplatily úřady náborářům a zprostředkovatelům nejméně osm miliard rublů (zhruba 2,2 miliardy korun).",
+      "title_en": "Russian recruiters hunt alcoholics, addicts, and the sick. Everyone disappears at the front",
+      "lead_en": "Russian President Vladimir Putin spends billions searching for men who are recruited into the army. Recruiters select their victims at the most vulnerable moments – often under the influence of alcohol or other addictive substances – and beat them until they agree to sign a contract with the army. By August of this year, authorities had paid recruiters and intermediaries at least eight billion rubles (about 2.2 billion crowns).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 4,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-13T07:24:24Z"
+    },
+    {
+      "id": "3f70c50e83b3a130ac9b4e2b127ce3a27c55aa7f",
+      "fingerprint": "14c5c4863ff0c538dcb620c9360d702f94c1c718",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-prehledne-vybuchy-municnich-tovaren-a-skladu-v-evrope-40613542",
+      "published_utc": "2026-12-12T20:32:33Z",
+      "collected_at_utc": "2026-12-13T07:24:20Z",
+      "title_raw": "PŘEHLEDNĚ: Výbuchy muničních továren a skladů v Evropě",
+      "lead_raw": "Noční mohutné exploze v továrně na výbušniny nedaleko srbské metropole Bělehradu zatím neznají svého původce, ale nebyly za posledních dvacet let ojedinělé. Dvakrát se přitom týkaly i českého území, a to nejprve v roce 2011 ve firmě Explosia v Pardubicích, kde zahynuli čtyři zaměstnanci. Ještě závažnější byly dvě cílené exploze v muničních skladech ve Vrběticích na Zlínsku v říjnu a prosinci 2014, za kterými podle závěrů bezpečnostních složek stála ruská vojenská tajná služba GRU. Ruská rozvědka se prý podílela i na výbuších v tomtéž roce v Bulharsku.",
+      "title_en": "OVERVIEW: Explosions of munitions factories and warehouses in Europe",
+      "lead_en": "Massive nighttime explosions at an explosives factory near the Serbian capital Belgrade do not yet know their cause, but they have not been isolated in the last twenty years. They have twice affected Czech territory, first in 2011 at the company Explosia in Pardubice, where four employees died. Even more serious were two targeted explosions at ammunition depots in Vrbětice in the Zlín district in October and December 2014, which, according to security forces' conclusions, were carried out by the Russian military intelligence service GRU. Russian intelligence reportedly also participated in explosions that same year in Bulgaria.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-13T07:24:24Z"
+    },
+    {
+      "id": "2a418346b2780cf88f396b8b53edd92d21745f97",
+      "fingerprint": "05bc489541b1fecfb36449fd8dded99ff649dc32",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/malajsie-vraci-tisice-migrantu-do-myanmaru-jde-hlavne-o-pronasledovane-rohingy-380431",
+      "published_utc": "2026-12-12T19:48:58Z",
+      "collected_at_utc": "2026-12-13T07:24:19Z",
+      "title_raw": "Malajsie vrací tisíce migrantů do Myanmaru, jde hlavně o pronásledované Rohingy",
+      "lead_raw": "Malajsie vrací do Myanmaru tisíce migrantů, kteří prchli před občanskou válkou. Podle vlády představují finanční zátěž a bezpečnostní riziko. Kuala Lumpur uzavřelo s vojenskou juntou dohodu, že během prosince vrátí do Myanmaru sedm tisíc migrantů. Etnický původ nezveřejňuje, ale víc než dvě třetiny migrantů tvoří Rohingové, kteří prchli před vojenskými represemi. Zásah myanmarské armády z roku 2017 nedávno označil Mezinárodní soudní dvůr za genocidu. Malajsie, kde většinu obyvatel tvoří muslimové, byla roky bezpečným útočištěm pro Rohingy. V zemi ale roste nespokojenost a postoj k uprchlíkům se mění.",
+      "title_en": "Malaysia is returning thousands of migrants to Myanmar, mainly persecuted Rohingya",
+      "lead_en": "Malaysia is returning thousands of migrants to Myanmar who fled the civil war. According to the government, they represent a financial burden and security risk. Kuala Lumpur has reached an agreement with the military junta to return seven thousand migrants to Myanmar during December. It does not disclose ethnic origin, but more than two-thirds of the migrants are Rohingya who fled military repression. The 2017 Myanmar military intervention was recently classified as genocide by the International Court of Justice. Malaysia, where the majority of the population are Muslims, has been a safe haven for the Rohingya for years. However, dissatisfaction is growing in the country, and attitudes toward refugees are changing.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-13T07:24:24Z"
+    },
+    {
+      "id": "2ffcaaf53d05c12df5afac3033b1fc9778edbbe6",
+      "fingerprint": "6f66a0e488b10b35f2ad45ebcfd1396af7a29767",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vlastni-know-how-i-soucastky-na-ukrajine-co-vime-o-vybuchle-srbske-tovarne-322785",
+      "published_utc": "2026-12-12T18:43:21Z",
+      "collected_at_utc": "2026-12-13T07:24:21Z",
+      "title_raw": "Vlastní know-how i součástky na Ukrajině. Co víme o vybuchlé srbské továrně",
+      "lead_raw": "Výbušniny ze srbské továrny Prva Iskra se podle některých médií měly dostávat do munice, která prostřednictvím třetích zemí směřovala na Ukrajinu. Ministr obrany nevyloučil žádné možné příčiny exploze, včetně sabotáže.",
+      "title_en": "Own know-how and components in Ukraine. What we know about the exploded Serbian factory",
+      "lead_en": "According to some media, explosives from the Serbian factory Prva Iskra were entering ammunition that was heading to Ukraine via third countries. The Minister of Defense did not rule out any possible causes of the explosion, including sabotage.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-13T07:24:24Z"
+    },
     {
       "id": "2686f3769715a799cccdccc94ab85509b6422492",
       "fingerprint": "e58329a3e1730d85e4017c072af358dc77f84991",
@@ -2324,761 +2818,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-12T02:23:40Z"
-    },
-    {
-      "id": "a2bbabef6a90a274967c2ca37939ecc8058a4cbc",
-      "fingerprint": "b87751eedd1a3ddfa10881a9909125564efbf59b",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-uderili-na-nejvetsi-rusky-pristav-v-baltskem-mori-40613291",
-      "published_utc": "2026-12-11T07:03:41Z",
-      "collected_at_utc": "2026-12-11T08:59:12Z",
-      "title_raw": "Ukrajinci udeřili na největší ruský přístav v Baltském moři",
-      "lead_raw": "Ukrajinská armáda v noci na pátek zaútočila na největší ruský přístav v Baltském moři Usť-Luga. Informoval o tom gubernátor Leningradské oblasti Alexandr Drozděnko, podle něhož v přístavu vypukl požár. Kyjev v noci zasáhl také obří chemický komplex ve Velikém Novgorodu, ve kterém Rusové vyrábí chemické látky do výbušnin.",
-      "title_en": "Ukrainians struck the largest Russian port on the Baltic Sea",
-      "lead_en": "The Ukrainian army attacked the largest Russian port on the Baltic Sea, Ust-Luga, on Friday night. This was reported by the governor of the Leningrad region, Alexander Drozdenko, who said a fire broke out in the port. Kyiv was also hit overnight by a huge chemical complex in Veliky Novgorod, where Russians produce chemicals for explosives.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "dff7e96952f5ff74b6b56319d03a4126aa1e6964",
-      "fingerprint": "5dfbbfde00bcbb1e38f76a806578f9cd554b871d",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/patrani-po-hrobech-vojaku-z-prvni-svetove-valky-pomahaji-k-tomu-nove_2612110749_eml",
-      "published_utc": "2026-12-11T06:49:00Z",
-      "collected_at_utc": "2026-12-11T08:59:09Z",
-      "title_raw": "Pátrání po hrobech vojáků z první světové války. Pomáhají k tomu nové digitalizované dokumenty",
-      "lead_raw": "V Královéhradeckém kraji pokračuje pátrání po vojácích, kteří zemřeli během první světové války a byli pohřbeni na místních hřbitovech. Pomáhá s tím digitalizace historických dokumentů z Vojenského historického archivu. Díky nim se daří nacházet i hroby, které dosud nebyly vedeny v oficiální evidenci.",
-      "title_en": "Searching for the graves of soldiers from the First World War. New digitized documents help with this",
-      "lead_en": "In the Hradec Králové Region, the search continues for soldiers who died during World War I and were buried in local cemeteries. This is aided by the digitization of historical documents from the Military Historical Archive. Thanks to these, it is now possible to find graves that were not previously recorded in official records.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "6418af23b01fdb23037c3dc06090352573d5d90e",
-      "fingerprint": "8afe0f26c213fd3593f36bb9606a5dd3f93185be",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-rusku-meni-naborove-prispevky-do-armady-mene-dostavaji-i-rodiny-padlych-380298",
-      "published_utc": "2026-12-11T06:00:00Z",
-      "collected_at_utc": "2026-12-11T08:59:11Z",
-      "title_raw": "V Rusku mění náborové příspěvky do armády. Méně dostávají i rodiny padlých",
-      "lead_raw": "Ruské regiony začaly upravovat jednorázové výplaty za podepsání smlouvy s ministerstvem obrany, píše server Meduza s tím, že částky se oblast od oblasti liší. V průměru klesly, i když někde je zvýšili. Oblasti musí naverbovat určitý počet mužů, přičemž o ně mezi s sebou soupeří. Zároveň se v Rusku snižují výplaty rodinám za padlého v bojích na Ukrajině. Některé oblasti musí pracovat s napjatými rozpočty.",
-      "title_en": "In Russia, recruitment bonuses for the army are changing. Families of the fallen also receive less",
-      "lead_en": "Russian regions have started adjusting one-time payments for signing contracts with the Ministry of Defense, writes the Meduza website, adding that amounts vary from region to region. On average, they have decreased, although some have increased. Regions must recruit a certain number of men, competing for them among themselves. At the same time, payments to families for those killed in fighting in Ukraine are being reduced in Russia. Some regions have to work with tight budgets.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "79bd0c83657953572b787abb1bab8486d95cf761",
-      "fingerprint": "90ebde2e576e0a8ac7df0cd1e74991ce08e58762",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/vysetrovali-ho-kvuli-vice-pripadum-psalo-o-generalovi-ministerstvo-obrany_2612110500_hrk",
-      "published_utc": "2026-12-11T04:00:00Z",
-      "collected_at_utc": "2026-12-11T08:59:09Z",
-      "title_raw": "Vyšetřovali ho kvůli více případům, zpochybňovalo generála ministerstvo obrany. Další trest už však nedostal",
-      "lead_raw": "Bývalý velitel informačních a kybernetických sil, brigádní generál Radek Haratek, se tento měsíc stal poradcem náčelníka generálního štábu Miroslava Hlaváče. Jeho odvolání z velitelské pozice provázelo prohlášení ministerstva obrany, že se v souvislosti s jeho velením vedlo šetření kvůli „více případům“. Redakce iROZHLAS.cz zjistila, jak dopadlo. Generál se nedopustil ani kázeňského provinění. Celkem dostal jediný trest.",
-      "title_en": "He was investigated for multiple cases, the Ministry of Defense questioned the general. However, he did not receive any further punishment",
-      "lead_en": "Former commander of the information and cyber forces, Brigadier General Radek Haratek, became an advisor to the Chief of the General Staff Miroslav Hlaváč this month. His dismissal from the command position was accompanied by a statement from the Ministry of Defense that an investigation was conducted in connection with his command due to \"multiple cases.\" The editorial office iROZHLAS.cz find out how it turned out. The general did not commit any disciplinary offense. He received only one penalty in total.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "c051f1a8cae2c5b0c4dfdf7e7cc84cf874551ba2",
-      "fingerprint": "18680368a57a895a9e7da61c8d7ef26109585a7e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-udery-zabijely-na-ukrajine-utokum-udajne-celila-i-ruska-brjanska-oblast-380390",
-      "published_utc": "2026-12-11T01:32:15Z",
-      "collected_at_utc": "2026-12-12T02:22:34Z",
-      "title_raw": "Ruské údery zabíjely na Ukrajině, útoky hlásí i ruská Brjanská oblast",
-      "lead_raw": "Ruské útoky na ukrajinská města si v noci na pátek vyžádaly nejméně pět mrtvých. Raketový útok v Makarivu nedaleko Kyjeva zabil dva lidi. Další dva zahynuli při ruských dronových útocích na Dnipro. V Černihivské oblasti zabil ruský útok jednu ženu. Úřady v Záporoží v pátek hlásí přes dvacet mrtvých po ruských úderech na autobusy. Gubernátor ruské Brjanské oblasti Jegor Kovalčuk pak tvrdí, že Ukrajinci zasáhli v Brjansku šestnáctipodlažní obytný dům, zranění údajně utrpělo pět lidí. Tvrzení nelze bezprostředně nezávisle ověřit.",
-      "title_en": "Russian strikes have killed in Ukraine, attacks also reported in Russia's Bryansk region",
-      "lead_en": "Russian attacks on Ukrainian cities claimed at least five lives overnight into Friday. A missile attack in Makariv near Kyiv killed two people. Two more were killed in Russian drone attacks on Dnipro. In the Chernihiv region, a Russian attack killed one woman. Authorities in Zaporizhzhia reported over twenty deaths on Friday after Russian strikes on buses. The governor of Russia's Bryansk region, Yegor Kovalchuk, claims that Ukrainians hit a sixteen-story residential building in Bryansk, with five people reportedly injured. The claim cannot be independently verified immediately.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "missiles",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:23:40Z"
-    },
-    {
-      "id": "128fa68cfafdb032cefeba0035c7cee251505398",
-      "fingerprint": "13abedd3ac1ef550acdc65c9b81ce9595c20918c",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/utoky-na-me-pavel-brani-sve-lidi-zuna-o-tlaku-od-prezidenta-i-stavu-armady.A261210_181413_domaci_kton",
-      "published_utc": "2026-12-10T23:00:00Z",
-      "collected_at_utc": "2026-12-11T08:59:14Z",
-      "title_raw": "Útoky na mě? Pavel brání své lidi. Zůna o tlaku od prezidenta i stavu armády",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) odmítá kritiku prezidenta Petra Pavla ohledně personálních změn, armády i pomoci Ukrajině. „Cítím, že kromě personálií je jádrem kritiky, že je ministerstvo spravováno SPD,“ říká v rozhovoru pro iDNES.cz. Komentuje i odvolání Eduarda Stehlíka z čela Památníku Lidice.",
-      "title_en": "Attacks on me? Pavel defends his people. He talks about pressure from the president and the state of the army",
-      "lead_en": "Defense Minister Jaromír Zůna (for SPD) rejects President Petr Pavel's criticism regarding personnel changes, the army, and aid to Ukraine. \"I feel that besides personnel matters, the core of the criticism is that the ministry is managed by SPD,\" he says in an interview with iDNES.cz. He also comments on the dismissal of Eduard Stehlík from the head of the Lidice Memorial.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 19,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "635fbedec5f5b7306d96fa3b79683989d1496a19",
-      "fingerprint": "ae7881e64d1e9da431341c9683d121d172b02137",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-chce-v-kaliningradske-oblasti-vybudovat-40tisicove-vojsko-varuje-zelenskyj.A261210_204250_zahranicni_kha",
-      "published_utc": "2026-12-10T20:09:00Z",
-      "collected_at_utc": "2026-12-11T08:59:14Z",
-      "title_raw": "Rusko chce mít v Kaliningradské oblasti 40 tisíc vojáků, varuje Zelenskyj",
-      "lead_raw": "Rusko plánuje v Kaliningradské oblasti vybudovat vojsko o síle 40 tisíc mužů, napsal ve čtvrtek na sociální síti X ukrajinský prezident Volodymyr Zelenskyj po schůzce se šéfem vojenské rozvědky (HUR) Olehem Ivaščenkem.",
-      "title_en": "Russia wants to have 40,000 troops in the Kaliningrad region, warns Zelenskyy",
-      "lead_en": "Russia plans to build an army of 40,000 men in the Kaliningrad region, Ukrainian President Volodymyr Zelenskyy wrote on the social network X on Thursday after a meeting with the head of military intelligence (HUR), Oleh Ivashchenko.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:17Z"
-    },
-    {
-      "id": "71501fd0538bf07e902f766ee83862ec82790c92",
-      "fingerprint": "b87fa00099111063ca84289b417b871bea290c5f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-chce-v-kaliningradske-oblasti-vybudovat-40tisicove-vojsko-rekl-zelenskyj-322681",
-      "published_utc": "2026-12-10T20:08:25Z",
-      "collected_at_utc": "2026-12-11T08:59:13Z",
-      "title_raw": "Rusko chce v Kaliningradské oblasti vybudovat 40tisícové vojsko, řekl Zelenskyj",
-      "lead_raw": "Dle Zelenského chce Rusko v Kaliningradské oblasti zavést posílený protiteroristický režim, což by znamenalo zahájení vojenských operací. V současnosti je v oblasti rozmístěno 3000 vojáků.",
-      "title_en": "Russia wants to build a 40,000-strong army in the Kaliningrad region, Zelensky said",
-      "lead_en": "According to Zelensky, Russia wants to establish a strengthened counterterrorism regime in the Kaliningrad region, which would mean launching military operations. Currently, 3,000 soldiers are deployed in the area.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "military_operations"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_operations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:17Z"
-    },
-    {
-      "id": "385e04648fa83ea80f5195b927857b493798322a",
-      "fingerprint": "97bf956c4dcc818cc26886eca2b57615ccbb2127",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-chce-kvuli-usporam-od-roku-2028-sloucit-dve-zdravotni-pojistovny/2890010",
-      "published_utc": "2026-12-10T19:02:00Z",
-      "collected_at_utc": "2026-12-11T08:59:10Z",
-      "title_raw": "Ministerstvo chce kvůli úsporám od roku 2028 sloučit dvě zdravotní pojišťovny",
-      "lead_raw": "Praha - Ministerstvo zdravotnictví (MZd) navrhuje od 1. ledna 2028 sloučit Zdravotní pojišťovnu Ministerstva vnitra ČR (ZPMV) a Vojenskou zdravotní pojišťovnu (VoZP). Mohly by se tím podle něj ušetřit...",
-      "title_en": "The ministry wants to merge two health insurance companies from 2028 to save money",
-      "lead_en": "Prague - The Ministry of Health (MZd) proposes to merge the Health Insurance Company of the Ministry of the Interior of the Czech Republic (ZPMV) and the Military Health Insurance Company (VoZP) starting January 1, 2028. According to him, this could save...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:17Z"
     }
   ],
   "topic": "military"
