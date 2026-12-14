@@ -1,9 +1,267 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-14T00:40:04Z",
-  "count": 9,
+  "updated_at_utc": "2026-12-14T18:45:18Z",
+  "count": 7,
   "articles": [
+    {
+      "id": "09818c1e512dfa1d4cf56379cba553d6316ca282",
+      "fingerprint": "c9707093149141919a801f4cc365116e3cd028c7",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-v-utery-klesnou-nafta-bude-po-delsi-dobe-pod-41-kc/2915416",
+      "published_utc": "2026-12-14T13:15:00Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Cenové stropy na paliva v úterý klesnou, nafta bude po delší době pod 41 Kč",
+      "lead_raw": "Praha - Cenové stropy na pohonné hmoty, které denně určuje stát, v úterý klesnou. Maximální cena nafty bude po delší době pod 41 korunami, oproti dnešku klesne o 39 haléřů na 40,98 koruny za litr. Zastaví...",
+      "title_en": "Fuel price caps will be lowered on Tuesday, diesel will be below 41 CZK for the first time in a long while",
+      "lead_en": "Prague - The price caps on fuels, which the state sets daily, will be lowered on Tuesday. The maximum diesel price will be below 41 crowns for the first time in a long while, falling by 39 haléřů compared to today to 40.98 crowns per liter. It will stop...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "273b86bb2957e7823c7e2065e68cfd6db22d509f",
+      "fingerprint": "44281590084ff99f3c61690894b3a841c1987303",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/srovnavame-krok-vlada-schvalila-kompenzace-za-drahou-elektrinu-pro-energeticky_2612141206_cen",
+      "published_utc": "2026-12-14T11:06:00Z",
+      "collected_at_utc": "2026-12-14T18:44:10Z",
+      "title_raw": "‚Srovnáváme krok.‘ Vláda schválila kompenzace za drahou elektřinu pro energeticky náročné firmy",
+      "lead_raw": "Energeticky náročné firmy v Česku budou moci čerpat kompenzace za vysoké ceny elektřiny. Stát je bude financovat z výnosů z dražeb emisních povolenek. Opatření pro tuzemský průmysl schválila vláda. Inspirovala se přitom v Německu. Na síti X to uvedl ministr průmyslu a obchodu Karel Havlíček (ANO). Podrobnosti kompenzací zatím nespecifikoval, podle Hospodářských novin by si ale firmy měly rozdělit zhruba čtyři miliardy korun ročně.",
+      "title_en": "'We are comparing the pace.' The government approved compensation for expensive electricity for energy-intensive companies",
+      "lead_en": "Energy-intensive companies in the Czech Republic will be able to draw compensation for high electricity prices. The state will finance them from revenues from emission allowance auctions. The government approved the measures for domestic industry. It was inspired by Germany. This was stated on the X network by the Minister of Industry and Trade, Karel Havlíček (ANO). He did not specify the details of the compensations yet, but according to Hospodářské noviny, companies should share about four billion crowns annually.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 2,
+        "domestic_politics": 14,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "energy_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "9e581e0e94278e8edb706e1f5733e5e7311bb499",
+      "fingerprint": "36209980b8b48a21449318af6baf34d7301ee49e",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/analytici-kompenzace-drahe-elektriny-budou-pro-firmy-vyznamnou-ulevou/2915302",
+      "published_utc": "2026-12-14T10:43:00Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Analytici: Kompenzace drahé elektřiny budou pro firmy významnou úlevou",
+      "lead_raw": "Praha - Kompenzace vysokých cen elektřiny pro energeticky náročný průmysl budou znamenat výraznou úlevu z nákladů firem na energie. Zároveň vyrovnají pozici českých podniků vůči konkurenci ze zahraničí,...",
+      "title_en": "Analysts: Compensation for expensive electricity will be a significant relief for companies",
+      "lead_en": "Prague - Compensation for high electricity prices for energy-intensive industry will mean a significant relief from companies' energy costs. At the same time, they will level the playing field for Czech companies against foreign competitors,...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "energy_prices"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
     {
       "id": "08f2a825a44acff50ba9661beb1a19e9525f93f0",
       "fingerprint": "0da76c47870a9553036be949b1c9f094448a60d3",
@@ -322,412 +580,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "bf7a4e23b0cfe76ab35cfbd10c51e4b1c970d64e",
-      "fingerprint": "69cc9e277c84c8e6744a0f670bac0101fb883665",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/v-krchlebech-na-sumpersku-v-referendu-odmitli-vetrne-elektrarny-380428",
-      "published_utc": "2026-12-12T16:28:50Z",
-      "collected_at_utc": "2026-12-12T17:51:01Z",
-      "title_raw": "V Krchlebech na Šumpersku v referendu odmítli větrné elektrárny",
-      "lead_raw": "Obyvatelé Krchleb na Šumpersku se v sobotu v místním referendu vyslovili proti plánované výstavbě větrné elektrárny. Hlasování je platné a závazné, informovala místostarostka Věra Urbanová (nestr.). Referendum se týkalo projektu společnosti ČEZ, která chce v katastru Krchleb postavit větrnou elektrárnu. Předchozí vedení obce podepsalo s energetickou skupinou smlouvu o spolupráci, část obyvatel ale byla proti projektu. Odpůrci proto založili přípravný výbor a shromáždili potřebný počet podpisů pro vyhlášení referenda.",
-      "title_en": "In Krchleby in the Šumperk region, wind turbines were rejected in a referendum",
-      "lead_en": "Residents of Krchleby in the Šumperk district voted against the planned construction of a wind farm in a local referendum on Saturday. The vote is valid and binding, informed Deputy Mayor Věra Urbanová (independent). The referendum concerned a project by the company ČEZ, which wants to build a wind farm in the cadastral area of Krchleby. The previous municipal leadership signed a cooperation agreement with the energy group, but some residents opposed the project. Opponents therefore formed a preparatory committee and collected the required number of signatures to announce the referendum.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "wind_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "2ffe49024d3cfa4999f6fca74733b178c4beec97",
-      "fingerprint": "dbdb1881adaaf52d69186760a9416a194517097a",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-obyvatele-krchleb-se-v-referendu-vyslovili-proti-vystavbe-vetrne-elektrarny-322784",
-      "published_utc": "2026-12-12T16:12:48Z",
-      "collected_at_utc": "2026-12-12T17:51:06Z",
-      "title_raw": "Obyvatelé Krchleb se v referendu vyslovili proti výstavbě větrné elektrárny",
-      "lead_raw": "Místní referendum v Krchlebech na Šumpersku nepodpořilo výstavbu větrné elektrárny v obci. Rozhodnutí obyvatel je závazné a platné. Vedení obce bylo projektu nakloněno.",
-      "title_en": "Residents of Krchleby voted against the construction of a wind farm in a referendum",
-      "lead_en": "A local referendum in Krchleby in the Šumperk region did not support the construction of a wind turbine in the village. The residents' decision is binding and valid. The municipal leadership was favorable to the project.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "wind_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "34dd53d31b98b29841dfee98437efe497c7e46de",
-      "fingerprint": "9c9c4f054b57135887875906c7e1a5b9df73b579",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/iran-chripka-plyn-krize-valka-zavirani-epidemie-provoz-nedostatek.A261212_144347_zahranicni_votr",
-      "published_utc": "2026-12-12T15:58:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Energetický kolaps pokračuje. Írán vypnul provoz na jeden den, už jsou z něj čtyři",
-      "lead_raw": "Írán čelí prohlubující se energetické krizi a vlně respiračních onemocnění. Kvůli kritickému nedostatku zemního plynu a zhoršující se epidemii chřipky musela tamní vláda v sobotu přistoupit už k druhému celostátnímu uzavření provozu během několika málo dnů. Opatření ochromí chod státních úřadů i veřejných institucí, zatímco školy v Teheránu a většině provincií zůstanou zavřené a přejdou na distanční výuku až do 21. prosince.",
-      "title_en": "The energy collapse continues. Iran shut down operations for one day, now four",
-      "lead_en": "Iran is facing a deepening energy crisis and a wave of respiratory illnesses. Due to a critical shortage of natural gas and a worsening flu epidemic, the local government had to impose a second nationwide shutdown on Saturday within just a few days. The measures will paralyze the functioning of government offices and public institutions, while schools in Tehran and most provinces will remain closed and switch to remote learning until December 21.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "natural_gas"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "a8a48085d2d097bcc5fa82d0c9b3ec32847e2c0a",
-      "fingerprint": "cebddc1a0069997ad74415807e251daf84e18db8",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-trendy-analyzy-svet-poprve-vice-utraci-za-kremik-nez-za-ropu-a-zemni-plyn-322523",
-      "published_utc": "2026-12-12T14:30:00Z",
-      "collected_at_utc": "2026-12-13T07:24:21Z",
-      "title_raw": "Cennější než ropa a plyn. Za čipy už svět utrácí více než za klíčové suroviny",
-      "lead_raw": "Hodnota mezinárodně obchodovaných čipů poprvé předstihla hodnotu obchodu s ropou a zemním plynem. Ovšem zatímco ropu je zapotřebí „jen“ najít a vytěžit, čipy jsou arcidílo týmové spolupráce, ve které kompletní recept nikdo nezná.",
-      "title_en": "More valuable than oil and gas. The world is already spending more on chips than on key raw materials",
-      "lead_en": "The value of internationally traded chips has surpassed the value of oil and natural gas trade for the first time. However, while oil only needs to be found and extracted, chips are a masterpiece of team collaboration where no one knows the complete recipe.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [
-          "international_trade"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_trade"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "international_trade",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_trade",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "de378d433008756cd500ed7f44e0e12f22247bb2",
-      "fingerprint": "e5a59cee141d6fdf290e7e4dd2a8183b208d76b7",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/elektrina-spotreba-zemni-plyn-praha-energie-cena-lampy.A261212_993860_domaci_aya",
-      "published_utc": "2026-12-12T10:39:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Městská firma nakupuje elektřinu o tisíc korun dráž a odmítá vysvětlovat od koho a proč",
-      "lead_raw": "Praha a její organizace zaplatí v příštím roce výrazně více za elektřinu a plyn než letos. V přepočtu budou energie dražší až o čtvrt miliardy korun. Společnost Technologie hlavního města Prahy v roli městského obchodníka s energiemi totiž stanovila ceny elektřiny a zemního plynu pro příští rok na úrovni 3 780 korun za megawatthodinu elektřiny bez daně a 1 588 za plyn. Polovinu elektřiny spolknou pouliční lampy.",
-      "title_en": "The municipal company is buying electricity for a thousand crowns more and refuses to explain from whom and why",
-      "lead_en": "Prague and its organizations will pay significantly more for electricity and gas next year than this year. In terms of conversion, energy will be up to a quarter of a billion crowns more expensive. The company Technology of the Capital City of Prague, acting as the city energy trader, has set electricity and natural gas prices for next year at 3,780 crowns per megawatt-hour of electricity excluding tax and 1,588 crowns per gas. Half of the electricity will be consumed by street lamps.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 21,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices",
-          "natural_gas"
-        ],
-        "economy": [
-          "taxation",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
     }
   ],
   "topic": "energy"

@@ -1,9 +1,678 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-14T00:40:04Z",
-  "count": 16,
+  "updated_at_utc": "2026-12-14T18:45:18Z",
+  "count": 22,
   "articles": [
+    {
+      "id": "01abec51ab94d5946f0af5dc48ffc8463b582bac",
+      "fingerprint": "ab9e3994ffdf4068d0a2cdd1e9b954bad2682df4",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/g20-florida-usa-summit-putin-trump-macron-ukrajina-rusko.A261214_165857_zahranicni_dtt",
+      "published_utc": "2026-12-14T18:32:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "Rusko je připraveno spolupracovat s Kyjevem, USA i Evropou, řekl na G20 Putin",
+      "lead_raw": "Summit G20 na Floridě se bude věnovat obchodu, válce i míru, uvedl americký prezident Donald Trump v úvodním projevu na setkání lídrů velkých ekonomik. Ruský prezident Vladimir Putin prostřednictvím videokonference vzkázal, že Rusko je připraveno spolupracovat s Ukrajinou, USA a Evropou. Šéf Kremlu zároveň zpochybnil legitimitu ukrajinské vlády a úřadů.",
+      "title_en": "Russia is ready to cooperate with Kyiv, the USA, and Europe, Putin said at the G20",
+      "lead_en": "The G20 summit in Florida will focus on trade, war, and peace, said U.S. President Donald Trump in his opening speech at the meeting of major world leaders. Russian President Vladimir Putin sent a message via videoconference that Russia is ready to cooperate with Ukraine, the U.S., and Europe. The Kremlin chief also questioned the legitimacy of the Ukrainian government and authorities.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "4cacb9561e18a5cd39106f48bc593872a040e477",
+      "fingerprint": "db4eec34e88fd8433ed98df18c92d4be707de5dc",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-putin-rusko-je-pripraveno-spolupracovat-s-ukrajinou-usa-i-evropou-40613830",
+      "published_utc": "2026-12-14T17:03:28Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Putin: Rusko je připraveno spolupracovat s Ukrajinou, USA i Evropou",
+      "lead_raw": "Ruský vůdce Vladimir Putin prohlásil, že Rusko je připraveno spolupracovat na ukončení války na Ukrajině, a to jak s Kyjevem, tak i se Spojenými státy a Evropou. Řekl to v pondělí na summitu skupiny G20, jehož úvodního jednání se účastnil prostřednictvím videokonference.",
+      "title_en": "Putin: Russia is ready to cooperate with Ukraine, the USA, and Europe",
+      "lead_en": "Russian leader Vladimir Putin stated that Russia is ready to cooperate to end the war in Ukraine, both with Kyiv and with the United States and Europe. He said this on Monday at the G20 summit, which he attended via videoconference at the opening meeting.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "0226c497d69360b8a96c9a4a338ea1e240a924a2",
+      "fingerprint": "92e09f02635809baf2578a40490c076a6e7c5345",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-trump-summit-g20-na-floride-se-bude-venovat-obchodu-valce-i-miru-40613821",
+      "published_utc": "2026-12-14T16:23:39Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Trump: Summit G20 na Floridě se bude věnovat obchodu, válce i míru",
+      "lead_raw": "Americký prezident Donald Trump v pondělí prohlásil, že probíhající summit skupiny G20 na Floridě se bude věnovat obchodu, válce i míru. Řekl to v úvodním projevu na setkání lídrů velkých ekonomik.",
+      "title_en": "Trump: The G20 summit in Florida will focus on trade, war, and peace",
+      "lead_en": "On Monday, U.S. President Donald Trump stated that the ongoing G20 summit in Florida will focus on trade, war, and peace. He said this in his opening speech at the meeting of leaders of major economies.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "cecdd06c9303a61a3137146e1f6cf31e4e469e99",
+      "fingerprint": "aa74a54b4a38c54d09e8abe0b1c8b4813aa3aa09",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-lavrov-letel-do-miami-pres-21-hodin-40613788",
+      "published_utc": "2026-12-14T14:49:32Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Lavrov letěl do Miami přes 21 hodin",
+      "lead_raw": "Ruský ministr zahraničí Sergej Lavrov v neděli dorazil do amerického Miami, kde se uskuteční setkání skupiny G20. Ruská státní agentura TASS uvedla, že jeho let trval přes 21 hodin, protože se ruský vládní speciál musel vyhnout vzdušnému prostoru „nikoli přátelských zemí“.",
+      "title_en": "Lavrov flew to Miami for over 21 hours",
+      "lead_en": "Russian Foreign Minister Sergey Lavrov arrived in Miami, USA, on Sunday, where the G20 meeting will take place. The Russian state agency TASS reported that his flight lasted over 21 hours because the Russian government special had to avoid the airspace of \"non-friendly countries.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "a97a47705f07afa7acb785c6fe21c4a8a01928d2",
+      "fingerprint": "93010e178b1ea7fe5b1fb74c79ca039af1640f61",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-pristoupi-na-primeri-s-ukrajinou-od-24-do-26-prosince-oznamila-moskva-322910",
+      "published_utc": "2026-12-14T14:34:30Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Rusko přistoupí na příměří s Ukrajinou od 24. do 26. prosince, oznámila Moskva",
+      "lead_raw": "Ministerstvo obrany v Moskvě ohlásilo dočasné přerušení boje ve válce proti Ukrajině. Dvoudenní klid zbraní začne na Štědrý den, další dvě příměří se plánují na Nový rok a ruské pravoslavné Vánoce.",
+      "title_en": "Russia will agree to a ceasefire with Ukraine from December 24 to 26, Moscow announced",
+      "lead_en": "The Ministry of Defense in Moscow announced a temporary halt in the war against Ukraine. A two-day ceasefire will begin on Christmas Eve, with two more ceasefires planned for New Year and Russian Orthodox Christmas.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "1cf0738b766fb57a09ca7daf0ac8fc9d0af38a02",
+      "fingerprint": "21df5474ce98e5a286389837d569844fe180c8fc",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-na-floride-zacina-summit-skupiny-zemi-g20-322837",
+      "published_utc": "2026-12-14T05:30:17Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Putin vystoupil na summitu G20. Popřel invazi a slíbil ochotu spolupracovat",
+      "lead_raw": "Na Floridě začal summit zemí G20. Americký prezident Donald Trump v úvodním projevu mluvil o obchodu, válce i míru. Ruský prezident Vladimir Putin na dálku popřel ruskou invazi na Ukrajinu.",
+      "title_en": "Putin spoke at the G20 summit. He denied the invasion and promised willingness to cooperate",
+      "lead_en": "The G20 summit began in Florida. U.S. President Donald Trump spoke in his opening speech about trade, war, and peace. Russian President Vladimir Putin remotely denied the Russian invasion of Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 21,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "92edfc617820dc86974958f4013a3814eb75006f",
+      "fingerprint": "e872551a6853ed83803e953124206db8bce0e732",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/nova-izraelska-vlada-chce-zlepsit-mezinarodni-vztahy-pise-deutsche-welle-380452",
+      "published_utc": "2026-12-14T04:40:42Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Nová izraelská vláda chce zlepšit mezinárodní vztahy, píše Deutsche Welle",
+      "lead_raw": "Nová izraelská vláda začala oslovovat spojence a sousedy v naději, že napraví vztahy poškozené za Netanjahuovy administrativy, uvádí Jon Shelton z Deutsche Welle. Izrael obnoví vztahy s Irskem a Španělskem. Ministr zahraničí Ja'ir Lapid v neděli zároveň sdělil, že dvoustátní řešení, tedy existence samostatného Izraele a samostatné Palestiny, je roky daleko. Evropská unie ocenila snahu nového izraelského premiéra Gadiho Eisenkota o „reset“.",
+      "title_en": "The new Israeli government wants to improve international relations, writes Deutsche Welle",
+      "lead_en": "The new Israeli government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under Netanyahu's administration, says Jon Shelton from Deutsche Welle. Israel will restore relations with Ireland and Spain. Foreign Minister Yair Lapid also stated on Sunday that a two-state solution, meaning the existence of an independent Israel and an independent Palestine, is years away. The European Union praised the efforts of the new Israeli Prime Minister Gadi Eisenkot to \"reset.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_relations",
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "3479a2fc956f79ac8bd22aea37d4ecc1ca81abda",
+      "fingerprint": "b71bebc7002cf48406ccc80cc276fb008e4c7aa0",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-floride-zacina-summit-skupiny-zemi-g20-380454",
+      "published_utc": "2026-12-14T03:34:01Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Burnham vyzval Putina k ukončení války, ten je prý přípraven spolupracovat",
+      "lead_raw": "Britský premiér Andy Burnham na summitu G20 na Floridě vyzval ruského vládce Vladimira Putina, aby ukončil válku proti Ukrajině s tím, že šéf Kremlu může zabíjení zastavit ihned. Putin tvrdí, že Rusko je připraveno spolupracovat s Ukrajinou, Spojenými státy a Evropou. Summit ve svém floridském resortu hostí americký prezident Donald Trump.",
+      "title_en": "Burnham called on Putin to end the war, saying Putin is ready to cooperate",
+      "lead_en": "British Prime Minister Andy Burnham called on Russian ruler Vladimir Putin at the G20 summit in Florida to end the war against Ukraine, saying that the Kremlin chief can stop the killing immediately. Putin claims that Russia is ready to cooperate with Ukraine, the United States, and Europe. The summit is hosted at his Florida resort by U.S. President Donald Trump.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
     {
       "id": "5e3c93f26c8f7f301c71b4b8c12884671670b235",
       "fingerprint": "6e59dbbc3441b0a2715b902a95ba1ca5ca8c920e",
@@ -1261,183 +1930,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "fcaa1145c4e07a019cf47849fe09f1a11f6f2e98",
-      "fingerprint": "bdb0aaa371cf8d72cde6d089fcdd673afa864593",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-zelenskyj-lavrov-summit-g20-usa-lavrov-rubio-kreml-rusko.A261212_143020_zahranicni_votr",
-      "published_utc": "2026-12-12T13:51:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Putin vážně zvažoval summit G20. Z obav ze setkání se Zelenským to nakonec zavrhl",
-      "lead_raw": "Ruský prezident Vladimir Putin se nezúčastní nadcházejícího summitu lídrů skupiny G20, který se uskuteční 14. a 15. prosince v Miami na Floridě. Ačkoli šéf Kremlu cestu do Spojených států vážně zvažoval, nakonec se rozhodl zůstat v Moskvě a ruskou delegaci povede ministr zahraničí Sergej Lavrov.",
-      "title_en": "Putin seriously considered the G20 summit. Out of fear of meeting Zelenskyy, he ultimately rejected it",
-      "lead_en": "Russian President Vladimir Putin will not attend the upcoming G20 leaders' summit, which will take place on December 14 and 15 in Miami, Florida. Although the Kremlin chief seriously considered traveling to the United States, he ultimately decided to stay in Moscow, and the Russian delegation will be led by Foreign Minister Sergey Lavrov.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits",
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "ab938a201f35b104f91bbc7215ad20664fb9e357",
-      "fingerprint": "8b401445782c99d5d1ec9b863b154a1982230681",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/vybuch-srbsko-tovarna-vybusniny-baric-belehrad-vybusnina.A261212_132058_domaci_aya",
-      "published_utc": "2026-12-12T12:36:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Česko chystá pro Srbsko pomoc po výbuchu. Nabízí hasiče, armádu i lékaře",
-      "lead_raw": "České úřady koordinují možnou pomoc Srbsku po ničivém výbuchu v továrně na výbušniny. Kabinet informoval srbské velvyslanectví, že Česko může vyslat speciální jednotku nebo přijmout pacienty v popáleninovém centru. Zapojit se mohou i vojáci a hasiči, uvedl mluvčí vlády Martin Vodička. Noční série explozí ve městě Barić asi 20 kilometrů od Bělehradu si vyžádala několik mrtvých a přes tisíc zraněných. Česko zpřísňovat bezpečnostní opatření nechystá.",
-      "title_en": "The Czech Republic is preparing aid for Serbia after the explosion. It offers firefighters, the army, and doctors",
-      "lead_en": "Czech authorities are coordinating possible aid to Serbia after the devastating explosion at the explosives factory. The cabinet informed the Serbian embassy that the Czech Republic can send a special unit or admit patients to a burn center. Soldiers and firefighters may also participate, said government spokesman Martin Vodička. A nighttime series of explosions in the town of Barić, about 20 kilometers from Belgrade, claimed several lives and injured over a thousand. The Czech Republic does not plan to tighten security measures.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 12,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "embassies"
-        ],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
     }
   ],
   "topic": "diplomacy"

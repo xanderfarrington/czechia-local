@@ -1,9 +1,1860 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-14T00:40:04Z",
-  "count": 32,
+  "updated_at_utc": "2026-12-14T18:45:18Z",
+  "count": 38,
   "articles": [
+    {
+      "id": "01abec51ab94d5946f0af5dc48ffc8463b582bac",
+      "fingerprint": "ab9e3994ffdf4068d0a2cdd1e9b954bad2682df4",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/g20-florida-usa-summit-putin-trump-macron-ukrajina-rusko.A261214_165857_zahranicni_dtt",
+      "published_utc": "2026-12-14T18:32:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "Rusko je připraveno spolupracovat s Kyjevem, USA i Evropou, řekl na G20 Putin",
+      "lead_raw": "Summit G20 na Floridě se bude věnovat obchodu, válce i míru, uvedl americký prezident Donald Trump v úvodním projevu na setkání lídrů velkých ekonomik. Ruský prezident Vladimir Putin prostřednictvím videokonference vzkázal, že Rusko je připraveno spolupracovat s Ukrajinou, USA a Evropou. Šéf Kremlu zároveň zpochybnil legitimitu ukrajinské vlády a úřadů.",
+      "title_en": "Russia is ready to cooperate with Kyiv, the USA, and Europe, Putin said at the G20",
+      "lead_en": "The G20 summit in Florida will focus on trade, war, and peace, said U.S. President Donald Trump in his opening speech at the meeting of major world leaders. Russian President Vladimir Putin sent a message via videoconference that Russia is ready to cooperate with Ukraine, the U.S., and Europe. The Kremlin chief also questioned the legitimacy of the Ukrainian government and authorities.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "4bfdabf1f4ea82b306db5725754c650841b384a2",
+      "fingerprint": "67fe13856204cc7cb7f1fc8c9b11bd7e15d2888a",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/urad-pro-boj-proti-podvodum-cesko-vraceni-penez-strest-zajmu-ministerstvo-zemedelstvi.A261214_144414_domaci_jira",
+      "published_utc": "2026-12-14T18:01:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "Česko má podle EU vrátit peníze kvůli střetu zájmu, Babiš připustil žalobu",
+      "lead_raw": "Doporučení Evropského úřadu pro boj proti podvodům (OLAF), aby Česko vrátilo 17 milionů eur (zhruba 412 milionů korun) z Národního plánu obnovy kvůli možným střetům zájmů, se týká projektů ministerstva zemědělství z minulého volebního období. Novinářům to po jednání vlády řekl ministr průmyslu Karel Havlíček. Podle premiéra Andreje Babiše (oba ANO) bude ministerstvo zemědělství kvůli věci žalovat Evropskou komisi.",
+      "title_en": "According to the EU, the Czech Republic must return the money due to a conflict of interest; Babiš admitted the lawsuit",
+      "lead_en": "The recommendation of the European Anti-Fraud Office (OLAF) for the Czech Republic to return 17 million euros (approximately 412 million CZK) from the National Recovery Plan due to possible conflicts of interest concerns projects of the Ministry of Agriculture from the previous electoral term. Minister of Industry Karel Havlíček told journalists this after the government meeting. According to Prime Minister Andrej Babiš (both ANO), the Ministry of Agriculture will sue the European Commission over the matter.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 27,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "0f4f1bcf764f80d3764dd340bf23ef7df16caa39",
+      "fingerprint": "6f6e93014e2216d514b8500b55575ea363bd6b00",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/osn-valka-na-ukrajine-nejvice-civilnich-obeti-od-2022.A261214_182922_zahranicni_sile",
+      "published_utc": "2026-12-14T17:54:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "„Déšť smrti“. Počet civilních obětí války na ukrajinské straně extrémně roste",
+      "lead_raw": "Od začátku června do konce listopadu bylo podle údajů OSN ve válce na území kontrolovaném Ukrajinou zabito 2087 civilistů. Dalších přibližně 12 400 bylo zraněno, řekl v proslovu vysoký komisař OSN pro lidská práva Volker Türk. Podle něj je válka vedena proti civilistům.",
+      "title_en": "\"Rain of death.\" The number of civilian war casualties on the Ukrainian side is rising extremely",
+      "lead_en": "From early June to the end of November, according to UN data, 2,087 civilians were killed in the war in Ukraine-controlled territory. Another approximately 12,400 were injured, said UN High Commissioner for Human Rights Volker Türk in a speech. According to him, the war is being waged against civilians.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "b65b24438f8a04140bd6375ecd85bdd8532960df",
+      "fingerprint": "b37525233abb921041d8cda51b20a0ee5dc2dfea",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/ministerstvo-zemedelstvi-zazaluje-evropskou-komisi-uvedl-babis-nechce-vracet-400_2612141820_dci",
+      "published_utc": "2026-12-14T17:20:00Z",
+      "collected_at_utc": "2026-12-14T18:44:10Z",
+      "title_raw": "Ministerstvo zemědělství zažaluje Evropskou komisi, uvedl Babiš. Nechce vracet 400 milionů na dotacích",
+      "lead_raw": "Doporučení Evropského úřadu pro boj proti podvodům (OLAF), aby Česko vrátilo 17 milionů eur (zhruba 412 milionů korun) z Národního plánu obnovy kvůli možným střetům zájmů, se týká projektů ministerstva zemědělství z minulého volebního období. Novinářům to po pondělním jednání vlády řekl ministr průmyslu Karel Havlíček. Podle premiéra Andreje Babiše (oba ANO) bude ministerstvo zemědělství kvůli věci žalovat Evropskou komisi.",
+      "title_en": "The Ministry of Agriculture will sue the European Commission, Babiš said. He does not want to return 400 million in subsidies",
+      "lead_en": "The recommendation of the European Anti-Fraud Office (OLAF) for the Czech Republic to return 17 million euros (approximately 412 million CZK) from the National Recovery Plan due to possible conflicts of interest concerns projects of the Ministry of Agriculture from the previous electoral term. This was told to journalists by Industry Minister Karel Havlíček after Monday's government meeting. According to Prime Minister Andrej Babiš (both ANO), the Ministry of Agriculture will sue the European Commission over the matter.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 29,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "4cacb9561e18a5cd39106f48bc593872a040e477",
+      "fingerprint": "db4eec34e88fd8433ed98df18c92d4be707de5dc",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-putin-rusko-je-pripraveno-spolupracovat-s-ukrajinou-usa-i-evropou-40613830",
+      "published_utc": "2026-12-14T17:03:28Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Putin: Rusko je připraveno spolupracovat s Ukrajinou, USA i Evropou",
+      "lead_raw": "Ruský vůdce Vladimir Putin prohlásil, že Rusko je připraveno spolupracovat na ukončení války na Ukrajině, a to jak s Kyjevem, tak i se Spojenými státy a Evropou. Řekl to v pondělí na summitu skupiny G20, jehož úvodního jednání se účastnil prostřednictvím videokonference.",
+      "title_en": "Putin: Russia is ready to cooperate with Ukraine, the USA, and Europe",
+      "lead_en": "Russian leader Vladimir Putin stated that Russia is ready to cooperate to end the war in Ukraine, both with Kyiv and with the United States and Europe. He said this on Monday at the G20 summit, which he attended via videoconference at the opening meeting.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "ab9cd30428d8bc7114c06ffd17aa7fb5d50a97a1",
+      "fingerprint": "13dc04a4730fcc62b501714d7cc27a38f30e624c",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-znicili-unikatni-muzeum-lodi-ukrajinskych-kozaku-380472",
+      "published_utc": "2026-12-14T17:00:00Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Rusové zničili unikátní muzeum lodí ukrajinských kozáků",
+      "lead_raw": "Rusové zničili další unikátní ukrajinskou památku. Jejich drony v neděli zasáhly na ostrově Chortycja v Záporoží Muzeum lodní dopravy, které schraňovalo mimo jiné několik staletí staré lodě ukrajinských kozáků. Rusko cíleně útočí na památky spojené s ukrajinskými dějinami a identitou. Právě kozácké období je z tohoto pohledu zásadní, neboť od něj Ukrajinci odvozují základy své moderní státnosti.",
+      "title_en": "Russians destroyed a unique museum of Ukrainian Cossack ships",
+      "lead_en": "The Russians destroyed another unique Ukrainian monument. Their drones struck the Maritime Museum on the island of Chortytsia in Zaporizhzhia on Sunday, which housed, among other things, several-century-old ships of Ukrainian Cossacks. Russia is deliberately attacking monuments connected to Ukrainian history and identity. The Cossack period is crucial from this perspective, as Ukrainians derive the foundations of their modern statehood from it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "4c7db73b72830ad59eac2cefefa167f0fbe5a639",
+      "fingerprint": "cd5b70c8334a5effd0c47414e9b9faf19f503c63",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-pozornost-uprena-na-polsko-vybuch-v-srbsku-odhalil-evropskou-slabinu-322882",
+      "published_utc": "2026-12-14T17:00:00Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Pozornost upřená na Polsko. Výbuch v Srbsku odhalil evropskou slabinu",
+      "lead_raw": "Polsko po katastrofě v srbské továrně chystá posílení ochrany svých zbrojních podniků. Právě v Polsku totiž sídlí největší výrobce TNT v Evropské unii, na jehož produkci spoléhá NATO.",
+      "title_en": "Attention focused on Poland. The explosion in Serbia revealed a European weakness",
+      "lead_en": "After the disaster at the Serbian factory, Poland is preparing to strengthen the protection of its arms enterprises. Poland is the headquarters of the largest TNT manufacturer in the European Union, on whose production NATO relies.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "b9cc1335c465e3c810cbbfc23f50ded9893e117e",
+      "fingerprint": "b223a48b00ec8d2e742626dfd940c405ce72df0f",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/ukrajinske-obili-se-hromadi-ve-skladech-farmarum-schazeji-penize-na-osivo.A261214_112727_eko-zahranicni_jla",
+      "published_utc": "2026-12-14T17:00:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "Ukrajinské obilí se hromadí ve skladech. Farmářům scházejí peníze na osivo",
+      "lead_raw": "Ukrajinské zemědělství čeká jeden z nejtěžších roků od začátku války. Ve skladech se hromadí miliony tun neprodaného obilí, výkupní ceny se propadly a farmářům chybějí peníze na jarní výsev. Někteří už nyní zvažují, že část svých polí nechají ladem.",
+      "title_en": "Ukrainian grain is piling up in warehouses. Farmers lack money for seeds",
+      "lead_en": "Ukrainian agriculture is facing one of the toughest years since the start of the war. Millions of tons of unsold grain are piling up in warehouses, purchase prices have plummeted, and farmers lack money for spring sowing. Some are already considering leaving part of their fields fallow.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "1c811901db21d9158e2a11b99b9188bd2383fa58",
+      "fingerprint": "8bccf0460d8ed8b91a7a97f366e537fe58e8569c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-moskva-petrohrad-kaliningrad-vanocni-vyzdoba.A261214_151934_zahranicni_sile/foto",
+      "published_utc": "2026-12-14T16:20:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "Sváteční lesk v době války. Pompézní dekorace rozzářily ruská města",
+      "lead_raw": "Přestože ruská vojenská agrese na Ukrajině pokračuje a její dopady zůstávají součástí každodenního života v zemi, Rusko i letos chystá velkolepé zimní oslavy. Většina velkých měst se postupně halí do sváteční výzdoby a chystá se na příchod nového roku i pravoslavných Vánoc. Podívejte se na výzdobu v Moskvě, Petrohradu a Kaliningradu.",
+      "title_en": "Festive splendor during wartime. Pompous decorations lit up Russian cities",
+      "lead_en": "Although Russian military aggression in Ukraine continues and its effects remain part of everyday life in the country, Russia is preparing grand winter celebrations again this year. Most major cities are gradually cloaking themselves in festive decorations and preparing for the arrival of the New Year and Orthodox Christmas. Take a look at the decorations in Moscow, St. Petersburg, and Kaliningrad.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:17Z"
+    },
+    {
+      "id": "a97a47705f07afa7acb785c6fe21c4a8a01928d2",
+      "fingerprint": "93010e178b1ea7fe5b1fb74c79ca039af1640f61",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-pristoupi-na-primeri-s-ukrajinou-od-24-do-26-prosince-oznamila-moskva-322910",
+      "published_utc": "2026-12-14T14:34:30Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Rusko přistoupí na příměří s Ukrajinou od 24. do 26. prosince, oznámila Moskva",
+      "lead_raw": "Ministerstvo obrany v Moskvě ohlásilo dočasné přerušení boje ve válce proti Ukrajině. Dvoudenní klid zbraní začne na Štědrý den, další dvě příměří se plánují na Nový rok a ruské pravoslavné Vánoce.",
+      "title_en": "Russia will agree to a ceasefire with Ukraine from December 24 to 26, Moscow announced",
+      "lead_en": "The Ministry of Defense in Moscow announced a temporary halt in the war against Ukraine. A two-day ceasefire will begin on Christmas Eve, with two more ceasefires planned for New Year and Russian Orthodox Christmas.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "099b17cbafea12d7627190914ae85bb9aa393544",
+      "fingerprint": "26f9b570d73320e93e1bd397d2b3c004063747bb",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-pry-jeste-pred-koncem-roku-chysta-invazi-na-kubu-322870",
+      "published_utc": "2026-12-14T14:20:00Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Trumpova invaze do další země? Možná zbývá jen pár dní",
+      "lead_raw": "Americký prezident by měl podle informací hned několika předních amerických médií na Kubu zaútočit před 3. lednem, kdy se opoziční demokraté ujmou kontroly nad Kongresem. A ti chtějí prezidentovi zavřít „peněžní kohoutky“.",
+      "title_en": "Trump's invasion of another country? Maybe only a few days left",
+      "lead_en": "According to information from several leading American media outlets, the American president is expected to attack Cuba before January 3, when opposition Democrats take control of Congress. And they want to shut off the president's \"money taps.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "52d271ece667c103286dd42f0ddacc08277e1687",
+      "fingerprint": "d2d92c5e86902539a99a5697a77861493e21ba0e",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kvuli-stretu-zajmu-ma-cesko-vratit-412-milionu-korun-ministerstvo-poda-zalobu-322906",
+      "published_utc": "2026-12-14T14:18:40Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Kvůli střetu zájmů má Česko vrátit 412 milionů korun. Ministerstvo podá žalobu",
+      "lead_raw": "Evropský úřad OLAF doporučil vrátit téměř 412 milionů korun z českého Národního plánu obnovy kvůli možným střetům zájmů. Podle vlády se věc týká projektů ministerstva zemědělství, které kvůli tomu zažaluje Evropskou komisi.",
+      "title_en": "Due to a conflict of interest, the Czech Republic must return 412 million crowns. The ministry will file a lawsuit",
+      "lead_en": "The European office OLAF recommended returning nearly 412 million CZK from the Czech National Recovery Plan due to possible conflicts of interest. According to the government, the matter concerns projects of the Ministry of Agriculture, which will sue the European Commission because of this.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 6,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "32984c8d365b8ef764ca14376a4307cb62bdf95f",
+      "fingerprint": "79861739f4cc57d4ba01e671033b9534f9c6326e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/strelba-na-fakulte-zakleknuti-i-tlak-od-okamury-co-ma-za-sebou-sef-policie-vondrasek.A261214_122201_domaci_stvo",
+      "published_utc": "2026-12-14T14:10:00Z",
+      "collected_at_utc": "2026-12-14T18:44:15Z",
+      "title_raw": "Střelba na fakultě i tlak od Okamury. Co má za sebou šéf policie Vondrášek?",
+      "lead_raw": "U sboru je přes třicet let. Nyní policejní prezident Martin Vondrášek v jeho čele končí. A to o tři měsíce dříve, než mu vyprší mandát. Jeho téměř pětileté působení jako šéfa policie lemovaly vznik elitní centrály proti terorismu a kyberzločinu, střelba na pražské filozofické fakultě, omluva za nevhodný výrok o znásilnění či tlaky ze strany šéfa SPD Tomia Okamury.",
+      "title_en": "Shooting at the faculty and pressure from Okamura. What has police chief Vondrášek done?",
+      "lead_en": "He has been with the force for over thirty years. Now Police President Martin Vondrášek is stepping down as its leader. And that is three months before his mandate expires. His nearly five-year tenure as police chief was marked by the establishment of an elite headquarters against terrorism and cybercrime, a shooting at the Prague Faculty of Arts, an apology for an inappropriate statement about rape, and pressure from SPD leader Tomio Okamura.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 17,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "50eb89a3ca5eab7d2d5facd2644cd9bf1ee5ff45",
+      "fingerprint": "2657377668584e91e160cbd311a4f325e36f8691",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/olaf-doporucil-vratit-17-milionu-eur-z-ceskeho-planu-obnovy-odhalil-mozny-stret-zajmu-380465",
+      "published_utc": "2026-12-14T13:27:39Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "OLAF doporučil vrátit 17 milionů eur z českého plánu obnovy. Babiš ohlásil žalobu na EK",
+      "lead_raw": "Evropský úřad pro boj proti podvodům (OLAF) doporučil vrátit téměř 17 milionů eur (zhruba 416 milionů korun) z českého Národního plánu obnovy (NPO) kvůli nedostatkům při výběru projektů, u nichž zjistil možné střety zájmů. Podle ministra průmyslu Karla Havlíčka (ANO) se doporučení týká projektů resortu zemědělství z minulého volebního období. Ministerstvo bude podle premiéra Andreje Babiše (ANO) kvůli věci žalovat Evropskou komisi.",
+      "title_en": "OLAF recommended returning 17 million euros from the Czech recovery plan. Babiš announced a lawsuit against the EC",
+      "lead_en": "The European Anti-Fraud Office (OLAF) recommended returning nearly 17 million euros (approximately 416 million CZK) from the Czech National Recovery Plan (NPO) due to deficiencies in project selection where possible conflicts of interest were found. According to Industry Minister Karel Havlíček (ANO), the recommendation concerns projects of the agriculture sector from the previous electoral term. According to Prime Minister Andrej Babiš (ANO), the ministry will sue the European Commission over the matter.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 27,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:44:18Z"
+    },
+    {
+      "id": "110fb2a9e39f7c4ed7d3370e1706f6a46d959936",
+      "fingerprint": "94fbf27cd7ab09e554c1bd52a640b18f9f5d89a4",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/z-turnova-do-chersonske-oblasti-mesto-daruje-vyrazenou-hasicskou-cisternu_2612141343_aha",
+      "published_utc": "2026-12-14T12:43:00Z",
+      "collected_at_utc": "2026-12-14T18:44:09Z",
+      "title_raw": "Z Turnova do Chersonské oblasti. Město daruje vyřazenou hasičskou cisternu vojenským hasičům",
+      "lead_raw": "Turnov daruje vyřazenou, ale plně funkční hasičskou cisternu vojenským hasičům v Chersonské oblasti na jihu Ukrajiny. Převoz na jaře příštího roku zajistí podle místostarosty Tomáše Špinky (ODS) nezisková společnost Post Bellum.",
+      "title_en": "From Turnov to the Kherson region. The city will donate a decommissioned fire tanker to military firefighters",
+      "lead_en": "Turnov will donate a decommissioned but fully functional fire tanker to military firefighters in the Kherson region in southern Ukraine. According to Deputy Mayor Tomáš Špinka (ODS), the non-profit company Post Bellum will provide the transport next spring.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "municipal_government"
+        ],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "102573222599cf9d75936db03a9ddc5996f4e3bd",
+      "fingerprint": "86850866515f3eb4dd8b08a2a4d7ce0a09add6d3",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/izraelska-vlada-schvalila-vznik-vysetrovaci-komise-pro-utok-ze-7-rijna-380463",
+      "published_utc": "2026-12-14T11:21:58Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Izraelská vláda schválila vznik vyšetřovací komise pro útok ze 7. října",
+      "lead_raw": "Izraelská vláda schválila vznik státní vyšetřovací komise, která se bude zabývat bezpečnostními selháními před teroristickým útokem Hamásu ze 7. října 2023, informovala agentura AP. Pro vznik státní komise se vyslovil nový kabinet pod vedením Gadiho Eisenkota. Ten předchozí vedený Benjaminem Netanjahuem, za jehož vlády se útok odehrál, takový krok odmítl učinit.",
+      "title_en": "The Israeli government approved the establishment of an investigative commission for the October 7 attack",
+      "lead_en": "The Israeli government approved the establishment of a state investigative commission to address security failures following the Hamas terrorist attack on October 7, 2023, AP reported. The new cabinet led by Gadi Eisenkot spoke in favor of forming the state commission. The previous one, led by Benjamin Netanyahu, under whose government the attack took place, refused to take such a step.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "3f309dc3d10e9dec9ce182f59850ed3fecb78865",
+      "fingerprint": "51bb6504542670ee65d08852eaae05278b5b9572",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/fm-czechia-backs-possible-eu-sanctions-recruiters-foreign-fighters-russian-army-8905163",
+      "published_utc": "2026-12-14T09:31:00Z",
+      "collected_at_utc": "2026-12-14T18:44:16Z",
+      "title_raw": "FM: Czechia backs possible EU sanctions on recruiters of foreign fighters for Russian army",
+      "lead_raw": "FM: Czechia backs possible EU sanctions on recruiters of foreign fighters for Russian army",
+      "title_en": "FM: Czechia backs possible EU sanctions on recruiters of foreign fighters for Russian army",
+      "lead_en": "FM: Czechia backs possible EU sanctions on recruiters of foreign fighters for Russian army",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 18,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "1cf0738b766fb57a09ca7daf0ac8fc9d0af38a02",
+      "fingerprint": "21df5474ce98e5a286389837d569844fe180c8fc",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-na-floride-zacina-summit-skupiny-zemi-g20-322837",
+      "published_utc": "2026-12-14T05:30:17Z",
+      "collected_at_utc": "2026-12-14T18:44:13Z",
+      "title_raw": "Putin vystoupil na summitu G20. Popřel invazi a slíbil ochotu spolupracovat",
+      "lead_raw": "Na Floridě začal summit zemí G20. Americký prezident Donald Trump v úvodním projevu mluvil o obchodu, válce i míru. Ruský prezident Vladimir Putin na dálku popřel ruskou invazi na Ukrajinu.",
+      "title_en": "Putin spoke at the G20 summit. He denied the invasion and promised willingness to cooperate",
+      "lead_en": "The G20 summit began in Florida. U.S. President Donald Trump spoke in his opening speech about trade, war, and peace. Russian President Vladimir Putin remotely denied the Russian invasion of Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 21,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "6440be8bca19b001f66395c7073e36caf58dc73b",
+      "fingerprint": "2d502941e5a2ff3fc3aa7eac98ef2657e1473bfb",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/putin-chce-zmenit-zakon-a-udrzet-si-velmi-cennou-sefku-centralni-banky-380395",
+      "published_utc": "2026-12-14T05:00:00Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Putin chce změnit zákon a udržet si „velmi cennou“ šéfku centrální banky",
+      "lead_raw": "Předsedkyni ruské centrální banky Elviře Nabiullinové v létě skončí její třetí a podle zákona poslední funkční období. Reuters ale píše, že se chystá novelizace zákona, která by jí umožnila na postu pokračovat. Nabiullinová se u šéfa Kremlu Vladimira Putina těší velké oblibě, chválena je také za to, jak zvládá ekonomickou situaci v podmínkách ruské agrese proti Ukrajině a s ní spojených sankcí. Z řad konzervativních kruhů však zní kritika.",
+      "title_en": "Putin wants to change the law and keep the \"very valuable\" head of the central bank",
+      "lead_en": "The chairwoman of the Russian central bank, Elvira Nabiullina, will end her third and legally final term this summer. However, Reuters writes that an amendment to the law is being prepared to allow her to continue in the position. Nabiullina is very popular with Kremlin chief Vladimir Putin and is also praised for how she is handling the economic situation amid Russian aggression against Ukraine and the related sanctions. However, there is criticism from conservative circles.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 18,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "92edfc617820dc86974958f4013a3814eb75006f",
+      "fingerprint": "e872551a6853ed83803e953124206db8bce0e732",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/nova-izraelska-vlada-chce-zlepsit-mezinarodni-vztahy-pise-deutsche-welle-380452",
+      "published_utc": "2026-12-14T04:40:42Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Nová izraelská vláda chce zlepšit mezinárodní vztahy, píše Deutsche Welle",
+      "lead_raw": "Nová izraelská vláda začala oslovovat spojence a sousedy v naději, že napraví vztahy poškozené za Netanjahuovy administrativy, uvádí Jon Shelton z Deutsche Welle. Izrael obnoví vztahy s Irskem a Španělskem. Ministr zahraničí Ja'ir Lapid v neděli zároveň sdělil, že dvoustátní řešení, tedy existence samostatného Izraele a samostatné Palestiny, je roky daleko. Evropská unie ocenila snahu nového izraelského premiéra Gadiho Eisenkota o „reset“.",
+      "title_en": "The new Israeli government wants to improve international relations, writes Deutsche Welle",
+      "lead_en": "The new Israeli government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under Netanyahu's administration, says Jon Shelton from Deutsche Welle. Israel will restore relations with Ireland and Spain. Foreign Minister Yair Lapid also stated on Sunday that a two-state solution, meaning the existence of an independent Israel and an independent Palestine, is years away. The European Union praised the efforts of the new Israeli Prime Minister Gadi Eisenkot to \"reset.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_relations",
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
+    {
+      "id": "3479a2fc956f79ac8bd22aea37d4ecc1ca81abda",
+      "fingerprint": "b71bebc7002cf48406ccc80cc276fb008e4c7aa0",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-floride-zacina-summit-skupiny-zemi-g20-380454",
+      "published_utc": "2026-12-14T03:34:01Z",
+      "collected_at_utc": "2026-12-14T18:44:11Z",
+      "title_raw": "Burnham vyzval Putina k ukončení války, ten je prý přípraven spolupracovat",
+      "lead_raw": "Britský premiér Andy Burnham na summitu G20 na Floridě vyzval ruského vládce Vladimira Putina, aby ukončil válku proti Ukrajině s tím, že šéf Kremlu může zabíjení zastavit ihned. Putin tvrdí, že Rusko je připraveno spolupracovat s Ukrajinou, Spojenými státy a Evropou. Summit ve svém floridském resortu hostí americký prezident Donald Trump.",
+      "title_en": "Burnham called on Putin to end the war, saying Putin is ready to cooperate",
+      "lead_en": "British Prime Minister Andy Burnham called on Russian ruler Vladimir Putin at the G20 summit in Florida to end the war against Ukraine, saying that the Kremlin chief can stop the killing immediately. Putin claims that Russia is ready to cooperate with Ukraine, the United States, and Europe. The summit is hosted at his Florida resort by U.S. President Donald Trump.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T18:45:18Z"
+    },
     {
       "id": "5cf1599815cbf48654ee8c6f0845f7dd1a967018",
       "fingerprint": "81f06293790927b29d50b8cfad540a18ffb3f0b2",
@@ -1373,1293 +3224,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "2ffcaaf53d05c12df5afac3033b1fc9778edbbe6",
-      "fingerprint": "6f66a0e488b10b35f2ad45ebcfd1396af7a29767",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vlastni-know-how-i-soucastky-na-ukrajine-co-vime-o-vybuchle-srbske-tovarne-322785",
-      "published_utc": "2026-12-12T18:43:21Z",
-      "collected_at_utc": "2026-12-13T07:24:21Z",
-      "title_raw": "Vlastní know-how i součástky na Ukrajině. Co víme o vybuchlé srbské továrně",
-      "lead_raw": "Výbušniny ze srbské továrny Prva Iskra se podle některých médií měly dostávat do munice, která prostřednictvím třetích zemí směřovala na Ukrajinu. Ministr obrany nevyloučil žádné možné příčiny exploze, včetně sabotáže.",
-      "title_en": "Own know-how and components in Ukraine. What we know about the exploded Serbian factory",
-      "lead_en": "According to some media, explosives from the Serbian factory Prva Iskra were entering ammunition that was heading to Ukraine via third countries. The Minister of Defense did not rule out any possible causes of the explosion, including sabotage.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 10,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry",
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "9d0efa056212d46794ca3426a05bfe315a48e1bf",
-      "fingerprint": "2efa531e1f6759c774b1f6aaee4ee03f85b8defd",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/andrej-babis-vlada-rok-petr-pavel-prezident-volby.A261211_105100_domaci_ikro",
-      "published_utc": "2026-12-12T16:04:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "První rok Babišovy vlády: spory s Hradem, protesty, debakl i splněné sliby",
-      "lead_raw": "Návrat Andreje Babiše do Strakovy akademie přinesl řadu politických střetů, demonstrací i výrazných zvratů. Vláda se přela s prezidentem Petrem Pavlem, prosazovala změny ve financování veřejnoprávních médií, řešila podobu státního rozpočtu i podporu Ukrajiny. První volební vysvědčení pak přineslo smíšené výsledky. Připomeňte si vybrané klíčové momenty prvního roku Babišovy vlády.",
-      "title_en": "The first year of Babiš's government: disputes with the Castle, protests, debacle, and fulfilled promises",
-      "lead_en": "Andrej Babiš's return to the Straka Academy brought a number of political clashes, demonstrations, and significant twists. The government clashed with President Petr Pavel, pushed for changes in the financing of public media, addressed the state budget, and supported Ukraine. The first election report card then yielded mixed results. Recall selected key moments from the first year of Babiš's government.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 29,
-        "foreign_affairs": 6,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government",
-          "elections",
-          "czech_leaders",
-          "leadership",
-          "public_broadcasting_policy"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": [
-          "demonstrations"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "public_broadcasting_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": [
-          {
-            "concept": "demonstrations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "economy",
-        "domestic_politics",
-        "foreign_affairs",
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "3d17fef1a276f18c480eb3fc2110562d4a6fd333",
-      "fingerprint": "7643e3a49f4e499f1076f59dc3065adfcdde4090",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-trump-v-rozhovoru-zvedal-hlas-na-zelenskeho-40613541",
-      "published_utc": "2026-12-12T14:37:05Z",
-      "collected_at_utc": "2026-12-12T17:51:05Z",
-      "title_raw": "Trump v rozhovoru zvedal hlas na Zelenského",
-      "lead_raw": "Páteční padesátiminutový rozhovor amerického prezidenta Donalda Trumpa a ukrajinského prezidenta Volodymyra Zelenského, který následoval po telefonátu mezi Trumpem a ruským vůdcem Vladimirem Putinem, byl obtížný a vypjatý, uvedl server Axios. Podle něj Trump během rozhovoru opakovaně zvyšoval na Zelenského hlas.",
-      "title_en": "Trump raised his voice at Zelensky in the interview",
-      "lead_en": "Friday's fifty-minute conversation between U.S. President Donald Trump and Ukrainian President Volodymyr Zelensky, which followed a phone call between Trump and Russian leader Vladimir Putin, was difficult and tense, reported the Axios website. According to the report, Trump repeatedly raised his voice to Zelensky during the conversation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "a8a48085d2d097bcc5fa82d0c9b3ec32847e2c0a",
-      "fingerprint": "cebddc1a0069997ad74415807e251daf84e18db8",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-trendy-analyzy-svet-poprve-vice-utraci-za-kremik-nez-za-ropu-a-zemni-plyn-322523",
-      "published_utc": "2026-12-12T14:30:00Z",
-      "collected_at_utc": "2026-12-13T07:24:21Z",
-      "title_raw": "Cennější než ropa a plyn. Za čipy už svět utrácí více než za klíčové suroviny",
-      "lead_raw": "Hodnota mezinárodně obchodovaných čipů poprvé předstihla hodnotu obchodu s ropou a zemním plynem. Ovšem zatímco ropu je zapotřebí „jen“ najít a vytěžit, čipy jsou arcidílo týmové spolupráce, ve které kompletní recept nikdo nezná.",
-      "title_en": "More valuable than oil and gas. The world is already spending more on chips than on key raw materials",
-      "lead_en": "The value of internationally traded chips has surpassed the value of oil and natural gas trade for the first time. However, while oil only needs to be found and extracted, chips are a masterpiece of team collaboration where no one knows the complete recipe.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [
-          "international_trade"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_trade"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "international_trade",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_trade",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "31549072ab3778460bacff2ec06b15dae74c4265",
-      "fingerprint": "b3284a232bda28a330e57bfe3594bbc1237515ab",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/belehrad-srbsko-pozar-exploze-vybuch-munice-tovarna-zraneni-mrtvi-baric-vybusniny-evakuace.A261212_132400_zahranicni_mikp/foto",
-      "published_utc": "2026-12-12T14:22:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Polibek války v podbřišku Evropy. Jak po devastující vlně vzniklo město duchů",
-      "lead_raw": "Jako by to byly záběry ze zničeného města někde na Ukrajině. Sobotní výbuch v továrně na výbušniny v srbském městě Barić zdevastoval předměstí Bělehradu a zanechal po sobě nejméně 11 mrtvých a přibližně 1 642 zraněných lidí. Ze zničené obce se museli obyvatelé evakuovat. Rozsáhlý průmyslový areál byl zcela srovnán se zemí a zbyly po něm jen doutnající trosky.",
-      "title_en": "The Kiss of War in the Belly of Europe. How the Ghost City Emerged After a Devastating Wave",
-      "lead_en": "As if these were footage from a destroyed city somewhere in Ukraine. Saturday's explosion at an explosives factory in the Serbian town of Barić devastated a suburb of Belgrade, leaving at least 11 dead and approximately 1,642 injured. Residents had to evacuate the destroyed village. The extensive industrial complex was completely leveled, leaving only smoldering ruins.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "73713912276aa217ea9f58b96356c048b7d015e3",
-      "fingerprint": "f6492b26a22580cb83125c1a7411d99f724676e0",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/historicky-jsme-jako-spolecnost-usli-dlouhou-cestu-ale-neverime-si-a-nas_2612121521_cen",
-      "published_utc": "2026-12-12T14:21:00Z",
-      "collected_at_utc": "2026-12-12T17:50:59Z",
-      "title_raw": "Historicky jsme jako společnost ušli dlouhou cestu. Ale nevěříme si, a to nás rozděluje, říká ChemiS",
-      "lead_raw": "„Ne každý rozumí politické debatě, ale symbol je srozumitelný pro každého. Skutečné vzájemné porozumění vzniká pouze tehdy, když vykročíme vstříc ostatním,“ říká streetartový umělec Dmitrij Proškin alias ChemiS, kterého po začátku ruské invaze proslavila malba ukrajinské holčičky na domě v pražských Nuslích.",
-      "title_en": "Historically, as a society, we have come a long way. But we don't trust each other, and that divides us, says ChemiS",
-      "lead_en": "\"Not everyone understands political debate, but the symbol is understandable to everyone. True mutual understanding arises only when we step out toward others,\" says street artist Dmitrij Proškin, aka ChemiS, who became famous after the Russian invasion for painting a Ukrainian girl on a house in Prague's Nusle district.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "1fd3f6cf01c2976afcfe7c0c37b652fc0c85cfa8",
-      "fingerprint": "8825924153d0494b7cdce9b6704d1fb27726de01",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/od-technologickeho-pokroku-po-bezpecnostni-rizika-hoste-devadesatky-hodnotili-rok-ai-380413",
-      "published_utc": "2026-12-12T13:33:25Z",
-      "collected_at_utc": "2026-12-12T17:51:01Z",
-      "title_raw": "Od technologického pokroku po bezpečnostní rizika. Hosté Devadesátky hodnotili rok AI",
-      "lead_raw": "Výrazný technologický pokrok, proměna informačního prostředí i nová bezpečnostní rizika provázely letošní vývoj umělé inteligence (AI). O dopadech jejího rozvoje na společnost, ekonomiku i bezpečnost debatovali v pořadu Devadesátka ČT24 odborník na kyberbezpečnost Jan Kopřiva ze společnosti Nettles Consulting, student, vývojář a výzkumník Jonáš Doležal z Imperial College London, Jan Šedivý z Českého institutu informatiky, robotiky a kybernetiky ČVUT v Praze a bývalá místopředsedkyně Evropské komise Věra Jourová. Diskusi moderoval Jaroslav Zoula.",
-      "title_en": "From technological advances to security risks. Guests of the Nineties evaluated the year of AI",
-      "lead_en": "Significant technological progress, transformation of the information environment, and new security risks accompanied this year's development of artificial intelligence (AI). The impacts of its development on society, the economy, and security were discussed on the program Devadesátka on ČT24 by cybersecurity expert Jan Kopřiva from Nettles Consulting, student, developer, and researcher Jonáš Doležal from Imperial College London, Jan Šedivý from the Czech Institute of Informatics, Robotics and Cybernetics at CTU in Prague, and former Vice-President of the European Commission Věra Jourová. The discussion was moderated by Jaroslav Zoula.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "738e892ad9abcfc1d3db0be50181a18b6b838b65",
-      "fingerprint": "b1272cbef9f122d20049b7b312b4c6d963575fea",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-ocima-byznysu-ocima-byznysu-firma-za-stovku-eur-a-dva-dny-prospi-cesko-dalsi-sanci-321852",
-      "published_utc": "2026-12-12T13:30:00Z",
-      "collected_at_utc": "2026-12-12T17:51:06Z",
-      "title_raw": "Firma za stovku eur a dva dny. Prospí Česko další šanci?",
-      "lead_raw": "Česko má šanci vydělat. Může využít 21 měsíců na zavedení pravidel pro jednotné podnikání v EU a nabízet Prahu jako ideální sídlo pro firmy, které chtějí odtud růst po celé Evropě, píše řídící partnerka RSM CZ Monika Marečková.",
-      "title_en": "A company for a hundred euros and two days. Will the Czech Republic sleep through another chance?",
-      "lead_en": "The Czech Republic has a chance to profit. It can use 21 months to introduce rules for single business in the EU and offer Prague as an ideal headquarters for companies that want to grow across Europe from here, writes MSM CZ managing partner Monika Marečková.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "2a096c44de9247f378d7eaab41baf70e2317f8a6",
-      "fingerprint": "6e514c1967e608bdd95dea5984ecc5f7ff5ac043",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/komentare-trefy-trefa-vlastislava-brizy-dva-diametralne-odlisne-obrazy-ruske-valky-na-ukrajine-40613383",
-      "published_utc": "2026-12-12T13:00:00Z",
-      "collected_at_utc": "2026-12-12T17:51:05Z",
-      "title_raw": "Trefa Vlastislava Břízy: Dva diametrálně odlišné obrazy ruské války na Ukrajině",
-      "lead_raw": "Vladimir Putin ve čtvrtek hovořil o úspěších své armády na Ukrajině. O pět dní dříve však šéf americké zpravodajské služby CIA John Ratcliffe představil zcela jiný obraz války.",
-      "title_en": "Vlastislav Bříza's Hit: Two diametrically opposed images of the Russian war in Ukraine",
-      "lead_en": "Vladimir Putin spoke on Thursday about the successes of his army in Ukraine. However, five days earlier, the head of the American intelligence agency CIA, John Ratcliffe, presented a completely different picture of the war.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "intelligence"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "intelligence",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "c7d24d7df13ee181473b5bf591df6edcfe805a50",
-      "fingerprint": "2691f2bcbd40758d8d60141dd977338bb993e98b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/ministerstvo-vnitra-kyberneticky-utok-cizinecka-agenda.A261212_120023_domaci_aya",
-      "published_utc": "2026-12-12T11:17:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Odbavování cizinců zamrzlo. Vnitro po kyberútoku otevře krizové pracoviště",
-      "lead_raw": "Ministerstvo vnitra chce v pondělí v hlavním městě zprovoznit krizové pracoviště, které bude cizincům vyřizovat neodkladné záležitosti, zejména ty spojené s vycestováním a doklady. Cizinecká agenda na pracovištích vnitra totiž po čtvrtečním kybernetickém útoku na informační systémy zatím zůstává odstavená. Na sobotní tiskové konferenci to uvedla šéfka ministerské sekce azylové a migrační politiky Pavla Novotná.",
-      "title_en": "Processing foreigners has frozen. The Ministry of the Interior will open a crisis workplace after the cyberattack",
-      "lead_en": "The Ministry of the Interior plans to open a crisis office in the capital on Monday, which will handle urgent matters for foreigners, especially those related to travel and documents. The foreign agenda at the Ministry of the Interior remains suspended for now following Thursday's cyberattack on information systems. This was stated at a Saturday press conference by Pavla Novotná, head of the ministry's section for asylum and migration policy.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "migration_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "migration_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
-    },
-    {
-      "id": "c18197cec9da4f98bfaccdb57a0f7c76c1c20f6c",
-      "fingerprint": "3b84a90593a4c7a3677e8de48c7ad29676716340",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/krik-v-telefonu-trump-obvinil-zelenskeho-z-neochoty-ukoncit-valku.A261212_105017_zahranicni_remy",
-      "published_utc": "2026-12-12T09:59:00Z",
-      "collected_at_utc": "2026-12-12T17:51:07Z",
-      "title_raw": "Křik v telefonu: Trump obvinil Zelenského z neochoty ukončit válku",
-      "lead_raw": "Páteční telefonát mezi americkým prezidentem Donaldem Trumpem a jeho ukrajinským protějškem Volodymyrem Zelenským se nesl v mimořádně napjaté atmosféře. Podle informací amerického serveru Axios Trump během více než padesátiminutového rozhovoru na ukrajinského lídra opakovaně křičel. Navzdory ostrým střetům ale Kyjev následně podpořil americký návrh na sváteční klid zbraní.",
-      "title_en": "Shouting on the phone: Trump accused Zelensky of unwillingness to end the war",
-      "lead_en": "Friday's phone call between U.S. President Donald Trump and his Ukrainian counterpart Volodymyr Zelensky was marked by an exceptionally tense atmosphere. According to information from the American website Axios, Trump repeatedly shouted at the Ukrainian leader during the more than fifty-minute conversation. Despite the sharp clashes, Kyiv subsequently supported the American proposal for a holiday ceasefire.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 4,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
-    },
-    {
-      "id": "2885c12815bf62bce069f3a09b3b45020629e026",
-      "fingerprint": "e0fb288ef0c86771e209ad61608934ebc7b44f4f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-zkaza-srbske-tovarny-na-munici-je-pohromou-pro-dodavky-na-ukrajinu-40613525",
-      "published_utc": "2026-12-12T09:51:02Z",
-      "collected_at_utc": "2026-12-12T17:51:05Z",
-      "title_raw": "Zkáza srbské továrny na munici je pohromou pro dodávky na Ukrajinu",
-      "lead_raw": "Mohutné exploze, které zasáhly v sobotu v brzkých ranních hodinách továrnu na výrobu výbušnin v srbském městě Barič nedaleko Bělehradu, ji zcela zničily. Je to pohroma nejen pro srbský zbrojní průmysl, ale hlavně pro dodávky munice na Ukrajinu.",
-      "title_en": "The destruction of the Serbian ammunition factory is a disaster for deliveries to Ukraine",
-      "lead_en": "Massive explosions that hit an explosives factory in the Serbian town of Barič near Belgrade in the early hours of Saturday completely destroyed it. It is a disaster not only for the Serbian arms industry but especially for ammunition supplies to Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
-    },
-    {
-      "id": "3cd6989da4f80d479f293cafc8cc26ae50656eb7",
-      "fingerprint": "58ccff24b2318b3aaec45b39031cecf19a78868c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/pozitivni-obraz-ceska-v-eu-se-zacina-otrasat-mini-eurokomisar-sikela-380408",
-      "published_utc": "2026-12-12T07:00:00Z",
-      "collected_at_utc": "2026-12-12T17:51:01Z",
-      "title_raw": "Pozitivní obraz Česka v EU se začíná otřásat, míní eurokomisař Síkela",
-      "lead_raw": "Jozef Síkela je ve funkci eurokomisaře pro mezinárodní partnerství již dva roky. Obává se, že se během té doby pozice Česka v Evropské unii změnila k horšímu. Podle něj se pozitivní obraz tuzemska začíná třást, nebo dokonce rozplývat. „Já vstupoval do Evropské komise v době, kdy Česko bylo respektovaným, důvěryhodným, ale zároveň i silným a sebevědomým partnerem pro ostatní členské země,“ řekl v Interview ČT24. EU si prý vážila hlavně tuzemské reakce na ruskou invazi na Ukrajinu. Tu ale nyní překrývá ústup od podpory Kyjeva nebo různé výroky premiéra Andreje Babiše (ANO), které jsou dle Síkely „populární v ruských médiích“. Je třeba se na věc dívat z pohledu zemí, pro které je podpora Ukrajiny otázkou jejich vlastní národní bezpečnosti, řekl eurokomisař. V rozhovoru s moderátorkou Barborou Maxovou dále mluvil o návrhu unijního rozpočtu či o financování veřejnoprávních médií.",
-      "title_en": "The positive image of the Czech Republic in the EU is beginning to shake, says Commissioner Síkela",
-      "lead_en": "Jozef Síkela has been serving as the European Commissioner for International Partnerships for two years. He fears that during that time the Czech Republic's position in the European Union has worsened. According to him, the positive image of the country is beginning to shake or even dissolve. \"I joined the European Commission at a time when the Czech Republic was a respected, trustworthy, but also strong and confident partner for other member states,\" he said in an interview with ČT24. The EU reportedly valued the domestic response to the Russian invasion of Ukraine above all. However, this is now overshadowed by the retreat from support for Kyiv or various statements by Prime Minister Andrej Babiš (ANO), which, according to Síkela, are \"popular in Russian media.\" The matter must be viewed from the perspective of countries for whom supporting Ukraine is a matter of their own national security, said the European Commissioner. In an interview with host Barbora Maxová, he also spoke about the proposed EU budget and the financing of public media.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 11,
-        "domestic_politics": 20,
-        "foreign_affairs": 21,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "eu_budget",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership",
-          "public_broadcasting_policy"
-        ],
-        "foreign_affairs": [
-          "eu_policy",
-          "ukraine",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "eu_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "public_broadcasting_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
-    },
-    {
-      "id": "2233266ec13487f00b4c4d502038fa59ce52332d",
-      "fingerprint": "3da773deae2119dd0fbd66a9704fb019ba5535d6",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-na-donbasu-utoci-na-evakuacni-auta-dle-dobrovolniku-vyuzivaji-ai-380411",
-      "published_utc": "2026-12-12T06:00:00Z",
-      "collected_at_utc": "2026-12-12T17:51:01Z",
-      "title_raw": "Rusové na Donbasu útočí na evakuační auta, dle dobrovolníků využívají AI",
-      "lead_raw": "Rusové na ukrajinském Donbase v posledních týdnech opakovaně útočí na vozidla, která evakuují civilisty. Bezpilotní stroje zasáhly také auta s logem humanitární mise. Dobrovolníci se domnívají, že ruská armáda začala používat k navádění umělou inteligenci a že o úderu na cíl už tak nerozhoduje člověk.",
-      "title_en": "Russians in Donbas are attacking evacuation vehicles, according to volunteers using AI",
-      "lead_en": "In recent weeks, Russians in Ukraine's Donbas have repeatedly attacked vehicles evacuating civilians. Drones also hit vehicles with the humanitarian mission's logo. Volunteers believe that the Russian army has started using artificial intelligence for guidance and that striking a target is no longer decided by humans.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
-    },
-    {
-      "id": "7261c1ab429d3ed9e28578c6f2ae1bf7efd75085",
-      "fingerprint": "bd73743d1cb6c30ca1b26ee3f9da0c2240ea6679",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zeme-eu-nedosahly-dohody-o-revizi-systemu-obchodovani-s-emisnimi-povolenkami-380414",
-      "published_utc": "2026-12-12T01:30:53Z",
-      "collected_at_utc": "2026-12-12T17:51:01Z",
-      "title_raw": "Země EU nedosáhly dohody o revizi systému obchodování s emisními povolenkami",
-      "lead_raw": "Členské země Evropské unie na ministerském jednání v Bruselu nedosáhly dohody o revizi unijního systému obchodování s emisními povolenkami (EU ETS). Podle agentury Reuters to uvedl irský ministr životního prostředí Darragh O'Brien. Informaci ráno potvrdilo české ministerstvo životního prostředí. Tuzemsko bude v dalších jednáních, jež budou pokračovat v příštím roce, nadále prosazovat výraznější úpravy pravidel, které zmírní negativní dopady systému na evropský průmysl, uvedl resort.",
-      "title_en": "EU countries have not reached an agreement on revising the emissions trading system",
-      "lead_en": "EU member states failed to reach an agreement on revising the EU Emissions Trading System (EU ETS) at a ministerial meeting in Brussels. According to Reuters, this was stated by Irish Environment Minister Darragh O'Brien. The Czech Ministry of the Environment confirmed this information in the morning. The Czech Ministry of the Environment said that the country will continue to push for more significant rule adjustments in further negotiations, which will continue next year, to mitigate the system's negative impacts on European industry.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T17:51:09Z"
     }
   ],
   "topic": "foreign_affairs"
