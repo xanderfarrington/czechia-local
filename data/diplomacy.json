@@ -1,9 +1,997 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-13T07:24:25Z",
+  "updated_at_utc": "2026-12-14T00:40:04Z",
   "count": 16,
   "articles": [
+    {
+      "id": "5e3c93f26c8f7f301c71b4b8c12884671670b235",
+      "fingerprint": "6e59dbbc3441b0a2715b902a95ba1ca5ca8c920e",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kandidat-na-francouzskeho-prezidenta-lisnard-zahajil-kampan-380443",
+      "published_utc": "2026-12-13T19:14:13Z",
+      "collected_at_utc": "2026-12-14T00:38:58Z",
+      "title_raw": "Kandidát na francouzského prezidenta Lisnard zahájil kampaň",
+      "lead_raw": "Pravicový prezidentský kandidát David Lisnard v Lyonu oficiálně zahájil prezidentskou kampaň před zraky dvanácti tisíc svých příznivců. Podle posledních průzkumů by ve druhém kole porazil i Marine Le Penovou. Od obou hlavních soupeřů se liší výrazně i důrazem na diplomacii a zahraniční politiku.",
+      "title_en": "French presidential candidate Lisnard launched his campaign",
+      "lead_en": "Right-wing presidential candidate David Lisnard officially launched his presidential campaign in Lyon in front of twelve thousand of his supporters. According to the latest polls, he would also defeat Marine Le Pen in the second round. He also differs significantly from his two main rivals in his emphasis on diplomacy and foreign policy.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_relations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "aa1e158d5aaa233ec939399192e98d372fbfb459",
+      "fingerprint": "48028fd2df1b537e29bea4a3eb95263c193c9cbe",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-bez-zelenskeho-a-s-putinem-na-dalku-co-sledovat-na-summitu-g20-322811",
+      "published_utc": "2026-12-13T18:40:00Z",
+      "collected_at_utc": "2026-12-14T00:39:00Z",
+      "title_raw": "Bez Zelenského a s Putinem na dálku. O čem se bude jednat na summitu G20",
+      "lead_raw": "Téma války na Ukrajině bude podle očekávání na summitu G20 hojně diskutovaným tématem. Jednání na Floridě se ale nezúčastní Volodymyr Zelenskyj, Vladimir Putin se má připojit alespoň přes video. Zásadní průlom se proto neočekává.",
+      "title_en": "Without Zelensky and with Putin remotely. What will be discussed at the G20 summit",
+      "lead_en": "The topic of the war in Ukraine is expected to be a widely discussed topic at the G20 summit. However, Volodymyr Zelenskyy will not participate in the talks in Florida; Vladimir Putin is expected to join at least via video. Therefore, a major breakthrough is not expected.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 11,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "f2bdca6afb78409ea78c479ae0c3c037949cd1b4",
+      "fingerprint": "c00acea4c890d4161750b7507c36679f363a0711",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-nezapominejte-kdo-je-agresor-vzkazal-zelenskyj-ucastnikum-summitu-skupiny-g20-40613621",
+      "published_utc": "2026-12-13T17:14:39Z",
+      "collected_at_utc": "2026-12-14T00:38:59Z",
+      "title_raw": "Nezapomínejte, kdo je agresor, vzkázal Zelenskyj účastníkům summitu skupiny G20",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj vyzval účastníky summitu skupiny G20, který se koná v pondělí a úterý na Floridě, aby nezapomínali na to, kdo je v nynější válce proti jeho zemi agresorem. Zelenskyj apel zveřejnil v neděli.",
+      "title_en": "Do not forget who the aggressor is, Zelensky told the participants of the G20 summit",
+      "lead_en": "Ukrainian President Volodymyr Zelensky called on participants of the G20 summit, taking place on Monday and Tuesday in Florida, not to forget who is the aggressor in the current war against his country. Zelensky published the appeal on Sunday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "a083b2e852d088424e30576faf1ea48e8e47f269",
+      "fingerprint": "fa60ad866ab0d761e736100d549ee899ffbe4c79",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropa-chce-restartovat-vztahy-s-izraelem-uvedla-von-der-leyenova-322820",
+      "published_utc": "2026-12-13T16:10:43Z",
+      "collected_at_utc": "2026-12-14T00:39:00Z",
+      "title_raw": "Evropa chce restartovat vztahy s Izraelem, uvedla von der Leyenová",
+      "lead_raw": "Předsedkyně Evropské komise von der Leyenová uvítala změnu ve vedení Izraele. Tamní nový ministr zahraničí Jair Lapid slíbil změnu přístupu k Palestincům, vznik palestinského státu však v nejbližších letech nepovažuje za reálný.",
+      "title_en": "Europe wants to restart relations with Israel, von der Leyen said",
+      "lead_en": "European Commission President von der Leyen welcomed the change in Israeli leadership. The new foreign minister there, Jair Lapid, promised a change in the approach to the Palestinians but does not consider the creation of a Palestinian state realistic in the coming years.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "28876b6f2cb3578521ed16cbb063fef5d630297c",
+      "fingerprint": "115f2f699417dd587bac35339d601b9f1cb78cb5",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-palestinsky-stat-v-pristich-letech-nevznikne-prohlasil-novy-sef-izraelske-diplomacie-40613606",
+      "published_utc": "2026-12-13T15:41:18Z",
+      "collected_at_utc": "2026-12-14T00:38:59Z",
+      "title_raw": "Palestinský stát v příštích letech nevznikne, prohlásil nový šéf izraelské diplomacie",
+      "lead_raw": "Nový izraelský ministr zahraničí Jair Lapid v neděli při přebírání úřadu v Jeruzalémě vyloučil vznik palestinského státu v příštích letech. Vyzval nicméně k postupnému zlepšování vztahů s Palestinci a přislíbil ukončení násilí ze strany židovských osadníků na Západním břehu Jordánu, jejichž útoky označil za terorismus. Podle něj nová izraelská vláda chce obnovit narušené diplomatické vztahy s některými evropskými zeměmi.",
+      "title_en": "A Palestinian state will not be established in the coming years, declared the new head of Israeli diplomacy.",
+      "lead_en": "The new Israeli Foreign Minister Yair Lapid ruled out the creation of a Palestinian state in the coming years on Sunday when taking office in Jerusalem. However, he called for a gradual improvement in relations with the Palestinians and promised an end to violence by Jewish settlers in the West Bank, whose attacks he described as terrorism. According to him, the new Israeli government wants to restore strained diplomatic relations with some European countries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 15,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations",
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "3cb44d3f61f597a0e85fbdf0c8c69f467e479db9",
+      "fingerprint": "d8356bea3e7e0e6d9b1a719bfb341ecbc408c921",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/izrael-diplomacie-palestina-jair-lapid-netanjahua-gaza.A261213_160400_zahranicni_hock",
+      "published_utc": "2026-12-13T15:25:00Z",
+      "collected_at_utc": "2026-12-14T00:39:01Z",
+      "title_raw": "Nový šéf izraelské diplomacie Lapid slíbil změnu přístupu. Palestina však nevznikne",
+      "lead_raw": "Palestinský stát v příštích letech nevznikne, řekl v neděli při předání úřadu nový izraelský ministr zahraničí Jair Lapid, ale současně vyzval k opatrnému pokroku v tomto směru. Izrael také podle něj v neděli oznámí Španělsku, že do země znovu vysílá svého velvyslance, a Irsku sdělí, že chce znovu otevřít velvyslanectví, které zavřela předchozí vláda Benjamina Netanjahua.",
+      "title_en": "The new head of Israeli diplomacy, Lapid, promised a change in approach. However, Palestine will not be established",
+      "lead_en": "A Palestinian state will not be established in the coming years, said the new Israeli Foreign Minister Yair Lapid on Sunday during his inauguration, but at the same time called for cautious progress in this regard. According to him, Israel will also announce to Spain on Sunday that it is sending its ambassador back to the country and tell Ireland that it wants to reopen the embassy that was closed by the previous government of Benjamin Netanyahu.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 27,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations",
+          "ambassadors",
+          "embassies",
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "6cf70772daa5d03ed3a312594ef12fcd7a134506",
+      "fingerprint": "037afb55065a212b5b8bbba9473f943f9b6d1287",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-spory-s-prezidentem-i-kupecka-diplomacie-babisova-vlada-ma-za-sebou-prvni-rok-40613401",
+      "published_utc": "2026-12-13T14:17:33Z",
+      "collected_at_utc": "2026-12-14T00:38:59Z",
+      "title_raw": "Spory s prezidentem i kupecká diplomacie. Babišova vláda má za sebou první rok",
+      "lead_raw": "V úterý 15. prosince uplyne rok od chvíle, kdy prezident Petr Pavel jmenoval vládu ANO, SPD a Motoristů premiéra Andreje Babiše (ANO). Dvanáct měsíců Babišova kabinetu bylo poznamenané spory s prezidentem Petrem Pavlem i masivními protesty občanů. V zahraniční politice se kabinet zaměřil na ekonomickou diplomacii, doma se mu povedlo například znovu zavést elektronickou evidenci tržeb. Dvakrát také úspěšně přestál hlasování o vyslovení nedůvěry. Ty největší úkoly má však vláda podle odborníků před sebou.",
+      "title_en": "Disputes with the president and commercial diplomacy. Babiš's government has completed its first year",
+      "lead_en": "On Tuesday, December 15, it will be one year since President Petr Pavel appointed the government of ANO, SPD, and the Motorists of Prime Minister Andrej Babiš (ANO). Twelve months of Babiš's cabinet were marked by disputes with President Petr Pavel and massive citizen protests. In foreign policy, the cabinet focused on economic diplomacy; at home, it managed, for example, to reintroduce electronic sales records. It also successfully survived two votes of no confidence. However, according to experts, the government still faces its biggest tasks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 24,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "51be7191dbee80b7b18d0fcea79858365f757a55",
+      "fingerprint": "f5bc34e10619d51780e348685dd1276f4c20197c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-video-vygenerovane-ai-ukazuje-medvedeva-jak-zastrelil-macrona-a-zelenskeho-rusky-politik-klip-sdilel-40613596",
+      "published_utc": "2026-12-13T13:58:08Z",
+      "collected_at_utc": "2026-12-14T00:38:59Z",
+      "title_raw": "Video vygenerované AI ukazuje Medvěděva, jak zastřelil Macrona a Zelenského. Ruský politik klip sdílel",
+      "lead_raw": "Místopředseda ruské bezpečnostní rady Dmitrij Medvěděv znova vyvolal rozruch, když na svém účtu na síti Telegram sdílel video vygenerované umělou inteligencí, na němž je vidět, jak společně s ruským ministrem zahraničí Sergejem Lavrovem zastřelí francouzského prezidenta Emmanuela Macrona a jeho ukrajinského protějška Volodymyra Zelenského.",
+      "title_en": "AI-generated video shows Medvedev shooting Macron and Zelensky. Russian politician shared the clip",
+      "lead_en": "Deputy Chairman of the Russian Security Council Dmitry Medvedev caused another stir when he shared an AI-generated video on his Telegram account showing him shooting French President Emmanuel Macron and his Ukrainian counterpart Volodymyr Zelensky together with Russian Foreign Minister Sergey Lavrov.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "d4df2edd9614bd52a5af6ca91a490c4cd75c8306",
+      "fingerprint": "216487961794489bce7a1870366b2cefd949c9dc",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/dal-bych-si-jednicku-s-hvezdickou-rekl-macinka-pote-pripustil-zmeny-na-obrane.A261213_104800_domaci_jira",
+      "published_utc": "2026-12-13T13:11:00Z",
+      "collected_at_utc": "2026-12-14T00:39:01Z",
+      "title_raw": "Dal bych si jedničku s hvězdičkou, chválil se Macinka. Jste nemocnej, řekl Bartošovi",
+      "lead_raw": "V nedělní debatě v České televizi (ČT) zástupci opozice i vládní koalice bilancovali působení kabinetu Andreje Babiše. Podle ministra zahraničí Petra Macinky (Motoristé) bude nutná revize priorit. Informoval také o změnách na jednotlivých ministerstvech, dotknout by se mohly mimo jiné rezortu obrany. Zástupci vlády dále připustili možné zvýšení vybraných spotřebních daní.",
+      "title_en": "I would give myself a top grade with a star, Macinka boasted. \"You're sick,\" he told Bartoš.",
+      "lead_en": "In a Sunday debate on Czech Television (ČT), representatives of the opposition and the ruling coalition reviewed the work of Andrej Babiš's cabinet. According to Foreign Minister Petr Macinka (Motorists), a revision of priorities will be necessary. He also informed about changes in individual ministries, which could affect, among others, the defense sector. Government representatives also admitted a possible increase in collected excise taxes.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 24,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "coalition",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "c7a8e694fc1f294f0ffc923ef6e30810894244c3",
+      "fingerprint": "02f7602c199a05a694f50096f481933d5617b298",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/jak-lide-hodnoti-ministry-nejvic-podpory-ztratili-za-uplynuly-rok-klempir-a-zuna_2612131156_adn",
+      "published_utc": "2026-12-13T10:56:00Z",
+      "collected_at_utc": "2026-12-14T00:38:55Z",
+      "title_raw": "Jak lidé hodnotí ministry? Nejvíc podpory ztratili za uplynulý rok Klempíř a Zůna, ukazuje průzkum",
+      "lead_raw": "Z členů vlády Andreje Babiše (ANO) lidé nejhůře hodnotí ministra kultury Otu Klempíře (za Motoristy), následují ministr zahraničí Petr Macinka a ministr životního prostředí Igor Červený (oba Motoristé). Nejlépe z hodnocení vyšli ministři průmyslu a obchodu Karel Havlíček (ANO) a zdravotnictví Adam Vojtěch (za ANO), vyplynulo z průzkumu agentury NMS pro server Novinky.cz. Podobné výsledky ukázal nedávný průzkum společnosti STEM pro CNN Prima News.",
+      "title_en": "How do people evaluate the ministers? The most support lost over the past year by Klempíř and Zůna, according to a survey",
+      "lead_en": "Among members of Andrej Babiš's (ANO) government, people rate Culture Minister Ota Klempíř (for Motoristy) the worst, followed by Foreign Minister Petr Macinka and Environment Minister Igor Červený (both Motorists). The best results in ratings were given to Ministers of Industry and Trade Karel Havlíček (ANO) and Health Adam Vojtěch (for ANO), according to a survey by the NMS agency for the Novinky.cz website. Similar results were shown by a recent STEM survey for CNN Prima News.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 19,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:40:04Z"
+    },
+    {
+      "id": "054c5619e9a09d7f466506d548dcec280ff320e2",
+      "fingerprint": "8748d4d688c8164f3a44cb0f4801982907f298a5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nedelni-debata-o-prvnim-roce-vlady-380437",
+      "published_utc": "2026-12-13T10:30:41Z",
+      "collected_at_utc": "2026-12-14T00:38:58Z",
+      "title_raw": "Macinka chce prosadit změny na postech náměstků ministerstev",
+      "lead_raw": "Vicepremiér a ministr zahraničí Petr Macinka (Motoristé) chce prosadit změny na pozicích náměstků ministrů, a to i na resortech, jež neřídí jeho strana. V Nedělní debatě ČT uvedl, že na ministerstvo obrany už má nominanta, který je nepolitickým odborníkem s nejvyšším stupněm prověrky. Jednotlivá jména chce nejprve probrat s premiérem Andrejem Babišem (ANO) a příslušnými ministry. Debatu moderovala Jana Peroutková.",
+      "title_en": "Macinka wants to push through changes in the positions of deputy ministries",
+      "lead_en": "Deputy Prime Minister and Foreign Minister Petr Macinka (Motorists) wants to push for changes in deputy minister positions, including in ministries not managed by his party. In the Sunday debate on Czech Television, he said he already has a nominee for the Ministry of Defense who is a non-political expert with the highest level of clearance. He wants to discuss the individual names first with Prime Minister Andrej Babiš (ANO) and the relevant ministers. The debate was moderated by Jana Peroutková.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:40:04Z"
+    },
     {
       "id": "a5fc3327224dbb08a741e6a1ee87e6d90d170165",
       "fingerprint": "e5a7a21d573ca43f652acecff4651003588d0525",
@@ -450,995 +1438,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-12T17:51:08Z"
-    },
-    {
-      "id": "e6620ead214f6419f2d05256bfd6c41bf138bfcd",
-      "fingerprint": "7a3b0757b0a3f7ceba4427af05070572b7048923",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/zelenskyj-telefonoval-s-trumpem-podporil-navrhy-na-primeri.A261211_220414_zahranicni_hega",
-      "published_utc": "2026-12-11T21:33:00Z",
-      "collected_at_utc": "2026-12-12T02:22:37Z",
-      "title_raw": "Zelenskyj telefonoval s Trumpem. Podpořil návrhy na příměří, nabídl další",
-      "lead_raw": "Ukrajina podporuje návrhy amerického prezidenta Donalda Trumpa na příměří mezi Ruskem a Ukrajinou, uvedl na sociální síti ukrajinský prezident Volodymyr Zelenskyj po telefonátu s americkým protějškem. Navrhovaný devítidenní klid zbraní na Nový rok a pravoslavné Vánoce pokládá za příležitost k ukončení konfliktu.",
-      "title_en": "Zelensky spoke on the phone with Trump. He supported ceasefire proposals and offered more",
-      "lead_en": "Ukraine supports US President Donald Trump's proposals for a ceasefire between Russia and Ukraine, Ukrainian President Volodymyr Zelensky said on social media after a phone call with his American counterpart. He considers the proposed nine-day ceasefire on New Year's Day and Orthodox Christmas an opportunity to end the conflict.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 4,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "36927a749f4a7ae66a696b2fd58683fef1eafc51",
-      "fingerprint": "4fa95c7de6817fa82383d21d6299f402ddc68d20",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/odjedte-do-turecka-usa-tlaci-kubanske-vedeni-do-exilu.A261211_200445_zahranicni_hega",
-      "published_utc": "2026-12-11T20:10:00Z",
-      "collected_at_utc": "2026-12-12T02:22:37Z",
-      "title_raw": "„Odjeďte do Turecka!“ USA tlačí kubánské vedení do exilu",
-      "lead_raw": "Americká vláda zesiluje své úsilí změnit kubánský režim a naléhá na jeho představitele, aby odešli do tureckého exilu. Kubánské vedení nicméně odmítá zemi opustit a výhrůžky případným vojenským zásahem považuje za nevěrohodné, a to i vzhledem k tomu, že Spojené státy zabředly do konfliktu s Íránem. S odvoláním na zdroje obeznámené se záležitostí to píše deník The New York Times. Kubánský náměstek ministra zahraničí Carlos Fernández de Cossío označil tvrzení deníku za pohádky.",
-      "title_en": "\"Go to Turkey!\" The USA is pushing Cuban leadership into exile",
-      "lead_en": "The American government is intensifying its efforts to change the Cuban regime and urging its leaders to go into Turkish exile. However, the Cuban leadership refuses to leave the country and considers threats of possible military intervention unbelievable, especially given that the United States is mired in a conflict with Iran. The New York Times reports this, citing sources familiar with the matter. Cuban Deputy Foreign Minister Carlos Fernández de Cossío called the newspaper's claims fairy tales.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "c8165804ab66a5e15297678b4e3938fe9e253140",
-      "fingerprint": "6bb690d3fe9c2c0092bb9079852978576bed7e48",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/macron-trump-zelenskyj-g20-summit-rusko-ukrajina-usa.A261211_203442_zahranicni_dtt",
-      "published_utc": "2026-12-11T19:56:00Z",
-      "collected_at_utc": "2026-12-12T02:22:37Z",
-      "title_raw": "„Na příměří přistoupí.“ Macron žádá Trumpa o pozvání Zelenského na G20",
-      "lead_raw": "Francouzský prezident Emmanuel Macron v pátek vyzval svého amerického protějška Donalda Trumpa, aby pozval ukrajinského prezidenta Volodymyra Zelenského na summit G20, který se příští týden koná na Floridě. Dodal, že ukrajinský prezident je připraven dodržet sváteční příměří, na kterých se Trump dohodl s ruským prezidentem Vladimirem Putinem.",
-      "title_en": "\"They will agree to a ceasefire.\" Macron asks Trump to invite Zelensky to the G20",
-      "lead_en": "French President Emmanuel Macron on Friday called on his American counterpart Donald Trump to invite Ukrainian President Volodymyr Zelensky to the G20 summit taking place next week in Florida. He added that the Ukrainian president is ready to honor the holiday ceasefire agreed upon by Trump and Russian President Vladimir Putin.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire",
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "557fc2320ff48c6f3b5fbc888dcb4d561390740f",
-      "fingerprint": "dd5d3e5d40182d561debf905f75e58fcfb6dab82",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-putin-ukrajina-rusko-valka-primeri.A261211_182802_zahranicni_dtt",
-      "published_utc": "2026-12-11T18:51:00Z",
-      "collected_at_utc": "2026-12-12T02:22:37Z",
-      "title_raw": "Klid zbraní na Nový rok i pravoslavné Vánoce. Trump s Putinem oznámili dvě příměří",
-      "lead_raw": "Americký prezident Donald Trump oznámil, že se s ruským protějškem Vladimirem Putinem dohodl na dvou svátečních příměřích ve válce Ruska s Ukrajinou, a to od 31. prosince do 2. ledna a od 6. do 8. ledna, tedy na Nový rok a pravoslavné Vánoce. Vyjádření Kyjeva zatím není k dispozici.",
-      "title_en": "Ceasefire on New Year's Day and Orthodox Christmas. Trump and Putin announced two ceasefires",
-      "lead_en": "U.S. President Donald Trump announced that he and his Russian counterpart Vladimir Putin have agreed on two holiday ceasefires in the Russia-Ukraine war, from December 31 to January 2 and from January 6 to 8, that is, on New Year's Day and Orthodox Christmas. Kyiv's statement is not yet available.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "e83486f17d0eaf75c87c56d101c124b28c3cb867",
-      "fingerprint": "c8e1ef70e05081be3c4ff3f80e7b3e8d17d15cd5",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-tvrdi-ze-se-s-putinem-dohodl-na-dvou-primerich-o-svatcich-380409",
-      "published_utc": "2026-12-11T17:41:11Z",
-      "collected_at_utc": "2026-12-12T02:22:34Z",
-      "title_raw": "Trump tvrdí, že má s Putinem dohodu o dvou příměřích. Zelenskyj mluví o návrhu na tři",
-      "lead_raw": "Americký prezident Donald Trump tvrdí, že se s ruským diktátorem Vladimirem Putinem dohodl na dvou svátečních příměřích ve válce Ruska proti Ukrajině. Napsal to v pátek na své sociální síti Truth Social. Ukrajinský prezident Volodymyr Zelenskyj po následném telefonátu s Trumpem vydal prohlášení, z něhož vyplývá, že jde zatím jen o návrh, nikoliv hotovou dohodu, a že se jedná o třech termínech. Ukrajina nicméně návrh podporuje, doplnil Zelenskyj, podle kterého je navrhovaný klid zbraní „příležitostí k ukončení konfliktu“.",
-      "title_en": "Trump claims he has an agreement with Putin on two ceasefires. Zelensky talks about a proposal for three",
-      "lead_en": "U.S. President Donald Trump claims that he agreed with Russian dictator Vladimir Putin on two holiday ceasefires in Russia's war against Ukraine. He wrote this on Friday on his social network Truth Social. After a subsequent phone call with Trump, Ukrainian President Volodymyr Zelensky issued a statement saying that this is still only a proposal, not a finished agreement, and that there are three dates. Nevertheless, Ukraine supports the proposal, Zelensky added, saying that the proposed ceasefire is \"an opportunity to end the conflict.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 4,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "422996fbcea22df3a40845f1293ba2f4439e7c97",
-      "fingerprint": "6bfab0533f5badba1d3fabeafe111694dde82921",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-oznamil-ze-se-s-putinem-dohodl-na-dvou-svatecnich-primeri-na-ukrajine-322760",
-      "published_utc": "2026-12-11T17:32:07Z",
-      "collected_at_utc": "2026-12-12T02:22:36Z",
-      "title_raw": "Trump oznámil, že se s Putinem dohodl na dvou svátečních příměří na Ukrajině",
-      "lead_raw": "Válka na Ukrajině by se měla během svátků dvakrát zastavit. Americký prezident Donald Trump uvedl, že se na tom dohodl s Vladimirem Putinem. Ukrajinský prezident navrhl ještě třetí příměří.",
-      "title_en": "Trump announced that he had agreed with Putin on two holiday ceasefires in Ukraine",
-      "lead_en": "The war in Ukraine is expected to pause twice during the holidays. U.S. President Donald Trump said he agreed on this with Vladimir Putin. The Ukrainian president proposed a third ceasefire.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "8cb5145669b9a9458ca83615edcd16ef2f19e501",
-      "fingerprint": "367aa1b2013ae90a31eff595ee5905203d402cde",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-trump-si-volal-s-putinem-40613496",
-      "published_utc": "2026-12-11T17:29:22Z",
-      "collected_at_utc": "2026-12-12T02:22:35Z",
-      "title_raw": "Trump si volal s Putinem",
-      "lead_raw": "Ukrajina a Rusko si vymění po 1702 válečných zajatcích. Mezi oběma zeměmi zavládne od 31. prosince do 2. ledna a poté ještě od 6. do 8. ledna příměří. O těchto dohodách informoval v pátek americký prezident Donald Trump po telefonickém rozhovoru s šéfem Kremlu Vladimirem Putinem.",
-      "title_en": "Trump spoke with Putin",
-      "lead_en": "Ukraine and Russia will exchange 1,702 prisoners of war each. A ceasefire will be in effect between the two countries from December 31 to January 2 and then again from January 6 to 8. U.S. President Donald Trump announced these agreements on Friday after a phone call with Kremlin chief Vladimir Putin.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:22:39Z"
-    },
-    {
-      "id": "1608995fca17193be2362b931500eb568b08b877",
-      "fingerprint": "03771b8a0003121daa54c30110b32246f4ac6633",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/macinka-s-babisem-resili-ktera-velvyslanectvi-posilit-a-ktera-presunout-jinam.A261211_083504_domaci_mikp",
-      "published_utc": "2026-12-11T08:21:00Z",
-      "collected_at_utc": "2026-12-11T08:59:14Z",
-      "title_raw": "Macinka chce měnit síť českých ambasád. Některé posílit, jiné přesunout",
-      "lead_raw": "Ministr zahraničí Petr Macinka (Motoristé) na čtvrteční bilanční schůzce s premiérem Andrejem Babišem (ANO) jednal i o budoucnosti českých velvyslanectví. V některých zemích by se měly zastupitelské úřady zřídit nebo posílit, někde vláda uvažuje o jejich přesunu.",
-      "title_en": "Macinka wants to change the network of Czech embassies. Some strengthened, others relocated",
-      "lead_en": "Foreign Minister Petr Macinka (Motorists) also discussed the future of Czech embassies at Thursday's review meeting with Prime Minister Andrej Babiš (ANO). In some countries, diplomatic missions are expected to be established or strengthened, while in others the government is considering relocating them.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 21,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 18,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "embassies",
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "bcab37d1d0419d1ec69e9f89f97ff0baad178bf6",
-      "fingerprint": "132c40dbc15058e8c95e9f9371ddb23e7271fee8",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-rubio-by-mohl-brzy-skoncit-jako-ministr-zahranici-a-zahajit-prezidentskou-kampan-40613306",
-      "published_utc": "2026-12-11T08:09:26Z",
-      "collected_at_utc": "2026-12-11T08:59:12Z",
-      "title_raw": "Rubio by mohl brzy skončit jako ministr zahraničí a zahájit prezidentskou kampaň",
-      "lead_raw": "Americký ministr zahraničí Marco Rubio by mohl v prvních měsících příštího roku opustit administrativu Donalda Trumpa a zahájit prezidentskou kampaň. Informovala o tom americká stanice ABC.",
-      "title_en": "Rubio could soon step down as foreign minister and start a presidential campaign",
-      "lead_en": "U.S. Secretary of State Marco Rubio could leave the Donald Trump administration in the first months of next year and start his presidential campaign. This was reported by the American network ABC.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "fe82d62905d81f4896bca05aecd09b6a94101b84",
-      "fingerprint": "e4a7582f81a3f636d4ade734596cf62ac327db70",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/czech-government-considering-changes-its-network-embassies-8904958",
-      "published_utc": "2026-12-11T07:31:00Z",
-      "collected_at_utc": "2026-12-11T08:59:15Z",
-      "title_raw": "Czech government considering changes to its network of embassies",
-      "lead_raw": "Czech government considering changes to its network of embassies",
-      "title_en": "Czech government considering changes to its network of embassies",
-      "lead_en": "Czech government considering changes to its network of embassies",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "embassies"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "b18c850dccbbdc1ebc964ae0fb772df3a887af4e",
-      "fingerprint": "2846d969eb38ed4822c35d0e1106a03ae1040537",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-macinka-s-babisem-jednali-o-budoucnosti-ceskych-velvyslanectvi-40613297",
-      "published_utc": "2026-12-11T07:26:39Z",
-      "collected_at_utc": "2026-12-11T08:59:12Z",
-      "title_raw": "Macinka s Babišem jednali o budoucnosti českých velvyslanectví",
-      "lead_raw": "Ministr zahraničí Petr Macinka (Motoristé) na čtvrteční bilanční schůzce s premiérem Andrejem Babišem (ANO) jednal i o budoucnosti českých velvyslanectví. V některých zemích by se měly zastupitelské úřady zřídit nebo posílit, někde vláda uvažuje o jejich přesunu. Šéf české diplomacie to řekl novinářům před pátečním odletem do Maďarska, kde se zúčastní setkání ministrů zahraničí pěti středoevropských zemí.",
-      "title_en": "Macinka and Babiš discussed the future of Czech embassies",
-      "lead_en": "Foreign Minister Petr Macinka (Motorists) also discussed the future of Czech embassies at Thursday's review meeting with Prime Minister Andrej Babiš (ANO). In some countries, diplomatic missions are expected to be established or strengthened, while in others the government is considering relocating them. The head of Czech diplomacy told reporters this before his Friday departure to Hungary, where he will attend a meeting of foreign ministers from five Central European countries.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 30,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 21,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations",
-          "ambassadors",
-          "embassies",
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "embassies",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
     }
   ],
   "topic": "diplomacy"

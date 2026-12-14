@@ -1,9 +1,253 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-13T07:24:25Z",
-  "count": 12,
+  "updated_at_utc": "2026-12-14T00:40:04Z",
+  "count": 9,
   "articles": [
+    {
+      "id": "08f2a825a44acff50ba9661beb1a19e9525f93f0",
+      "fingerprint": "0da76c47870a9553036be949b1c9f094448a60d3",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-karlovarsky-kraj-uhli-a-biomasa-drzi-v-karlovarskem-kraji-ceny-tepla-pri-zemi-chebsko-doplati-na-drahy-plyn-40613412",
+      "published_utc": "2026-12-13T16:33:16Z",
+      "collected_at_utc": "2026-12-14T00:38:59Z",
+      "title_raw": "Uhlí a biomasa drží v Karlovarském kraji ceny tepla při zemi. Chebsko doplatí na drahý plyn",
+      "lead_raw": "Zatímco na Karlovarsku a Sokolovsku se ceny tepla v příštím roce zvýší jen minimálně, na Chebsku zdraží až o 17 procent. Rozhodující je především palivový mix. Ve Vřesové a Tisové dál spoléhají na uhlí, v Ostrově na biomasu, v Chebu je však dominantním palivem zemní plyn, jehož cena výrazně vzrostla.",
+      "title_en": "Coal and biomass keep heat prices grounded in the Karlovy Vary Region. The Cheb region will suffer from expensive gas",
+      "lead_en": "While heat prices in the Karlovy Vary and Sokolov districts will increase only minimally next year, in the Cheb district they will increase by up to 17 percent. The fuel mix is primarily decisive. In Vřesová and Tisová, they continue to rely on coal; in Ostrov, on biomass; but in Cheb, natural gas is the dominant fuel, with prices rising significantly.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "natural_gas",
+          "coal"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coal",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "7ad7dceac8d809aebef51f4be51f18e8b8e9df29",
+      "fingerprint": "bd8670f863305b28c8493165bed7d24720d146c2",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-eu-chysta-nova-pravidla-pro-energeticke-krize-komise-by-mohla-naridit-snizeni-spotreby-elektriny-40613592",
+      "published_utc": "2026-12-13T13:54:35Z",
+      "collected_at_utc": "2026-12-14T00:38:59Z",
+      "title_raw": "Evropská komise plánuje možnost nařizovat zemím omezení spotřeby elektřiny",
+      "lead_raw": "Evropská komise navrhuje nová pravidla pro řešení krizí v dodávkách elektřiny a plynu. V případě vážné krize by mohla stanovit opatření ke snížení spotřeby elektřiny v konkrétních oblastech EU. Neznamená to však, že by Brusel mohl přímo nařizovat odpojování jednotlivých domácností.",
+      "title_en": "The European Commission plans the possibility to require countries to limit electricity consumption",
+      "lead_en": "The European Commission proposes new rules for resolving crises in electricity and gas supply. In the event of a serious crisis, it could set measures to reduce electricity consumption in specific areas of the EU. However, this does not mean that Brussels can directly order the disconnection of individual households.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:04Z"
+    },
+    {
+      "id": "89a3132acb5bdb385ac7a37b24135fa9a9b05723",
+      "fingerprint": "33a3a1d7174faa51c57f3c523c655c3d5f3d8f35",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kriticka-chvile-pro-kyjev-ruske-drony-s-ai-prolomily-neviditelne-stity.A261213_115327_zahranicni_remy",
+      "published_utc": "2026-12-13T12:13:00Z",
+      "collected_at_utc": "2026-12-14T00:39:01Z",
+      "title_raw": "Kritická chvíle pro Kyjev: Ruské drony s AI prolomily neviditelné štíty",
+      "lead_raw": "Ruský postup na pozemní frontě se prakticky zastavil, nebo se dokonce místy mění v ústup. Hlavní dění války se však právě přesunulo přímo nad hlavy obyvatel Kyjeva. Ruská armáda masivně nasazuje rychlé proudové drony a autonomní systémy, které obcházejí elektronické rušičky a nutí Ukrajinu plýtvat drahými střelami Patriot. Podaří se obraně udržet nebe nad metropolí, nebo se naplní obavy z kritické zimy bez elektřiny a tepla?",
+      "title_en": "Critical moment for Kyiv: Russian AI drones have broken through invisible shields",
+      "lead_en": "The Russian advance on the ground front has practically stopped or is even turning into a retreat in some places. However, the main events of the war have just shifted right over the heads of Kyiv's residents. The Russian army is massively deploying fast jet drones and autonomous systems that bypass electronic jammers and force Ukraine to waste expensive Patriot missiles. Will the defense manage to hold the sky over the metropolis, or will fears of a critical winter without electricity and heat materialize?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "generic_drones"
+        ],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-14T00:39:05Z"
+    },
     {
       "id": "e9e9243fb73abeb88f030b37c74f889b2474ddfa",
       "fingerprint": "9aa3be20cb4c6b75748b0a61a4c358b39bbb5b07",
@@ -484,472 +728,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-12T17:51:09Z"
-    },
-    {
-      "id": "2c349cdb88876cfaa91c46fb1afeae6980be6dd8",
-      "fingerprint": "203000fcf598e755f1e93de055be3d4cd930394c",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/maximalni-cena-nafty-klesne-i-o-vikendu-benzin-naopak-mirne-zdrazi/2912031",
-      "published_utc": "2026-12-11T13:15:00Z",
-      "collected_at_utc": "2026-12-12T02:22:33Z",
-      "title_raw": "Maximální cena nafty klesne i o víkendu, benzin naopak mírně zdraží",
-      "lead_raw": "Praha - Pokles maximální ceny nafty bude pokračovat i o víkendu, oproti dnešku se státem určovaná cena sníží o 22 haléřů na 41,37 koruny za litr. Nejvyšší přípustná cena benzinu naopak opět vzroste, a...",
-      "title_en": "The maximum diesel price will also drop over the weekend, while gasoline will slightly increase in price",
-      "lead_en": "Prague - The drop in the maximum diesel price will continue over the weekend, with the state-set price dropping by 22 haléřů to 41.37 crowns per liter compared to today. On the other hand, the highest allowable price of gasoline will rise again, and...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:23:40Z"
-    },
-    {
-      "id": "21d588f0b95735c495993cabfae0b7b0b2e7d384",
-      "fingerprint": "0800d6b37f937690b504b49bdc37b4ea4178b92a",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/budeme-mit-zajistenou-vyrobu-i-ve-tricatych-letech-rika-havlicek-po-jednani-s_2612111405_elev",
-      "published_utc": "2026-12-11T13:05:00Z",
-      "collected_at_utc": "2026-12-12T02:22:33Z",
-      "title_raw": "Budeme mít zajištěnou výrobu i ve třicátých letech, říká Havlíček po jednání s firmou Hyundai",
-      "lead_raw": "Korejská automobilka Hyundai investuje do roku 2030 v Česku skoro 21 miliard korun do modernizace závodu v Nošovicích. Firma uvedla, že chce v České republice vyrábět elektromobily nové generace. Tématem jednání v Koreji byla také stavba nových bloků jaderné elektrárny Dukovany. Hostem Radiožurnálu byl přímo ze Soulu vicepremiér, ministr průmyslu a obchodu a místopředseda hnutí ANO Karel Havlíček.",
-      "title_en": "We will have production secured even in the 1930s, says Havlíček after talks with Hyundai",
-      "lead_en": "Korean automaker Hyundai is investing nearly 21 billion CZK in the modernization of its Nošovice plant in the Czech Republic by 2030. The company stated that it wants to produce next-generation electric cars in the Czech Republic. The topic of talks in Korea also included the construction of new units of the Dukovany nuclear power plant. The guest of Radiožurnál directly from Seoul was the Deputy Prime Minister, Minister of Industry and Trade, and Deputy Chairman of the ANO movement, Karel Havlíček.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 2,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "nuclear_energy",
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "nuclear_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:23:40Z"
-    },
-    {
-      "id": "9a0df7361a0469d19a1e42f250b8f662832d9745",
-      "fingerprint": "ab67707bbb80133c6d3d792b7cfedbd60684b263",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ceny-ropy-se-propadly-nejnize-od-srpna-brent-ztraci-temer-pet-procent/2914059",
-      "published_utc": "2026-12-11T08:19:00Z",
-      "collected_at_utc": "2026-12-12T02:22:34Z",
-      "title_raw": "Ceny ropy se propadly nejníže od srpna, Brent ztrácí téměř pět procent",
-      "lead_raw": "Londýn - Ceny ropy dnes prudce klesají, sestoupily tak nejníže od srpna. Za poklesem stojí podle analytiků změna vlády v Izraeli a rezoluce americké Sněmovny reprezentantů usilující o konec války s Íránem....",
-      "title_en": "Oil prices have fallen to their lowest level since August, Brent is down nearly five percent",
-      "lead_en": "London - Oil prices are sharply falling today, their lowest since August. According to analysts, the decline is due to a change of government in Israel and a resolution by the U.S. House of Representatives aiming to end the war with Iran....",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:23:40Z"
-    },
-    {
-      "id": "89b0415a0becd5cbb084270d94b67b452566b9bd",
-      "fingerprint": "a0f0c5af55963c2cbacf75408745c038f9febda9",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-ropa-prudce-zlevnuje-40613309",
-      "published_utc": "2026-12-11T08:10:48Z",
-      "collected_at_utc": "2026-12-11T08:59:12Z",
-      "title_raw": "Ropa prudce zlevňuje",
-      "lead_raw": "Ceny ropy v pátek prudce klesají, sestoupily tak na nejnižší úrovně od srpna. Za poklesem stojí změna vlády v Izraeli a rezoluce americké Sněmovny reprezentantů usilující o konec války s Íránem. Cena severomořské ropy Brent krátce po 9:00 SEČ ztrácela téměř pět procent a klesla pod 86 dolarů za barel.",
-      "title_en": "Oil prices are sharply falling",
-      "lead_en": "Oil prices are plummeting on Friday, dropping to their lowest levels since August. The decline is due to a change of government in Israel and a U.S. House of Representatives resolution aiming to end the war with Iran. The price of North Sea Brent crude oil was losing nearly five percent shortly after 9:00 AM CET, falling below 86 dollars per barrel.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "987099acb41dbbc7e68b407ccbc8245160feae11",
-      "fingerprint": "1dff90eccb0fc793489c31dd6a28712e87a04caa",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/krimi-vitr-v-cesku-vyvracel-stromy-40613301",
-      "published_utc": "2026-12-11T07:47:17Z",
-      "collected_at_utc": "2026-12-11T08:59:12Z",
-      "title_raw": "Vítr v Česku vyvracel stromy",
-      "lead_raw": "Českem se v noci přehnal silný vítr, který v nárazech dosahoval až 70 km/h. Výstrahu před větrem a náledím vydal ve čtvrtek Český hydrometeorologický ústav (ČHMÚ) a zdůraznil, že právě v noci na pátek má být situace nejhorší. Hasiči po celé republice kvůli tomu evidují stovky výjezdů k mimořádným událostem. Od elektřiny silný vítr a popadané stromy odstřihly 12,5 tisíce domácností, informoval ČEZ.",
-      "title_en": "Wind uprooted trees in the Czech Republic",
-      "lead_en": "Strong winds swept through the Czech Republic overnight, with gusts reaching up to 70 km/h. The Czech Hydrometeorological Institute (ČHMÚ) issued a warning for wind and ice on Thursday, emphasizing that the situation is expected to be worst on Friday night. Firefighters across the country are recording hundreds of emergency responses because of this. Strong winds and fallen trees cut off 12,500 households from electricity, ČEZ reported.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "energy",
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-11T08:59:16Z"
-    },
-    {
-      "id": "4cea2d63fc1fd18b01743a13f6e660d6b41dd72e",
-      "fingerprint": "5f6efcef29de68dd9ed449c512a714088eaba95c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/kvuli-silnemu-vetru-je-v-jihoceskem-kraji-sedm-tisic-domacnosti-bez-proudu-380394",
-      "published_utc": "2026-12-11T07:30:54Z",
-      "collected_at_utc": "2026-12-12T02:22:34Z",
-      "title_raw": "V Jihočeském a Středočeském kraji byly kvůli větru tisíce domácností bez proudu",
-      "lead_raw": "Zhruba sedm tisíc domácností v Jihočeském kraji bylo v pátek bez dodávek elektřiny. Výpadky způsobily stromy a větve, které v důsledku nočního silného větru spadly do vedení. Energetici postupně přes den všechny poruchy odstranili. Ve středních Čechách bylo v pátek brzy ráno bez elektřiny šest tisíc domácností a odběrných míst, před 18:00 už se jednalo maximálně o jednotlivé domácnosti.",
-      "title_en": "In the South Bohemian and Central Bohemian regions, thousands of households were without power due to the wind",
-      "lead_en": "About seven thousand households in the South Bohemian Region were without electricity supply on Friday. The outages were caused by trees and branches that fell onto power lines due to the strong night wind. Energy workers gradually fixed all the faults during the day. In Central Bohemia, six thousand households and supply points were without electricity early Friday morning; before 6 p.m., it was mostly individual households.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-12T02:23:40Z"
     }
   ],
   "topic": "energy"
