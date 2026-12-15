@@ -1,9 +1,1547 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-14T18:45:18Z",
-  "count": 38,
+  "updated_at_utc": "2026-12-15T15:20:26Z",
+  "count": 47,
   "articles": [
+    {
+      "id": "5dac6f8cd1d156bac8ea009fca036d6e9f3ea9a9",
+      "fingerprint": "ca1ee2268bf4970fd39dbeb84fa21ff6c0b527ab",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-ceskou-ocelarnu-potaji-ovladala-ruska-statni-banka-zjistili-americane-322989",
+      "published_utc": "2026-12-15T15:15:00Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Českou ocelárnu potají ovládala ruská státní banka, zjistili Američané",
+      "lead_raw": "Američtí vyšetřovatelé tvrdí, že ostravské Vítkovice Steel skrytě ovládala sankcionovaná ruská banka VEB. Obžalovali bývalého předsedu dozorčí rady. Ocelárna měla navzdory sankcím získat financování přes miliardu dolarů.",
+      "title_en": "The Czech steelworks was secretly controlled by a Russian state bank, Americans discovered",
+      "lead_en": "American investigators claim that Ostrava-based Vítkovice Steel was covertly controlled by the sanctioned Russian bank VEB. They charged the former chairman of the supervisory board. Despite sanctions, the steelworks allegedly secured financing exceeding one billion dollars.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "fada23e7292fb06e5b924866e25259b9aa4efa94",
+      "fingerprint": "950fba3f8fa83c6d2c990d3b0d4e4c8864aedb1e",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-a-ukrajina-si-v-belorusku-vymenuji-zajatce-pokracovat-budou-ve-stredu-380496",
+      "published_utc": "2026-12-15T14:57:26Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Rusko a Ukrajina si v Bělorusku vyměňují zajatce, pokračovat budou ve středu",
+      "lead_raw": "Rusko a Ukrajina si na území Běloruska vyměňují válečné zajatce. Děje se tak pod záštitou autoritářského běloruského prezidenta Alexandra Lukašenka. V úterý se podle ruského ministerstva obrany výměna týká pěti set osob na každé straně. Pokračovat bude také ve středu a je tak největší výměnou tohoto druhu od začátku ruské invaze na Ukrajinu v únoru 2022.",
+      "title_en": "Russia and Ukraine are exchanging prisoners in Belarus, which will continue on Wednesday",
+      "lead_en": "Russia and Ukraine are exchanging prisoners of war on Belarusian territory. This is happening under the auspices of the authoritarian Belarusian president Alexander Lukashenko. On Tuesday, according to the Russian Ministry of Defense, the exchange involves five hundred people on each side. It will continue on Wednesday and is the largest exchange of its kind since the start of the Russian invasion of Ukraine in February 2022.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 21,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "cdc13b469bec7c05c5eca07527b648cf5882f6c9",
+      "fingerprint": "77a3bffbfd79831b1f81d001b9fdc6508b1bc6af",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-a-ukrajina-si-v-belorusku-vymenuji-zajatce-pokracovat-budou-ve-stredu-323020",
+      "published_utc": "2026-12-15T14:45:40Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Rusko a Ukrajina si v Bělorusku vyměňují zajatce, pokračovat budou ve středu",
+      "lead_raw": "V Bělorusku probíhá největší výměna zajatců mezi Ruskem a Ukrajinou od začátku ruské invaze. Jde zatím o jediný viditelný výsledek listopadového jednání v Abú Zabí, které zprostředkovalo USA.",
+      "title_en": "Russia and Ukraine are exchanging prisoners in Belarus, which will continue on Wednesday",
+      "lead_en": "Belarus is undergoing the largest prisoner exchange between Russia and Ukraine since the start of the Russian invasion. So far, this is the only visible result of the November talks in Abu Dhabi, mediated by the USA.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 21,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "7a6ff76c8d020cb516cfed1f2bddb6426ca7f2a0",
+      "fingerprint": "258f39ff847959ae7d4b806cabe96229bf35bd4e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/vymena-zajatcu-rusko-ukrajina-belorusko-valka-na-ukrajine.A261215_152903_zahranicni_aya",
+      "published_utc": "2026-12-15T14:39:00Z",
+      "collected_at_utc": "2026-12-15T15:19:24Z",
+      "title_raw": "Dosud největší výměna. Ukrajina a Rusko už si v Bělorusku předaly stovky zajatců",
+      "lead_raw": "Rusko a Ukrajina si na území Běloruska vyměňují válečné zajatce. Děje se tak pod záštitou autoritářského běloruského prezidenta Alexandra Lukašenka. Dnes se podle ruského ministerstva obrany výměna týká 500 osob na každé straně. Pokračovat bude také ve středu a je tak největší výměnou tohoto druhu od začátku ruské invaze na Ukrajinu v únoru 2022.",
+      "title_en": "The largest exchange so far. Ukraine and Russia have already handed over hundreds of prisoners in Belarus",
+      "lead_en": "Russia and Ukraine are exchanging prisoners of war on Belarusian territory. This is happening under the auspices of the authoritarian Belarusian president Alexander Lukashenko. Today, according to the Russian Ministry of Defense, the exchange involves 500 people on each side. It will continue on Wednesday and is thus the largest exchange of its kind since the start of the Russian invasion of Ukraine in February 2022.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 21,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "9c20f1a43cef78daeaf109a432151a981e9e6fbd",
+      "fingerprint": "3f376f22a18b2bc30da9dcba3472b074dcdecd1b",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-sabotaze-zesili-ale-na-valku-s-nato-si-rusko-netroufne-ukazal-odtajneny-britsky-spis-40613927",
+      "published_utc": "2026-12-15T14:26:07Z",
+      "collected_at_utc": "2026-12-15T15:19:22Z",
+      "title_raw": "Sabotáže zesílí, ale na válku s NATO si Rusko netroufne, ukázal odtajněný britský spis",
+      "lead_raw": "Rusko „s vysokou mírou pravděpodobnosti“ v příštím roce zintenzivní válku na Ukrajině a „pravděpodobně“ zesílí také kybernetické útoky, sabotážní operace a další údery proti zemím Severoatlantické aliance. Přímou válku s NATO však Moskva téměř jistě nechce. V nově odtajněném společném hodnocení to konstatují britské tajné služby.",
+      "title_en": "Sabotage will intensify, but Russia will not dare to go to war with NATO, revealed a declassified British file",
+      "lead_en": "Russia will \"with a high degree of probability\" intensify the war in Ukraine next year and will \"probably\" also intensify cyberattacks, sabotage operations, and other strikes against NATO countries. However, Moscow almost certainly does not want a direct war with NATO. This is stated by British intelligence services in a newly declassified joint assessment.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "41907922dc8031f8fb112481094c059196301cf2",
+      "fingerprint": "05ceda874f14a6f2b06bc4121144d1b52f78c7a4",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-a-ukrajina-si-v-belorusku-vymenuji-valecne-zajatce-40614016",
+      "published_utc": "2026-12-15T14:04:25Z",
+      "collected_at_utc": "2026-12-15T15:19:22Z",
+      "title_raw": "Rusko a Ukrajina si v Bělorusku vyměňují válečné zajatce",
+      "lead_raw": "Ruská federace a Ukrajina si v Bělorusku vyměňují válečné zajatce. Informovaly o tom v úterý odpoledne agentury. V úterý si obě strany vymění 501 zajatců. Výměna bude pokračovat ve středu.",
+      "title_en": "Russia and Ukraine exchange prisoners of war in Belarus",
+      "lead_en": "The Russian Federation and Ukraine are exchanging prisoners of war in Belarus. This was reported by agencies on Tuesday afternoon. On Tuesday, both sides will exchange 501 prisoners. The exchange will continue on Wednesday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "4ae4286fb1f436308f8affb2ac50903e4d95465a",
+      "fingerprint": "3a45d2810ffe5f9039d81cf84bd83b89d021e78a",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-ato-evakuace-drobem-plesky-cherson-pres-dnepr-ato.A261215_134043_zahranicni_ikul",
+      "published_utc": "2026-12-15T13:48:00Z",
+      "collected_at_utc": "2026-12-15T15:19:24Z",
+      "title_raw": "V Oleškách se skrýval před Rusy. Ukrajinci veterána evakuovali přes Dněpr dronem",
+      "lead_raw": "Ukrajinský válečný veterán Denis se chtěl dostat pryč z Ruskem okupovaných Olešek v Chersonské oblasti na jihu země. Během humanitární mise koncem října se ale neodhodlal odjet kvůli strachu z ruské bezpečnostní prověrky. Z území ho nakonec pomocí dronu evakuovala přes řeku Dněpr ukrajinská armáda.",
+      "title_en": "He was hiding from the Russians in Oleshky. Ukrainians evacuated the veteran via the Dnipro by drone",
+      "lead_en": "Ukrainian war veteran Denis wanted to leave Russian-occupied Oleshki in the Kherson region in the south of the country. However, during a humanitarian mission at the end of October, he did not dare to leave due to fear of the Russian security clearance. He was eventually evacuated by the Ukrainian army via drone across the Dnipro River.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "9967c123e7deede67db1c9307465a47c698af638",
+      "fingerprint": "8f2e68829c531b0972f2ad6260473ebf105dc0ec",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-hamas-zpusobuje-palestincum-utrpeni-aby-na-nem-vydelaval-lici-hlas-z-gazy-40613997",
+      "published_utc": "2026-12-15T13:42:49Z",
+      "collected_at_utc": "2026-12-15T15:19:22Z",
+      "title_raw": "Hamás způsobuje Palestincům utrpení, aby na něm vydělával, líčí hlas z Gazy",
+      "lead_raw": "Teroristické hnutí Hamás vládnoucí v Pásmu Gazy tamním obyvatelům záměrně ztrpčuje život, aby pak z jejich utrpení těžilo. Tak popisuje tamní situaci bývalý muslimský duchovní, který nyní pod podmínkou anonymity přes videohovor mluvil s britským webem Telegraph. Muž přitom Hamás viní i z toho, že záměrně zhoršil následky aktuálních záplav v oblasti. Pásmo Gazy zároveň zůstává terčem pokračujících vzdušných úderů ze strany izraelské armády.",
+      "title_en": "Hamas causes suffering to Palestinians to profit from it, says a voice from Gaza.",
+      "lead_en": "The terrorist movement Hamas, ruling the Gaza Strip, deliberately makes life difficult for the local residents in order to then profit from their suffering. This is how a former Muslim cleric describes the situation there, who now spoke anonymously via video call to the British website Telegraph. The man also blames Hamas for deliberately worsening the consequences of the current floods in the area. At the same time, the Gaza Strip remains the target of ongoing airstrikes by the Israeli army.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "69535d64a518a6b36a05a79517dd2d3a6cd35d9b",
+      "fingerprint": "21f6384be5c3d3686d0e4288efa980be19597949",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-pri-ofenzive-haitskych-sil-proti-gangum-zemrelo-v-prosinci-temer-300-lidi-40613999",
+      "published_utc": "2026-12-15T13:34:54Z",
+      "collected_at_utc": "2026-12-15T15:19:22Z",
+      "title_raw": "Při ofenzivě haitských sil proti gangům zemřelo v prosinci téměř 300 lidí",
+      "lead_raw": "Při rozsáhlé ofenzivě haitských sil proti gangům, které ovládaly město nedaleko Port-au-Prince, zemřelo začátkem prosince téměř 300 lidí. Uvedl to v úterý vysoký komisař OSN pro lidská práva Volker Türk. Zdůraznil, že úřady musí zajistit dodržování mezinárodního práva v oblasti lidských práv.",
+      "title_en": "Nearly 300 people died in December during an offensive by Haitian forces against gangs",
+      "lead_en": "During a large-scale offensive by Haitian forces against gangs controlling the city near Port-au-Prince, nearly 300 people died in early December. This was stated on Tuesday by the UN High Commissioner for Human Rights, Volker Türk. He emphasized that authorities must ensure compliance with international human rights law.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "a103bd13aef03fdf43fb036235d88b1da34a1a9d",
+      "fingerprint": "88baa5b7f15b5583603871cebfb00d08f1ad4e7f",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropsky-parlament-udelil-sacharovovu-cenu-mezinarodnimu-trestnimu-soudu-322995",
+      "published_utc": "2026-12-15T12:07:13Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Evropský parlament udělil Sacharovovu cenu Mezinárodnímu trestnímu soudu",
+      "lead_raw": "Haagský tribunál, který čelí sankcím administrativy amerického prezidenta Donalda Trumpa, převzal ve Štrasburku Sacharovovu cenu za svobodu myšlení. Jeho představitelé vyzvali Evropskou unii k větší podpoře.",
+      "title_en": "The European Parliament awarded the Sakharov Prize to the International Criminal Court",
+      "lead_en": "The Hague Tribunal, facing sanctions from the administration of US President Donald Trump, received the Sakharov Prize for Freedom of Thought in Strasbourg. Its representatives called on the European Union for greater support.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "f6fb19df9ef6eedfd22f51607966ed6d0d590c28",
+      "fingerprint": "8d1edffe2c0bfa04199e9f95e35f4f439490290c",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-historie-cesi-putovali-v-19-stoleti-za-lepsim-zivotem-na-ukrajinu-mnozi-na-to-doplatili-322006",
+      "published_utc": "2026-12-15T12:00:00Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Nezabíjejte mi tatínka. Češi, kteří odešli na Ukrajinu, na to často doplatili",
+      "lead_raw": "Před 160 lety se tisíce českých rodin stěhovaly na Ukrajinu. Krajané tam zažili i mnoho tragických událostí a mnozí se pak vrátili do země svých předků. Dnes u nás žije až půl milionu potomků ukrajinských Čechů.",
+      "title_en": "Don't kill my father. Czechs who left for Ukraine often paid the price for it",
+      "lead_en": "160 years ago, thousands of Czech families moved to Ukraine. Their compatriots there experienced many tragic events, and many later returned to the land of their ancestors. Today, up to half a million descendants of Ukrainian Czechs live in our country.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "2c4c98d95e9d4d33d1011e7a9e51d1d704e14747",
+      "fingerprint": "f539fe191fefe1765fb1faff93d02e06e84802a4",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/srbsko-baric-exploze-sklad-vybusniny-tovarna.A261215_122153_zahranicni_pluh",
+      "published_utc": "2026-12-15T11:58:00Z",
+      "collected_at_utc": "2026-12-15T15:19:24Z",
+      "title_raw": "Blesk či sabotáž, řekl šéf srbské továrny o výbuchu. Vývoz na Ukrajinu popřel",
+      "lead_raw": "Sobotní exploze v továrně na výbušniny Prva Iskra v srbském Bariči, které připravily o život nejméně 14 lidí, mohl způsobit pouze úder blesku nebo sabotáž. Uvedl to ředitel podniku Stanoje Biočanin. Tvrdí také, že továrna nevyvážela žádné výbušniny na Ukrajinu ani do Ruska.",
+      "title_en": "Lightning or sabotage, said the head of the Serbian factory about the explosion. He denied exporting to Ukraine",
+      "lead_en": "Saturday's explosion at the Prva Iskra explosives factory in Barič, Serbia, which claimed at least 14 lives, could only have been caused by lightning strikes or sabotage. This was stated by the company's director, Stanoje Biočanin. He also claims that the factory did not export any explosives to Ukraine or Russia.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "f08539e803d3507055ddab6ce68507b786779139",
+      "fingerprint": "3d80c3d11deced522cc83e3abeed09011004529a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-eu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol-380491",
+      "published_utc": "2026-12-15T11:52:18Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Slovensko porušilo unijní právo při umisťování Romů do speciálních škol",
+      "lead_raw": "Slovensko systematicky a trvale porušovalo právo Evropské unie tím, že umisťovalo nepřiměřený počet romských dětí do speciálních škol nebo do tříd pro děti s mentálním postižením. K tomuto závěru dospěl Soudní dvůr EU, který rozhodoval o žalobě Evropské komise. Ta podle soudu ale neprokázala, že Bratislava porušila unijní právo ohledně segregace romských žáků v oddělených školách nebo třídách v rámci systému běžného vzdělávání.",
+      "title_en": "Slovakia violated EU law by placing Roma in special schools",
+      "lead_en": "Slovakia systematically and persistently violated European Union law by placing an excessive number of Roma children in special schools or classes for children with intellectual disabilities. This conclusion was reached by the Court of Justice of the EU, which ruled on the European Commission's lawsuit. However, according to the court, the Commission did not prove that Bratislava violated EU law regarding the segregation of Roma pupils in separate schools or classes within the mainstream education system.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "2ee8a1f7ecf2221c3e3d52c5dc4bf5b6860ecd72",
+      "fingerprint": "9c9d6d24e84b711c1e4de0ba9952863aae51f2d9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-tesla-ziskala-podporu-statu-eu-pro-schvaleni-systemu-asistovaneho-rizeni-322992",
+      "published_utc": "2026-12-15T11:40:23Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Tesla získala podporu států EU pro schválení systému asistovaného řízení",
+      "lead_raw": "Systém asistovaného řízení automobilky Tesla se přiblížil schválení ve všech zemích Evropské unie. Technologie umožňuje vozům samostatně řídit, zrychlovat a brzdit, řidič však musí nadále sledovat provoz.",
+      "title_en": "Tesla received support from EU countries to approve the assisted driving system",
+      "lead_en": "Tesla's assisted driving system has approached approval in all European Union countries. The technology allows cars to steer, accelerate, and brake independently, but the driver must continue to monitor the traffic.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "38d19143932ca239d37102b977276dae8d9ad735",
+      "fingerprint": "bfff86bf45b91383de0ce3fd34d309046c1ad775",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/tesla-ziskala-podporu-statu-eu-pro-schvaleni-systemu-asistovaneho-rizeni/2915928",
+      "published_utc": "2026-12-15T11:12:00Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Tesla získala podporu států EU pro schválení systému asistovaného řízení",
+      "lead_raw": "Brusel - Systém asistovaného řízení společnosti Tesla získal podporu členských států Evropské unie. Firma tak překonala významnou překážku ve snaze zavést tuto technologii v celé unii a zpřístupnit ji...",
+      "title_en": "Tesla received support from EU countries to approve the assisted driving system",
+      "lead_en": "Brussels - Tesla's assisted driving system has gained support from European Union member states. The company thus overcame a significant obstacle in its effort to introduce this technology throughout the union and make it accessible...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "f6a4ceba2ba4f2ca51070e57fd3005566cade35e",
+      "fingerprint": "286ea94772df3a3daf185bcb34378172df750846",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-srbsko-po-vybuchu-aktivovalo-unijni-mechanismus-civilni-ochrany-uvedla-sefka-ek-322980",
+      "published_utc": "2026-12-15T10:58:18Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Výbuch v srbské továrně mohl způsobit blesk nebo sabotáž, tvrdí její ředitel",
+      "lead_raw": "Příčinu ničivých explozí v srbském městě Barič úřady nadále vyšetřují. Ředitel továrny připouští pouze dvě možnosti, úder blesku a sabotáž. Srbsko mezitím požádalo Evropskou unii o pomoc.",
+      "title_en": "The explosion at the Serbian factory could have been caused by lightning or sabotage, claims its director",
+      "lead_en": "Authorities continue to investigate the cause of the devastating explosions in the Serbian town of Barič. The factory director admits only two possibilities: a lightning strike and sabotage. Meanwhile, Serbia has asked the European Union for assistance.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "eb12ea70535039c3fb8c75b4d46f38353973f888",
+      "fingerprint": "8202f7126e8d40a9c6c183fec1ed03c8f1dc1fad",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-soud-eu-slovensko-porusilo-unijni-pravo-pri-umistovani-romu-do-specialnich-skol-322977",
+      "published_utc": "2026-12-15T10:47:04Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Soud EU: Slovensko porušilo unijní právo při umisťování Romů do speciálních škol",
+      "lead_raw": "Do speciálních škol a tříd pro žáky s mentálním postižením mířil na Slovensku nepřiměřený počet romských dětí. Podle Soudního dvora EU země tímto postupem systematicky porušovala unijní právo.",
+      "title_en": "EU Court: Slovakia violated EU law by placing Roma in special schools",
+      "lead_en": "An excessive number of Roma children in Slovakia were sent to special schools and classes for pupils with intellectual disabilities. According to the EU Court of Justice, the country systematically violated EU law by this procedure.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "33eb593377590c4af466c94c1b0724be055001cf",
+      "fingerprint": "4b627216c93b77049b955367d9ed463148ebc6c6",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/reuters-ukrajina-je-na-fronte-v-nejsilnejsi-pozici-za-posledni-roky-380485",
+      "published_utc": "2026-12-15T08:07:35Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Ukrajina je na frontě v nejsilnější pozici za poslední roky, píše Reuters",
+      "lead_raw": "Ukrajinská armáda vstupuje do zimy v nejsilnější pozici na bojišti za poslední roky, shodují se vojenští analytici a velitelé. Lokální protiofenzivy pomohly zastavit ruské územní zisky navzdory ruským úderům na ukrajinská města. Ve své analýze to uvedla agentura Reuters. Vojenské operace odrážejí sázku Kyjeva na technologie a nové taktické postupy v boji proti početnější ruské armádě. Pro ruského diktátora Vladimira Putina představují další překážku, přestože ruské jednotky pokračují v pomalém postupu směrem k městům v Doněcké oblasti na východě Ukrajiny.",
+      "title_en": "Ukraine is in its strongest position on the front in recent years, Reuters reports",
+      "lead_en": "The Ukrainian army is entering winter in the strongest position on the battlefield in recent years, military analysts and commanders agree. Local counteroffensives have helped halt Russian territorial gains despite Russian strikes on Ukrainian cities. This was reported by Reuters in its analysis. The military operations reflect Kyiv's bet on technology and new tactical approaches in the fight against the larger Russian army. For Russian dictator Vladimir Putin, they represent another obstacle, even though Russian units continue to advance slowly toward cities in the Donetsk region in eastern Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:20:26Z"
+    },
+    {
+      "id": "b5dea3840c0e8c86dfd5e0a18b186e6ed039e144",
+      "fingerprint": "35264cd60f89f60ab91e0bcaa3d850e320338986",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropsti-lidri-vyzvali-putina-k-ukonceni-valky-lavrov-na-spolecne-fotce-chybel-322949",
+      "published_utc": "2026-12-15T07:14:50Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Evropští lídři vyzvali Putina k ukončení války. Lavrov na společné fotce chyběl",
+      "lead_raw": "Evropští lídři na summitu G20 v Miami vyzvali Vladimira Putina k ukončení války na Ukrajině. Donald Trump přitom nadále přisuzuje odpovědnost za ukončení bojů oběma stranám. Sergej Lavrov pak chyběl na společné fotografii.",
+      "title_en": "European leaders called on Putin to end the war. Lavrov was missing from the group photo",
+      "lead_en": "European leaders at the G20 summit in Miami called on Vladimir Putin to end the war in Ukraine. Donald Trump continues to assign responsibility for ending the fighting to both sides. Sergey Lavrov was then absent from the group photo.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:20:26Z"
+    },
+    {
+      "id": "85f72af95d5325df0b73458bb53bbc1d56ac87cf",
+      "fingerprint": "c34e056ffeed2e159dfdbb0d577ded74272f284b",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/kopecny-cesko-bezostysne-blokuje-solidaritu-evropy-ukrajinci-pak-s-nami-nemusi_2612142117_dci",
+      "published_utc": "2026-12-14T20:17:00Z",
+      "collected_at_utc": "2026-12-15T15:19:20Z",
+      "title_raw": "Kopečný: Česko bezostyšně blokuje solidaritu Evropy. Ukrajinci pak s námi nemusí chtít dělat byznys",
+      "lead_raw": "Evropská unie chce Ukrajině příští rok půjčit 45 miliard eur. Česká vláda odmítá za půjčku ručit, má ale zájem o investice v napadené zemi. „Ty dva postoje jsou protichůdné a jeden logicky blokuje druhý. Záleží i na tom, zda s vámi partner chce byznys dělat, což není jen věc technická a obchodní, ale také osobní a emocionální,“ říká v Interview Plus Tomáš Kopečný, zmocněnec Hospodářské komory a bývalý vládní zmocněnec pro rekonstrukci Ukrajiny.",
+      "title_en": "Kopečný: The Czech Republic shamelessly blocks Europe's solidarity. Ukrainians might then not want to do business with us",
+      "lead_en": "The European Union wants to lend Ukraine 45 billion euros next year. The Czech government refuses to guarantee the loan but is interested in investments in the attacked country. \"The two positions are contradictory, and one logically blocks the other. It also depends on whether your partner wants to do business with you, which is not only a technical and commercial matter but also a personal and emotional one,\" says Tomáš Kopečný, plenipotentiary of the Chamber of Commerce and former government plenipotentiary for Ukraine's reconstruction, in Interview Plus.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 4,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy",
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:20:26Z"
+    },
     {
       "id": "01abec51ab94d5946f0af5dc48ffc8463b582bac",
       "fingerprint": "ab9e3994ffdf4068d0a2cdd1e9b954bad2682df4",
@@ -2355,875 +3893,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "b3055d52534ed3455c9ff4ce87548f7fceec6469",
-      "fingerprint": "ef9b794bf154f56cacf069e3247b0705076d2388",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-je-bulharsko-proruske-spis-extremne-rozdelene-rika-balkanista-kouba-322313",
-      "published_utc": "2026-12-13T14:20:00Z",
-      "collected_at_utc": "2026-12-14T00:39:00Z",
-      "title_raw": "Pnutí mezi proruským a západním táborem je v Bulharsku všude, říká balkanista",
-      "lead_raw": "Nová bulharská vláda Rumena Radeva nechce přispívat na vojenskou pomoc Ukrajině.",
-      "title_en": "Tensions between the pro-Russian and Western camps are everywhere in Bulgaria, says a Balkanist.",
-      "lead_en": "The new Bulgarian government of Rumen Radev does not want to contribute to military aid to Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "foreign_aid"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "foreign_aid",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "51be7191dbee80b7b18d0fcea79858365f757a55",
-      "fingerprint": "f5bc34e10619d51780e348685dd1276f4c20197c",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-video-vygenerovane-ai-ukazuje-medvedeva-jak-zastrelil-macrona-a-zelenskeho-rusky-politik-klip-sdilel-40613596",
-      "published_utc": "2026-12-13T13:58:08Z",
-      "collected_at_utc": "2026-12-14T00:38:59Z",
-      "title_raw": "Video vygenerované AI ukazuje Medvěděva, jak zastřelil Macrona a Zelenského. Ruský politik klip sdílel",
-      "lead_raw": "Místopředseda ruské bezpečnostní rady Dmitrij Medvěděv znova vyvolal rozruch, když na svém účtu na síti Telegram sdílel video vygenerované umělou inteligencí, na němž je vidět, jak společně s ruským ministrem zahraničí Sergejem Lavrovem zastřelí francouzského prezidenta Emmanuela Macrona a jeho ukrajinského protějška Volodymyra Zelenského.",
-      "title_en": "AI-generated video shows Medvedev shooting Macron and Zelensky. Russian politician shared the clip",
-      "lead_en": "Deputy Chairman of the Russian Security Council Dmitry Medvedev caused another stir when he shared an AI-generated video on his Telegram account showing him shooting French President Emmanuel Macron and his Ukrainian counterpart Volodymyr Zelensky together with Russian Foreign Minister Sergey Lavrov.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "7ad7dceac8d809aebef51f4be51f18e8b8e9df29",
-      "fingerprint": "bd8670f863305b28c8493165bed7d24720d146c2",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-eu-chysta-nova-pravidla-pro-energeticke-krize-komise-by-mohla-naridit-snizeni-spotreby-elektriny-40613592",
-      "published_utc": "2026-12-13T13:54:35Z",
-      "collected_at_utc": "2026-12-14T00:38:59Z",
-      "title_raw": "Evropská komise plánuje možnost nařizovat zemím omezení spotřeby elektřiny",
-      "lead_raw": "Evropská komise navrhuje nová pravidla pro řešení krizí v dodávkách elektřiny a plynu. V případě vážné krize by mohla stanovit opatření ke snížení spotřeby elektřiny v konkrétních oblastech EU. Neznamená to však, že by Brusel mohl přímo nařizovat odpojování jednotlivých domácností.",
-      "title_en": "The European Commission plans the possibility to require countries to limit electricity consumption",
-      "lead_en": "The European Commission proposes new rules for resolving crises in electricity and gas supply. In the event of a serious crisis, it could set measures to reduce electricity consumption in specific areas of the EU. However, this does not mean that Brussels can directly order the disconnection of individual households.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "2a35c5f85646ce7a13182df6b8eb8a15422fa917",
-      "fingerprint": "70cdeb3eef41bc37b1dccc9b27971a930316305c",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nova-izraelska-vlada-zridi-komisi-pro-vysetreni-selhani-pred-utokem-ze-7-rijna-322815",
-      "published_utc": "2026-12-13T12:47:59Z",
-      "collected_at_utc": "2026-12-14T00:39:00Z",
-      "title_raw": "Nová izraelská vláda zřídí komisi pro vyšetření selhání před útokem ze 7. října",
-      "lead_raw": "Nová izraelská vláda chystá krok, který předchozí kabinet Benjamina Netanjahua odmítal. Zřídí komisi, která bude vyšetřovat selhání státu před útokem teroristů v roce 2023.",
-      "title_en": "The new Israeli government will establish a commission to investigate the failures before the October 7 attack",
-      "lead_en": "The new Israeli government is preparing a step that the previous cabinet of Benjamin Netanyahu rejected. It will establish a commission to investigate the state's failures before the terrorist attack in 2023.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:05Z"
-    },
-    {
-      "id": "89a3132acb5bdb385ac7a37b24135fa9a9b05723",
-      "fingerprint": "33a3a1d7174faa51c57f3c523c655c3d5f3d8f35",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kriticka-chvile-pro-kyjev-ruske-drony-s-ai-prolomily-neviditelne-stity.A261213_115327_zahranicni_remy",
-      "published_utc": "2026-12-13T12:13:00Z",
-      "collected_at_utc": "2026-12-14T00:39:01Z",
-      "title_raw": "Kritická chvíle pro Kyjev: Ruské drony s AI prolomily neviditelné štíty",
-      "lead_raw": "Ruský postup na pozemní frontě se prakticky zastavil, nebo se dokonce místy mění v ústup. Hlavní dění války se však právě přesunulo přímo nad hlavy obyvatel Kyjeva. Ruská armáda masivně nasazuje rychlé proudové drony a autonomní systémy, které obcházejí elektronické rušičky a nutí Ukrajinu plýtvat drahými střelami Patriot. Podaří se obraně udržet nebe nad metropolí, nebo se naplní obavy z kritické zimy bez elektřiny a tepla?",
-      "title_en": "Critical moment for Kyiv: Russian AI drones have broken through invisible shields",
-      "lead_en": "The Russian advance on the ground front has practically stopped or is even turning into a retreat in some places. However, the main events of the war have just shifted right over the heads of Kyiv's residents. The Russian army is massively deploying fast jet drones and autonomous systems that bypass electronic jammers and force Ukraine to waste expensive Patriot missiles. Will the defense manage to hold the sky over the metropolis, or will fears of a critical winter without electricity and heat materialize?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "generic_drones"
-        ],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:05Z"
-    },
-    {
-      "id": "9ba069869cb44f5d697720f2c63393737be5eb5b",
-      "fingerprint": "6a2082aec690ad2cb40a77c28e9dbb257db591d9",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-na-osm-ukrajinskych-oblasti-urady-hlasi-mrtve-a-ranene-380439",
-      "published_utc": "2026-12-13T10:35:00Z",
-      "collected_at_utc": "2026-12-14T00:38:58Z",
-      "title_raw": "Rusko udeřilo na osm ukrajinských oblastí, úřady hlásí mrtvé a raněné",
-      "lead_raw": "Rusko v noci na neděli podniklo údery na osm ukrajinských oblastí. Útoky si vyžádaly nejméně dva mrtvé, dalších 24 lidí utrpělo zranění, informují ukrajinské úřady. Rusko vyslalo 105 útočných dronů, ukrajinské síly zachytily 80 z nich, ovšem 18 jich zasáhlo své cíle, napsal s odvoláním na úřady web Kyiv Independent.",
-      "title_en": "Russia struck eight Ukrainian regions, authorities report dead and injured",
-      "lead_en": "Russia struck eight Ukrainian regions overnight into Sunday. The attacks resulted in at least two deaths and injuries to another 24, Ukrainian authorities report. Russia sent 105 attack drones, Ukrainian forces intercepted 80 of them, but 18 struck their targets, the Kyiv Independent website reported, citing authorities.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 15,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:40:04Z"
-    },
-    {
-      "id": "8918c2fe2b40347689054b46c72c888925a65f46",
-      "fingerprint": "63a60b238d26b1f0da211cf64982c9fecb5cab45",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-za-nekterymi-organizatory-evropskych-protestu-proti-zbrojeni-stoji-rusko-40613568",
-      "published_utc": "2026-12-13T06:24:32Z",
-      "collected_at_utc": "2026-12-13T07:24:20Z",
-      "title_raw": "Za některými organizátory evropských protestů proti zbrojení stojí Rusko",
-      "lead_raw": "Některé skupiny zapojené do listopadových evropských protestů proti zbrojení a povinné vojenské službě mají vazby na osoby a instituce napojené na ruský stát. Vyplývá to ze studie ukrajinského Centra pro obranné reformy, o níž informoval server Kyiv Independent.",
-      "title_en": "Russia stands behind some of the organizers of European protests against armaments",
-      "lead_en": "Some groups involved in the November European protests against armament and compulsory military service have ties to individuals and institutions connected to the Russian state. This is according to a study by the Ukrainian Center for Defense Reforms, reported by the Kyiv Independent website.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "93b09a024578868240130d37177cb65bf5942513",
-      "fingerprint": "a7d55979ee9f41ab1b7d4103db17ff58c381521a",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-se-pres-video-pripoji-k-summitu-g20-v-miami-rekl-trump.A261213_071121_zahranicni_vank",
-      "published_utc": "2026-12-13T06:18:00Z",
-      "collected_at_utc": "2026-12-13T07:24:22Z",
-      "title_raw": "Putin se přes video připojí k summitu G20 v Miami, řekl Trump",
-      "lead_raw": "Ruský prezident Vladimir Putin se příští týden prostřednictvím videopřenosu přes aplikaci Zoom zúčastní summitu G20 v americkém Miami. Americký prezident Donald Trump to v sobotu večer sdělil novinářům na letišti v Palm Beach. Ukrajinského prezidenta Volodymyra Zelenského, který se summitu chtěl zúčastnit, Trump nepozval.",
-      "title_en": "Putin will join the G20 summit in Miami via video, Trump said",
-      "lead_en": "Russian President Vladimir Putin will participate in the G20 summit in Miami, USA, next week via video stream via Zoom. U.S. President Donald Trump announced this to reporters at Palm Beach airport on Saturday evening. Trump did not invite Ukrainian President Volodymyr Zelensky, who wanted to attend the summit.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "705cff6dc708ed4dbd19d5f4c8a5f44d1e7decea",
-      "fingerprint": "ac35aa5f4cd9fb207e0da1caa794fda3faa9c824",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-stit-i-mec-proti-cine-evropa-se-chysta-branit-zemim-ktere-ji-vydiraji-40613137",
-      "published_utc": "2026-12-13T05:21:00Z",
-      "collected_at_utc": "2026-12-13T07:24:20Z",
-      "title_raw": "Štít i meč proti Číně. Evropa se chystá bránit zemím, které ji vydírají",
-      "lead_raw": "Rychlé uzavření evropského trhu pro firmy ze země, která se Unii pokusí vydírat obchodem, má sloužit jako nouzová brzda v obchodních sporech. Mezi dalšími nástroji jsou vyšší cla, dovozní kvóty, přísnější kontrola zahraničních investic nebo vyloučení cizích firem z evropských zakázek. Rozsáhlý balík opatření tento týden představila Evropská komise.",
-      "title_en": "Shield and sword against China. Europe is preparing to defend itself against countries that blackmail it",
-      "lead_en": "The rapid closure of the European market to companies from a country that tries to blackmail the Union through trade is intended to serve as an emergency brake in trade disputes. Other tools include higher tariffs, import quotas, stricter controls on foreign investments, and the exclusion of foreign companies from European contracts. The European Commission presented a comprehensive package of measures this week.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "tariffs",
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "tariffs",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "42a69f36c6456c45305817f5372a83e655bc2321",
-      "fingerprint": "ac12c35e387e7e531ad9b7f53398eca62b56118e",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/dotace-100-milionu-zelena-louka-penam-promlceno-zavazna-metodika_2612130500_tec",
-      "published_utc": "2026-12-13T04:00:00Z",
-      "collected_at_utc": "2026-12-13T07:24:17Z",
-      "title_raw": "Promlčení 100milionové dotace pro Penam? Úřad měl dle metodiky jednat do půl roku od zjištění problému",
-      "lead_raw": "Úředníci, kteří řešili vymáhání 100milionové dotace na inovativní linku na toastový chléb Penam, se měli řídit závaznou metodikou. I když nesouhlasili s tím, že podle Evropské komise neměla na dotaci vůbec nárok, měli podle ní jednat, a to do 6 měsíců. Prodloužit tuto lhůtu mohli „pouze ve výjimečných a řádně odůvodněných případech“. Jenže oni nechali vymáhání „promlčet“.",
-      "title_en": "Statute of limitations for the 100 million subsidy for Penam? According to the methodology, the office should have acted within six months of discovering the problem",
-      "lead_en": "Officials handling the enforcement of the 100 million subsidy for the innovative Penam toast bread line were supposed to follow a binding methodology. Although they disagreed with the fact that, according to the European Commission, she was not entitled to the subsidy at all, they were supposed to act within 6 months. They could only extend this deadline \"in exceptional and duly justified cases.\" However, they allowed the enforcement to \"expire.\"",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
-    },
-    {
-      "id": "a3cfe8048d9af6dcdcdc77edd4900468ee879b37",
-      "fingerprint": "da0b8a78f32c5dd5e88f1143349a794e659072e5",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-napjaty-hovor-jedte-jednat-do-moskvy-vyzval-trump-zelenskeho-322792",
-      "published_utc": "2026-12-12T18:54:17Z",
-      "collected_at_utc": "2026-12-13T07:24:21Z",
-      "title_raw": "Napjatý hovor. Jeďte jednat do Moskvy, vyzval Trump Zelenského",
-      "lead_raw": "Při telefonním hovoru vyzval Donald Trump Volodymyra Zelenského, aby odjel do Moskvy a sjednal s Vladimirem Putinem mír, přičemž zpochybňoval ochotu Ukrajiny vyjednávat a na svého ukrajinského protějška měl zvyšovat hlas.",
-      "title_en": "Tense call. Go negotiate in Moscow, Trump urged Zelensky",
-      "lead_en": "During a phone call, Donald Trump called on Volodymyr Zelensky to go to Moscow and negotiate peace with Vladimir Putin, questioning Ukraine's willingness to negotiate and raising his voice at his Ukrainian counterpart.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
     }
   ],
   "topic": "foreign_affairs"

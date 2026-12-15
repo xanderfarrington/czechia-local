@@ -1,9 +1,469 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-14T18:45:18Z",
-  "count": 7,
+  "updated_at_utc": "2026-12-15T15:20:26Z",
+  "count": 9,
   "articles": [
+    {
+      "id": "4b5b4b4451f91596ff3099120e5207d3eb9d50ac",
+      "fingerprint": "88f8028c675da6d50d5cc3acd128b8adcc9cbec7",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-babisuv-prvni-rok-ekonomika-zpomalila-zadluzovani-nabira-na-tempu-40612768",
+      "published_utc": "2026-12-15T14:37:55Z",
+      "collected_at_utc": "2026-12-15T15:19:22Z",
+      "title_raw": "Babišův první rok: Ekonomika zpomalila, zadlužování nabírá na tempu",
+      "lead_raw": "Konec drahoty sliboval před loňskými volbami Andrej Babiš (ANO). Po roce jeho vlády ceny skutečně rostou jen mírně, i proto, že stát za lidi platí část účtů za elektřinu. Úlevu od drahých energií pro firmy i domácnosti ale vláda financuje z rostoucího schodku státního rozpočtu. Ekonomika navíc zpomalila a státní dluh se letos přiblížil čtyřem bilionům korun.",
+      "title_en": "Babiš's first year: The economy has slowed, indebtedness is accelerating",
+      "lead_en": "Andrej Babiš (ANO) promised an end to high prices before last year's elections. After a year in his government, prices have indeed risen only slightly, partly because the state pays part of the electricity bills for people. However, the government finances the relief from expensive energy for companies and households from the growing state budget deficit. Moreover, the economy has slowed down, and the national debt this year has approached four trillion crowns.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 16,
+        "domestic_politics": 25,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [
+          "government_budget",
+          "government_debt",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "political_parties",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "government_debt",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:25Z"
+    },
+    {
+      "id": "8812ba4f2eec78d8220adbe0635d7dbfd138707a",
+      "fingerprint": "255f08532ce414f04bd1d3dc8a5e6c1578bdf830",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-ve-stredu-opet-klesnou-benzin-se-priblizi-39-kcl/2915416",
+      "published_utc": "2026-12-15T13:15:00Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Cenové stropy na paliva ve středu opět klesnou, benzin se přiblíží 39 Kč/l",
+      "lead_raw": "Praha - Cenové stropy na pohonné hmoty ve středu opět klesnou. Maximální cena nafty se sníží o 36 haléřů na 40,62 koruny za litr. Litr benzinu pak řidiči natankují nejvýše za 39,13 koruny, tedy o 23 haléřů...",
+      "title_en": "Fuel price caps will fall again on Wednesday, gasoline will approach 39 CZK/l",
+      "lead_en": "Prague - Fuel price caps will be lowered again on Wednesday. The maximum diesel price will decrease by 36 haléřů to 40.62 crowns per liter. Drivers will fill up a liter of gasoline for a maximum of 39.13 crowns, which is 23 haléřů more...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "28ef2fe609769bf8d2d808d3c505a3cc7a003d9d",
+      "fingerprint": "faa7d3fe254517f59f38b87f265f0e59d6f5ff82",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-cesko-po-kyberutoku-kdo-dalsi-je-v-ohrozeni-sef-svazu-prumyslu-odpovida-322965",
+      "published_utc": "2026-12-15T12:06:01Z",
+      "collected_at_utc": "2026-12-15T15:19:23Z",
+      "title_raw": "Premiér mě za má slova peskoval, snad nás kroky vlády nepoškodí, říká Rafaj",
+      "lead_raw": "Vláda schválila další opatření na podporu průmyslu. Na kompenzace za drahou elektřinu pro energeticky náročné firmy stát vydá několik miliard korun. Potřebují tuzemské podniky pomoc a jak je na tom průmysl po roce Babišovy vlády?",
+      "title_en": "The Prime Minister scolded me for my words; hopefully, the government's actions won't harm us, says Rafaj",
+      "lead_en": "The government approved further measures to support industry. The state will spend several billion crowns on compensation for expensive electricity for energy-intensive companies. Do domestic companies need help, and how is industry doing after a year of Babiš's government?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "government",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "dff5a7c4f94c159a08a9fa43944608d55505a6ae",
+      "fingerprint": "4d358758d711a19767618e28aac26d30900ef783",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/svaz-teplarenstvi-v-cr-bude-potrebovat-investice-za-desitky-miliardy-korun/2915912",
+      "published_utc": "2026-12-15T10:55:00Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Svaz: Teplárenství v ČR bude potřebovat investice za desítky miliardy korun",
+      "lead_raw": "Praha - České teplárenství bude v příštích letech potřebovat investice za vysoké desítky miliard korun. Například ČEZ plánuje do roku 2030 investovat do teplárenství 80 miliard, miliardy korun budou investovat...",
+      "title_en": "Union: Heating in the Czech Republic will need investments worth tens of billions of crowns",
+      "lead_en": "Prague - The Czech heating industry will need investments amounting to tens of billions of crowns in the coming years. For example, ČEZ plans to invest 80 billion in the district heating sector by 2030, billions of crowns will be invested by...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "district_heating"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "district_heating",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:19:26Z"
+    },
+    {
+      "id": "4f59d8b6700f62bd34746a42522d8340303ee947",
+      "fingerprint": "d0244545b3bbd5fcac5d903418f791ff27324dfd",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/ustecky-kraj-omezil-vystavbu-vetrnych-elektraren-v-krusnych-horach-380479",
+      "published_utc": "2026-12-15T08:12:32Z",
+      "collected_at_utc": "2026-12-15T15:19:21Z",
+      "title_raw": "Ústecký kraj omezil výstavbu větrných elektráren v Krušných horách",
+      "lead_raw": "Zastupitelstvo Ústeckého kraje schválilo nová pravidla pro výstavbu větrných elektráren v Krušných horách. Předchozí regulaci zrušil v roce 2023 Nejvyšší správní soud (NSS). V některých částech hor bude nově stavba větrníků velmi obtížná, jinde úplně vyloučená. Ministerstvo pro místní rozvoj (MMR) v kraji navrhlo dvě akcelerační zóny, kde by se větrné elektrárny mohly povolovat jednodušeji a rychleji. S tím ale nesouhlasí obyvatelé dotčených obcí.",
+      "title_en": "The Ústí Region has limited the construction of wind farms in the Ore Mountains",
+      "lead_en": "The Ústí Region Assembly has approved new rules for the construction of wind turbines in the Ore Mountains. The previous regulation was annulled in 2023 by the Supreme Administrative Court (NSS). In some parts of the mountains, building wind turbines will now be very difficult, while elsewhere it will be completely excluded. The Ministry of Regional Development (MMR) has proposed two acceleration zones in the region where wind turbines could be approved more simply and quickly. However, residents of the affected municipalities disagree with this.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity",
+          "wind_energy"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "wind_energy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-15T15:20:26Z"
+    },
     {
       "id": "09818c1e512dfa1d4cf56379cba553d6316ca282",
       "fingerprint": "c9707093149141919a801f4cc365116e3cd028c7",
@@ -334,252 +794,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "7ad7dceac8d809aebef51f4be51f18e8b8e9df29",
-      "fingerprint": "bd8670f863305b28c8493165bed7d24720d146c2",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-eu-chysta-nova-pravidla-pro-energeticke-krize-komise-by-mohla-naridit-snizeni-spotreby-elektriny-40613592",
-      "published_utc": "2026-12-13T13:54:35Z",
-      "collected_at_utc": "2026-12-14T00:38:59Z",
-      "title_raw": "Evropská komise plánuje možnost nařizovat zemím omezení spotřeby elektřiny",
-      "lead_raw": "Evropská komise navrhuje nová pravidla pro řešení krizí v dodávkách elektřiny a plynu. V případě vážné krize by mohla stanovit opatření ke snížení spotřeby elektřiny v konkrétních oblastech EU. Neznamená to však, že by Brusel mohl přímo nařizovat odpojování jednotlivých domácností.",
-      "title_en": "The European Commission plans the possibility to require countries to limit electricity consumption",
-      "lead_en": "The European Commission proposes new rules for resolving crises in electricity and gas supply. In the event of a serious crisis, it could set measures to reduce electricity consumption in specific areas of the EU. However, this does not mean that Brussels can directly order the disconnection of individual households.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "89a3132acb5bdb385ac7a37b24135fa9a9b05723",
-      "fingerprint": "33a3a1d7174faa51c57f3c523c655c3d5f3d8f35",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kriticka-chvile-pro-kyjev-ruske-drony-s-ai-prolomily-neviditelne-stity.A261213_115327_zahranicni_remy",
-      "published_utc": "2026-12-13T12:13:00Z",
-      "collected_at_utc": "2026-12-14T00:39:01Z",
-      "title_raw": "Kritická chvíle pro Kyjev: Ruské drony s AI prolomily neviditelné štíty",
-      "lead_raw": "Ruský postup na pozemní frontě se prakticky zastavil, nebo se dokonce místy mění v ústup. Hlavní dění války se však právě přesunulo přímo nad hlavy obyvatel Kyjeva. Ruská armáda masivně nasazuje rychlé proudové drony a autonomní systémy, které obcházejí elektronické rušičky a nutí Ukrajinu plýtvat drahými střelami Patriot. Podaří se obraně udržet nebe nad metropolí, nebo se naplní obavy z kritické zimy bez elektřiny a tepla?",
-      "title_en": "Critical moment for Kyiv: Russian AI drones have broken through invisible shields",
-      "lead_en": "The Russian advance on the ground front has practically stopped or is even turning into a retreat in some places. However, the main events of the war have just shifted right over the heads of Kyiv's residents. The Russian army is massively deploying fast jet drones and autonomous systems that bypass electronic jammers and force Ukraine to waste expensive Patriot missiles. Will the defense manage to hold the sky over the metropolis, or will fears of a critical winter without electricity and heat materialize?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "generic_drones"
-        ],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:05Z"
-    },
-    {
-      "id": "e9e9243fb73abeb88f030b37c74f889b2474ddfa",
-      "fingerprint": "9aa3be20cb4c6b75748b0a61a4c358b39bbb5b07",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/drahe-energie-draha-ropa-evropa-ztraci-dech-a-cesko-to-pociti-varuje-ekonom.A261210_991359_ekonomika_bury",
-      "published_utc": "2026-12-12T23:00:00Z",
-      "collected_at_utc": "2026-12-13T07:24:22Z",
-      "title_raw": "Evropský průmysl upadá, dopady zelené ideologie jsou vidět už i jinde, říká ekonom",
-      "lead_raw": "Pohonné hmoty, jejichž ceny vystřelily letos kvůli válce Američanů s Íránem prudce vzhůru a česká vláda už je nyní reguluje, v dohledné době asi nezlevní. I tuzemští dodavatelé plynu a elektřiny teď ohlašují zdražování, stejně jako jdou nahoru ceny hypoték a brzy prý začnou zdražovat i potraviny. Hlavní ekonom Trinity Bank Lukáš Kovanda hovoří o tom, co nás nejspíš čeká v následujících měsících.",
-      "title_en": "European industry is declining, and the impacts of green ideology are already visible elsewhere, says economist",
-      "lead_en": "Fuel prices, whose prices shot sharply this year due to the US-Iran war and which the Czech government is now regulating, are unlikely to become cheaper anytime soon. Domestic gas and electricity suppliers are now announcing price increases, as are mortgage prices, and food prices are reportedly about to rise soon. Trinity Bank's chief economist Lukáš Kovanda talks about what most likely awaits us in the coming months.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-13T07:24:24Z"
     }
   ],
   "topic": "energy"
