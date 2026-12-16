@@ -1,9 +1,466 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-15T15:20:26Z",
-  "count": 20,
+  "updated_at_utc": "2026-12-16T08:24:41Z",
+  "count": 22,
   "articles": [
+    {
+      "id": "2a7c33bfc7f7522bf247edac728c16ceaa0f2042",
+      "fingerprint": "85f5387dcf2a8b415b77dfa528ba6a4e0e1c524e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/magaziny/koktejl/co-vam-prinese-kdyz-se-u-darovani-krevni-plazmy-vzdate-financni-nahrady.A261214_200321_koktejl_flip",
+      "published_utc": "2026-12-16T05:00:00Z",
+      "collected_at_utc": "2026-12-16T08:24:38Z",
+      "title_raw": "Co vám přinese, když se u darování krevní plazmy vzdáte finanční náhrady",
+      "lead_raw": "Za každý odběr plazmy v soukromém dárcovském centru vám náleží finanční náhrada. Brát si ji ale nemusíte. Bezpříspěvkoví dárci místo peněz sbírají odběry pro ocenění Českého červeného kříže, uplatňují si daňový odpočet a mají jisté placené volno.",
+      "title_en": "What it will bring you if you waive the financial compensation for blood plasma donation",
+      "lead_en": "For every plasma donation at a private donation center, you are entitled to financial compensation. However, you are not required to take it. Non-contributory donors collect donations for the Czech Red Cross award instead of money, claim a tax deduction, and have guaranteed paid time off.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T08:24:40Z"
+    },
+    {
+      "id": "2fdb4bb74a4612d7ecd61941ac20d8628194c612",
+      "fingerprint": "11c4a8cacafbeaa75ad2d9aeb2b08b995689901b",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/senat-bude-schvalovat-zmeny-v-penzich-a-zvyseni-poplatku-za-podzemni-vodu/2916277",
+      "published_utc": "2026-12-15T23:05:00Z",
+      "collected_at_utc": "2026-12-16T08:24:32Z",
+      "title_raw": "Senát bude schvalovat změny v penzích a zvýšení poplatku za podzemní vodu",
+      "lead_raw": "Praha - Jednorázový příspěvek 2000 korun ke starobním penzím nebo zvýšení poplatku za odběr podzemní vody bude dnes schvalovat Senát. Projednat má také návrh na zavedení mimořádné daně z příjmů pro rafinerie....",
+      "title_en": "The Senate will approve changes to pensions and increase the groundwater fee",
+      "lead_en": "Prague - The Senate will approve a one-time contribution of 2000 crowns to old-age pensions or an increase in the fee for groundwater withdrawal today. It is also set to discuss a proposal to introduce an extraordinary income tax for refineries....",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 8,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "refining"
+        ],
+        "economy": [
+          "taxation",
+          "currency"
+        ],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T08:24:41Z"
+    },
+    {
+      "id": "6c8cf178f3b463fbba60fab2ebd1d247c64183b7",
+      "fingerprint": "bf6bbfb54607189e4f926263952a0c6b35476bef",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/irak-prodava-ropu-se-slevou-obchodnici-na-tom-vydelavaji-miliony-dolaru.A261215_092407_eko-zahranicni_ven",
+      "published_utc": "2026-12-15T19:00:00Z",
+      "collected_at_utc": "2026-12-16T08:24:38Z",
+      "title_raw": "Irák prodává ropu se slevou. Obchodníci na tom vydělávají miliony dolarů",
+      "lead_raw": "Válka s Íránem ochromila vývoz irácké ropy přes Hormuzský průliv a přivedla zemi na pokraj vážné hospodářské krize. Bagdád proto začal nabízet mimořádné slevy odběratelům ochotným riskovat plavbu nebezpečnou oblastí. Pro obchodníky s ropou se z toho stal mimořádně výnosný byznys, na jedné zásilce mohou vydělat i desítky milionů dolarů.",
+      "title_en": "Iraq sells oil at a discount. Traders make millions of dollars from it",
+      "lead_en": "The war with Iran paralyzed Iraqi oil exports across the Strait of Hormuz and brought the country to the brink of a serious economic crisis. Baghdad therefore began offering extraordinary discounts to buyers willing to risk sailing through dangerous areas. For oil traders, this became an exceptionally profitable business, earning tens of millions of dollars on a single shipment.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil"
+        ],
+        "economy": [
+          "imports_exports",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T08:24:41Z"
+    },
+    {
+      "id": "5383d5d0b0f2d2a6d3c50be9b581ac9d96296466",
+      "fingerprint": "197a2c1b80b7bc6d4007113b61f6c561d408f070",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/pavel-podepise-statni-rozpocet-tento-tyden-stale-ho-povazuje-za-problematicky/2916188",
+      "published_utc": "2026-12-15T18:02:00Z",
+      "collected_at_utc": "2026-12-16T08:24:32Z",
+      "title_raw": "Pavel podepíše státní rozpočet tento týden, stále ho považuje za problematický",
+      "lead_raw": "Praha - Prezident Petr Pavel předpokládá, že podepíše státní rozpočet na příští rok do konce tohoto týdne. Stále ho ale kvůli vysokému schodku považuje za problematický. Řekl to dnes v pořadu Press klub...",
+      "title_en": "Pavel will sign the state budget this week, still considers it problematic",
+      "lead_en": "Prague - President Petr Pavel expects to sign the state budget for next year by the end of this week. However, he still considers it problematic due to the high deficit. He said this today on the Press Club program...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 2,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T08:24:41Z"
+    },
+    {
+      "id": "7cecb8c4d1687889c4915bdca1deed580c403052",
+      "fingerprint": "673928c78c3ca91c2dcb03b312544b616caab430",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-oslabila-prispelo-k-tomu-zlevneni-akcii-cez-a-erste/2916148",
+      "published_utc": "2026-12-15T16:21:00Z",
+      "collected_at_utc": "2026-12-16T08:24:33Z",
+      "title_raw": "Pražská burza oslabila, přispělo k tomu zlevnění akcií ČEZ a Erste",
+      "lead_raw": "Praha - Pražská burza dnes oslabila. Index PX klesl o 0,61 procenta na 2538,15 bodu. Přispělo k tomu především zlevnění akcií energetické firmy ČEZ a bankovní skupiny Erste. Ztráty, nebo stagnaci ceny...",
+      "title_en": "The Prague Stock Exchange weakened, contributed to by the decline in ČEZ and Erste shares",
+      "lead_en": "Prague - The Prague Stock Exchange weakened today. The PX index fell by 0.61 percent to 2538.15 points. This was mainly driven by the decline in shares of the energy company ČEZ and the banking group Erste. Losses or price stagnation...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "capital_markets"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "capital_markets",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T08:24:41Z"
+    },
+    {
+      "id": "cc6c913a53856b3a28d3112ebe71e796cfb92289",
+      "fingerprint": "0ed5f4d86413e7532b17ba3b445b7b86b59dcf3b",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/mira-nezamestnanosti-absolventu-ss-a-vos-se-zvysuje/2916123",
+      "published_utc": "2026-12-15T15:46:00Z",
+      "collected_at_utc": "2026-12-16T08:24:32Z",
+      "title_raw": "Míra nezaměstnanosti absolventů SŠ a VOŠ se zvyšuje",
+      "lead_raw": "Praha - Míra nezaměstnanosti absolventů středních a vyšších odborných škol se v posledních letech zhoršuje, vyplývá z dat Národního pedagogického institutu (NPI). V letech 2023 a 2024 česká ekonomika...",
+      "title_en": "The unemployment rate among secondary and higher vocational school graduates is rising",
+      "lead_en": "Prague - The unemployment rate among graduates of secondary and higher vocational schools has been worsening in recent years, according to data from the National Pedagogical Institute (NPI). In 2023 and 2024, the Czech economy...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "unemployment"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T08:24:41Z"
+    },
     {
       "id": "4b5b4b4451f91596ff3099120e5207d3eb9d50ac",
       "fingerprint": "88f8028c675da6d50d5cc3acd128b8adcc9cbec7",
@@ -1419,403 +1876,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-14T18:44:18Z"
-    },
-    {
-      "id": "3558c7e5e14de1b4f710fb29b18643253ef39c1a",
-      "fingerprint": "b99b7c49175d2787fb0dc19bbaa2c194adb0e3e9",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/banky-v-listopadu-poskytly-hypoteky-za-36-miliard-korun-o-tri-procenta-mene-nez_2612140636_lhv",
-      "published_utc": "2026-12-14T05:36:00Z",
-      "collected_at_utc": "2026-12-14T18:44:10Z",
-      "title_raw": "Banky v listopadu poskytly hypotéky za 36 miliard korun, o tři procenta méně než v říjnu",
-      "lead_raw": "Banky a stavební spořitelny poskytly v listopadu hypoteční úvěry za 36 miliard korun, což bylo o tři procenta méně než v říjnu. Ve srovnání s loňským listopadem jde rovněž o pokles o tři procenta. Nové úvěry bez refinancování meziměsíčně klesly o osm procent na 26,3 miliardy korun. Úrokové sazby v průměru vzrostly na 5,42 procenta z říjnových 5,24 procenta. Vyplývá to ze statistik České bankovní asociace Hypomonitor.",
-      "title_en": "Banks granted mortgages worth 36 billion crowns in November, three percent less than in October",
-      "lead_en": "Banks and building societies granted mortgage loans totaling 36 billion CZK in November, which was three percent less than in October. Compared to last November, this is also a decrease of three percent. New loans without refinancing fell by eight percent month-on-month to 26.3 billion CZK. Interest rates on average rose to 5.42 percent from 5.24 percent in October. This is according to statistics from the Czech Banking Association Hypomonitor.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "interest_rates",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "interest_rates",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T18:45:18Z"
-    },
-    {
-      "id": "6440be8bca19b001f66395c7073e36caf58dc73b",
-      "fingerprint": "2d502941e5a2ff3fc3aa7eac98ef2657e1473bfb",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/putin-chce-zmenit-zakon-a-udrzet-si-velmi-cennou-sefku-centralni-banky-380395",
-      "published_utc": "2026-12-14T05:00:00Z",
-      "collected_at_utc": "2026-12-14T18:44:11Z",
-      "title_raw": "Putin chce změnit zákon a udržet si „velmi cennou“ šéfku centrální banky",
-      "lead_raw": "Předsedkyni ruské centrální banky Elviře Nabiullinové v létě skončí její třetí a podle zákona poslední funkční období. Reuters ale píše, že se chystá novelizace zákona, která by jí umožnila na postu pokračovat. Nabiullinová se u šéfa Kremlu Vladimira Putina těší velké oblibě, chválena je také za to, jak zvládá ekonomickou situaci v podmínkách ruské agrese proti Ukrajině a s ní spojených sankcí. Z řad konzervativních kruhů však zní kritika.",
-      "title_en": "Putin wants to change the law and keep the \"very valuable\" head of the central bank",
-      "lead_en": "The chairwoman of the Russian central bank, Elvira Nabiullina, will end her third and legally final term this summer. However, Reuters writes that an amendment to the law is being prepared to allow her to continue in the position. Nabiullina is very popular with Kremlin chief Vladimir Putin and is also praised for how she is handling the economic situation amid Russian aggression against Ukraine and the related sanctions. However, there is criticism from conservative circles.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 18,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "central_banking"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T18:45:18Z"
-    },
-    {
-      "id": "ca53b056dc077382b77fd4c50dfd463decd4a725",
-      "fingerprint": "c3dbfc018e5efe3e9dca9efe0a2e931062218381",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pospisil-vytyka-vlade-posouvani-dulezitych-projektu-v-obrane-gregor-argumentuje-vydaji-nad-dve-380448",
-      "published_utc": "2026-12-13T18:32:36Z",
-      "collected_at_utc": "2026-12-14T00:38:58Z",
-      "title_raw": "Pospíšil vytýká vládě posouvání důležitých projektů v obraně. Gregor argumentuje výdaji nad dvě procenta HDP",
-      "lead_raw": "„Jsme první vládou v historii České republiky, která dala výdaje na obranu nad dvě procenta HDP,“ uvedl v Duelu ČT24 místopředseda poslaneckého klubu Motoristů Matěj Gregor. Podle opozičního poslance a místopředsedy TOP 09 Jiřího Pospíšila vláda nebere dostatečně vážně bezpečnostní hrozby. Je to podle něj vidět v koncepci armády, kterou kabinet schválil. Všechny důležité projekty se dle něj posouvají „až za čtyři roky“. V debatě se věnovali také státnímu rozpočtu, hodnocení uplynulého roku vlády Andreje Babiše (ANO) či pozici ministra obrany Jaromíra Zůny (za SPD). Gregor s odkazem na činnost Zůny v čele resortu vyzdvihl meziroční nárůst vojáků v armádě, Pospíšil naopak apeloval na výměnu ministra. Pořadem provázel Petr Obrovský.",
-      "title_en": "Pospíšil criticizes the government for postponing important defense projects. Gregor argues that expenditures exceed two percent of GDP",
-      "lead_en": "\"We are the first government in the history of the Czech Republic to have allocated defense spending above two percent of GDP,\" said Matěj Gregor, vice-chairman of the Motorists' parliamentary club, on ČT24's Duel. According to opposition MP and TOP 09 vice-chairman Jiří Pospíšil, the government is not taking security threats seriously enough. This is evident in the army concept approved by the cabinet. All important projects are postponed \"only in four years.\" The debate also addressed the state budget, the assessment of Andrej Babiš's (ANO) government's past year, and the position of Defense Minister Jaromír Zůna (for SPD). Gregor, referring to Zůna's activities as head of the ministry, highlighted the year-on-year increase in soldiers in the army, while Pospíšil, on the other hand, appealed for a ministerial change. The show was hosted by Petr Obrovský.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 17,
-        "domestic_politics": 26,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "defense_spending",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics",
-          "government_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:04Z"
-    },
-    {
-      "id": "8d7e63c2b23d2d830029771f4539ed35916ed714",
-      "fingerprint": "e0cc5c44fe459aab1f4684bbac0f702e3790bdcf",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-zbrojni-prumysl-zaziva-rekordni-vlnu-nakupu-firem-investuji-i-cesti-hraci-322810",
-      "published_utc": "2026-12-13T15:20:51Z",
-      "collected_at_utc": "2026-12-14T00:39:00Z",
-      "title_raw": "Zbrojní průmysl zažívá rekordní vlnu nákupů firem, investují i čeští hráči",
-      "lead_raw": "Světový zbrojní průmysl zažívá rekordní vlnu akvizic. Hodnota oznámených transakcí letos dosáhla 74,4 miliardy dolarů, téměř dvojnásobku loňska. Do nákupů nových technologií investuje také tuzemská Czechoslovak Group.",
-      "title_en": "The arms industry is experiencing a record wave of company acquisitions, with Czech players also investing",
-      "lead_en": "The global arms industry is experiencing a record wave of acquisitions. The value of announced transactions this year reached 74.4 billion dollars, nearly double last year. The domestic Czechoslovak Group is also investing in the purchase of new technologies.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "mergers_acquisitions",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "mergers_acquisitions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T00:39:04Z"
     }
   ],
   "topic": "economy"
