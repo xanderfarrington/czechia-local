@@ -1,9 +1,679 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-16T08:24:41Z",
-  "count": 15,
+  "updated_at_utc": "2026-12-16T19:21:59Z",
+  "count": 19,
   "articles": [
+    {
+      "id": "ed416547f12c94eeded1d2c8452e869d1db52370",
+      "fingerprint": "8b937955697aa70e5fc632efb54942ca336563c4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-senat-vratil-snemovne-dan-pro-rafinerie-chce-zmenit-jeji-vypocet-323149",
+      "published_utc": "2026-12-16T18:21:11Z",
+      "collected_at_utc": "2026-12-16T19:20:54Z",
+      "title_raw": "Senát vrátil Sněmovně daň pro rafinerie. Chce změnit její výpočet",
+      "lead_raw": "Senát vrátil novelu o mimořádné dani pro rafinerie do Sněmovny. Horní komora navrhla změnit výpočet daně a zavést nezdanitelné pásmo, což by odvod zmírnilo. Ministryně financí Alena Schillerová úpravy odmítla.",
+      "title_en": "The Senate returned the tax for refineries to the Chamber of Deputies. It wants to change its calculation",
+      "lead_en": "The Senate returned the amendment on the extraordinary tax for refineries to the Chamber of Deputies. The upper chamber proposed changing the tax calculation and introducing a tax-free band, which would ease the levy. Finance Minister Alena Schillerová rejected the amendments.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 6,
+        "domestic_politics": 11,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "refining"
+        ],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:20:58Z"
+    },
+    {
+      "id": "118815afd0a9c50af658f49253c91d67101e5653",
+      "fingerprint": "aecbdfa9757fcb7e430d8d8f2f92d803226422e2",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/senate-seeks-changes-windfall-tax-oil-refineries-8905495",
+      "published_utc": "2026-12-16T18:07:00Z",
+      "collected_at_utc": "2026-12-16T19:20:57Z",
+      "title_raw": "Senate seeks changes to windfall tax on oil refineries",
+      "lead_raw": "Senate seeks changes to windfall tax on oil refineries",
+      "title_en": "Senate seeks changes to windfall tax on oil refineries",
+      "lead_en": "Senate seeks changes to windfall tax on oil refineries",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    },
+    {
+      "id": "ef6e51f182a6661844826a7b8daadd24da5dec53",
+      "fingerprint": "e1d0530136c77997376568e79018b1978b371636",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-senat-odmitl-dan-o-rafineriich-40614300",
+      "published_utc": "2026-12-16T17:49:57Z",
+      "collected_at_utc": "2026-12-16T19:20:53Z",
+      "title_raw": "Senát navrhl změny k dani o rafineriích",
+      "lead_raw": "Senát se rozhodl upravit konstrukci mimořádné daně pro rafinerie. Sněmovně ve středu proto vrátil novelu, kterou chce vláda získat peníze kvůli regulaci cen pohonných hmot. Novela zákona dopadá výhradně na společnost Orlen Unipetrol.",
+      "title_en": "The Senate proposed changes to the refinery tax",
+      "lead_en": "The Senate decided to adjust the structure of the extraordinary tax for refineries. Therefore, on Wednesday, the Chamber of Deputies returned the amendment with which the government wants to obtain funds due to fuel price regulation. The amendment affects exclusively the company Orlen Unipetrol.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 6,
+        "domestic_politics": 19,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices",
+          "refining"
+        ],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "government",
+          "legislation"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:20:58Z"
+    },
+    {
+      "id": "a1bc4501ef5a410908157cf48f6bb6216f52f565",
+      "fingerprint": "a6bcc69dd7e918b24379a02e454581c68462b9b2",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/senat-chce-zmenit-konstrukci-dane-pro-rafinerie-upravy-posoudi-snemovna/2916688",
+      "published_utc": "2026-12-16T17:43:00Z",
+      "collected_at_utc": "2026-12-16T19:20:51Z",
+      "title_raw": "Senát chce změnit konstrukci daně pro rafinerie, úpravy posoudí Sněmovna",
+      "lead_raw": "Praha - Senát se rozhodl upravit konstrukci mimořádné daně pro rafinerie. Sněmovně proto vrátil novelu, kterou chce vláda získat peníze kvůli regulaci cen pohonných hmot. Ministryně financí Alena Schillerová...",
+      "title_en": "The Senate wants to change the tax structure for refineries; the Chamber of Deputies will review the adjustments",
+      "lead_en": "Prague - The Senate has decided to adjust the structure of the extraordinary tax for refineries. Therefore, it returned the amendment to the Chamber, which the government wants to use to raise funds due to fuel price regulation. Finance Minister Alena Schillerová...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 9,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices",
+          "refining"
+        ],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "government",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:20:58Z"
+    },
+    {
+      "id": "66e35cee9537224ef800f62de35e49c02ad36004",
+      "fingerprint": "330825f72c5cf679ccedf1303e949c90ed574452",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/eu-chce-ziskavat-kriticke-suroviny-ze-starych-mobilu-a-snizit-zavislost-na-cine-380536",
+      "published_utc": "2026-12-16T15:26:09Z",
+      "collected_at_utc": "2026-12-16T19:20:52Z",
+      "title_raw": "EU chce získávat kritické suroviny ze starých mobilů a snížit závislost na Číně",
+      "lead_raw": "Evropská unie plánuje využít přibližně sedm set milionů starých mobilních telefonů a omezit vývoz elektronického odpadu do třetích zemí. Získáváním kritických surovin prostřednictvím recyklace chce zmírnit dopady elektronického odpadu na životní prostředí a zároveň snížit svou závislost na dovozu těchto surovin, zejména z Číny.",
+      "title_en": "The EU wants to source critical raw materials from old mobile phones and reduce dependence on China",
+      "lead_en": "The European Union plans to use approximately seven hundred million old mobile phones and restrict the export of electronic waste to third countries. By recovering critical raw materials through recycling, it aims to mitigate the environmental impact of electronic waste while also reducing its dependence on imports of these raw materials, especially from China.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "critical_minerals"
+        ],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "critical_minerals",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:20:59Z"
+    },
+    {
+      "id": "430332da9f293e0a2c670432d1d3f51fbd37cb8e",
+      "fingerprint": "7af681f58a30c122ef9bcb1e0d6b8c9e55ba50b4",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/-maximalni-ceny-paliv-ve-ctvrtek-o-desitky-haleru-klesnou/2915416",
+      "published_utc": "2026-12-16T13:10:00Z",
+      "collected_at_utc": "2026-12-16T19:20:51Z",
+      "title_raw": "Maximální ceny paliv ve čtvrtek o desítky haléřů klesnou",
+      "lead_raw": "Praha - Maximální ceny pohonných hmot ve čtvrtek opět o desítky haléřů klesnou. Cenový strop na benzin se po téměř dvou týdnech vrátí pod úroveň 39 korun, oproti dnešku se sníží o 33 haléřů na 38,80 koruny...",
+      "title_en": "Maximum fuel prices will drop by tens of haléřů on Thursday",
+      "lead_en": "Prague - Maximum fuel prices will again drop by tens of haléřů on Thursday. The price cap on gasoline will return below 39 crowns after nearly two weeks, dropping by 33 haléřů compared to today to 38.80 crowns...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:21:59Z"
+    },
+    {
+      "id": "3733513f96b623691a8e975e0855b03710000b91",
+      "fingerprint": "6c5b47ba2f8e52f1d7da23be9a06af1f93a80f3d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/senat-bude-schvalovat-zmeny-v-penzich-a-zvyseni-poplatku-za-podzemni-vodu-380522",
+      "published_utc": "2026-12-16T08:59:46Z",
+      "collected_at_utc": "2026-12-16T19:20:52Z",
+      "title_raw": "Senát chce změnit konstrukci daně pro rafinerie, úpravy posoudí sněmovna",
+      "lead_raw": "Senát se rozhodl upravit konstrukci mimořádné daně pro rafinerie. Sněmovně ve středu proto vrátil novelu, kterou chce vláda získat peníze kvůli regulaci cen pohonných hmot. Ministryně financí Alena Schillerová (ANO) úpravy odmítla. Dolní parlamentní komora se bude novelou zabývat pravděpodobně v lednu. Koalice má dostatek poslanců k tomu, aby prosadila původní verzi bez senátních změn. Senát měl na programu další změny, umožnil přijetí kvótové novely, podle níž bude ve velkých společnostech, jejichž cenné papíry se obchodují na burzách, alespoň třetina míst ve vedení vyhrazena pro ženy.",
+      "title_en": "The Senate wants to change the tax structure for refineries; the Chamber will review the amendments",
+      "lead_en": "The Senate decided to adjust the structure of the extraordinary tax for refineries. Therefore, on Wednesday, the Chamber returned the amendment to the Chamber, which the government wants to use to raise funds due to fuel price regulation. Finance Minister Alena Schillerová (ANO) rejected the amendments. The lower parliamentary chamber will likely consider the amendment in January. The coalition has enough deputies to push through the original version without Senate changes. The Senate had further changes on its agenda, allowing the adoption of a quota amendment, according to which at least one-third of leadership positions in large companies whose securities are traded on stock exchanges will be reserved for women.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 9,
+        "domestic_politics": 27,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices",
+          "refining"
+        ],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "government",
+          "coalition",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:21:59Z"
+    },
     {
       "id": "fb98be93ceb39f6ee53de9d6d6d55b6ad2199001",
       "fingerprint": "3ede05245452c591bb0a3083ccd741cf84c369df",
@@ -1015,264 +1685,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-15T15:20:26Z"
-    },
-    {
-      "id": "09818c1e512dfa1d4cf56379cba553d6316ca282",
-      "fingerprint": "c9707093149141919a801f4cc365116e3cd028c7",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-v-utery-klesnou-nafta-bude-po-delsi-dobe-pod-41-kc/2915416",
-      "published_utc": "2026-12-14T13:15:00Z",
-      "collected_at_utc": "2026-12-14T18:44:11Z",
-      "title_raw": "Cenové stropy na paliva v úterý klesnou, nafta bude po delší době pod 41 Kč",
-      "lead_raw": "Praha - Cenové stropy na pohonné hmoty, které denně určuje stát, v úterý klesnou. Maximální cena nafty bude po delší době pod 41 korunami, oproti dnešku klesne o 39 haléřů na 40,98 koruny za litr. Zastaví...",
-      "title_en": "Fuel price caps will be lowered on Tuesday, diesel will be below 41 CZK for the first time in a long while",
-      "lead_en": "Prague - The price caps on fuels, which the state sets daily, will be lowered on Tuesday. The maximum diesel price will be below 41 crowns for the first time in a long while, falling by 39 haléřů compared to today to 40.98 crowns per liter. It will stop...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T18:44:18Z"
-    },
-    {
-      "id": "273b86bb2957e7823c7e2065e68cfd6db22d509f",
-      "fingerprint": "44281590084ff99f3c61690894b3a841c1987303",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/srovnavame-krok-vlada-schvalila-kompenzace-za-drahou-elektrinu-pro-energeticky_2612141206_cen",
-      "published_utc": "2026-12-14T11:06:00Z",
-      "collected_at_utc": "2026-12-14T18:44:10Z",
-      "title_raw": "‚Srovnáváme krok.‘ Vláda schválila kompenzace za drahou elektřinu pro energeticky náročné firmy",
-      "lead_raw": "Energeticky náročné firmy v Česku budou moci čerpat kompenzace za vysoké ceny elektřiny. Stát je bude financovat z výnosů z dražeb emisních povolenek. Opatření pro tuzemský průmysl schválila vláda. Inspirovala se přitom v Německu. Na síti X to uvedl ministr průmyslu a obchodu Karel Havlíček (ANO). Podrobnosti kompenzací zatím nespecifikoval, podle Hospodářských novin by si ale firmy měly rozdělit zhruba čtyři miliardy korun ročně.",
-      "title_en": "'We are comparing the pace.' The government approved compensation for expensive electricity for energy-intensive companies",
-      "lead_en": "Energy-intensive companies in the Czech Republic will be able to draw compensation for high electricity prices. The state will finance them from revenues from emission allowance auctions. The government approved the measures for domestic industry. It was inspired by Germany. This was stated on the X network by the Minister of Industry and Trade, Karel Havlíček (ANO). He did not specify the details of the compensations yet, but according to Hospodářské noviny, companies should share about four billion crowns annually.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 2,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T18:45:18Z"
-    },
-    {
-      "id": "9e581e0e94278e8edb706e1f5733e5e7311bb499",
-      "fingerprint": "36209980b8b48a21449318af6baf34d7301ee49e",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/analytici-kompenzace-drahe-elektriny-budou-pro-firmy-vyznamnou-ulevou/2915302",
-      "published_utc": "2026-12-14T10:43:00Z",
-      "collected_at_utc": "2026-12-14T18:44:11Z",
-      "title_raw": "Analytici: Kompenzace drahé elektřiny budou pro firmy významnou úlevou",
-      "lead_raw": "Praha - Kompenzace vysokých cen elektřiny pro energeticky náročný průmysl budou znamenat výraznou úlevu z nákladů firem na energie. Zároveň vyrovnají pozici českých podniků vůči konkurenci ze zahraničí,...",
-      "title_en": "Analysts: Compensation for expensive electricity will be a significant relief for companies",
-      "lead_en": "Prague - Compensation for high electricity prices for energy-intensive industry will mean a significant relief from companies' energy costs. At the same time, they will level the playing field for Czech companies against foreign competitors,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T18:45:18Z"
     }
   ],
   "topic": "energy"

@@ -1,9 +1,76 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-16T08:24:41Z",
+  "updated_at_utc": "2026-12-16T19:21:59Z",
   "count": 4,
   "articles": [
+    {
+      "id": "baf0699e97ce3b587a6137cc390705913497dfd3",
+      "fingerprint": "66bbdee7aed45142a4037a91d6fe1d3469521ec0",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-mistrovstvi-v-ostrave-bude-bez-rusek-40614282",
+      "published_utc": "2026-12-16T16:29:01Z",
+      "collected_at_utc": "2026-12-16T19:20:53Z",
+      "title_raw": "Hokejové mistrovství v Ostravě bude bez Rusek",
+      "lead_raw": "Ruské hokejistky chybí v rozpisu zápasů, které mají v lednu proběhnout na mistrovství světa hráček do 18 let v Ostravě. Přehled zveřejnila Mezinárodní hokejová federace. Česko start ruských sportovců odmítá kvůli agresi na Ukrajině.",
+      "title_en": "The hockey championship in Ostrava will be without the Russians",
+      "lead_en": "Russian female hockey players are missing from the schedule of matches scheduled for January at the U18 World Championship in Ostrava. The overview was published by the International Ice Hockey Federation. The Czech Republic refuses to allow Russian athletes to participate due to the aggression in Ukraine.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-16T19:20:59Z"
+    },
     {
       "id": "ba30f8ed74e539c57c9af9fa708d2035b64095f9",
       "fingerprint": "ce4986647304b4c08351df650506f2b6d5f16a72",
@@ -249,81 +316,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-15T15:19:26Z"
-    },
-    {
-      "id": "7190c9bb803822949ef63d298b5e2e38e953a5f8",
-      "fingerprint": "64d7f7bcfb2599f0256a2c91edda371b81db816e",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/obcane-jasne-rekli-ze-je-nechteji-investor-i-pres-referenda-postavi-vetrniky-v_2612141521_raf",
-      "published_utc": "2026-12-14T14:21:00Z",
-      "collected_at_utc": "2026-12-14T18:44:09Z",
-      "title_raw": "‚Občané jasně řekli, že je nechtějí.’ Investor i přes referenda postaví větrník v Kobylé nad Vidnavkou",
-      "lead_raw": "Soukromý investor chystá ve slezském pohoří Rychleby postavit větrník. Proti záměru se ale v referendu vyhradily všechny tři okolní obce: Kobylá nad Vidnavkou, Velká Kraš a Bernartice. Problémy mají s umístěním, výškou i počtem stožárů. „V momentě, kdy do této krajiny nainstalujete více než 200metrové větrné elektrárny, tak ten kraj zničíte,“ říká pro Český rozhlas Olomouc člen spolku a obyvatel Kobylé Korneliusz Walek.",
-      "title_en": "'Citizens clearly said they do not want them.' Investor will build a wind turbine in Kobylá nad Vidnavkou despite referendums",
-      "lead_en": "A private investor is preparing to build a wind turbine in the Silesian Rychleby Mountains. However, all three surrounding municipalities opposed the plan in a referendum: Kobylá nad Vidnavkou, Velká Kraš, and Bernartice. They have problems with the location, height, and number of masts. \"The moment you install wind turbines over 200 meters into this landscape, you will destroy the region,\" says Korneliusz Walek, a member of the association and Kobylá residents, in an interview with Czech Radio Olomouc.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 12,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "wind_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-14T18:44:18Z"
     }
   ]
 }
