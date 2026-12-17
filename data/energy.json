@@ -1,21 +1,21 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T17:47:24Z",
-  "count": 19,
+  "updated_at_utc": "2026-12-17T21:52:54Z",
+  "count": 17,
   "articles": [
     {
-      "id": "d35cbda80bc32a54b1354c834972b3ab5f9d34fa",
-      "fingerprint": "6845710dff457c9dd81fd045f66b95e6f70f0df9",
-      "source": "iDNES.cz",
+      "id": "eea6e0c208589123192b8b61262353b125a021b1",
+      "fingerprint": "c3227f96bc7685921e274f1d209747d8f0218fee",
+      "source": "Seznam Zprávy",
       "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/podniky/polsky-orlen-zasahl-kyberutok-rafinerie-v-plocku-odpojila-it-systemy.A261217_150938_ekonomika_hyk",
-      "published_utc": "2026-12-17T16:02:00Z",
-      "collected_at_utc": "2026-12-17T17:46:21Z",
-      "title_raw": "Polský Orlen zasáhl kyberútok, rafinerie v Plocku odpojila IT systémy",
-      "lead_raw": "Polskou energetickou skupinu Orlen zasáhl kybernetický útok. Rafinerie v Plocku nedaleko Varšavy musela kvůli tomu odpojit počítačové systémy, narušeno bylo i obchodování s plynem, potvrdil mluvčí společnosti. Rafinerie však funguje normálně. Orlen vlastní i firmu Orlen Unipetrol, která je největší rafinérskou a petrochemickou skupinou v České republice.",
-      "title_en": "Polish Orlen hit by a cyberattack, the refinery in Płock disconnected IT systems",
-      "lead_en": "The Polish energy group Orlen was hit by a cyberattack. The refinery in Płock near Warsaw had to disconnect computer systems because of this, and gas trading was disrupted, confirmed a company spokesperson. However, the refinery is operating normally. Orlen also owns the company Orlen Unipetrol, which is the largest refining and petrochemical group in the Czech Republic.",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-prumyslu-chce-zrusit-podporu-pro-vetrne-elektrarny-323260",
+      "published_utc": "2026-12-17T18:20:20Z",
+      "collected_at_utc": "2026-12-17T21:52:50Z",
+      "title_raw": "Ministerstvo průmyslu chce zrušit podporu pro větrné elektrárny",
+      "lead_raw": "Podle ministra průmyslu Karla Havlíčka (ANO) jsou ceny elektřiny nabízené provozovateli větrných elektráren příliš vysoké. Až do roku 2029 tak chce zrušit aukce na jejich podporu.",
+      "title_en": "The Ministry of Industry wants to abolish support for wind power plants",
+      "lead_en": "According to Industry Minister Karel Havlíček (ANO), the electricity prices offered by wind farm operators are too high. He therefore wants to cancel auctions supporting them by 2029.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -27,9 +27,9 @@
       "topic_scores": {
         "diplomacy": 0,
         "military": 0,
-        "energy": 9,
+        "energy": 24,
         "economy": 0,
-        "domestic_politics": 0,
+        "domestic_politics": 14,
         "foreign_affairs": 0,
         "local_events": 0
       },
@@ -37,10 +37,16 @@
         "diplomacy": [],
         "military": [],
         "energy": [
-          "refining"
+          "electricity",
+          "energy_prices",
+          "wind_energy"
         ],
         "economy": [],
-        "domestic_politics": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
         "foreign_affairs": [],
         "local_events": []
       },
@@ -49,7 +55,21 @@
         "military": [],
         "energy": [
           {
-            "concept": "refining",
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "energy_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "wind_energy",
             "strength": 3,
             "headline": true,
             "lead": true,
@@ -57,17 +77,40 @@
           }
         ],
         "economy": [],
-        "domestic_politics": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
         "foreign_affairs": [],
         "local_events": []
       },
       "topics": [
-        "energy"
+        "energy",
+        "domestic_politics"
       ],
       "relevant": true,
       "primary_topic": "energy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-17T17:46:23Z"
+      "translated_at_utc": "2026-12-17T21:52:54Z"
     },
     {
       "id": "afee6f1cd9505160ce51fa40ebcdc785982c4bf3",
@@ -149,71 +192,6 @@
       "topics": [
         "energy",
         "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T17:46:23Z"
-    },
-    {
-      "id": "a24ed871a17b90fdaf234f9c263fc90096bfc19e",
-      "fingerprint": "0c8a55ea3952d386eb65ab129174561be5f688a1",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-orlen-celil-kyberutoku-polska-rafinerie-musela-odpojit-sve-systemy-323243",
-      "published_utc": "2026-12-17T14:24:38Z",
-      "collected_at_utc": "2026-12-17T17:46:20Z",
-      "title_raw": "Orlen čelil kyberútoku, polská rafinerie musela odpojit své systémy",
-      "lead_raw": "Na polský Orlen zaútočili hackeři. Firma kvůli tomu musela pozastavit obchodování s plynem na polské energetické burze. Problémy se dotkly i Česka a Slovenska.",
-      "title_en": "Orlen faced a cyberattack, the Polish refinery had to disconnect its systems",
-      "lead_en": "Hackers attacked the Polish company Orlen. Because of this, the company had to suspend gas trading on the Polish energy exchange. The problems also affected the Czech Republic and Slovakia.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
       ],
       "relevant": true,
       "primary_topic": "energy",
@@ -1532,90 +1510,6 @@
       "topics": [
         "energy",
         "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "6c8cf178f3b463fbba60fab2ebd1d247c64183b7",
-      "fingerprint": "bf6bbfb54607189e4f926263952a0c6b35476bef",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/irak-prodava-ropu-se-slevou-obchodnici-na-tom-vydelavaji-miliony-dolaru.A261215_092407_eko-zahranicni_ven",
-      "published_utc": "2026-12-15T19:00:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Irák prodává ropu se slevou. Obchodníci na tom vydělávají miliony dolarů",
-      "lead_raw": "Válka s Íránem ochromila vývoz irácké ropy přes Hormuzský průliv a přivedla zemi na pokraj vážné hospodářské krize. Bagdád proto začal nabízet mimořádné slevy odběratelům ochotným riskovat plavbu nebezpečnou oblastí. Pro obchodníky s ropou se z toho stal mimořádně výnosný byznys, na jedné zásilce mohou vydělat i desítky milionů dolarů.",
-      "title_en": "Iraq sells oil at a discount. Traders make millions of dollars from it",
-      "lead_en": "The war with Iran paralyzed Iraqi oil exports across the Strait of Hormuz and brought the country to the brink of a serious economic crisis. Baghdad therefore began offering extraordinary discounts to buyers willing to risk sailing through dangerous areas. For oil traders, this became an exceptionally profitable business, earning tens of millions of dollars on a single shipment.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [
-          "imports_exports",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
       ],
       "relevant": true,
       "primary_topic": "energy",

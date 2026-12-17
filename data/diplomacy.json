@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T17:47:24Z",
-  "count": 31,
+  "updated_at_utc": "2026-12-17T21:52:54Z",
+  "count": 28,
   "articles": [
+    {
+      "id": "017968e15872b10b301c0e20b050436282bc1d6e",
+      "fingerprint": "1af800035a8685fac0bd20a4d3d3e8c351455fee",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-video-velky-obrat-na-severu-evropy-zeme-formuji-odstrasujici-vzdusnou-silu-323240",
+      "published_utc": "2026-12-17T18:00:00Z",
+      "collected_at_utc": "2026-12-17T21:52:50Z",
+      "title_raw": "Video: Velký obrat na severu Evropy. Země formují odstrašující vzdušnou sílu",
+      "lead_raw": "Desítky let sázely na diplomacii a rozvojovou pomoc. Teď severské země kvůli Rusku i pochybnostem o USA propojují svá letectva. Se zhruba 250 bojovými letouny mají patřit k deseti největším letkám světa.",
+      "title_en": "Video: Major turnaround in northern Europe. Countries are forming a deterrent air force",
+      "lead_en": "For decades, they relied on diplomacy and development aid. Now, due to Russia and doubts about the USA, the Nordic countries are merging their air forces. With about 250 combat aircraft, they are said to be among the ten largest squadrons in the world.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
     {
       "id": "3170e0663d5a56243e74898fd785766442a2cf92",
       "fingerprint": "7313c0423411f54947a5cefc24d5588486e271a9",
@@ -2372,360 +2437,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "f5d2bda6204fb556bab29097691588febd993d67",
-      "fingerprint": "375b77e7bd0a69405de3fe8f894f4fccb35a9906",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-a-putin-britsky-diplomat-unik-hlaseni.A261215_215603_zahranicni_balu",
-      "published_utc": "2026-12-15T21:18:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Británie řeší únik hlášení diplomata. Píše, že Trump kvůli Putinovi brzdí řešení války",
-      "lead_raw": "Úřad britského premiéra vyšetřuje únik interní zprávy britského velvyslance ve Washingtonu určené ministerskému předsedovi Andymu Burnhamovi, ve které diplomat uvádí, že přátelství amerického prezidenta Donalda Trumpa s jeho ruským protějškem Vladimirem Putinem brání v pokroku ve snahách o ukončení rusko-ukrajinské války. Spojené státy se k těmto informacím nevyjádřily.",
-      "title_en": "Britain is dealing with a leak of a diplomat's report. He writes that Trump is blocking the resolution of the war because of Putin.",
-      "lead_en": "The British Prime Minister's office is investigating the leak of an internal report from the British ambassador in Washington addressed to Prime Minister Andy Burnham, in which the diplomat states that the friendship between US President Donald Trump and his Russian counterpart Vladimir Putin hinders progress in efforts to end the Russia-Ukraine war. The United States has not commented on this information.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "a2ceed2c9d021574bfc2409f82542f2db2ceab54",
-      "fingerprint": "ecede34b35efe07aed287a11c4859200d20217af",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-usa-odmitly-evropske-snahy-zahrnout-do-deklarace-z-g20-ukrajinu-rekl-lavrov-323039",
-      "published_utc": "2026-12-15T21:10:26Z",
-      "collected_at_utc": "2026-12-16T08:24:37Z",
-      "title_raw": "USA odmítly evropské snahy zahrnout do deklarace z G20 Ukrajinu, řekl Lavrov",
-      "lead_raw": "Ruský ministr zahraničí Sergej Lavrov současně pochválil americkou stranu, že se podle něj na rozdíl od Evropanů snaží pochopit takzvané prvotní příčiny konfliktu.",
-      "title_en": "The US rejected European efforts to include Ukraine in the G20 declaration, Lavrov said",
-      "lead_en": "Russian Foreign Minister Sergey Lavrov simultaneously praised the American side for trying to understand the so-called root causes of the conflict unlike Europeans.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "7298d02a73142e30cb514406376123b43aa8b350",
-      "fingerprint": "d3562a719254006a7dce4cfd5533d71340270deb",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/g20-summit-evropska-unie-rusko-ukrajina-sergej-lavrov-putin.A261215_212001_zahranicni_aya",
-      "published_utc": "2026-12-15T20:49:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "USA odmítly snahy Evropy zahrnout do deklarace G20 Ukrajinu, potěšily Lavrova",
-      "lead_raw": "Spojené státy odmítly evropské snahy zahrnout do závěrečné deklarace summitu G20 zmínky o Ukrajině. V úterý to uvedl ruský ministr zahraničí Sergej Lavrov, který Rusko na dvoudenním jednání na Floridě zastupuje. Dodal, že Moskva americký přístup podporuje, včetně odmítnutí takzvaných zpolitizovaných pasáží.",
-      "title_en": "The USA rejected Europe's efforts to include Ukraine in the G20 declaration, pleased Lavrov",
-      "lead_en": "The United States rejected European efforts to include mentions of Ukraine in the final declaration of the G20 summit. This was stated on Tuesday by Russian Foreign Minister Sergey Lavrov, who represents Russia at the two-day meeting in Florida. He added that Moscow supports the American approach, including rejecting so-called politicized passages.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 14,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits",
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "e670a57d423949b778ac4581a38130bcd1163e34",
-      "fingerprint": "2faa18fd516d3388c756439e4461a44674e3247b",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/pavel-and-nato-chief-rutte-discuss-europes-role-ukraine-peace-talks-8905374",
-      "published_utc": "2026-12-15T18:42:00Z",
-      "collected_at_utc": "2026-12-16T08:24:39Z",
-      "title_raw": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "lead_raw": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "title_en": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "lead_en": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 12,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "peace_negotiations",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "peace_negotiations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
     }
   ],
   "topic": "diplomacy"

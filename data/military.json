@@ -1,9 +1,425 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T17:47:24Z",
-  "count": 42,
+  "updated_at_utc": "2026-12-17T21:52:54Z",
+  "count": 40,
   "articles": [
+    {
+      "id": "db92d58c3343965fdff0238bb07976d7645ce326",
+      "fingerprint": "e169cb92ad882871beee1711946e44c5945f337b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-nastinil-plany-modernizace-ruske-armady.A261217_215725_zahranicni_sile",
+      "published_utc": "2026-12-17T21:18:00Z",
+      "collected_at_utc": "2026-12-17T21:52:52Z",
+      "title_raw": "Nové jaderné střely, ponorky a bombardéry. Putin nastínil modernizaci ruské armády",
+      "lead_raw": "Ruský prezident Vladimir Putin ve čtvrtek avizoval budování nových střel schopných nést jaderné hlavice a také nových ponorek a bombardérů. V souvislosti s úsilím o modernizaci armády hovořil rovněž o rozšíření ruské satelitní internetové sítě a o větším nasazení umělé inteligence na bojišti ve válce s Ukrajinou. Šéf Kremlu se tak vyjádřil při setkání s vysoce postavenými vojenskými představiteli.",
+      "title_en": "New nuclear missiles, submarines, and bombers. Putin outlined the modernization of the Russian army",
+      "lead_en": "Russian President Vladimir Putin announced on Thursday the development of new missiles capable of carrying nuclear warheads, as well as new submarines and bombers. In connection with efforts to modernize the army, he also spoke about expanding the Russian satellite internet network and increasing the use of artificial intelligence on the battlefield in the war with Ukraine. The Kremlin chief made this statement during a meeting with high-ranking military officials.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "95c2260cd42343d2816e25c568b270ff3e95cb3e",
+      "fingerprint": "5ac4be5d14b32bf37452dc265f8380078648d325",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-osn-pozaduje-stazeni-izraelskych-vojaku-z-jihu-syrie-323266",
+      "published_utc": "2026-12-17T19:57:40Z",
+      "collected_at_utc": "2026-12-17T21:52:50Z",
+      "title_raw": "OSN požaduje stažení izraelských vojáků z jihu Sýrie",
+      "lead_raw": "Po středečních izraelských útocích, které na jihu Sýrie zabily čtyři nepálské vojáky, požadují zástupci OSN stažení izraelských jednotek z oblasti.",
+      "title_en": "The UN demands the withdrawal of Israeli troops from southern Syria",
+      "lead_en": "After Wednesday's Israeli attacks that killed four Nepalese soldiers in southern Syria, UN representatives are demanding the withdrawal of Israeli forces from the area.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "165e77ebbe5b26df526067b592d98fe9d1d9c32f",
+      "fingerprint": "dcbe0c4635c6c3debf10c50cf731a7280eb47761",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/o-zahozeni-kariery-se-mluvit-neda-s-vichem-je-to-prefabrikovana-story-rika-zuna-380575",
+      "published_utc": "2026-12-17T18:33:57Z",
+      "collected_at_utc": "2026-12-17T21:52:48Z",
+      "title_raw": "O zahození kariéry se mluvit nedá, s Víchem je to prefabrikovaná story, říká Zůna",
+      "lead_raw": "SPD se chová zodpovědně, ministru obrany nediktuje, co má dělat, prohlásil v Interview ČT24 šéf resortu Jaromír Zůna (za SPD). Odmítl také, že by úřad za něj ovládal náměstek Radovan Vích (SPD), jenž má podle něj jasně vymezenou působnost. „Je to prefabrikovaná story. Někdo si jí prostě usmyslel,“ komentoval zprávy o tom, že skutečný vliv má na ministerstvu údajně právě bývalý poslanec. Také uvedl, že zkušenosti z armády mu nyní pomáhají s praktickým řešením otázek ministerstva obrany. Reagoval tím na názor, že svým současným působením „zahodil vojenskou kariéru“. S moderátorem Danielem Takáčem dále probral také stanovený rozpočet na obranu, naplňování závazků k NATO nebo vnímání důvěryhodnosti Česka členy Severoatlantické aliance.",
+      "title_en": "You can't talk about giving up on your career; with Vích, it's a prefabricated story, says Zůna",
+      "lead_en": "SPD behaves responsibly and does not dictate to the Minister of Defense what to do, said the head of the ministry, Jaromír Zůna (SPD), in an interview on ČT24. He also denied that the office is controlled by Deputy Radovan Vích (SPD), who, according to him, has clearly defined responsibilities. \"It's a prefabricated story. Someone simply made it up,\" he commented on reports that the real influence at the ministry allegedly belongs precisely to the former MP. He also stated that his military experience now helps him with practical solutions to the Ministry of Defense's issues. He responded to the opinion that with his current position, he \"threw away his military career.\" With moderator Daniel Takáč, he also discussed the set defense budget, fulfilling NATO commitments, and the perception of the Czech Republic's credibility by NATO members.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 24,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "nato",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "d35175d099070288af460cd1ad1cc9c6818c7ec3",
+      "fingerprint": "d2838610847fef5adeb64db50f109f112acfefb7",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/reakce-prezident-rozpocet-turek-zuna-schillerova-vondracek.A261217_173441_domaci_linh",
+      "published_utc": "2026-12-17T18:04:00Z",
+      "collected_at_utc": "2026-12-17T21:52:52Z",
+      "title_raw": "Jsme rozpočtoví jestřábi EU, míní Schillerová. Turek má ke schodku výhrady",
+      "lead_raw": "S výší schodku státního rozpočtu není spokojený ani poslanec Filip Turek. Od resortů prý očekával větší úspory. Reagoval tak pro iDNES.cz na kritiku prezidenta Petra Pavla, podle kterého vláda porušila slib ohledně hospodaření státu. Ministr obrany Jaromír Zůna výtky hlavy státu odmítá. Šéfka resortu financí Alena Schillerová Česko zařadila mezi „rozpočtové jestřáby EU“.",
+      "title_en": "We are the EU's budget hawks, says Schillerová. Turek has reservations about the deficit",
+      "lead_en": "MP Filip Turek is also dissatisfied with the size of the state budget deficit. He reportedly expected greater savings from the ministries. He was responding to criticism from President Petr Pavel for iDNES.cz, who said the government broke its promise regarding the state's financial management. Defense Minister Jaromír Zůna rejects the president's criticisms. Finance Minister Alena Schillerová classified the Czech Republic among the \"EU budget hawks.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 12,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
     {
       "id": "5c884412c63c8a390d053bfabf90a8abf37ddc8b",
       "fingerprint": "a80c77d3dc0dd5aef99c23713a00068ed30d50c9",
@@ -3197,549 +3613,6 @@
       "topics": [
         "military",
         "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "15b6620ee885e5fdf6fbea3e0e052d45fe751b64",
-      "fingerprint": "667037ce9ff2120bda5725a05f743ff4a15fd269",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/americky-vojak-ktery-si-uspesne-vsadil-na-unos-madura-rekl-ze-nic-nevyzradil.A261215_203755_zahranicni_iluj",
-      "published_utc": "2026-12-15T19:46:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Voják z USA, který si úspěšně vsadil na únos Madura, stanul před soudem",
-      "lead_raw": "Poddůstojník amerických speciálních sil, který si úspěšně vsadil na únos venezuelského prezidenta Nicoláse Madura, ve středu před soudem řekl, že žádné tajemství nevyzradil, uvádí agentura Reuters. Na hazardní platformě Polymarket voják vsadil 32 000 dolarů (asi 720 000 korun), po zásahu amerických sil získal přibližně 400 000 dolarů. Nyní však Gannon Van Dyke čelí obvinění, že k výhře využil tajné informace, ke kterým měl v armádě přístup.",
-      "title_en": "A US soldier who successfully bet on Maduro's kidnapping has stood trial",
-      "lead_en": "A non-commissioned officer of the U.S. special forces who successfully bet on the kidnapping of Venezuelan President Nicolás Maduro said in court on Wednesday that he revealed no secrets, Reuters reports. On the gambling platform Polymarket, the soldier bet $32,000 (about 720,000 CZK), and after the intervention of U.S. forces, he won approximately $400,000. However, Gannon Van now faces charges that he used secret information he had access to within the military to win.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "a38f015e844e8edba99fa876254e761684d3698a",
-      "fingerprint": "15d298283f61bbe274fad8e9df10e6aee0c8fb2b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-zahranicni-vojenske-mise-mimoradna-schuze.A261215_040124_domaci_kop",
-      "published_utc": "2026-12-15T18:50:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Poslanci schválili vojenské mise, na východní křídlo NATO dá Česko méně vojáků",
-      "lead_raw": "Návrh zahraničních vojenských misí na další dva roky na mimořádné schůzi schválili poslanci. Návrh ministra obrany za SPD Jaromíra Zůny předpokládá snížení počtu vojáků vyčleněných k obraně východního křídla NATO. Česko bude moci nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až dvou tisíc.",
-      "title_en": "MPs approved military missions, while the Czech Republic will send fewer soldiers to NATO's eastern flank",
-      "lead_en": "The proposal for foreign military missions for the next two years was approved by the deputies at an extraordinary session. The proposal by SPD Defense Minister Jaromír Zůna foresees reducing the number of soldiers allocated for the defense of NATO's eastern flank. The Czech Republic will be able to deploy a maximum of 1,600 soldiers in the next two years instead of the previous up to two thousand.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "nato",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "b41c7028bdc5f0598afe42ca1349b38a99a5a7ac",
-      "fingerprint": "73ddb658361a0c467db5e27fa1b2b51836fd3ea9",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/czechia-deploy-fewer-troops-natos-eastern-flank-8905375",
-      "published_utc": "2026-12-15T18:49:00Z",
-      "collected_at_utc": "2026-12-16T08:24:39Z",
-      "title_raw": "Czechia to deploy fewer troops to NATO's eastern flank",
-      "lead_raw": "Czechia to deploy fewer troops to NATO's eastern flank",
-      "title_en": "Czechia to deploy fewer troops to NATO's eastern flank",
-      "lead_en": "Czechia to deploy fewer troops to NATO's eastern flank",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5
-    },
-    {
-      "id": "e670a57d423949b778ac4581a38130bcd1163e34",
-      "fingerprint": "2faa18fd516d3388c756439e4461a44674e3247b",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/pavel-and-nato-chief-rutte-discuss-europes-role-ukraine-peace-talks-8905374",
-      "published_utc": "2026-12-15T18:42:00Z",
-      "collected_at_utc": "2026-12-16T08:24:39Z",
-      "title_raw": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "lead_raw": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "title_en": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "lead_en": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 12,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "peace_negotiations",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "peace_negotiations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "477c6081d47953964ad48bfc4f7cda17cd81a658",
-      "fingerprint": "a5b5e00a50754658f3fe2a7350ca9168fcda1cc1",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pocet-ceskych-vojaku-vyclenenych-k-obrane-vychodniho-kridla-nato-klesne-323032",
-      "published_utc": "2026-12-15T18:34:58Z",
-      "collected_at_utc": "2026-12-16T08:24:37Z",
-      "title_raw": "Počet českých vojáků vyčleněných k obraně východního křídla NATO klesne",
-      "lead_raw": "Sněmovna schválila zahraniční mise armády se snížením počtu vojáků pro východní křídlo NATO. V plánu už není mise vojenské policie na Ukrajině.",
-      "title_en": "The number of Czech soldiers assigned to defend NATO's eastern flank will decrease",
-      "lead_en": "The Chamber approved foreign military missions with a reduction in the number of soldiers for NATO's eastern flank. A military police mission in Ukraine is no longer planned.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "7861ffb68d08bbc40813ad49a66de952c6134453",
-      "fingerprint": "8bfcd62d98e635db448430e77bb6fc424aff684a",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/pocet-ceskych-vojaku-k-obrane-vychodniho-kridla-nato-klesne/2916192",
-      "published_utc": "2026-12-15T18:22:00Z",
-      "collected_at_utc": "2026-12-16T08:24:32Z",
-      "title_raw": "Počet českých vojáků k obraně východního křídla NATO klesne",
-      "lead_raw": "Praha - Na obranu východního křídla NATO bude moci Česko nasadit v následujících dvou letech nejvýše 1600 vojáků místo dosavadních až 2000. Vládní plán zahraničních misí české armády dnes po odkladu schválila...",
-      "title_en": "The number of Czech soldiers to defend NATO's eastern flank will decrease",
-      "lead_en": "Prague - To defend NATO's eastern flank, the Czech Republic will be able to deploy a maximum of 1,600 soldiers over the next two years instead of the previous 2,000. The government plan for foreign missions of the Czech army was approved today after a delay...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
       ],
       "relevant": true,
       "primary_topic": "military",

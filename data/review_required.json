@@ -1,9 +1,103 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T17:47:24Z",
-  "count": 7,
+  "updated_at_utc": "2026-12-17T21:52:55Z",
+  "count": 8,
   "articles": [
+    {
+      "id": "53c1190e07fd5315eef44a0b436a9415144fb0ee",
+      "fingerprint": "b1dcb88b82ceb53899211a51383a202fdc194433",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jsme-nejhorsi-uznal-babis-po-vytce-sefa-nato-rutteho-323258",
+      "published_utc": "2026-12-17T17:57:19Z",
+      "collected_at_utc": "2026-12-17T21:52:50Z",
+      "title_raw": "Jsme nejhorší, uznal Babiš po výtce šéfa NATO Rutteho",
+      "lead_raw": "Předseda vlády Andrej Babiš (ANO) uznal, že nikdo v NATO nevydává v procentech na obranu méně než Česko. Reagoval tak na výtku generálního tajemníka Severoatlantické aliance Marka Rutteho.",
+      "title_en": "We are the worst, Babiš admitted after NATO chief Rutte's criticism",
+      "lead_en": "Prime Minister Andrej Babiš (ANO) acknowledged that no one in NATO spends less on defense in percentage terms than the Czech Republic. He was responding to a criticism from NATO Secretary General Mark Rutte.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_percentage_reference"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 19,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
     {
       "id": "58b9e97504901714d23664a72517804d8ca9b76c",
       "fingerprint": "6b9c7e02b3edd6e176ebc2354baec48f737cc79d",

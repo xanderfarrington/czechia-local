@@ -1,9 +1,670 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T17:47:24Z",
-  "count": 79,
+  "updated_at_utc": "2026-12-17T21:52:55Z",
+  "count": 78,
   "articles": [
+    {
+      "id": "db92d58c3343965fdff0238bb07976d7645ce326",
+      "fingerprint": "e169cb92ad882871beee1711946e44c5945f337b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-nastinil-plany-modernizace-ruske-armady.A261217_215725_zahranicni_sile",
+      "published_utc": "2026-12-17T21:18:00Z",
+      "collected_at_utc": "2026-12-17T21:52:52Z",
+      "title_raw": "Nové jaderné střely, ponorky a bombardéry. Putin nastínil modernizaci ruské armády",
+      "lead_raw": "Ruský prezident Vladimir Putin ve čtvrtek avizoval budování nových střel schopných nést jaderné hlavice a také nových ponorek a bombardérů. V souvislosti s úsilím o modernizaci armády hovořil rovněž o rozšíření ruské satelitní internetové sítě a o větším nasazení umělé inteligence na bojišti ve válce s Ukrajinou. Šéf Kremlu se tak vyjádřil při setkání s vysoce postavenými vojenskými představiteli.",
+      "title_en": "New nuclear missiles, submarines, and bombers. Putin outlined the modernization of the Russian army",
+      "lead_en": "Russian President Vladimir Putin announced on Thursday the development of new missiles capable of carrying nuclear warheads, as well as new submarines and bombers. In connection with efforts to modernize the army, he also spoke about expanding the Russian satellite internet network and increasing the use of artificial intelligence on the battlefield in the war with Ukraine. The Kremlin chief made this statement during a meeting with high-ranking military officials.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "95c2260cd42343d2816e25c568b270ff3e95cb3e",
+      "fingerprint": "5ac4be5d14b32bf37452dc265f8380078648d325",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-osn-pozaduje-stazeni-izraelskych-vojaku-z-jihu-syrie-323266",
+      "published_utc": "2026-12-17T19:57:40Z",
+      "collected_at_utc": "2026-12-17T21:52:50Z",
+      "title_raw": "OSN požaduje stažení izraelských vojáků z jihu Sýrie",
+      "lead_raw": "Po středečních izraelských útocích, které na jihu Sýrie zabily čtyři nepálské vojáky, požadují zástupci OSN stažení izraelských jednotek z oblasti.",
+      "title_en": "The UN demands the withdrawal of Israeli troops from southern Syria",
+      "lead_en": "After Wednesday's Israeli attacks that killed four Nepalese soldiers in southern Syria, UN representatives are demanding the withdrawal of Israeli forces from the area.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "6ad783471e703607a6635de92fde9cda95bcdd3f",
+      "fingerprint": "3253370b8c3a645602bb289cdf756d3e19ae23f5",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropska-unie-po-explozich-poskytne-srbsku-60-milionu-eur-323263",
+      "published_utc": "2026-12-17T19:54:34Z",
+      "collected_at_utc": "2026-12-17T21:52:50Z",
+      "title_raw": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
+      "lead_raw": "Srbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.",
+      "title_en": "The European Union will provide Serbia with 60 million euros after the explosions",
+      "lead_en": "Serbia will receive financial support from the European Union after the explosion at the munitions factory to clear areas and rebuild infrastructure.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 4,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "5a9e3e00698662cbc38379699db20f8a79c140d5",
+      "fingerprint": "7f7e173d47c7b5dac8e980a2a6e480ae9d73c6cd",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/eu-po-explozich-poskytne-srbsku-60-milionu-eur-ursula-von-der-leyenova.A261217_194947_zahranicni_sile",
+      "published_utc": "2026-12-17T19:13:00Z",
+      "collected_at_utc": "2026-12-17T21:52:52Z",
+      "title_raw": "Na obnovu 60 milionů eur. EU podpoří Srbsko po ničivých explozích v Bariči",
+      "lead_raw": "Evropská unie poskytne Srbsku 60 milionů eur (téměř 1,5 miliardy Kč) na odstranění následků po sobotních explozích v továrně na výbušniny. Srbsko po tragédii aktivovalo unijní mechanismus civilní ochrany, který umožňuje státům Evropské unie a zapojeným zemím vzájemně si pomáhat při katastrofách a mimořádných událostech.",
+      "title_en": "60 million euros for reconstruction. The EU will support Serbia after the devastating explosions in Barič",
+      "lead_en": "The European Union will provide Serbia with 60 million euros (almost 1.5 billion CZK) to address the consequences of Saturday's explosions at the explosives factory. After the tragedy, Serbia activated the EU civil protection mechanism, which allows EU member states and involved countries to help each other during disasters and emergencies.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "863b10116f7c571fb1114f7bb48a9b753263d8ed",
+      "fingerprint": "4002989cf7d0e42632dec401a312d80dd6f5d416",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/prelomove-rozhodnuti-polsky-soud-naridil-matrice-zapsat-rodny-list-s-dvema-zenami-coby-rodici-380576",
+      "published_utc": "2026-12-17T19:04:53Z",
+      "collected_at_utc": "2026-12-17T21:52:48Z",
+      "title_raw": "Polský soud nařídil matrice zapsat rodný list s dvěma ženami coby rodiči",
+      "lead_raw": "Soud v jihopolském Krakově nařídil matričnímu úřadu, aby registroval zahraniční rodný list, v němž jsou jako rodiče uvedeny dvě ženy. Je to přelomové rozhodnutí pro práva sexuálních menšin (LGBT+) v Polsku, které patří v tomto ohledu k nejkonzervativnějším zemím Evropské unie, napsala agentura Reuters.",
+      "title_en": "A Polish court ordered the registry office to register a birth certificate with two women as parents",
+      "lead_en": "A court in Krakow, southern Poland, ordered the registry office to register a foreign birth certificate listing two women as parents. This is a landmark decision for the rights of sexual minorities (LGBT+) in Poland, which is among the most conservative countries in the European Union in this regard, Reuters reported.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "0fb5a26cf129d9cca919a502c6c6e1167b8dec28",
+      "fingerprint": "22538bb86b683b3decf3c7b342e07be78af30b06",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-pruzkum-vciom-jaderne-zbrane.A261217_084844_zahranicni_aha",
+      "published_utc": "2026-12-17T19:00:00Z",
+      "collected_at_utc": "2026-12-17T21:52:52Z",
+      "title_raw": "Kreml si zadal průzkum, co si národ myslí o použití atomovek na Ukrajině",
+      "lead_raw": "Dmitrij Medveděv hrozí atomovkami pokaždé, když mu dorazí další zásilka francouzského vína. Ale co si o použití ruského jaderného arzenálu myslí obyčejní Rusové? Právě na to se nyní začala vyptávat státní sociologická agentura VCIOM.",
+      "title_en": "The Kremlin commissioned a survey on what the nation thinks about the use of nuclear weapons in Ukraine",
+      "lead_en": "Dmitry Medvedev threatens nuclear bombs every time another shipment of French wine arrives. But what do ordinary Russians think about the use of Russia's nuclear arsenal? This is exactly what the state sociological agency VCIOM has now started to ask.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "e3e7b0bb78f649250b6373bfb3d0a0aa4aba976c",
+      "fingerprint": "f553857c3168d2bde084784896e604fdf81be8d6",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-v-rusku-jsou-falesne-volby-mel-by-putin-odstoupit-zeptala-se-trumpa-cnn-neodpovedel-40614412",
+      "published_utc": "2026-12-17T18:58:59Z",
+      "collected_at_utc": "2026-12-17T21:52:49Z",
+      "title_raw": "V Rusku jsou falešné volby, měl by Putin odstoupit? zeptala se Trumpa CNN. Neodpověděl",
+      "lead_raw": "Americký prezident Donald Trump prohlásil, že jeho ukrajinský protějšek Volodymyr Zelenskyj by měl uspořádat volby a že by měl odstoupit. Reportérka CNN Kaitlan Collinsová se následně Trumpa zeptala, zda by měl odstoupit i ruský vůdce Vladimir Putin, který pořádá falešné volby. Na to však šéf Bílého domu neodpověděl a jen opakoval, že je nutné volby uspořádat vždycky. A to i přesto, že některé volby v USA se v minulosti za určitých okolností také nekonaly. Během druhé světové války pak nebyly po celou dobu například v Británii.",
+      "title_en": "There are fake elections in Russia, should Putin step down? CNN asked Trump. He did not answer",
+      "lead_en": "U.S. President Donald Trump stated that his Ukrainian counterpart Volodymyr Zelensky should hold elections and resign. CNN reporter Kaitlan Collins then asked Trump whether Russian leader Vladimir Putin, who is holding fake elections, should also resign. However, the White House chief did not respond and only repeated that elections must always be held. And this is despite the fact that some elections in the U.S. have not been held under certain circumstances in the past. During World War II, for example, elections in Britain were not held the entire time.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
+    {
+      "id": "d35175d099070288af460cd1ad1cc9c6818c7ec3",
+      "fingerprint": "d2838610847fef5adeb64db50f109f112acfefb7",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/reakce-prezident-rozpocet-turek-zuna-schillerova-vondracek.A261217_173441_domaci_linh",
+      "published_utc": "2026-12-17T18:04:00Z",
+      "collected_at_utc": "2026-12-17T21:52:52Z",
+      "title_raw": "Jsme rozpočtoví jestřábi EU, míní Schillerová. Turek má ke schodku výhrady",
+      "lead_raw": "S výší schodku státního rozpočtu není spokojený ani poslanec Filip Turek. Od resortů prý očekával větší úspory. Reagoval tak pro iDNES.cz na kritiku prezidenta Petra Pavla, podle kterého vláda porušila slib ohledně hospodaření státu. Ministr obrany Jaromír Zůna výtky hlavy státu odmítá. Šéfka resortu financí Alena Schillerová Česko zařadila mezi „rozpočtové jestřáby EU“.",
+      "title_en": "We are the EU's budget hawks, says Schillerová. Turek has reservations about the deficit",
+      "lead_en": "MP Filip Turek is also dissatisfied with the size of the state budget deficit. He reportedly expected greater savings from the ministries. He was responding to criticism from President Petr Pavel for iDNES.cz, who said the government broke its promise regarding the state's financial management. Defense Minister Jaromír Zůna rejects the president's criticisms. Finance Minister Alena Schillerová classified the Czech Republic among the \"EU budget hawks.\"",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 12,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T21:52:54Z"
+    },
     {
       "id": "7d8a4d5ee60e13a00f41e643facffe5f3e18f855",
       "fingerprint": "ebd4220b5c1e06f5df08031f12558827a76648e9",
@@ -5636,789 +6297,6 @@
       ],
       "relevant": true,
       "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "0346f531c71a3a43901e027df71edcfa6d5b5f6d",
-      "fingerprint": "49bf34e2ab4a1f986afb580bd349e5a03734c0cf",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kyjev-utok-balisticke-rakety-sedm-mrtvych-a-deset-zranenych.A261215_222601_zahranicni_balu",
-      "published_utc": "2026-12-15T21:37:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Noční ruský útok raketami na Kyjev. Několik lidí zemřelo",
-      "lead_raw": "Ruský útok balistickými raketami na ukrajinskou metropoli si vyžádal sedm mrtvých a deset zraněných, uvedl podle agentury Reuters starosta Kyjeva Vitalij Kličko. Původní údaje uváděly čtyři mrtvé a tři zraněné.",
-      "title_en": "Nighttime Russian missile attack on Kyiv. Several people died",
-      "lead_en": "The Russian ballistic missile attack on the Ukrainian capital resulted in seven deaths and ten injuries, Kyiv Mayor Vitali Klitschko said, according to Reuters. Initial reports reported four dead and three injured.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "f5d2bda6204fb556bab29097691588febd993d67",
-      "fingerprint": "375b77e7bd0a69405de3fe8f894f4fccb35a9906",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-a-putin-britsky-diplomat-unik-hlaseni.A261215_215603_zahranicni_balu",
-      "published_utc": "2026-12-15T21:18:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Británie řeší únik hlášení diplomata. Píše, že Trump kvůli Putinovi brzdí řešení války",
-      "lead_raw": "Úřad britského premiéra vyšetřuje únik interní zprávy britského velvyslance ve Washingtonu určené ministerskému předsedovi Andymu Burnhamovi, ve které diplomat uvádí, že přátelství amerického prezidenta Donalda Trumpa s jeho ruským protějškem Vladimirem Putinem brání v pokroku ve snahách o ukončení rusko-ukrajinské války. Spojené státy se k těmto informacím nevyjádřily.",
-      "title_en": "Britain is dealing with a leak of a diplomat's report. He writes that Trump is blocking the resolution of the war because of Putin.",
-      "lead_en": "The British Prime Minister's office is investigating the leak of an internal report from the British ambassador in Washington addressed to Prime Minister Andy Burnham, in which the diplomat states that the friendship between US President Donald Trump and his Russian counterpart Vladimir Putin hinders progress in efforts to end the Russia-Ukraine war. The United States has not commented on this information.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "a2ceed2c9d021574bfc2409f82542f2db2ceab54",
-      "fingerprint": "ecede34b35efe07aed287a11c4859200d20217af",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-usa-odmitly-evropske-snahy-zahrnout-do-deklarace-z-g20-ukrajinu-rekl-lavrov-323039",
-      "published_utc": "2026-12-15T21:10:26Z",
-      "collected_at_utc": "2026-12-16T08:24:37Z",
-      "title_raw": "USA odmítly evropské snahy zahrnout do deklarace z G20 Ukrajinu, řekl Lavrov",
-      "lead_raw": "Ruský ministr zahraničí Sergej Lavrov současně pochválil americkou stranu, že se podle něj na rozdíl od Evropanů snaží pochopit takzvané prvotní příčiny konfliktu.",
-      "title_en": "The US rejected European efforts to include Ukraine in the G20 declaration, Lavrov said",
-      "lead_en": "Russian Foreign Minister Sergey Lavrov simultaneously praised the American side for trying to understand the so-called root causes of the conflict unlike Europeans.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "7298d02a73142e30cb514406376123b43aa8b350",
-      "fingerprint": "d3562a719254006a7dce4cfd5533d71340270deb",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/g20-summit-evropska-unie-rusko-ukrajina-sergej-lavrov-putin.A261215_212001_zahranicni_aya",
-      "published_utc": "2026-12-15T20:49:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "USA odmítly snahy Evropy zahrnout do deklarace G20 Ukrajinu, potěšily Lavrova",
-      "lead_raw": "Spojené státy odmítly evropské snahy zahrnout do závěrečné deklarace summitu G20 zmínky o Ukrajině. V úterý to uvedl ruský ministr zahraničí Sergej Lavrov, který Rusko na dvoudenním jednání na Floridě zastupuje. Dodal, že Moskva americký přístup podporuje, včetně odmítnutí takzvaných zpolitizovaných pasáží.",
-      "title_en": "The USA rejected Europe's efforts to include Ukraine in the G20 declaration, pleased Lavrov",
-      "lead_en": "The United States rejected European efforts to include mentions of Ukraine in the final declaration of the G20 summit. This was stated on Tuesday by Russian Foreign Minister Sergey Lavrov, who represents Russia at the two-day meeting in Florida. He added that Moscow supports the American approach, including rejecting so-called politicized passages.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 14,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits",
-          "foreign_ministers",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "26ae5d61ba716d95f13c292dd544217eb8cd04c8",
-      "fingerprint": "79ae1625d7e950ca216ef79d8587c07a1615e6cd",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/protiruske-sankce-obzaloba-usa-rusko-anton-zalesov-veb.A261215_195808_eko-zahranicni_aya",
-      "published_utc": "2026-12-15T19:27:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Exmanažera Vítkovice Steel viní, že nechal ruskou banku ovládnout českou ocelárnu",
-      "lead_raw": "Americká velká porota obžalovala ruského a amerického občana Antona Zalesova z obcházení protiruských sankcí. Podle tamního ministerstva spravedlnosti pomáhal ruské státní bance VEB skrytě ovládat nejmenovanou českou ocelářskou firmu a zajistil jí financování v přepočtu přes miliardu dolarů. Zalesov v letech 2014 až 2018 předsedal dozorčí radě ostravské hutní společnosti Vítkovice Steel, jejíž majetek české úřady dříve zmrazily.",
-      "title_en": "The former manager of Vítkovice Steel is accused of allowing a Russian bank to take control of the Czech steelworks",
-      "lead_en": "An American grand jury indicted Russian and American citizen Anton Zalesov for circumventing anti-Russian sanctions. According to the local Ministry of Justice, VEB helped the Russian state bank covertly control an unnamed Czech steel company and secured financing equivalent to over a billion dollars. From 2014 to 2018, Zalesov chaired the supervisory board of the Ostrava-based steel company Vítkovice Steel, whose assets had previously been frozen by Czech authorities.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 4,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "bbefa6fd1b837103b891c0001f56a86abf2a95ec",
-      "fingerprint": "f48b2935c9a9666df4c4e9d94523618474cdbc8c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-zaluji-muze-ze-pomohl-ruske-bance-ovladnout-ceskou-ocelarnu-a-obejit-sankce-380512",
-      "published_utc": "2026-12-15T19:20:29Z",
-      "collected_at_utc": "2026-12-16T08:24:34Z",
-      "title_raw": "USA žalují muže, že pomohl ruské bance ovládnout českou ocelárnu a obejít sankce",
-      "lead_raw": "Americká velká porota obžalovala ruského a amerického občana Antona Zalesova, který podle ní pomáhal ruské státní bance VEB skrytě ovládnout českou ocelářskou firmu. Oznámilo to v pondělí americké ministerstvo spravedlnosti, českou společnost ve zprávě nejmenovalo. Firma podle něj získala od evropské pobočky americké banky financování v ekvivalentu přes miliardu dolarů, přestože na VEB se vztahovaly americké sankce.",
-      "title_en": "The USA sues the man for helping a Russian bank take control of a Czech steel mill and circumvent sanctions",
-      "lead_en": "An American grand jury indicted Russian and American citizen Anton Zalesov, who allegedly helped the Russian state bank VEB covertly take control of a Czech steel company. This was announced on Monday by the U.S. Department of Justice, but the Czech company was not named in the report. According to the company, the company received financing equivalent to over one billion dollars from the European branch of the American bank, despite VEB being subject to U.S. sanctions.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 4,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "e670a57d423949b778ac4581a38130bcd1163e34",
-      "fingerprint": "2faa18fd516d3388c756439e4461a44674e3247b",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/pavel-and-nato-chief-rutte-discuss-europes-role-ukraine-peace-talks-8905374",
-      "published_utc": "2026-12-15T18:42:00Z",
-      "collected_at_utc": "2026-12-16T08:24:39Z",
-      "title_raw": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "lead_raw": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "title_en": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "lead_en": "Pavel and NATO chief Rutte discuss Europe's role in Ukraine peace talks",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 12,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "peace_negotiations",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "peace_negotiations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "477c6081d47953964ad48bfc4f7cda17cd81a658",
-      "fingerprint": "a5b5e00a50754658f3fe2a7350ca9168fcda1cc1",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-pocet-ceskych-vojaku-vyclenenych-k-obrane-vychodniho-kridla-nato-klesne-323032",
-      "published_utc": "2026-12-15T18:34:58Z",
-      "collected_at_utc": "2026-12-16T08:24:37Z",
-      "title_raw": "Počet českých vojáků vyčleněných k obraně východního křídla NATO klesne",
-      "lead_raw": "Sněmovna schválila zahraniční mise armády se snížením počtu vojáků pro východní křídlo NATO. V plánu už není mise vojenské policie na Ukrajině.",
-      "title_en": "The number of Czech soldiers assigned to defend NATO's eastern flank will decrease",
-      "lead_en": "The Chamber approved foreign military missions with a reduction in the number of soldiers for NATO's eastern flank. A military police mission in Ukraine is no longer planned.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 24,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "4581ac642e50e8126ec9af58c57c9c66d289bae1",
-      "fingerprint": "188d9c98b5e444b68598d9b76fd3e1f687c2eec8",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-svedectvi-z-ruskem-okupovane-horlivky-putin-se-svym-slibem-tvrde-narazil-323011",
-      "published_utc": "2026-12-15T18:00:00Z",
-      "collected_at_utc": "2026-12-16T08:24:37Z",
-      "title_raw": "Svědectví z Ruskem okupované Horlivky: Putin se svým slibem tvrdě narazil",
-      "lead_raw": "Ruský prezident Vladimir Putin v roce 2022 zdůvodnil invazi ochranou lidí v Donbasu. V Ruskem okupované Horlivce teď obyvatelé zatloukají okna a schovávají se před ukrajinskými drony.",
-      "title_en": "Testimony from the Russian-occupied Horlivka: Putin hit a hard spot with his promise",
-      "lead_en": "Russian President Vladimir Putin justified the invasion in 2022 by citing the protection of people in Donbas. In Russian-occupied Horlivka, residents are now slammed up windows and hiding from Ukrainian drones.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 18,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-16T08:24:41Z"
     }
