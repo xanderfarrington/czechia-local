@@ -1,21 +1,532 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T01:43:41Z",
-  "count": 38,
+  "updated_at_utc": "2026-12-17T09:23:29Z",
+  "count": 43,
   "articles": [
     {
+      "id": "47fcea0f718e121d68389af7d019ec837adbad50",
+      "fingerprint": "d0fe68371f97ce88b01a09b91e8bfff70107fe42",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-hluboce-jsem-se-zamilovala-proc-zmanipulovane-ukrajinky-travi-vojaky-323084",
+      "published_utc": "2026-12-17T09:15:00Z",
+      "collected_at_utc": "2026-12-17T09:23:24Z",
+      "title_raw": "„Hluboce jsem se zamilovala.“ Proč zmanipulované Ukrajinky tráví vojáky",
+      "lead_raw": "Ukrajinská policie vyšetřuje desítky případů otrav vojáků, které podle ní mohou souviset s ruskými náborovými operacemi. Podezřelé ženy a dívky měly k útokům motivovat sliby peněz, vztahu nebo nového života v zahraničí.",
+      "title_en": "\"I fell deeply in love.\" Why manipulated Ukrainian women poison soldiers",
+      "lead_en": "Ukrainian police are investigating dozens of cases of soldier poisoning, which they believe may be related to Russian recruitment operations. The suspected women and girls were allegedly motivated to attack by promises of money, relationships, or a new life abroad.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T09:23:28Z"
+    },
+    {
+      "id": "256edb92ec48e56571d82f1be181afa3e08357c7",
+      "fingerprint": "3218b0acb3354d6c0c211c189b831f079a0c60bb",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156",
+      "published_utc": "2026-12-17T08:31:49Z",
+      "collected_at_utc": "2026-12-17T09:23:24Z",
+      "title_raw": "Babiš vyhrál volby s velkou lží, říká Fiala",
+      "lead_raw": "„Jste nejhorší v NATO,“ vzkázal generální tajemník Severoatlantické aliance Rutte premiérovi Babišovi v dopise, ve kterém ho kritizuje za nedostatečné výdaje na obranu. Co to pro Česko znamená? A kam nás Babišova vláda posouvá?",
+      "title_en": "Babiš won the elections with a big lie, says Fiala",
+      "lead_en": "\"You are the worst in NATO,\" NATO Secretary General Rutte told Prime Minister Babiš in a letter criticizing him for insufficient defense spending. What does this mean for the Czech Republic? And where is Babiš's government taking us?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 24,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato",
+          "defense_spending"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_spending",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T09:23:28Z"
+    },
+    {
+      "id": "8a75f9ce6a766eaca8ac853763e563e7d4c873a7",
+      "fingerprint": "b7b4e467a6011e22eee6940d0fae9a7c927d3c74",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusove-uderili-na-zaporozi-40614344",
+      "published_utc": "2026-12-17T08:20:15Z",
+      "collected_at_utc": "2026-12-17T09:23:23Z",
+      "title_raw": "Rusové udeřili na Záporoží",
+      "lead_raw": "Nejméně jednoho mrtvého a 23 zraněných, včetně dvou dětí, si vyžádal čtvrteční ruský útok na ukrajinské město Záporoží. Na Telegramu o tom informoval šéf vojenské správy Záporožské oblasti Mychajlo Semikin.",
+      "title_en": "Russians struck Zaporizhzhia",
+      "lead_en": "At least one dead and 23 injured, including two children, was caused by Thursday's Russian attack on the Ukrainian city of Zaporizhzhia. This was reported on Telegram by the head of the Zaporizhzhia regional military administration, Mykhailo Semikin.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T09:23:28Z"
+    },
+    {
+      "id": "9ba681025786c9829b9b6348b7602f7bc327f811",
+      "fingerprint": "a78b46ce95ba1c9d37573fb7d4e8db207b4ba400",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-snemovna-usa-neschvalila-navrh-zakona-o-obrane-mozna-neprojde-kongresem-323167",
+      "published_utc": "2026-12-17T07:38:17Z",
+      "collected_at_utc": "2026-12-17T09:23:24Z",
+      "title_raw": "Sněmovna USA neschválila návrh zákona o obraně, možná neprojde Kongresem",
+      "lead_raw": "Návrh zákona o obraně by nemusel projít Kongresem. Demokratům vadí výdaje na válku. I někteří republikáni nechtějí zvyšovat vojenské výdaje v době s vysokým rozpočtovým schodkem.",
+      "title_en": "The US House of Representatives did not pass the defense bill, it may not pass Congress",
+      "lead_en": "The defense bill might not pass Congress. Democrats dislike war spending. Some Republicans also do not want to increase military spending at a time of high budget deficits.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "public_finances",
+          "generic_budget"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "public_finances",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T09:23:28Z"
+    },
+    {
+      "id": "bd7d6aac00cb0be8b89b9c50de53c7d5fea2c928",
+      "fingerprint": "0a3fc78037521a59226f99813eb1ee7d515741a4",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-kralovehradecky-kraj-armada-zvazuje-navrat-do-pevnosti-josefov-40614324",
+      "published_utc": "2026-12-17T06:19:50Z",
+      "collected_at_utc": "2026-12-17T09:23:23Z",
+      "title_raw": "Armáda zvažuje návrat do pevnosti Josefov",
+      "lead_raw": "V souvislosti s novou koncepcí výstavby české armády má ministerstvo obrany i armádní velení enormní zájem o masivní návrat vojáků do Jaroměře, respektive do vojenského pevnostního města Josefov. Vyplývá to z jednání na ministerstvu obrany, kterého se zúčastnili jak zástupci armády, tak města.",
+      "title_en": "The army is considering returning to the Josefov fortress",
+      "lead_en": "In connection with the new concept for building the Czech army, the Ministry of Defense and military command have enormous interest in a massive return of soldiers to Jaroměř, specifically to the military fortress town of Josefov. This emerges from a meeting at the Ministry of Defense, attended by representatives of both the army and the city.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 21,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T09:23:28Z"
+    },
+    {
+      "id": "463abc9b2acc8c3741d1ca06004b0cd717991e4e",
+      "fingerprint": "98758fa887dca4f15b21cbd27385946bd16bd043",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/zaporozi-rusky-utok-rusko-ukrajina.A261217_065313_zahranicni_ptac",
+      "published_utc": "2026-12-17T06:11:00Z",
+      "collected_at_utc": "2026-12-17T09:23:26Z",
+      "title_raw": "Při ruských útocích na Záporoží a Charkov zemřelo nejméně pět lidí",
+      "lead_raw": "Při ruských útocích zahynul v ukrajinském Záporoží v noci na čtvrtek nejméně jeden člověk a dalších 23 utrpělo zranění, uvedl náčelník vojenské regionální správy Mychailo Semikin. V Charkově a jeho okolí si ruské údery podle místního gubernátora Oleha Syněhubova za posledních 24 hodin vyžádaly čtyři mrtvé a 36 zraněných.",
+      "title_en": "At least five people died in Russian attacks on Zaporizhzhia and Kharkiv",
+      "lead_en": "At least one person was killed and 23 injured in Russian attacks in Zaporizhzhia, Ukraine, on Thursday night, said the head of the regional military administration, Mykhailo Semikin. In Kharkiv and its surroundings, Russian strikes have claimed four lives and 36 injuries in the last 24 hours, according to local governor Oleh Syněhubov.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T09:23:29Z"
+    },
+    {
       "id": "5172968715bc21733b7f11546893b909b6e6e500",
-      "fingerprint": "2621810f2e64936128d44056f6e2397f9ef8148f",
+      "fingerprint": "171629a9dfdfa4c43d2481240a195ef967987ed3",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/summit-eu-skoncil-kratkym-jednanim-se-zelenskym-lidri-jmenovali-i-noveho-sefa-ecb-380547",
       "published_utc": "2026-12-16T23:38:09Z",
-      "collected_at_utc": "2026-12-17T01:43:35Z",
+      "collected_at_utc": "2026-12-17T09:23:22Z",
       "title_raw": "Summit EU uzavřela krátká debata se Zelenským. O rozpočtu budou lídři jednat v lednu",
-      "lead_raw": "Summit Evropské unie v Bruselu skončil ve středu večer krátkou debatou o Ukrajině, k níž se připojil i prezident Volodymyr Zelenskyj. O dlouhodobém rozpočtu unie a další finanční pomoci Kyjevu budou lídři jednat 21. ledna. Na summitu lídři potvrdili, že budou dál politicky, finančně, vojensky i humanitárně podporovat Ukrajinu, která se pátým rokem brání rozsáhlé ruské invazi. Dohodli se také, že do konce roku otevřou zbývající dva bloky přístupových jednání s Kyjevem, a vyzvali k omezení cest ruských občanů do EU. V rámci summitu byl novým šéfem Evropské centrální banky (ECB) jmenován Pablo Hernández de Cos.",
+      "lead_raw": "Summit Evropské unie v Bruselu skončil ve středu večer krátkou debatou o Ukrajině, k níž se připojil i prezident Volodymyr Zelenskyj. O dlouhodobém rozpočtu Unie a další finanční pomoci Kyjevu budou lídři bloku jednat 21. ledna. Na summitu potvrdili, že budou dál politicky, finančně, vojensky i humanitárně podporovat Ukrajinu, která se pátým rokem brání rozsáhlé ruské invazi. Dohodli se také, že do konce roku otevřou zbývající dva bloky přístupových jednání s Kyjevem, a vyzvali k omezení cest ruských občanů do EU. V rámci summitu byl novým šéfem Evropské centrální banky (ECB) jmenován Pablo Hernández de Cos.",
       "title_en": "The EU summit concluded with a brief debate with Zelensky. Leaders will discuss the budget in January",
-      "lead_en": "The European Union summit in Brussels ended Wednesday evening with a brief debate on Ukraine, joined by President Volodymyr Zelenskyy. Leaders will discuss the EU's long-term budget and further financial aid to Kyiv on January 21. At the summit, the leaders confirmed that they will continue to politically, financially, militarily, and humanitarianly support Ukraine, which has been resisting a large-scale Russian invasion for the fifth consecutive year. They also agreed to open the remaining two blocks of accession negotiations with Kyiv by the end of the year and called for restrictions on Russian citizens' travel to the EU. During the summit, Pablo Hernández de Cos was appointed as the new head of the European Central Bank (ECB).",
+      "lead_en": "The European Union summit in Brussels ended on Wednesday evening with a brief debate on Ukraine, joined by President Volodymyr Zelenskyy. The bloc's leaders will discuss the EU's long-term budget and further financial aid to Kyiv on January 21. At the summit, they confirmed that they will continue to politically, financially, militarily, and humanitarianly support Ukraine, which has been defending itself against a large-scale Russian invasion for five consecutive years. They also agreed to open the remaining two blocs of accession negotiations with Kyiv by the end of the year and called for restrictions on Russian citizens' travel to the EU. During the summit, Pablo Hernández de Cos was appointed as the new head of the European Central Bank (ECB).",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -132,18 +643,18 @@
       "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-17T01:43:40Z"
+      "translated_at_utc": "2026-12-17T09:23:29Z"
     },
     {
       "id": "af4368c5d100079e5fb3a56529ea895fd4fba986",
-      "fingerprint": "f1558eab4772661f13e20c323bc90b42c25f40ae",
+      "fingerprint": "578533d53cc33b707cb0885f21f60acb71ff2457",
       "source": "Seznam Zprávy",
       "source_language": "cs",
       "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
       "published_utc": "2026-12-16T21:29:50Z",
-      "collected_at_utc": "2026-12-17T01:43:37Z",
+      "collected_at_utc": "2026-12-17T09:23:24Z",
       "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, kde ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
+      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
       "title_en": "You are the worst in NATO, Rutte criticized Babiš's government for low defense spending",
       "lead_en": "The Czech Republic will not meet the minimum commitment to spend two percent of GDP on defense this year either. Therefore, the NATO Secretary General wrote a letter to Czech Prime Minister Andrej Babiš, warning him about insufficient spending during the Russian aggression.",
       "translation_status": "completed",
@@ -243,7 +754,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-17T01:43:40Z"
+      "translated_at_utc": "2026-12-17T09:23:29Z"
     },
     {
       "id": "bd7c9952030907d294bdf078aa31eeb1ab38fca9",
@@ -742,15 +1253,15 @@
     },
     {
       "id": "9762a5419306a833b72007ab3ca06313749acf20",
-      "fingerprint": "c5278b6e5a918dd97863bd2c7906a28c15ea087d",
+      "fingerprint": "a6489572bb43387f3f478df1be19ed1adb521d62",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/izrael-tvrdi-ze-nedopatrenim-zasahl-vojaky-osn-na-jihu-syrie-380535",
       "published_utc": "2026-12-16T15:20:21Z",
-      "collected_at_utc": "2026-12-17T01:43:35Z",
-      "title_raw": "Izrael nedopatřením zasáhl vojáky OSN na jihu Sýrie, zemřeli čtyři lidé",
+      "collected_at_utc": "2026-12-17T09:23:22Z",
+      "title_raw": "Izrael zasáhl vojáky OSN na jihu Sýrie, zemřeli čtyři lidé",
       "lead_raw": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Zastupující generální tajemník OSN Jean-Pierre Lacroix informoval o čtyřech mrtvých vojácích z Nepálu, kteří tam sloužili na mírové misi. Zraněných je dvanáct. Šéf organizace António Guterres původně hovořil o dvou mrtvých. Káthmándú požaduje potrestání viníků. Armáda židovského státu tvrdí, že šlo o nedopatření, izraelský premiér Gadi Eisenkot vyjádřil hluboké politování a slíbil událost vyšetřit. Sýrie střelbu odsoudila jako porušení mezinárodního práva, píší agentury.",
-      "title_en": "Israel accidentally struck UN soldiers in southern Syria, killing four people",
+      "title_en": "Israel struck UN soldiers in southern Syria, killing four people",
       "lead_en": "The Israeli army said on Wednesday afternoon that its artillery accidentally hit the equipment of soldiers from the UN mission in southern Syria. UN Deputy Secretary-General Jean-Pierre Lacroix reported four dead soldiers from Nepal who served there on a peacekeeping mission. Twelve are injured. The head of the organization, António Guterres, originally spoke of two dead. Kathmandu demands punishment for the perpetrators. The Jewish state's army claims it was an oversight, Israeli Prime Minister Gadi Eisenkot expressed deep regret and promised to investigate the event. Syria condemned the shooting as a violation of international law, agencies report.",
       "translation_status": "completed",
       "translation_version": 5,
@@ -822,7 +1333,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-17T01:43:41Z"
+      "translated_at_utc": "2026-12-17T09:23:29Z"
     },
     {
       "id": "b3022c341c31bb50725523f6f355df0d4513066d",
@@ -3224,106 +3735,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-15T15:19:25Z"
-    },
-    {
-      "id": "33eb593377590c4af466c94c1b0724be055001cf",
-      "fingerprint": "4b627216c93b77049b955367d9ed463148ebc6c6",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/reuters-ukrajina-je-na-fronte-v-nejsilnejsi-pozici-za-posledni-roky-380485",
-      "published_utc": "2026-12-15T08:07:35Z",
-      "collected_at_utc": "2026-12-15T15:19:21Z",
-      "title_raw": "Ukrajina je na frontě v nejsilnější pozici za poslední roky, píše Reuters",
-      "lead_raw": "Ukrajinská armáda vstupuje do zimy v nejsilnější pozici na bojišti za poslední roky, shodují se vojenští analytici a velitelé. Lokální protiofenzivy pomohly zastavit ruské územní zisky navzdory ruským úderům na ukrajinská města. Ve své analýze to uvedla agentura Reuters. Vojenské operace odrážejí sázku Kyjeva na technologie a nové taktické postupy v boji proti početnější ruské armádě. Pro ruského diktátora Vladimira Putina představují další překážku, přestože ruské jednotky pokračují v pomalém postupu směrem k městům v Doněcké oblasti na východě Ukrajiny.",
-      "title_en": "Ukraine is in its strongest position on the front in recent years, Reuters reports",
-      "lead_en": "The Ukrainian army is entering winter in the strongest position on the battlefield in recent years, military analysts and commanders agree. Local counteroffensives have helped halt Russian territorial gains despite Russian strikes on Ukrainian cities. This was reported by Reuters in its analysis. The military operations reflect Kyiv's bet on technology and new tactical approaches in the fight against the larger Russian army. For Russian dictator Vladimir Putin, they represent another obstacle, even though Russian units continue to advance slowly toward cities in the Donetsk region in eastern Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "military_operations"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_operations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-15T15:20:26Z"
     }
   ],
   "topic": "military"
