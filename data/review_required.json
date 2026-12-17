@@ -1,9 +1,84 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-16T19:21:59Z",
-  "count": 4,
+  "updated_at_utc": "2026-12-17T01:43:41Z",
+  "count": 5,
   "articles": [
+    {
+      "id": "8c3a098cdfa5095bfc98adbefe2cbc56e31daa7e",
+      "fingerprint": "a2ca1389b1a1c97ecce503b4c2f5714cc58b96b3",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cnb-rozhodne-o-urokovych-sazbach-analytici-jejich-zmenu-necekaji-/2914855",
+      "published_utc": "2026-12-16T23:05:00Z",
+      "collected_at_utc": "2026-12-17T01:43:34Z",
+      "title_raw": "ČNB rozhodne o úrokových sazbách, analytici jejich změnu nečekají",
+      "lead_raw": "Praha - Bankovní rada České národní banky (ČNB) dnes rozhodne o dalším nastavení úrokových sazeb. Analytici předpokládají, že po listopadovém zvýšení základní úrokové sazby o čtvrt procentního bodu na...",
+      "title_en": "The Czech National Bank will decide on interest rates, analysts do not expect any changes",
+      "lead_en": "Prague - The Bank Board of the Czech National Bank (Czech National Bank) will decide today on the further setting of interest rates. Analysts expect that after the November increase in the key interest rate by a quarter of a percentage point to...",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_percentage_reference"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 18,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "interest_rates",
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "interest_rates",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T01:43:40Z"
+    },
     {
       "id": "baf0699e97ce3b587a6137cc390705913497dfd3",
       "fingerprint": "66bbdee7aed45142a4037a91d6fe1d3469521ec0",

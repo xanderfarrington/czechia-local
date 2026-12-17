@@ -1,7 +1,7 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-16T19:21:59Z",
+  "updated_at_utc": "2026-12-17T01:43:41Z",
   "count": 19,
   "articles": [
     {
@@ -549,16 +549,16 @@
     },
     {
       "id": "3733513f96b623691a8e975e0855b03710000b91",
-      "fingerprint": "6c5b47ba2f8e52f1d7da23be9a06af1f93a80f3d",
+      "fingerprint": "c4c65b96cd5f8aef207a91b75d7c3ac2be7aa526",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/senat-bude-schvalovat-zmeny-v-penzich-a-zvyseni-poplatku-za-podzemni-vodu-380522",
       "published_utc": "2026-12-16T08:59:46Z",
-      "collected_at_utc": "2026-12-16T19:20:52Z",
-      "title_raw": "Senát chce změnit konstrukci daně pro rafinerie, úpravy posoudí sněmovna",
-      "lead_raw": "Senát se rozhodl upravit konstrukci mimořádné daně pro rafinerie. Sněmovně ve středu proto vrátil novelu, kterou chce vláda získat peníze kvůli regulaci cen pohonných hmot. Ministryně financí Alena Schillerová (ANO) úpravy odmítla. Dolní parlamentní komora se bude novelou zabývat pravděpodobně v lednu. Koalice má dostatek poslanců k tomu, aby prosadila původní verzi bez senátních změn. Senát měl na programu další změny, umožnil přijetí kvótové novely, podle níž bude ve velkých společnostech, jejichž cenné papíry se obchodují na burzách, alespoň třetina míst ve vedení vyhrazena pro ženy.",
-      "title_en": "The Senate wants to change the tax structure for refineries; the Chamber will review the amendments",
-      "lead_en": "The Senate decided to adjust the structure of the extraordinary tax for refineries. Therefore, on Wednesday, the Chamber returned the amendment to the Chamber, which the government wants to use to raise funds due to fuel price regulation. Finance Minister Alena Schillerová (ANO) rejected the amendments. The lower parliamentary chamber will likely consider the amendment in January. The coalition has enough deputies to push through the original version without Senate changes. The Senate had further changes on its agenda, allowing the adoption of a quota amendment, according to which at least one-third of leadership positions in large companies whose securities are traded on stock exchanges will be reserved for women.",
+      "collected_at_utc": "2026-12-17T01:43:35Z",
+      "title_raw": "Senát odmítl dvoutisícový příspěvek k penzím, peníze chce použít adresněji",
+      "lead_raw": "Senátoři se ve středu postavili proti plošnému vyplacení jednorázového příspěvku ve výši dvou tisíc korun důchodcům, který koalice slíbila na začátek příštího roku. Doporučili proto upravit vládní důchodovou novelu, která počítá také s valorizací některých penzí podle věku. Sněmovně vrátili i novelu o mimořádné dani pro rafinerie, navržené změny odmítla ministryně financí Alena Schillerová (ANO). Horní komora dále navrhla, aby příjmy z poplatku za odběr podzemní vody zůstaly krajům. Kritizovala rovněž dosavadní kroky vlády k zajištění bezpečnosti a vyzvala kabinet k aktivnější spolupráci se spojenci v NATO a EU na podporu Ukrajiny.",
+      "title_en": "The Senate rejected the two-thousand-crown pension contribution, but wants to use the money more specifically",
+      "lead_en": "On Wednesday, senators opposed the blanket payment of a one-time contribution of two thousand crowns to pensioners, which the coalition had promised for early next year. They therefore recommended adjusting the government's pension amendment, which also includes the indexation of some pensions based on age. They also returned the amendment on the extraordinary tax for refineries to the Chamber of Deputies, but the proposed changes were rejected by Finance Minister Alena Schillerová (ANO). The upper chamber further proposed that revenues from the groundwater abstraction fee remain with the regions. She also criticized the government's previous steps to ensure security and called on the cabinet to cooperate more actively with NATO and EU allies to support Ukraine.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -569,22 +569,23 @@
       "translation_warnings": [],
       "topic_scores": {
         "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 9,
+        "military": 6,
+        "energy": 6,
+        "economy": 2,
         "domestic_politics": 27,
-        "foreign_affairs": 0,
+        "foreign_affairs": 12,
         "local_events": 0
       },
       "matched_keywords": {
         "diplomacy": [],
-        "military": [],
+        "military": [
+          "nato"
+        ],
         "energy": [
-          "fuel_prices",
           "refining"
         ],
         "economy": [
-          "taxation"
+          "currency"
         ],
         "domestic_politics": [
           "parliament",
@@ -593,35 +594,39 @@
           "political_parties",
           "leadership"
         ],
-        "foreign_affairs": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "ukraine"
+        ],
         "local_events": []
       },
       "classification_details": {
         "diplomacy": [],
-        "military": [],
-        "energy": [
+        "military": [
           {
-            "concept": "fuel_prices",
+            "concept": "nato",
             "strength": 3,
             "headline": false,
             "lead": true,
             "points": 6
-          },
+          }
+        ],
+        "energy": [
           {
             "concept": "refining",
             "strength": 3,
-            "headline": true,
+            "headline": false,
             "lead": true,
-            "points": 9
+            "points": 6
           }
         ],
         "economy": [
           {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": true,
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
             "lead": true,
-            "points": 9
+            "points": 2
           }
         ],
         "domestic_politics": [
@@ -661,18 +666,34 @@
             "points": 2
           }
         ],
-        "foreign_affairs": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
         "local_events": []
       },
       "topics": [
+        "military",
         "energy",
-        "economy",
-        "domestic_politics"
+        "domestic_politics",
+        "foreign_affairs"
       ],
       "relevant": true,
       "primary_topic": "domestic_politics",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-16T19:21:59Z"
+      "translated_at_utc": "2026-12-17T01:43:41Z"
     },
     {
       "id": "fb98be93ceb39f6ee53de9d6d6d55b6ad2199001",
