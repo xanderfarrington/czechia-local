@@ -1,21 +1,312 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-17T09:23:29Z",
+  "updated_at_utc": "2026-12-17T17:47:24Z",
   "count": 19,
   "articles": [
     {
+      "id": "d35cbda80bc32a54b1354c834972b3ab5f9d34fa",
+      "fingerprint": "6845710dff457c9dd81fd045f66b95e6f70f0df9",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/podniky/polsky-orlen-zasahl-kyberutok-rafinerie-v-plocku-odpojila-it-systemy.A261217_150938_ekonomika_hyk",
+      "published_utc": "2026-12-17T16:02:00Z",
+      "collected_at_utc": "2026-12-17T17:46:21Z",
+      "title_raw": "Polský Orlen zasáhl kyberútok, rafinerie v Plocku odpojila IT systémy",
+      "lead_raw": "Polskou energetickou skupinu Orlen zasáhl kybernetický útok. Rafinerie v Plocku nedaleko Varšavy musela kvůli tomu odpojit počítačové systémy, narušeno bylo i obchodování s plynem, potvrdil mluvčí společnosti. Rafinerie však funguje normálně. Orlen vlastní i firmu Orlen Unipetrol, která je největší rafinérskou a petrochemickou skupinou v České republice.",
+      "title_en": "Polish Orlen hit by a cyberattack, the refinery in Płock disconnected IT systems",
+      "lead_en": "The Polish energy group Orlen was hit by a cyberattack. The refinery in Płock near Warsaw had to disconnect computer systems because of this, and gas trading was disrupted, confirmed a company spokesperson. However, the refinery is operating normally. Orlen also owns the company Orlen Unipetrol, which is the largest refining and petrochemical group in the Czech Republic.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T17:46:23Z"
+    },
+    {
+      "id": "afee6f1cd9505160ce51fa40ebcdc785982c4bf3",
+      "fingerprint": "b5360cb24fd797485dff1ab39617735c7282ad4c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-ukrajinci-zasahli-jednu-z-nejvetsich-ruskych-rafinerii-40614482",
+      "published_utc": "2026-12-17T15:59:19Z",
+      "collected_at_utc": "2026-12-17T17:46:20Z",
+      "title_raw": "Ukrajinci zasáhli jednu z největších ruských rafinérií",
+      "lead_raw": "Drony ukrajinských operátorů zasáhly ruskou ropnou rafinérii ve Rjazaňské oblasti. Ve čtvrtek o tom informovala ukrajinská média s odkazem na ukrajinský generální štáb.",
+      "title_en": "Ukrainians hit one of Russia's largest refineries",
+      "lead_en": "Drones from Ukrainian operators struck a Russian oil refinery in the Ryazan region. Ukrainian media reported this on Thursday, citing the Ukrainian General Staff.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T17:46:23Z"
+    },
+    {
+      "id": "a24ed871a17b90fdaf234f9c263fc90096bfc19e",
+      "fingerprint": "0c8a55ea3952d386eb65ab129174561be5f688a1",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-orlen-celil-kyberutoku-polska-rafinerie-musela-odpojit-sve-systemy-323243",
+      "published_utc": "2026-12-17T14:24:38Z",
+      "collected_at_utc": "2026-12-17T17:46:20Z",
+      "title_raw": "Orlen čelil kyberútoku, polská rafinerie musela odpojit své systémy",
+      "lead_raw": "Na polský Orlen zaútočili hackeři. Firma kvůli tomu musela pozastavit obchodování s plynem na polské energetické burze. Problémy se dotkly i Česka a Slovenska.",
+      "title_en": "Orlen faced a cyberattack, the Polish refinery had to disconnect its systems",
+      "lead_en": "Hackers attacked the Polish company Orlen. Because of this, the company had to suspend gas trading on the Polish energy exchange. The problems also affected the Czech Republic and Slovakia.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T17:46:23Z"
+    },
+    {
+      "id": "2b38383b9eb390e90ae502a1d0432d6fe121b42b",
+      "fingerprint": "1cd4b1833bc0e9315b9ad4ef77a0ededa10f666e",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/maximalni-ceny-paliv-v-patek-klesnou-nafta-se-priblizi-k-urovni-40-kcl/2915416",
+      "published_utc": "2026-12-17T13:10:00Z",
+      "collected_at_utc": "2026-12-17T17:46:18Z",
+      "title_raw": "Maximální ceny paliv v pátek klesnou, nafta se přiblíží k úrovni 40 Kč/l",
+      "lead_raw": "Praha - Maximální ceny pohonných hmot ve pátek opět klesnou. Nejvyšší přípustná cena nafty se oproti dnešku sníží o 14 haléřů na 40,13 koruny za litr. Cenový strop na benzin klesne o 12 haléřů na 38,68...",
+      "title_en": "Maximum fuel prices will fall on Friday, diesel will approach 40 CZK/l",
+      "lead_en": "Prague - Maximum fuel prices will fall again on Friday. The maximum allowable price of diesel will decrease by 14 haléřů compared to today to 40.13 crowns per liter. The price cap on gasoline will drop by 12 haléřů to 38.68...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-17T17:47:24Z"
+    },
+    {
       "id": "23462f426a3ac2fcc0e05804210b5fe24ab00dff",
-      "fingerprint": "6359d60d2f6885352ee1334573407c851d85b8d9",
+      "fingerprint": "5bc25335dedcd11c84354b6a6faf08b9983cf596",
       "source": "iROZHLAS - Economy",
       "source_language": "cs",
       "url": "https://www.irozhlas.cz/ekonomika/zustat-odejit-nebo-fixovat-dodavatele-zvednou-s-novym-rokem-ceny-elektriny-i_2612171000_brz",
       "published_utc": "2026-12-17T09:00:00Z",
-      "collected_at_utc": "2026-12-17T09:23:20Z",
-      "title_raw": "Zůstat, odejít nebo fixovat? Dodavatelé zvednou s Novým rokem ceny elektřiny i plynu",
-      "lead_raw": "Hned na začátku příštího roku bude velká část dodavatelů energií v Česku zdražovat. Podle zákona můžou lidé od smlouvy odstoupit, když s navýšením ceny nebudou souhlasit. Nezbývá jim na to ale už moc času. Navíc se to týká hned několika větších společností, které poskytují elektřinu i plyn.",
+      "collected_at_utc": "2026-12-17T17:46:17Z",
+      "title_raw": "Zůstat, odejít, nebo fixovat? Dodavatelé zvednou s Novým rokem ceny elektřiny i plynu",
+      "lead_raw": "Hned na začátku příštího roku bude velká část dodavatelů energií v Česku zdražovat. Podle zákona mohou lidé od smlouvy odstoupit, když s navýšením ceny nebudou souhlasit. Nezbývá jim na to ale už moc času. Navíc se to týká hned několika větších společností, které poskytují elektřinu i plyn.",
       "title_en": "Stay, leave, or fix? Suppliers will raise electricity and gas prices with the New Year",
-      "lead_en": "At the very beginning of next year, a large number of energy suppliers in the Czech Republic will be raising prices. According to the law, people can withdraw from contracts if they do not agree to the price increase. However, they do not have much time left. Moreover, this concerns several larger companies that provide both electricity and gas.",
+      "lead_en": "At the very beginning of next year, a large number of energy suppliers in the Czech Republic will raise prices. According to the law, people can withdraw from contracts if they do not agree to the price increase. However, they do not have much time left for this. Moreover, this concerns several larger companies that provide both electricity and gas.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -86,7 +377,7 @@
       "relevant": true,
       "primary_topic": "energy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-17T09:23:28Z"
+      "translated_at_utc": "2026-12-17T17:47:24Z"
     },
     {
       "id": "ed416547f12c94eeded1d2c8452e869d1db52370",
@@ -1330,393 +1621,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-16T08:24:41Z"
-    },
-    {
-      "id": "4b5b4b4451f91596ff3099120e5207d3eb9d50ac",
-      "fingerprint": "88f8028c675da6d50d5cc3acd128b8adcc9cbec7",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-babisuv-prvni-rok-ekonomika-zpomalila-zadluzovani-nabira-na-tempu-40612768",
-      "published_utc": "2026-12-15T14:37:55Z",
-      "collected_at_utc": "2026-12-15T15:19:22Z",
-      "title_raw": "Babišův první rok: Ekonomika zpomalila, zadlužování nabírá na tempu",
-      "lead_raw": "Konec drahoty sliboval před loňskými volbami Andrej Babiš (ANO). Po roce jeho vlády ceny skutečně rostou jen mírně, i proto, že stát za lidi platí část účtů za elektřinu. Úlevu od drahých energií pro firmy i domácnosti ale vláda financuje z rostoucího schodku státního rozpočtu. Ekonomika navíc zpomalila a státní dluh se letos přiblížil čtyřem bilionům korun.",
-      "title_en": "Babiš's first year: The economy has slowed, indebtedness is accelerating",
-      "lead_en": "Andrej Babiš (ANO) promised an end to high prices before last year's elections. After a year in his government, prices have indeed risen only slightly, partly because the state pays part of the electricity bills for people. However, the government finances the relief from expensive energy for companies and households from the growing state budget deficit. Moreover, the economy has slowed down, and the national debt this year has approached four trillion crowns.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 16,
-        "domestic_politics": 25,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [
-          "government_budget",
-          "government_debt",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government",
-          "elections",
-          "political_parties",
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government_debt",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-15T15:19:25Z"
-    },
-    {
-      "id": "8812ba4f2eec78d8220adbe0635d7dbfd138707a",
-      "fingerprint": "255f08532ce414f04bd1d3dc8a5e6c1578bdf830",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-ve-stredu-opet-klesnou-benzin-se-priblizi-39-kcl/2915416",
-      "published_utc": "2026-12-15T13:15:00Z",
-      "collected_at_utc": "2026-12-15T15:19:21Z",
-      "title_raw": "Cenové stropy na paliva ve středu opět klesnou, benzin se přiblíží 39 Kč/l",
-      "lead_raw": "Praha - Cenové stropy na pohonné hmoty ve středu opět klesnou. Maximální cena nafty se sníží o 36 haléřů na 40,62 koruny za litr. Litr benzinu pak řidiči natankují nejvýše za 39,13 koruny, tedy o 23 haléřů...",
-      "title_en": "Fuel price caps will fall again on Wednesday, gasoline will approach 39 CZK/l",
-      "lead_en": "Prague - Fuel price caps will be lowered again on Wednesday. The maximum diesel price will decrease by 36 haléřů to 40.62 crowns per liter. Drivers will fill up a liter of gasoline for a maximum of 39.13 crowns, which is 23 haléřů more...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-15T15:19:26Z"
-    },
-    {
-      "id": "28ef2fe609769bf8d2d808d3c505a3cc7a003d9d",
-      "fingerprint": "faa7d3fe254517f59f38b87f265f0e59d6f5ff82",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-cesko-po-kyberutoku-kdo-dalsi-je-v-ohrozeni-sef-svazu-prumyslu-odpovida-322965",
-      "published_utc": "2026-12-15T12:06:01Z",
-      "collected_at_utc": "2026-12-15T15:19:23Z",
-      "title_raw": "Premiér mě za má slova peskoval, snad nás kroky vlády nepoškodí, říká Rafaj",
-      "lead_raw": "Vláda schválila další opatření na podporu průmyslu. Na kompenzace za drahou elektřinu pro energeticky náročné firmy stát vydá několik miliard korun. Potřebují tuzemské podniky pomoc a jak je na tom průmysl po roce Babišovy vlády?",
-      "title_en": "The Prime Minister scolded me for my words; hopefully, the government's actions won't harm us, says Rafaj",
-      "lead_en": "The government approved further measures to support industry. The state will spend several billion crowns on compensation for expensive electricity for energy-intensive companies. Do domestic companies need help, and how is industry doing after a year of Babiš's government?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 2,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-15T15:19:26Z"
-    },
-    {
-      "id": "dff5a7c4f94c159a08a9fa43944608d55505a6ae",
-      "fingerprint": "4d358758d711a19767618e28aac26d30900ef783",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/svaz-teplarenstvi-v-cr-bude-potrebovat-investice-za-desitky-miliardy-korun/2915912",
-      "published_utc": "2026-12-15T10:55:00Z",
-      "collected_at_utc": "2026-12-15T15:19:21Z",
-      "title_raw": "Svaz: Teplárenství v ČR bude potřebovat investice za desítky miliardy korun",
-      "lead_raw": "Praha - České teplárenství bude v příštích letech potřebovat investice za vysoké desítky miliard korun. Například ČEZ plánuje do roku 2030 investovat do teplárenství 80 miliard, miliardy korun budou investovat...",
-      "title_en": "Union: Heating in the Czech Republic will need investments worth tens of billions of crowns",
-      "lead_en": "Prague - The Czech heating industry will need investments amounting to tens of billions of crowns in the coming years. For example, ČEZ plans to invest 80 billion in the district heating sector by 2030, billions of crowns will be invested by...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "district_heating"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "district_heating",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-15T15:19:26Z"
     }
   ],
   "topic": "energy"
