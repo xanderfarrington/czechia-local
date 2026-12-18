@@ -1,9 +1,406 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-18T04:28:56Z",
-  "count": 44,
+  "updated_at_utc": "2026-12-18T12:11:42Z",
+  "count": 48,
   "articles": [
+    {
+      "id": "0dfa5fff548be1b6b54746be992d4c490347298f",
+      "fingerprint": "0d1f0647f61bee637715c03ab82182304db2cdf9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-zakon-zrejme-usnadni-vstup-mensich-i-strednich-firem-na-kapitalovy-trh-323310",
+      "published_utc": "2026-12-18T10:58:43Z",
+      "collected_at_utc": "2026-12-18T12:11:37Z",
+      "title_raw": "Zákon zřejmě usnadní vstup menších i středních firem na kapitálový trh",
+      "lead_raw": "Novela zákona se z velké části týká balíčku o vydávání cenných papírů, ten má zjednodušit jejich obchodování na burzách. Pro vstup na burzu by díky němu mohly firmy uvolnit menší podíl akcií.",
+      "title_en": "The law will likely facilitate the entry of small and medium-sized companies into the capital market",
+      "lead_en": "The amendment largely concerns the package on issuing securities, which is intended to simplify their trading on stock exchanges. Thanks to it, companies could release a smaller share of shares to enter the stock exchange.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "capital_markets"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "capital_markets",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-18T12:11:41Z"
+    },
+    {
+      "id": "7ef892157a8b8a8f981862e0cd8972da647b03fb",
+      "fingerprint": "e3ec677e4b255fc457922a868a2817812f002089",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-komu-vlada-pristi-rok-ubere-a-komu-prilepsi-expert-odpovida-323279",
+      "published_utc": "2026-12-18T09:13:29Z",
+      "collected_at_utc": "2026-12-18T12:11:37Z",
+      "title_raw": "Za dva roky máme fiskální expanzi, jakou tady nepamatujeme, říká Hampl",
+      "lead_raw": "Vláda stihla za první rok naplánovat ve dvou státních rozpočtech, které se jí týkají, deficity za skoro 700 miliard korun. Ani přes rekordní schodky přitom Česko nezvládá ufinancovat rozvoj armády. Jakou známku si vláda zaslouží?",
+      "title_en": "In two years, we will have fiscal expansion unlike anything seen here, says Hampl",
+      "lead_en": "The government managed to plan deficits of nearly 700 billion crowns in two state budgets concerning it in the first year. Despite record deficits, the Czech Republic still fails to finance the development of the army. What grade does the government deserve?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 19,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [
+          "government_budget",
+          "public_finances",
+          "currency",
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_budget",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "public_finances",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-18T12:11:42Z"
+    },
+    {
+      "id": "523012370d13a31653a73e92471567eaaa3d7ebf",
+      "fingerprint": "2a173898608dccb84807baa3acf71c3efe3a9cd4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/radce-podpora-v-nezamestnanosti-kalkulacka-2027-323097",
+      "published_utc": "2026-12-18T08:30:00Z",
+      "collected_at_utc": "2026-12-18T12:11:37Z",
+      "title_raw": "Přehledně: Podpora v nezaměstnanosti se změní, mladí dostanou o dost méně",
+      "lead_raw": "Podpora v nezaměstnanosti se opět změní. Zatímco letos byla vůbec nejštědřejší, v příštím roce klesne. Přinášíme přehled, co všechno bude jinak. V naší kalkulačce si lze vypočítat, kolik peněz po odchodu z práce dostanete.",
+      "title_en": "Overview: Unemployment benefits will change, young people will receive significantly less",
+      "lead_en": "Unemployment benefits will change again. While this year it was the most generous ever, it will decrease next year. We bring you an overview of everything that will change. In our calculator, you can calculate how much money you will receive after leaving work.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "unemployment"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-18T12:11:42Z"
+    },
+    {
+      "id": "94701a3b78c05c71793cb4c657a9a024e9845514",
+      "fingerprint": "bf2471614c445f576fb8192bc2e84d5c9086be21",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-budou-schvalovat-radu-predloh-ktere-vychazeji-z-unijnich-predpisu-380584",
+      "published_utc": "2026-12-18T08:00:30Z",
+      "collected_at_utc": "2026-12-18T12:11:35Z",
+      "title_raw": "Poslanci schválili řadu předloh, které vycházejí z unijních předpisů",
+      "lead_raw": "Sněmovna schválila novelu zákona o podnikání na kapitálovém trhu, malé a střední podniky tak na něj zřejmě získají snazší přístup. Zákonodárci se také vyslovili pro návrh zákona, který by zavedl dobrovolné skládání mistrovské zkoušky. Dolní komora schválila i zmírnění pravidel pro podávání zpráv o ekologické a společenské udržitelnosti. Poslanci dále odmítli prodloužit výjimku pro Český rozhlas (ČRo) a Českou televizi (ČT) týkající se nároku na odpočty DPH. Poslanci se opět sejdou příští rok, další řádná schůze začne 12. ledna.",
+      "title_en": "MPs approved a number of proposals based on EU regulations",
+      "lead_en": "The Chamber of Deputies approved an amendment to the Capital Market Business Act, likely giving small and medium-sized enterprises easier access to it. Lawmakers also supported a bill that would introduce voluntary master's examinations. The lower chamber also approved a relaxation of the rules for reporting on ecological and social sustainability. Deputies also refused to extend the exemption for Czech Radio (ČRo) and Czech Television (ČT) regarding the right to VAT deductions. Deputies will meet again next year, with the next regular session starting on January 12.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation",
+          "capital_markets"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "legislation"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "capital_markets",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-18T12:11:42Z"
+    },
+    {
+      "id": "adc4bea63574291aebb6606fa6f9f32f477d4c18",
+      "fingerprint": "cfbd63a511ab7308471c3d7cdb5d54c118310d73",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-rozhovory-sef-orlen-unipetrol-vlada-se-spletla-na-mimoradne-dani-zaplatime-cely-zisk-322956",
+      "published_utc": "2026-12-18T06:00:00Z",
+      "collected_at_utc": "2026-12-18T12:11:37Z",
+      "title_raw": "Šéf Orlen Unipetrol: Daň je likvidační, ve hře bude i uzavření české výroby",
+      "lead_raw": "Zatímco stát spočítal výnosy z mimořádné daně pro Orlen Unipetrol na 5,5 miliardy, samotná firma mluví téměř o dvojnásobku. A takovou daň považuje za likvidační. Zvažuje proto konec definitivní petrochemie v Česku.",
+      "title_en": "Orlen Unipetrol CEO: The tax is devastating, closing Czech production will also be at stake",
+      "lead_en": "While the state calculated the revenues from the extraordinary tax for Orlen Unipetrol at 5.5 billion, the company itself talks about almost double that. And it considers such a tax devastating. It is therefore considering ending the definitive petrochemical industry in the Czech Republic.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-18T12:11:42Z"
+    },
     {
       "id": "7393e056095dbf368d0f38332845a922ed5ec21f",
       "fingerprint": "2b2d9c91c0a4ae7a727a9985f242a62652ec5eea",
@@ -3816,71 +4213,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-16T19:21:59Z"
-    },
-    {
-      "id": "2a7c33bfc7f7522bf247edac728c16ceaa0f2042",
-      "fingerprint": "85f5387dcf2a8b415b77dfa528ba6a4e0e1c524e",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/magaziny/koktejl/co-vam-prinese-kdyz-se-u-darovani-krevni-plazmy-vzdate-financni-nahrady.A261214_200321_koktejl_flip",
-      "published_utc": "2026-12-16T05:00:00Z",
-      "collected_at_utc": "2026-12-16T08:24:38Z",
-      "title_raw": "Co vám přinese, když se u darování krevní plazmy vzdáte finanční náhrady",
-      "lead_raw": "Za každý odběr plazmy v soukromém dárcovském centru vám náleží finanční náhrada. Brát si ji ale nemusíte. Bezpříspěvkoví dárci místo peněz sbírají odběry pro ocenění Českého červeného kříže, uplatňují si daňový odpočet a mají jisté placené volno.",
-      "title_en": "What it will bring you if you waive the financial compensation for blood plasma donation",
-      "lead_en": "For every plasma donation at a private donation center, you are entitled to financial compensation. However, you are not required to take it. Non-contributory donors collect donations for the Czech Red Cross award instead of money, claim a tax deduction, and have guaranteed paid time off.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T08:24:40Z"
     }
   ],
   "topic": "economy"
