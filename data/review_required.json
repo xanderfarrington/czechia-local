@@ -1,9 +1,84 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-18T12:11:42Z",
+  "updated_at_utc": "2026-12-18T19:34:16Z",
   "count": 10,
   "articles": [
+    {
+      "id": "0dbcfbb81e3174548f63822abaa0132bdc1bd9f2",
+      "fingerprint": "bd043132182405f999f7ac6a94a48839dc006f59",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-exkancler-schroder-odstoupil-z-dozorci-rady-ruskeho-retezce-supermarketu-323353",
+      "published_utc": "2026-12-18T18:15:00Z",
+      "collected_at_utc": "2026-12-18T19:34:12Z",
+      "title_raw": "Exkancléř Schröder odstoupil z dozorčí rady ruského řetězce supermarketů",
+      "lead_raw": "Schröder měl v dozorčí radě ruské sítě supermarketů na starosti podporu strategického rozvoje. Odstoupil poté, co EU schválila 22. balík protiruských sankcí, který zakazuje občanům EU být v řídících orgánech ruských společností.",
+      "title_en": "Former Chancellor Schröder resigned from the supervisory board of the Russian supermarket chain",
+      "lead_en": "Schröder was responsible for supporting strategic development on the supervisory board of the Russian supermarket chain. He resigned after the EU approved the 22nd package of anti-Russian sanctions, which prohibits EU citizens from being on the governing bodies of Russian companies.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy",
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-18T19:34:15Z"
+    },
     {
       "id": "0f245caec2ad019e383cb086c75180803a9fce5b",
       "fingerprint": "65b18b19887ad5e506a5553431fd3c1fc8ae6061",
@@ -751,73 +826,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-17T01:43:40Z"
-    },
-    {
-      "id": "baf0699e97ce3b587a6137cc390705913497dfd3",
-      "fingerprint": "66bbdee7aed45142a4037a91d6fe1d3469521ec0",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-mistrovstvi-v-ostrave-bude-bez-rusek-40614282",
-      "published_utc": "2026-12-16T16:29:01Z",
-      "collected_at_utc": "2026-12-16T19:20:53Z",
-      "title_raw": "Hokejové mistrovství v Ostravě bude bez Rusek",
-      "lead_raw": "Ruské hokejistky chybí v rozpisu zápasů, které mají v lednu proběhnout na mistrovství světa hráček do 18 let v Ostravě. Přehled zveřejnila Mezinárodní hokejová federace. Česko start ruských sportovců odmítá kvůli agresi na Ukrajině.",
-      "title_en": "The hockey championship in Ostrava will be without the Russians",
-      "lead_en": "Russian female hockey players are missing from the schedule of matches scheduled for January at the U18 World Championship in Ostrava. The overview was published by the International Ice Hockey Federation. The Czech Republic refuses to allow Russian athletes to participate due to the aggression in Ukraine.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-16T19:20:59Z"
     }
   ]
 }
