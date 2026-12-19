@@ -1,9 +1,309 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-19T08:57:47Z",
-  "count": 9,
+  "updated_at_utc": "2026-12-19T14:56:52Z",
+  "count": 10,
   "articles": [
+    {
+      "id": "747c50ae5dbc51e4c734ad26ca284f9d9e72dc06",
+      "fingerprint": "880caa14d9e632373109002e10cac8cfc8b77047",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ukrajina-obvinila-66leteho-muze-z-pripravy-bomboveho-utoku-se-ctyrmi-mrtvymi-323403",
+      "published_utc": "2026-12-19T14:07:47Z",
+      "collected_at_utc": "2026-12-19T14:56:49Z",
+      "title_raw": "Ukrajina obvinila 66letého muže z přípravy bombového útoku se čtyřmi mrtvými",
+      "lead_raw": "Ukrajinská tajná služba SBU obvinila 66letého muže z přípravy bombového útoku, při němž v Kyjevě zemřeli čtyři lidé včetně tří ukrajinských vojáků. Muž podle SBU jednal na pokyn ruských zpravodajských služeb.",
+      "title_en": "Ukraine accused a 66-year-old man of preparing a bomb attack that killed four people",
+      "lead_en": "The Ukrainian secret service SBU accused a 66-year-old man of preparing a bomb attack in which four people died in Kyiv, including three Ukrainian soldiers. According to the SBU, the man acted on orders from Russian intelligence services.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:unexpected_numeric_values",
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T14:56:52Z"
+    },
+    {
+      "id": "efb448caaf1dd5fca711b7b69bef65a79b0d0b63",
+      "fingerprint": "7aef73a994bcf4eb74728aa48d1692fc284e8c91",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-soud-uznal-vinnym-z-podvodu-americkeho-vojaka-ktery-si-vsadil-na-sesazeni-madura-323383",
+      "published_utc": "2026-12-19T11:05:34Z",
+      "collected_at_utc": "2026-12-19T14:56:49Z",
+      "title_raw": "Soud uznal vinným z podvodu amerického vojáka, který si vsadil na sesazení Madura",
+      "lead_raw": "Podle obžaloby osmatřicetiletý voják Ken Van Dyke získal výhru v hodnotě 400 000 dolarů (9,2 milionu korun) díky důvěrným informacím, ke kterým měl přístup v rámci své služby.",
+      "title_en": "The court found an American soldier guilty of fraud who bet on Maduro's removal",
+      "lead_en": "According to the indictment, 38-year-old soldier Ken Van won a prize of $400,000 (9.2 million CZK) thanks to confidential information he had access to as part of his service.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T14:56:52Z"
+    },
+    {
+      "id": "ce04a74028888d8844b603748d6f5b83dafb0c2b",
+      "fingerprint": "c8e18ef30f51479dfe4bd44ea760cda1280deb29",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-ukrajina-ma-nyni-vic-pilotu-nez-letuschopnych-f-16-40614691",
+      "published_utc": "2026-12-19T09:36:34Z",
+      "collected_at_utc": "2026-12-19T14:56:48Z",
+      "title_raw": "Ukrajina má nyní víc pilotů než letuschopných F-16",
+      "lead_raw": "Ukrajina má v úmyslu koupit od Spojených států další novější stíhačky F-16. Tyto stroje jsou pro bránící se zemi klíčové v likvidaci ruských proudových dronů. Jejich intenzivní využívání a nedostatek náhradních dílů pro starší verze F-16, které má ukrajinské letectvo k dispozici, způsobilo, že momentálně má Ukrajina víc pilotů amerických stíhaček než letuschopných strojů.",
+      "title_en": "Ukraine now has more pilots than airworthy F-16s",
+      "lead_en": "Ukraine intends to purchase more newer F-16 fighters from the United States. These aircraft are crucial for the defending country in eliminating Russian jet drones. Their intensive use and the shortage of spare parts for older versions of the F-16 available to the Ukrainian Air Force have caused Ukraine to currently have more American fighter pilots than airworthy aircraft.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T14:56:52Z"
+    },
+    {
+      "id": "08c992e299f9b91540a8e1885093d18ea30a6ed7",
+      "fingerprint": "bb38414b83da66dba85fddd28aa02c5b930c35c7",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/porady-stastne-pondeli-jindricha-sidla-11-sezona-cesko-2026-skripnete-opozici-zada-chartista-323333",
+      "published_utc": "2026-12-19T09:30:00Z",
+      "collected_at_utc": "2026-12-19T14:56:49Z",
+      "title_raw": "Šťastné slovo: Česko 2026: Skřípněte opozici, žádá chartista",
+      "lead_raw": "Pohled na nový český establishment není úplně povzbudivý. Nejde ale jen o aktuální politickou elitu, ale taky o celý ekosystém, který ji obklopuje.",
+      "title_en": "Happy word: Czech Republic 2026: Clamp down on the opposition, demands a Charter 77 member",
+      "lead_en": "The view of the new Czech establishment is not entirely encouraging. But it is not only about the current political elite but also about the entire ecosystem surrounding it.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "coalition"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T14:56:52Z"
+    },
     {
       "id": "3fb104ef3ed63d54a32f053514ba8ae78305bcf9",
       "fingerprint": "df0219d602f6645fa6ff4c86ecc88c383c10adc8",
@@ -527,224 +827,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-17T17:46:23Z"
-    },
-    {
-      "id": "2b6b4ae16ef4857f8d5e2610c98369c58c211970",
-      "fingerprint": "d96a399dd84bfa0f04dd0a8442ed4120bbcceffa",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/rada-pro-vyzkum-vyvoj-a-inovace-zmena-ministr-igor-cerveny.A261217_121022_domaci_iluj",
-      "published_utc": "2026-12-17T14:27:00Z",
-      "collected_at_utc": "2026-12-17T17:46:21Z",
-      "title_raw": "V nové Radě pro výzkum ministra Červeného zbyl z původních 26 členů jediný",
-      "lead_raw": "V nové Radě pro výzkum, vývoj a inovace, která nahrazuje dosavadní Vědeckou radu ministra životního prostředí, zasedne pouze jeden člen původní rady z 26. Řekl to po úvodním jednání nové rady ministr životního prostředí Igor Červený (Motoristé)",
-      "title_en": "In the new Research Council of Minister Červený, only one of the original 26 members remains.",
-      "lead_en": "In the new Council for Research, Development and Innovation, which replaces the previous Scientific Council of the Minister of the Environment, only one member of the original council from the 26th will sit. This was stated by Minister of the Environment Igor Červený (Motorists) after the opening meeting of the new council",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T17:46:23Z"
-    },
-    {
-      "id": "243b5430fc07cbdaf5cd24790e75cf59501b3c91",
-      "fingerprint": "d5e01b9e043351d68f901cd7a97b7a5f3439dd3b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/praha/zpravy/mhd-vanoce-novy-rok-doprava-metro-tramvaj-autobus-jizdni-rad.A261217_112305_praha-zpravy_fohl",
-      "published_utc": "2026-12-17T13:19:00Z",
-      "collected_at_utc": "2026-12-17T17:46:21Z",
-      "title_raw": "MHD o svátcích prodlouží intervaly, metro o silvestrovské noci pojede i po půlnoci",
-      "lead_raw": "Během vánočních a novoročních svátků dojde již tradičně k úpravě provozu veřejné dopravy. Na Štědrý den bude PID jezdit podle sobotních jízdních řádů s ukončením denního provozu tramvají a autobusů přibližně v 18 hodin. Metro pojede až do půlnoci, od večera ale v prodloužených intervalech. Na Nový rok projedou poslední spoje centrem Prahy krátce po 2. hodině ranní.",
-      "title_en": "Public transport will extend intervals on holidays, metro will run even after midnight on New Year's Eve",
-      "lead_en": "During the Christmas and New Year holidays, public transport operations will traditionally be adjusted. On Christmas Eve, PID will run according to Saturday timetables, with the daytime tram and bus service ending around 6 p.m. The metro will run until midnight, but from the evening onwards at extended intervals. On New Year's Day, the last services will pass through the center of Prague shortly after 2 a.m.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values",
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 9
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "public_transport"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "public_transport",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T17:47:24Z"
-    },
-    {
-      "id": "3afcabac0f4a084631aabb8932089f1457dc481b",
-      "fingerprint": "4ba7e02b0d7093957ba7ce3833740a4b29247e42",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/obmena-vedecke-rady-resortu-zivotniho-prostredi-z-puvodnich-26-clenu-zustane_2612171232_kvr",
-      "published_utc": "2026-12-17T11:32:00Z",
-      "collected_at_utc": "2026-12-17T17:46:17Z",
-      "title_raw": "Obměna vědecké rady resortu životního prostředí? Z původních 26 členů zůstane jeden, potvrdil Červený",
-      "lead_raw": "V nové Radě pro výzkum, vývoj a inovace, která nahrazuje dosavadní Vědeckou radu ministra životního prostředí, zasedne pouze jeden člen původní rady z 26. Novinářům to ve čtvrtek po úvodním jednání nové rady řekl ministr životního prostředí Igor Červený (Motoristé). O koho se konkrétně jedná, Červený neuvedl s dovětkem, že s tím není v současnosti do detailu obeznámen.",
-      "title_en": "Renewal of the scientific council of the Ministry of the Environment? Of the original 26 members, only one will remain, confirmed Červený",
-      "lead_en": "In the new Council for Research, Development and Innovation, which replaces the previous Scientific Council of the Minister of the Environment, only one member of the original council from the 26th will sit. Minister of the Environment Igor Červený (Motorists) told journalists this on Thursday after the opening meeting of the new council. Červený did not specify who exactly this is, adding that he is not currently fully familiar with the matter.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T17:47:24Z"
     }
   ]
 }
