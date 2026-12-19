@@ -1,9 +1,157 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-19T19:03:09Z",
-  "count": 67,
+  "updated_at_utc": "2026-12-19T23:45:51Z",
+  "count": 63,
   "articles": [
+    {
+      "id": "f287922b8374cb0d893e8da01a03c379513b1ba4",
+      "fingerprint": "44ad66b05156c8ef86c93941ce2d6c2079cca7f1",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-pokud-okamura-odejde-z-politiky-koupim-mu-porsche-slibil-podnikatel-323410",
+      "published_utc": "2026-12-19T19:28:08Z",
+      "collected_at_utc": "2026-12-19T23:45:47Z",
+      "title_raw": "Pokud Okamura odejde z politiky, koupím mu porsche, slíbil podnikatel",
+      "lead_raw": "O koupi červeného sportovního auta v případě nezvolení mluvil šéf Poslanecké sněmovny v rozhovoru pro Seznam Zprávy.",
+      "title_en": "If Okamura leaves politics, I will buy him a Porsche, promised the businessman",
+      "lead_en": "The Speaker of the Chamber of Deputies spoke about buying a red sports car in an interview with Seznam Zprávy if he is not elected.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 15,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T23:45:51Z"
+    },
+    {
+      "id": "2429b59a33ce09b16e46f2d5c54f90481d6e48f9",
+      "fingerprint": "f2612fd71ee683af74db2775c72bc17656c9bad2",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ostrava/zpravy/firmy-agentura-czechinvest.A261218_995269_ostrava-zpravy_stv",
+      "published_utc": "2026-12-19T19:00:00Z",
+      "collected_at_utc": "2026-12-19T23:45:49Z",
+      "title_raw": "Firmy se snaží lakovat samy sebe na zeleno, přiznává specialistka CzechInvestu",
+      "lead_raw": "Přestože mohou firmy nabízet kvalitní výrobky za dobré ceny, nemusejí v konkurenci uspět. Rozhodnout totiž může i byrokracie. Třeba to, zda jsou společnosti schopny doložit, jaký dopad má jejich výroba na životní prostředí. Řada malých a středních podniků ani neví, jaké nové povinnosti pro ně z evropské legislativy vyplývají, říká pro iDNES.cz Markéta Svobodová, konzultantka pro udržitelnost projektu Enterprise Europe Network Czechia agentury CzechInvest.",
+      "title_en": "Companies try to paint themselves green, admits a CzechInvest specialist",
+      "lead_en": "Although companies can offer quality products at good prices, they may not succeed in the competition. Bureaucracy can also be decisive. For example, whether companies can document the environmental impact of their production. Many small and medium-sized enterprises do not even know what new obligations arise for them from European legislation, Markéta Svobodová, sustainability consultant for the Enterprise Europe Network Czechia project at CzechInvest, tells iDNES.cz.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [
+          "regulations"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "regulations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T23:45:51Z"
+    },
     {
       "id": "1e89a824af96e6b398dd7c2c17be762ea5301162",
       "fingerprint": "7e64630991598cabe401196227aa6f80d0758d89",
@@ -4976,460 +5124,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-18T12:11:42Z"
-    },
-    {
-      "id": "8dd129b7a974fb52a3131608794221cbfd1c65cf",
-      "fingerprint": "896f179d9d72f806e1a007fb9486848ab3657799",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-trestni-rad-omezeni-pravomoci-odvolacich-soudu-prvni-cteni.A261217_053306_domaci_kop",
-      "published_utc": "2026-12-17T23:00:00Z",
-      "collected_at_utc": "2026-12-18T04:28:54Z",
-      "title_raw": "Poslanci přerušili boj o „lex Čapí hnízdo“. Mělo být další hlasování ve 4:36",
-      "lead_raw": "Boj o omezení pravomocí odvolacích soudů, čemuž hlavně opozice říká lex Čapí hnízdo, zaměstnal dlouho do noci poslanci. Zhruba půl hodiny před půlnocí přerušili na základě dohody všech stran jednání do devíti hodin do rána. Před tím přitom prošlo, že hlasovat o návrhu by se mělo ve 4:36, tentokrát na návrh opozice.",
-      "title_en": "The deputies suspended the fight over the \"lex Čapí hnízdo.\" The next vote was supposed to be at 4:36",
-      "lead_en": "The fight to limit the powers of appellate courts, which the opposition mainly calls the lex Čapí hnízdo, kept MPs busy late into the night. About half an hour before midnight, based on the agreement of all parties, they suspended the session until nine in the morning. Before that, it was approved that the vote on the proposal should be held at 4:36, this time at the opposition's proposal.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "coalition"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T04:28:56Z"
-    },
-    {
-      "id": "9b312d02332bb2e8ef6c4f6cc2d489c72cc5d27d",
-      "fingerprint": "857cde6db256275664d7ea243fbf0f386add17dc",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/kyberneticky-utok-ministerstvo-vnitra-vit-rakusan-lubomir-metnar.A261217_191920_domaci_krou",
-      "published_utc": "2026-12-17T23:00:00Z",
-      "collected_at_utc": "2026-12-18T04:28:54Z",
-      "title_raw": "Metnar o kyberútoku: Rakušan mu mohl zabránit, řešili jen reputaci před volbami",
-      "lead_raw": "Kdo stojí za kybernetickým útokem, jemuž čelilo ministerstvo vnitra minulý týden, není podle šéfa resortu Lubomíra Metnara stále zcela jasné. „Nevyloučím ani jednu stranu z východní polokoule,“ sdělil ministr. V rozhovoru pro iDNES.cz také přiznal, že při předání úřadu mu jeho předchůdce na vnitru Vít Rakušan (STAN) napsal, že systémy ministerstva vnitra nefungují a je třeba je přepracovat.",
-      "title_en": "Metnar on the cyberattack: Rakušan could have prevented it, they only dealt with reputation before the elections",
-      "lead_en": "Who is behind the cyberattack faced by the Ministry of the Interior last week is still not entirely clear according to the head of the ministry, Lubomír Metnar. \"I will not exclude any side from the Eastern Hemisphere,\" the minister said. In an interview with iDNES.cz, he also admitted that when handing over the office, his predecessor at the Interior, Vít Rakušan (STAN), wrote that the Ministry's systems do not work and need to be revised.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 21,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "elections",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T04:28:56Z"
-    },
-    {
-      "id": "09692222982139a2190fe7c88bab2e8fff6484c4",
-      "fingerprint": "b1cd8fbba5a592ff2d376116ffa2d837bcc95ff2",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-prerusila-debatu-ke-spornemu-zuzeni-pravomoci-odvolacich-soudu/2917318",
-      "published_utc": "2026-12-17T22:36:00Z",
-      "collected_at_utc": "2026-12-18T04:28:49Z",
-      "title_raw": "Sněmovna přerušila debatu ke spornému zúžení pravomocí odvolacích soudů",
-      "lead_raw": "Praha - Sněmovna přerušila dnes v noci úvodní debatu o sporné novele se zúžením pravomocí odvolacích soudů. Na postupu se dohodli zástupci všech poslaneckých klubů. Původně měla dolní komora hlasovat...",
-      "title_en": "The Chamber of Deputies interrupted the debate on the controversial narrowing of the powers of appellate courts",
-      "lead_en": "Prague - The Chamber of Deputies interrupted the opening debate last night on the controversial amendment by narrowing the powers of appellate courts. Representatives of all parliamentary clubs agreed on the procedure. Originally, the lower chamber was supposed to vote...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T04:28:56Z"
-    },
-    {
-      "id": "328493c29ee2c9df8bde9ee41099f81e87b3390e",
-      "fingerprint": "7f3eacd7fddc9f8d828f6f44516bc257cd071ca1",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-by-mela-hlasovat-o-navrzich-k-novele-trestniho-radu-casne-rano/2917318",
-      "published_utc": "2026-12-17T21:12:00Z",
-      "collected_at_utc": "2026-12-17T21:52:47Z",
-      "title_raw": "Sněmovna by měla hlasovat o návrzích k novele trestního řádu časně ráno",
-      "lead_raw": "Praha - Sněmovna by měla hlasovat o návrzích ke sporné novele se zúžením pravomocí odvolacích soudů v pátek ve 04:36. Koalice původně chtěla dřívější hodinu. Podpořila ale protinávrh předsedkyně opozičního...",
-      "title_en": "The Chamber of Deputies is expected to vote on the proposals to amend the Criminal Procedure Code early in the morning",
-      "lead_en": "Prague - The Chamber of Deputies is expected to vote on the proposals for the controversial amendment to narrow the powers of appellate courts on Friday at 04:36. The coalition originally wanted an earlier time. However, it supported the opposition's counterproposal to the chairwoman...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "coalition"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T21:52:54Z"
-    },
-    {
-      "id": "eee88bba935109a7aa63f6236a1ec64a5bd8dd03",
-      "fingerprint": "0b1bab0027f2e62c6cf3e619d863acf4f7e1e486",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-ma-opet-hlasovat-ve-4-36-rano-tentokrat-o-pravomoci-odvolacich-soudu-323267",
-      "published_utc": "2026-12-17T20:55:29Z",
-      "collected_at_utc": "2026-12-18T04:28:53Z",
-      "title_raw": "Vypadalo to na další hlasování ve 4:36. Nakonec se Sněmovna domluvila",
-      "lead_raw": "Poslanci ve čtvrtek večer rozhodli, že o zákoně, který opozice nazývá lex Čapí hnízdo, se bude opět hlasovat ve 4:36 ráno. Nakonec se však koalice s opozicí dohodla a hlasování odložila.",
-      "title_en": "It looked like another vote at 4:36. In the end, the Chamber reached an agreement",
-      "lead_en": "On Thursday evening, MPs decided that the law, which the opposition calls lex Čapí hnízdo, would be voted on again at 4:36 a.m. In the end, however, the coalition and opposition agreed and postponed the vote.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 21,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "legislation",
-          "coalition"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T04:28:56Z"
-    },
-    {
-      "id": "cbcc4635d23e647b7a432b9c69ff2b427b1311e9",
-      "fingerprint": "cb0b3bc7c93c2e0bc7e49fc1305ceced109273c4",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-dalsi-hlasovani-ve-4-36-snemovna-bude-hlasovat-o-40614520",
-      "published_utc": "2026-12-17T20:45:15Z",
-      "collected_at_utc": "2026-12-18T04:28:52Z",
-      "title_raw": "Hlasování ve 4:36 nebude. Poslanci schůzi odložili",
-      "lead_raw": "Vše je zase jinak. O kontroverzním návrhu zúžení pravomocí odvolacích soudů měla vinou nezvyklých okolností hlasovat Sněmovna ve 4:36 ráno, když koalice překvapivě podpořila žertem míněný návrh pirátské poslankyně Olgy Richterové. Po jedenácté hodině ale poslanci odložili jednání do devíti hodin ráno.",
-      "title_en": "There will be no vote at 4:36. MPs postponed the session",
-      "lead_en": "Everything is different again. Due to unusual circumstances, the Chamber of Deputies was supposed to vote on the controversial proposal to narrow the powers of appellate courts at 4:36 a.m., when the coalition surprisingly supported the joking proposal of Pirate MP Olga Richterová. After eleven o'clock, however, the deputies postponed the session until nine in the morning.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "coalition"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T04:28:56Z"
     }
   ],
   "topic": "domestic_politics"

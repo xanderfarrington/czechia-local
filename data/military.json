@@ -1,9 +1,109 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-19T19:03:09Z",
-  "count": 50,
+  "updated_at_utc": "2026-12-19T23:45:51Z",
+  "count": 49,
   "articles": [
+    {
+      "id": "a61dbf32fe13a4de81c1638e928f1760eda43862",
+      "fingerprint": "99f0ec6fb79b3e49668af2549401415ee0c20c5d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ruske-ostrelovani-zabilo-podle-uradu-dva-lidi-v-zaporozi-rusko-hlasi-tri-mrtve-40614763",
+      "published_utc": "2026-12-19T22:07:33Z",
+      "collected_at_utc": "2026-12-19T23:45:46Z",
+      "title_raw": "Ruské ostřelování zabilo podle úřadů dva lidi v Záporoží, Rusko hlásí tři mrtvé",
+      "lead_raw": "Ruské ostřelování v sobotu zabilo dva lidi ve městě Záporoží na jihovýchodě Ukrajiny, oznámil podle agentury Reuters náčelník vojenské regionální správy Mychajlo Semikin. Po jednom mrtvém po útocích ukrajinských dronů hlásí představitelé ruské Brjanské a Belgorodské oblasti a také Moskvou dosazený starosta okupovaného Doněcku.",
+      "title_en": "Russian shelling killed two people in Zaporizhzhia according to authorities, Russia reports three dead",
+      "lead_en": "Russian shelling on Saturday killed two people in the city of Zaporizhzhia in southeastern Ukraine, said Mykhailo Semikin, head of the military regional administration, according to Reuters. Officials of Russia's Bryansk and Belgorod regions, as well as the mayor of occupied Donetsk installed by Moscow, report one dead each following Ukrainian drone attacks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 17,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "generic_drones",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T23:45:51Z"
+    },
     {
       "id": "6bf8162b44309b7775f60e51c32e6e61ba41b89d",
       "fingerprint": "e2bc05859e41960be4472b9ea9b102fd39eb3dc1",
@@ -3812,174 +3912,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-18T04:28:56Z"
-    },
-    {
-      "id": "db92d58c3343965fdff0238bb07976d7645ce326",
-      "fingerprint": "e169cb92ad882871beee1711946e44c5945f337b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-nastinil-plany-modernizace-ruske-armady.A261217_215725_zahranicni_sile",
-      "published_utc": "2026-12-17T21:18:00Z",
-      "collected_at_utc": "2026-12-17T21:52:52Z",
-      "title_raw": "Nové jaderné střely, ponorky a bombardéry. Putin nastínil modernizaci ruské armády",
-      "lead_raw": "Ruský prezident Vladimir Putin ve čtvrtek avizoval budování nových střel schopných nést jaderné hlavice a také nových ponorek a bombardérů. V souvislosti s úsilím o modernizaci armády hovořil rovněž o rozšíření ruské satelitní internetové sítě a o větším nasazení umělé inteligence na bojišti ve válce s Ukrajinou. Šéf Kremlu se tak vyjádřil při setkání s vysoce postavenými vojenskými představiteli.",
-      "title_en": "New nuclear missiles, submarines, and bombers. Putin outlined the modernization of the Russian army",
-      "lead_en": "Russian President Vladimir Putin announced on Thursday the development of new missiles capable of carrying nuclear warheads, as well as new submarines and bombers. In connection with efforts to modernize the army, he also spoke about expanding the Russian satellite internet network and increasing the use of artificial intelligence on the battlefield in the war with Ukraine. The Kremlin chief made this statement during a meeting with high-ranking military officials.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T21:52:54Z"
-    },
-    {
-      "id": "95c2260cd42343d2816e25c568b270ff3e95cb3e",
-      "fingerprint": "5ac4be5d14b32bf37452dc265f8380078648d325",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-osn-pozaduje-stazeni-izraelskych-vojaku-z-jihu-syrie-323266",
-      "published_utc": "2026-12-17T19:57:40Z",
-      "collected_at_utc": "2026-12-17T21:52:50Z",
-      "title_raw": "OSN požaduje stažení izraelských vojáků z jihu Sýrie",
-      "lead_raw": "Po středečních izraelských útocích, které na jihu Sýrie zabily čtyři nepálské vojáky, požadují zástupci OSN stažení izraelských jednotek z oblasti.",
-      "title_en": "The UN demands the withdrawal of Israeli troops from southern Syria",
-      "lead_en": "After Wednesday's Israeli attacks that killed four Nepalese soldiers in southern Syria, UN representatives are demanding the withdrawal of Israeli forces from the area.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T21:52:54Z"
     }
   ],
   "topic": "military"
