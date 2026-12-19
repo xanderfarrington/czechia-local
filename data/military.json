@@ -1,9 +1,359 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-18T19:34:16Z",
-  "count": 38,
+  "updated_at_utc": "2026-12-19T00:10:07Z",
+  "count": 40,
   "articles": [
+    {
+      "id": "3ddc70fb279dc723dc56c8874be1a155723603a6",
+      "fingerprint": "9984af02ffc7efd1152d9b4e0f196592df4289b9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zaluznyj-rezignuje-na-post-velvyslance-v-britanii-uvadeji-media-323376",
+      "published_utc": "2026-12-18T20:50:28Z",
+      "collected_at_utc": "2026-12-19T00:10:04Z",
+      "title_raw": "Zalužnyj rezignuje na post velvyslance v Británii, uvádějí média",
+      "lead_raw": "Valerij Zalužnyj byl v čele ukrajinské armády v únoru 2022 kdy Ukrajinu napadla ruská invazní armáda. Důvod jeho zamýšlené rezignace zatím není známý. Zelenskyj podle prezidentské kanceláře rezignaci zatím neobdržel.",
+      "title_en": "Zaluzhny resigns from his post as ambassador to Britain, media report",
+      "lead_en": "Valeriy Zaluzhny was at the head of the Ukrainian army in February 2022 when the Russian invasion army invaded Ukraine. The reason for his intended resignation is not yet known. According to the presidential office, Zelensky has not yet received a resignation.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T00:10:07Z"
+    },
+    {
+      "id": "7222b8e4f48a050fb1d1bebb3050f5f780da14a5",
+      "fingerprint": "ae8db976fddcb7a5998c9810f3c29dbc0490f882",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-zaluznyj-rezignuje-post-velvyslance-v-britanii.A261218_210558_zahranicni_ikul",
+      "published_utc": "2026-12-18T20:28:00Z",
+      "collected_at_utc": "2026-12-19T00:10:05Z",
+      "title_raw": "Ex-velitel ukrajinské armády Zalužnyj rezignuje na post britského velvyslance",
+      "lead_raw": "Ukrajinský velvyslanec v Británii Valerij Zalužnyj rezignuje, informují servery Ukrajinska pravda, RBK-Ukrajina a agentura AFP s odvoláním na poradkyni diplomata. Podle ní musí rozhodnutí schválit prezident Volodymyr Zelenskyj. Prezidentův poradce uvedl, že hlava státu zatím rezignaci neobdržela. Důvody pro případnou rezignaci nejsou veřejně známy.",
+      "title_en": "Former commander of the Ukrainian army Zaluzhnyi resigns from the post of British ambassador",
+      "lead_en": "Ukrainian Ambassador to Britain Valeriy Zaluzhnyi is resigning, report the websites Ukrainska Pravda, RBK-Ukraine, and AFP citing the diplomat's advisor. According to her, the decision must be approved by President Volodymyr Zelenskyy. The president's advisor stated that the head of state has not yet received the resignation. The reasons for any possible resignation are not publicly known.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T00:10:07Z"
+    },
+    {
+      "id": "47dcc03dd75ad10da871488b6ae8dd893c8d1f7e",
+      "fingerprint": "83f6e9289e2c7251b335a62b22d58c7993f027c2",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zaluznyj-rezignuje-na-post-velvyslance-v-britanii-uvadeji-media-380602",
+      "published_utc": "2026-12-18T20:21:44Z",
+      "collected_at_utc": "2026-12-19T00:10:02Z",
+      "title_raw": "Zalužnyj rezignuje na post velvyslance v Británii, uvádějí média",
+      "lead_raw": "Ukrajinský velvyslanec v Británii Valerij Zalužnyj rezignuje, informují servery Ukrajinska pravda, RBK-Ukrajina a agentura AFP s odvoláním na jeho mediální poradkyni Oksanu Toropovou. Podle ní musí rozhodnutí schválit prezident Volodymyr Zelenskyj. Prezidentův poradce Dmytro Lytvyn uvedl, že hlava státu zatím rezignaci neobdržela. Bývalý hlavní velitel ukrajinské armády Zalužnyj se ke svému kroku zatím blíže nevyjádřil a důvody pro případnou rezignaci nejsou veřejně známy.",
+      "title_en": "Zaluzhny resigns from his post as ambassador to Britain, media report",
+      "lead_en": "Ukrainian ambassador to Britain Valeriy Zaluzhnyi is resigning, report the websites Ukrainska Pravda, RBK-Ukraine, and AFP agency, citing his media advisor Oksana Toropova. According to her, the decision must be approved by President Volodymyr Zelenskyy. The president's advisor Dmytro Lytvyn stated that the head of state has not yet received the resignation. Former commander-in-chief of the Ukrainian army Zaluzhny has not yet commented further on his move, and the reasons for any possible resignation are not publicly known.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T00:10:07Z"
+    },
+    {
+      "id": "652e65ecc9df24dcb59ec7444dc340471cb6db01",
+      "fingerprint": "6a422409179c68f75c81fced9a514c09e15d97ba",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-pripravy-na-americkou-operaci-proti-kube-jsou-v-plnem-proudu-40614717",
+      "published_utc": "2026-12-18T20:07:24Z",
+      "collected_at_utc": "2026-12-19T00:10:03Z",
+      "title_raw": "Přípravy na americkou operaci proti Kubě už jsou v plném proudu",
+      "lead_raw": "Vojenská operace proti Kubě byla předmětem jednání, která vedl Ricky Buria, šéf kanceláře ministra obrany Peta Hegsetha. Podle stanice CNN, která se odvolává na své zdroje v americké administrativě, se tento týden sešel s veliteli Jižního velitelství (SOUTHCOM) a Společného velitelství speciálních operací, generály Frankem Donovanem a Jonathanem Bragou.",
+      "title_en": "Preparations for the American operation against Cuba are already in full swing",
+      "lead_en": "The military operation against Cuba was the subject of talks led by Ricky Buria, chief of staff to Defense Secretary Pete Hegseth. According to CNN, citing its sources within the U.S. administration, he met this week with commanders of the Southern Command (SOUTHCOM) and the Joint Special Operations Command, Generals Frank Donovan and Jonathan Braga.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "defense_ministry",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T00:10:07Z"
+    },
     {
       "id": "8b143715ee38ecee9d979e63f3273eac29be1187",
       "fingerprint": "57fbb127c09dc9d048429c598be52896e31bdd1f",
@@ -327,6 +677,90 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-18T19:34:15Z"
+    },
+    {
+      "id": "5f352fbb2e66b4465987600a6938617cae44e376",
+      "fingerprint": "03225f14e3dbc2ca4e2af00e1b15399939933460",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-petka-sz-babis-oslavil-prvni-rok-vlady-gratulaci-poslal-i-rutte-nebo-ne-323315",
+      "published_utc": "2026-12-18T16:00:00Z",
+      "collected_at_utc": "2026-12-19T00:10:04Z",
+      "title_raw": "Místo gratulace dostal Babiš z NATO pořádně za uši",
+      "lead_raw": "E-shopy nestíhají doručovat, obchody praskají ve švech a Andrej Babiš slaví první rok své třetí vlády. Zkrátka předvánoční atmosféra napříč zemí vrcholí a nás už jen pár dní dělí od kapra a rozbalování dárků. Co si k tomu přečíst?",
+      "title_en": "Instead of congratulations, Babiš got a serious slap in the face from NATO",
+      "lead_en": "E-shops are struggling to deliver, stores are bursting at the seams, and Andrej Babiš is celebrating the first year of his third government. In short, the pre-Christmas atmosphere across the country is at its peak, and only a few days separate us from carp and gift wrapping. What to read about it?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 13,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T00:10:07Z"
     },
     {
       "id": "665a53c809c7c8ec446f702fcc0f90489b9c48ea",
@@ -3134,331 +3568,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-17T09:23:29Z"
-    },
-    {
-      "id": "5172968715bc21733b7f11546893b909b6e6e500",
-      "fingerprint": "171629a9dfdfa4c43d2481240a195ef967987ed3",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/summit-eu-skoncil-kratkym-jednanim-se-zelenskym-lidri-jmenovali-i-noveho-sefa-ecb-380547",
-      "published_utc": "2026-12-16T23:38:09Z",
-      "collected_at_utc": "2026-12-17T09:23:22Z",
-      "title_raw": "Summit EU uzavřela krátká debata se Zelenským. O rozpočtu budou lídři jednat v lednu",
-      "lead_raw": "Summit Evropské unie v Bruselu skončil ve středu večer krátkou debatou o Ukrajině, k níž se připojil i prezident Volodymyr Zelenskyj. O dlouhodobém rozpočtu Unie a další finanční pomoci Kyjevu budou lídři bloku jednat 21. ledna. Na summitu potvrdili, že budou dál politicky, finančně, vojensky i humanitárně podporovat Ukrajinu, která se pátým rokem brání rozsáhlé ruské invazi. Dohodli se také, že do konce roku otevřou zbývající dva bloky přístupových jednání s Kyjevem, a vyzvali k omezení cest ruských občanů do EU. V rámci summitu byl novým šéfem Evropské centrální banky (ECB) jmenován Pablo Hernández de Cos.",
-      "title_en": "The EU summit concluded with a brief debate with Zelensky. Leaders will discuss the budget in January",
-      "lead_en": "The European Union summit in Brussels ended on Wednesday evening with a brief debate on Ukraine, joined by President Volodymyr Zelenskyy. The bloc's leaders will discuss the EU's long-term budget and further financial aid to Kyiv on January 21. At the summit, they confirmed that they will continue to politically, financially, militarily, and humanitarianly support Ukraine, which has been defending itself against a large-scale Russian invasion for five consecutive years. They also agreed to open the remaining two blocs of accession negotiations with Kyiv by the end of the year and called for restrictions on Russian citizens' travel to the EU. During the summit, Pablo Hernández de Cos was appointed as the new head of the European Central Bank (ECB).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 11,
-        "military": 6,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 21,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits",
-          "negotiations"
-        ],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [
-          "central_banking",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy",
-          "ukraine",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T09:23:29Z"
-    },
-    {
-      "id": "af4368c5d100079e5fb3a56529ea895fd4fba986",
-      "fingerprint": "578533d53cc33b707cb0885f21f60acb71ff2457",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154",
-      "published_utc": "2026-12-16T21:29:50Z",
-      "collected_at_utc": "2026-12-17T09:23:24Z",
-      "title_raw": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-      "lead_raw": "Česko ani letos nedodrží minimální závazek dávat na obranu dvě procenta HDP. Generální tajemník NATO proto napsal českému premiérovi Andreji Babišovi dopis, v němž ho na nedostatečné výdaje v době ruské agrese upozorňuje.",
-      "title_en": "You are the worst in NATO, Rutte criticized Babiš's government for low defense spending",
-      "lead_en": "The Czech Republic will not meet the minimum commitment to spend two percent of GDP on defense this year either. Therefore, the NATO Secretary General wrote a letter to Czech Prime Minister Andrej Babiš, warning him about insufficient spending during the Russian aggression.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato",
-          "defense_spending"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics"
-        ],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T09:23:29Z"
-    },
-    {
-      "id": "bd7c9952030907d294bdf078aa31eeb1ab38fca9",
-      "fingerprint": "f1765d8985ffbdabfc49cae2eb07d249e464ba5f",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/izraelska-armada-uvedla-ze-nedopatrenim-zasahla-vojaky-osn-na-jihu-syrie.A261216_160045_zahranicni_kha",
-      "published_utc": "2026-12-16T19:43:00Z",
-      "collected_at_utc": "2026-12-17T01:43:38Z",
-      "title_raw": "„Nedopatření“. Izraelská armáda zasáhla vojáky OSN v Sýrii, zemřeli čtyř lidé",
-      "lead_raw": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Zemřeli čtyři vojáci z Nepálu, oznámil zastupující generální tajemník OSN pro mírové operace Jean-Pierre Lacroix. Incident potvrdila i Sýrie a odsoudila ho jako porušení mezinárodního práva. Izraelský premiér Gadi Eisenkot vyjádřil hluboké politování a slíbil událost vyšetřit.",
-      "title_en": "\"An oversight.\" The Israeli army struck UN soldiers in Syria, killing four people",
-      "lead_en": "The Israeli army stated on Wednesday afternoon that its artillery accidentally hit the facilities of soldiers from the UN mission in southern Syria. Four soldiers from Nepal were killed, announced the UN Deputy Secretary-General for Peacekeeping Operations Jean-Pierre Lacroix. Syria also confirmed the incident and condemned it as a violation of international law. Israeli Prime Minister Gadi Eisenkot expressed deep regret and promised to investigate the event.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T01:43:40Z"
     }
   ],
   "topic": "military"
