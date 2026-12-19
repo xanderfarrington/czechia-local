@@ -1,8 +1,8 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-19T14:56:52Z",
-  "count": 19,
+  "updated_at_utc": "2026-12-19T19:03:09Z",
+  "count": 18,
   "articles": [
     {
       "id": "3e7e7e1ab37e8ec764018712d3fe892331e45271",
@@ -206,6 +206,101 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-19T14:56:52Z"
+    },
+    {
+      "id": "bd938fab62c9a7dbff9bbf84afa1ae094764de2f",
+      "fingerprint": "54958e06ac92bc7eeed654e5ae36d645f0ccf05a",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinske-drony-zasahly-jednoho-z-nejvetsich-ruskych-vyrobcu-vojenskych-vrtulniku-40614727",
+      "published_utc": "2026-12-19T08:16:46Z",
+      "collected_at_utc": "2026-12-19T19:03:04Z",
+      "title_raw": "Ukrajinské drony zasáhly jednoho z největších ruských výrobců vojenských vrtulníků",
+      "lead_raw": "Ukrajinské síly v noci na sobotu zaútočily na ruské město Rostov na Donu. Terčem útoku měl být podle ruských telegramových kanálů letecký závod Rostvertol, který patří mezi největší výrobce vojenských vrtulníků v Rusku. Obyvatelé města hlásili exploze v blízkosti areálu, nad kterým poté stoupal hustý dým. Ukrajinské drony také zasáhly velkou rafinerii Ilskij v ruském Krasnodarském kraji.",
+      "title_en": "Ukrainian drones hit one of Russia's largest military helicopter manufacturers",
+      "lead_en": "Ukrainian forces attacked the Russian city of Rostov-on-Don overnight into Saturday. According to Russian Telegram channels, the target of the attack was the Rostvertol aircraft plant, one of the largest military helicopter manufacturers in Russia. City residents reported explosions near the site, above which thick smoke then rose. Ukrainian drones also hit the large Ilsky refinery in Russia's Krasnodar Krai.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-19T19:03:09Z"
     },
     {
       "id": "1461be99fd41a7dfc9b2b08ceaf9a2cf09edcc99",
@@ -1235,200 +1330,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-18T04:28:56Z"
-    },
-    {
-      "id": "eea6e0c208589123192b8b61262353b125a021b1",
-      "fingerprint": "c3227f96bc7685921e274f1d209747d8f0218fee",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ministerstvo-prumyslu-chce-zrusit-podporu-pro-vetrne-elektrarny-323260",
-      "published_utc": "2026-12-17T18:20:20Z",
-      "collected_at_utc": "2026-12-17T21:52:50Z",
-      "title_raw": "Ministerstvo průmyslu chce zrušit podporu pro větrné elektrárny",
-      "lead_raw": "Podle ministra průmyslu Karla Havlíčka (ANO) jsou ceny elektřiny nabízené provozovateli větrných elektráren příliš vysoké. Až do roku 2029 tak chce zrušit aukce na jejich podporu.",
-      "title_en": "The Ministry of Industry wants to abolish support for wind power plants",
-      "lead_en": "According to Industry Minister Karel Havlíček (ANO), the electricity prices offered by wind farm operators are too high. He therefore wants to cancel auctions supporting them by 2029.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 24,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "energy_prices",
-          "wind_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T21:52:54Z"
-    },
-    {
-      "id": "afee6f1cd9505160ce51fa40ebcdc785982c4bf3",
-      "fingerprint": "b5360cb24fd797485dff1ab39617735c7282ad4c",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-ukrajinci-zasahli-jednu-z-nejvetsich-ruskych-rafinerii-40614482",
-      "published_utc": "2026-12-17T15:59:19Z",
-      "collected_at_utc": "2026-12-17T17:46:20Z",
-      "title_raw": "Ukrajinci zasáhli jednu z největších ruských rafinérií",
-      "lead_raw": "Drony ukrajinských operátorů zasáhly ruskou ropnou rafinérii ve Rjazaňské oblasti. Ve čtvrtek o tom informovala ukrajinská média s odkazem na ukrajinský generální štáb.",
-      "title_en": "Ukrainians hit one of Russia's largest refineries",
-      "lead_en": "Drones from Ukrainian operators struck a Russian oil refinery in the Ryazan region. Ukrainian media reported this on Thursday, citing the Ukrainian General Staff.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 2,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-17T17:46:23Z"
     }
   ],
   "topic": "energy"
