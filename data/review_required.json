@@ -1,9 +1,94 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-20T16:59:09Z",
+  "updated_at_utc": "2026-12-20T21:14:45Z",
   "count": 8,
   "articles": [
+    {
+      "id": "b197d26ea31136d392e0d8eb066e68eaba0552e4",
+      "fingerprint": "994ad376ae82d43ccbbcf4d2fa1cdba352878803",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pred-35-lety-vlada-zastropovala-ceny-kapru-380633",
+      "published_utc": "2026-12-20T18:56:13Z",
+      "collected_at_utc": "2026-12-20T21:14:40Z",
+      "title_raw": "Před 35 lety vláda zastropovala ceny kaprů",
+      "lead_raw": "Před 35 lety ministerstvo financí přistoupilo před vánočními svátky k výjimečnému kroku, když stanovilo maximální cenu kaprů. Ve společnosti se totiž objevily obavy, že budou ryby mimořádně drahé. Výsledná cena za kilogram kapra se mohla pohybovat v rozmezí 35 až 38 korun. Letos by mělo kilo kapra stát zhruba pětkrát víc než před 35 lety. Průměrné mzdy jsou ale víc než třináctinásobné.",
+      "title_en": "35 years ago, the government capped carp prices",
+      "lead_en": "Thirty-five years ago, the Ministry of Finance took an exceptional step before the Christmas holidays by setting a maximum price for carp. Concerns arose in society that fish would be exceptionally expensive. The final price per kilogram of carp could range between 35 and 38 crowns. This year, a kilo of carp should cost about five times more than 35 years ago. However, average wages are more than thirteen times higher.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 8,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "wages",
+          "currency"
+        ],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "wages",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T21:14:45Z"
+    },
     {
       "id": "4f62d6587ee267a07086b7eedaac7ecd75f1dd47",
       "fingerprint": "84979049a2e19c04a240bbeeb94cbb0a57630a15",
@@ -544,81 +629,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-19T08:57:47Z"
-    },
-    {
-      "id": "0dbcfbb81e3174548f63822abaa0132bdc1bd9f2",
-      "fingerprint": "bd043132182405f999f7ac6a94a48839dc006f59",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-exkancler-schroder-odstoupil-z-dozorci-rady-ruskeho-retezce-supermarketu-323353",
-      "published_utc": "2026-12-18T18:15:00Z",
-      "collected_at_utc": "2026-12-18T19:34:12Z",
-      "title_raw": "Exkancléř Schröder odstoupil z dozorčí rady ruského řetězce supermarketů",
-      "lead_raw": "Schröder měl v dozorčí radě ruské sítě supermarketů na starosti podporu strategického rozvoje. Odstoupil poté, co EU schválila 22. balík protiruských sankcí, který zakazuje občanům EU být v řídících orgánech ruských společností.",
-      "title_en": "Former Chancellor Schröder resigned from the supervisory board of the Russian supermarket chain",
-      "lead_en": "Schröder was responsible for supporting strategic development on the supervisory board of the Russian supermarket chain. He resigned after the EU approved the 22nd package of anti-Russian sanctions, which prohibits EU citizens from being on the governing bodies of Russian companies.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T19:34:15Z"
     }
   ]
 }
