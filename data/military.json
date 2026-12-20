@@ -1,9 +1,501 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-20T04:03:25Z",
-  "count": 49,
+  "updated_at_utc": "2026-12-20T11:46:43Z",
+  "count": 48,
   "articles": [
+    {
+      "id": "f605270d35839dd2a3a002a0da9cbcd3efc7031a",
+      "fingerprint": "72ebe823b63a8c1429bbbeb118151ea281b8e035",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vladni-letadla-opakovane-selhavaji-obrana-proto-chce-poridit-novy-letoun-323420",
+      "published_utc": "2026-12-20T10:15:00Z",
+      "collected_at_utc": "2026-12-20T11:46:37Z",
+      "title_raw": "Vládní letadla opakovaně selhávají. Obrana proto chce pořídit nový letoun",
+      "lead_raw": "Ministerstvo obrany koupí nové letadlo, sloužit by mělo k přepravě ústavních činitelů. Jde o nový typ klasického letounu. Nákup vláda projedná na pondělním jednání.",
+      "title_en": "Government planes repeatedly fail. Therefore, the defense wants to acquire a new aircraft",
+      "lead_en": "The Ministry of Defense will purchase a new aircraft, which should serve to transport constitutional officials. It is a new type of conventional aircraft. The government will discuss the purchase at a meeting on Monday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T11:46:41Z"
+    },
+    {
+      "id": "32253a84f60160a39985ea7a86ec6f13505268a4",
+      "fingerprint": "65ca6ce4467e5c42655fa7ce92b4fd23a8a3ba3f",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-znovu-zautocila-na-krymsky-most-doprava-je-zastavena-40614771",
+      "published_utc": "2026-12-20T07:59:52Z",
+      "collected_at_utc": "2026-12-20T11:46:35Z",
+      "title_raw": "Ukrajina znovu zaútočila na Krymský most. Doprava je zastavena",
+      "lead_raw": "Krymský most se v noci na neděli znovu stal cílem útoku ukrajinské armády. Na mostě je přerušena železniční doprava. Informoval o tom šéf Moskvou dosazené okupační správy poloostrova Sergej Aksjonov. Ukrajina podle něj použila více než 200 dronů a raket. Most je terčem útoků již podruhé během tří dnů. Strategicky významná spojnice s Ruskem už byla poškozena při dřívějších útocích.",
+      "title_en": "Ukraine attacked the Crimean Bridge again. Traffic is halted",
+      "lead_en": "The Crimean Bridge became the target of an attack by the Ukrainian army again on Sunday night. Rail traffic on the bridge is interrupted. This was reported by Sergei Aksyonov, head of the Moscow-installed occupation administration of the peninsula. According to him, Ukraine used more than 200 drones and missiles. The bridge is the target of attacks for the second time in three days. The strategically important connection to Russia has already been damaged in previous attacks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T11:46:41Z"
+    },
+    {
+      "id": "4fe353cd36a584cf544abec0d2d3a00f40e788ca",
+      "fingerprint": "d105805a142476184f1404bc90dc15edfb99aea6",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajina-znovu-cilila-na-krymsky-most-rusove-utocili-v-charkove-380625",
+      "published_utc": "2026-12-20T07:37:52Z",
+      "collected_at_utc": "2026-12-20T11:46:34Z",
+      "title_raw": "Ukrajina znovu cílila na Krymský most, Rusové zabíjeli v Záporoží",
+      "lead_raw": "Krymský most se v noci na neděli znovu stal cílem útoku ukrajinské armády, který si vynutil přerušení dopravy, tvrdí šéf okupační správy poloostrova Sergej Aksjonov. Kyjev úder zatím nepotvrdil. Ruské útoky na město Záporoží během 24 hodin zabily podle ukrajinského prezidenta Volodymyra Zelenského čtyři lidi, dalších 65 osob utrpělo zranění. Moskva zaútočila i na Charkov. V noci na neděli zněly poplachy kvůli ruským dronům i v Kyjevě, napsala ruskojazyčná verze stanice BBC.",
+      "title_en": "Ukraine targeted the Crimean Bridge again, Russians killed in Zaporizhzhia",
+      "lead_en": "The Crimean Bridge again became the target of a Ukrainian army attack overnight into Sunday, forcing traffic disruptions, according to the head of the peninsula's occupation administration, Sergei Aksyonov. Kyiv has not yet confirmed the strike. According to Ukrainian President Volodymyr Zelensky, Russian attacks on the city of Zaporizhzhia killed four people within 24 hours, injuring another 65. Moscow also attacked Kharkiv. Alarms were sounded in Kyiv overnight Sunday due to Russian drones, the Russian-language version of the BBC reported.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T11:46:41Z"
+    },
+    {
+      "id": "f89874d3d71c526189bbcc79c9f1eb3f68714e0e",
+      "fingerprint": "78701c825dc71feeef0c57a8213483f0ee035bb1",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-krym-valka-rusko-krymsky-most-charkov-kyjev.A261220_080921_zahranicni_jhr",
+      "published_utc": "2026-12-20T07:09:00Z",
+      "collected_at_utc": "2026-12-20T11:46:38Z",
+      "title_raw": "Krymský most znovu terčem ukrajinského útoku. Rusko zaútočilo na Charkov",
+      "lead_raw": "Krymský most se v noci na neděli znovu stal cílem útoku ukrajinské armády, který si vynutil přerušení dopravy. Informoval o tom šéf Moskvou dosazené okupační správy poloostrova Sergej Aksjonov. Ukrajinské úřady uvedly, že Rusko zaútočilo na město Charkov. V noci na neděli zněly poplachy kvůli ruským dronům také v Kyjevě.",
+      "title_en": "The Crimean Bridge is again the target of a Ukrainian attack. Russia attacked Kharkiv",
+      "lead_en": "The Crimean Bridge again became the target of an attack by the Ukrainian army overnight into Sunday, forcing traffic disruptions. This was reported by Sergei Aksyonov, head of the Moscow-installed occupation administration of the peninsula. Ukrainian authorities stated that Russia attacked the city of Kharkiv. Alarms over Russian drones were also sounded in Kyiv overnight into Sunday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T11:46:41Z"
+    },
+    {
+      "id": "804714472d8e6d171114408867b5ae55863dc296",
+      "fingerprint": "ee89c2ee391719f1ee3fe9a72a7ad3b795b2ea8b",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/world-ahead-cesko-bude-donald-trump-v-roce-2027-spis-chroma-kachna-nebo-angry_2612200805_tje",
+      "published_utc": "2026-12-20T07:05:00Z",
+      "collected_at_utc": "2026-12-20T11:46:32Z",
+      "title_raw": "The World Ahead Česko: Bude Donald Trump v roce 2027 spíš chromá kachna, nebo angry bird?",
+      "lead_raw": "Ve druhém funkčním období zanechal Donald Trump v americké zahraniční politice nesmazatelnou stopu. Jeho nebývalé výhrůžky Kanadě a Dánsku podryly důvěru mezi spojenci v NATO. Vojenské operace v Karibiku vrátily západní polokouli do středu americké diplomacie. A válka s Íránem těžce poškodila americké vojenské zásoby i postavení USA ve světě, píše Shashank Joshi v ročence The Economist, jejíž české vydání The World Ahead 2027 Česko právě vyšlo.",
+      "title_en": "The World Ahead Czech Republic: Will Donald Trump be more of a lame duck or an angry bird in 2027?",
+      "lead_en": "In his second term, Donald Trump left an indelible mark on American foreign policy. His unprecedented threats to Canada and Denmark undermined trust among NATO allies. Military operations in the Caribbean brought the Western Hemisphere back to the center of American diplomacy. And the war with Iran severely damaged American military supplies and the US position in the world, writes Shashank Joshi in The Economist yearbook, whose Czech edition The World Ahead 2027 Czech Republic has just been published.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "diplomatic_relations"
+        ],
+        "military": [
+          "military_activity",
+          "nato",
+          "military_operations"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "diplomatic_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_operations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T11:46:41Z"
+    },
+    {
+      "id": "451c3b23838805cf0f8b3e3db797a5c43d692af5",
+      "fingerprint": "5d66e95401c4d76a9605c4ef6b7717a6061ab95a",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-armada-usa-pri-utoku-na-plavidlo-zabila-ctyri-lidi-jini-tri-jeji-utok-prezili-323418",
+      "published_utc": "2026-12-20T06:50:05Z",
+      "collected_at_utc": "2026-12-20T11:46:37Z",
+      "title_raw": "Armáda USA při útoku na plavidlo zabila čtyři lidi, jiní tři její útok přežili",
+      "lead_raw": "Armáda Spojených států v Karibském moři zabila čtyři osoby. Útok byl součástí kampaně Donalda Trumpa proti údajným obchodníkům s drogami v Latinské Americe. Kolumbijský úředník uvedl, že se útok stal v mezinárodních vodách.",
+      "title_en": "The US military killed four people during an attack on a vessel, while three others survived the attack",
+      "lead_en": "The United States military in the Caribbean Sea killed four people. The attack was part of Donald Trump's campaign against alleged drug traffickers in Latin America. A Colombian official stated that the attack occurred in international waters.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-20T11:46:43Z"
+    },
     {
       "id": "aeac08c20f4e3beee376c48a3b1669ee41641532",
       "fingerprint": "4043145877dea10b5b666da3f9242c882e68a7ae",
@@ -124,16 +616,16 @@
     },
     {
       "id": "8140cd23b26b3517c8ea655dea00318653409ff3",
-      "fingerprint": "d644424f4b30e20f680fbf4a20ae434508c2a8c1",
+      "fingerprint": "96f39184423e2522c1da38f33b74fb43e995382e",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/utok-armady-usa-na-lod-v-pacifiku-spojovanou-s-drogami-prezili-tri-lide-380621",
       "published_utc": "2026-12-20T00:25:03Z",
-      "collected_at_utc": "2026-12-20T04:03:22Z",
-      "title_raw": "Útok armády USA na loď v Pacifiku spojovanou s drogami přežili tři lidé",
-      "lead_raw": "Americká armáda v sobotu oznámila, že den předtím ve východním Tichomoří zaútočila na plavidlo podle ní zapojené do obchodu s drogami a že útok přežili tři lidé. Informovala o tom agentura Reuters.",
-      "title_en": "Three people survived a US military attack on a ship in the Pacific linked to drugs",
-      "lead_en": "The U.S. military announced on Saturday that the day before, it attacked a vessel it believed was involved in drug trafficking in the eastern Pacific and that three people survived the attack. This was reported by Reuters.",
+      "collected_at_utc": "2026-12-20T11:46:34Z",
+      "title_raw": "Armáda USA při útoku na plavidlo zabila čtyři lidi, jiný útok tři osoby přežily",
+      "lead_raw": "Americká armáda oznámila, že v sobotu při útoku na malou loď v Karibském moři zabila čtyři osoby, zatímco při útoku na plavidlo ve východním Pacifiku o den dříve přežili tři lidé. Informovaly o tom agentury Reuters a AP. Oba útoky byly součástí kampaně administrativy amerického prezidenta Donalda Trumpa zaměřené proti údajným obchodníkům s drogami v Latinské Americe. Počet obětí zabitých při takových úderech přesáhl od loňského září 250.",
+      "title_en": "The US military killed four people in an attack on a vessel, while three survived another attack",
+      "lead_en": "The U.S. military announced that on Saturday it killed four people in an attack on a small ship in the Caribbean Sea, while three survived an attack on a vessel in the eastern Pacific the day before. This was reported by Reuters and AP agencies. Both attacks were part of a campaign by the administration of U.S. President Donald Trump targeting alleged drug traffickers in Latin America. The death toll from such strikes has exceeded 250 since last September.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -185,20 +677,20 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-20T04:03:25Z"
+      "translated_at_utc": "2026-12-20T11:46:43Z"
     },
     {
       "id": "a61dbf32fe13a4de81c1638e928f1760eda43862",
-      "fingerprint": "99f0ec6fb79b3e49668af2549401415ee0c20c5d",
+      "fingerprint": "00a7db6679d15c7a0373118d4f2ecd914f3d2407",
       "source": "Novinky",
       "source_language": "cs",
       "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ruske-ostrelovani-zabilo-podle-uradu-dva-lidi-v-zaporozi-rusko-hlasi-tri-mrtve-40614763",
       "published_utc": "2026-12-19T22:07:33Z",
-      "collected_at_utc": "2026-12-19T23:45:46Z",
-      "title_raw": "Ruské ostřelování zabilo podle úřadů dva lidi v Záporoží, Rusko hlásí tři mrtvé",
-      "lead_raw": "Ruské ostřelování v sobotu zabilo dva lidi ve městě Záporoží na jihovýchodě Ukrajiny, oznámil podle agentury Reuters náčelník vojenské regionální správy Mychajlo Semikin. Po jednom mrtvém po útocích ukrajinských dronů hlásí představitelé ruské Brjanské a Belgorodské oblasti a také Moskvou dosazený starosta okupovaného Doněcku.",
-      "title_en": "Russian shelling killed two people in Zaporizhzhia according to authorities, Russia reports three dead",
-      "lead_en": "Russian shelling on Saturday killed two people in the city of Zaporizhzhia in southeastern Ukraine, said Mykhailo Semikin, head of the military regional administration, according to Reuters. Officials of Russia's Bryansk and Belgorod regions, as well as the mayor of occupied Donetsk installed by Moscow, report one dead each following Ukrainian drone attacks.",
+      "collected_at_utc": "2026-12-20T11:46:35Z",
+      "title_raw": "Záporoží hlásí za posledních 24 hodin čtyři mrtvé a 65 zraněných, včetně dětí",
+      "lead_raw": "Ruské ostřelování v sobotu zabilo čtyři obyvatele Záporoží na jihovýchodě Ukrajiny. Úřady informují o zraněných, včetně dětí. Po jednom mrtvém po útocích ukrajinských dronů hlásí představitelé ruské Brjanské a Belgorodské oblasti a také Moskvou dosazený starosta okupovaného Doněcku.",
+      "title_en": "Zaporizhzhia reports four dead and 65 injured, including children, in the last 24 hours",
+      "lead_en": "Russian shelling on Saturday killed four residents of Zaporizhzhia in southeastern Ukraine. Authorities report injuries, including children. Officials from Russia's Bryansk and Belgorod regions, as well as the mayor of occupied Donetsk installed by Moscow, report one death each following attacks by Ukrainian drones.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -209,17 +701,16 @@
       "translation_warnings": [],
       "topic_scores": {
         "diplomacy": 0,
-        "military": 17,
+        "military": 8,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 12,
+        "foreign_affairs": 6,
         "local_events": 0
       },
       "matched_keywords": {
         "diplomacy": [],
         "military": [
-          "military_activity",
           "generic_drones",
           "military_operations"
         ],
@@ -227,21 +718,13 @@
         "economy": [],
         "domestic_politics": [],
         "foreign_affairs": [
-          "ukraine",
-          "russia"
+          "ukraine"
         ],
         "local_events": []
       },
       "classification_details": {
         "diplomacy": [],
         "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
           {
             "concept": "generic_drones",
             "strength": 1,
@@ -252,9 +735,9 @@
           {
             "concept": "military_operations",
             "strength": 3,
-            "headline": true,
+            "headline": false,
             "lead": true,
-            "points": 9
+            "points": 6
           }
         ],
         "energy": [],
@@ -267,13 +750,6 @@
             "headline": false,
             "lead": true,
             "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
           }
         ],
         "local_events": []
@@ -285,7 +761,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-19T23:45:51Z"
+      "translated_at_utc": "2026-12-20T11:46:43Z"
     },
     {
       "id": "6bf8162b44309b7775f60e51c32e6e61ba41b89d",
@@ -3294,650 +3770,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-18T19:34:16Z"
-    },
-    {
-      "id": "5b3900274025ffd0e3feeba0e8d92b72a0782479",
-      "fingerprint": "91fe10f09001adbe9dcb3c9c8b21f5dc8e2e1f91",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-vztahy-s-ruskem-uz-nikdy-nebudou-jako-drive-rika-finsky-velvyslanec-322912",
-      "published_utc": "2026-12-18T11:20:00Z",
-      "collected_at_utc": "2026-12-18T12:11:37Z",
-      "title_raw": "Vztahy s Ruskem už nikdy nebudou jako dříve, říká finský velvyslanec",
-      "lead_raw": "Ruská hrozba podle finského velvyslance Jouniho Laaksonena ohrožuje stabilitu celé Evropy. V rozhovoru mluví o uzavřené hranici s Ruskem, budoucnosti NATO i o tom, proč Evropa nesmí chybět u jednání o míru na Ukrajině.",
-      "title_en": "Relations with Russia will never be the same as before, says the Finnish ambassador",
-      "lead_en": "According to Finnish Ambassador Jouni Laaksonen, the Russian threat endangers the stability of all of Europe. In the interview, he talks about the closed border with Russia, the future of NATO, and why Europe must not be absent from peace talks in Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 11,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "negotiations"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:41Z"
-    },
-    {
-      "id": "cc864d70f2549f9d230c6b717403528cd59fd993",
-      "fingerprint": "3b86dbfc99b2ec34e4f840236c48c634d452c64a",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rekordni-vydaje-priprava-na-dlouhe-valky-japonsko-prekopalo-vojenskou-strategii.A261218_110453_zahranicni_bro",
-      "published_utc": "2026-12-18T10:21:00Z",
-      "collected_at_utc": "2026-12-18T12:11:38Z",
-      "title_raw": "Rekordní výdaje, příprava na dlouhé války. Japonsko překopalo vojenskou strategii",
-      "lead_raw": "Japonská vláda představila novou vojenskou strategii země, která počítá s více než padesátiprocentním navýšením výdajů na zbrojení v rámci nejvýraznějšího rozšiřování arzenálu armády východoasijské země od konce druhé světové války. V době napjatých vztahů s Čínou, Severní Koreou či Ruskem se Tokio plánuje zaměřit na výrobu dronů, navýšení zásob munice a zvažuje pořízení atomové ponorky.",
-      "title_en": "Record spending, preparation for long wars. Japan overhauled its military strategy",
-      "lead_en": "The Japanese government has introduced a new military strategy for the country, which foresees more than a fifty percent increase in military spending as part of the largest expansion of the East Asian country's military arsenal since the end of World War II. In times of tense relations with China, North Korea, and Russia, Tokyo plans to focus on drone production, increasing ammunition stockpiles, and is considering acquiring a nuclear submarine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 21,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "weapons",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:41Z"
-    },
-    {
-      "id": "de3620e42190dc7c28d75cb3cd8f289a9007084e",
-      "fingerprint": "f92b9a55797ab7711450f5d63d5a6261f7f38bd0",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/slucovani-pojistoven-ministerstva-vnitra-vojenska-pojistovna.A261218_093510_domaci_zelv",
-      "published_utc": "2026-12-18T10:16:00Z",
-      "collected_at_utc": "2026-12-18T12:11:38Z",
-      "title_raw": "Stát chce sloučit dvě zdravotní pojišťovny. Vzniknout má konkurent VZP",
-      "lead_raw": "Ze sedmi tuzemských zdravotních pojišťoven by jich od roku 2028 mohlo zůstat jen šest. Ministerstvo zdravotnictví navrhuje sloučit Zdravotní pojišťovnu ministerstva vnitra (ZP MV) s Vojenskou zdravotní pojišťovnou (VoZP). Nástupnickou institucí se má stát právě vojenská pojišťovna, která by převzala více než 1,3 milionu klientů.",
-      "title_en": "The state wants to merge two health insurance companies. A competitor to VZP is to be created",
-      "lead_en": "Of the seven domestic health insurance companies, only six could remain from 2028 onwards. The Ministry of Health proposes merging the Ministry of the Interior's Health Insurance Company (ZP MV) with the Military Health Insurance Company (VoZP). The successor institution is to become the military insurance company, which would take over more than 1.3 million clients.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:41Z"
-    },
-    {
-      "id": "057aa2391dd25bcb565a8d32d55646dc0e410de1",
-      "fingerprint": "9fac02491a9641ff296f6e9332213ae269fb96c6",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/historie-110-let-od-bitvy-u-verdunu-deset-mesicu-boju-a-statisice-mrtvych-40614534",
-      "published_utc": "2026-12-18T09:17:32Z",
-      "collected_at_utc": "2026-12-18T12:11:36Z",
-      "title_raw": "110 let od bitvy u Verdunu. Deset měsíců bojů a statisíce mrtvých",
-      "lead_raw": "Před 110 lety, 18. prosince 1916, skončila bitva u Verdunu, která začala 21. února téhož roku. V jedné z nejkrvavějších bitev první světové války zahynulo přibližně 300 000 vojáků – proto se jí s krutou ironií přezdívá „verdunský mlýnek na maso“. Celkové ztráty včetně raněných, nezvěstných a zajatých dosáhly 700 000 až 750 000 mužů.",
-      "title_en": "110 years since the Battle of Verdun. Ten months of fighting and hundreds of thousands dead",
-      "lead_en": "110 years ago, on December 18, 1916, the Battle of Verdun ended, which began on February 21 of the same year. In one of the bloodiest battles of World War I, approximately 300,000 soldiers died – which is why it is cruelly ironically nicknamed the \"Verdun meat grinder.\" Total losses, including wounded, missing, and captured, reached 700,000 to 750,000 men.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:42Z"
-    },
-    {
-      "id": "7b48c8c2ba20e3603c9c2d1ef4c9ebd19181d314",
-      "fingerprint": "facac09537334a359a8e52b860ec0a7f7f9a8e8f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-takovy-dopis-jsem-nezazil-rika-k-rutteho-vzkazu-pro-cesko-diplomat-sedivy-323236",
-      "published_utc": "2026-12-18T09:15:00Z",
-      "collected_at_utc": "2026-12-18T12:11:37Z",
-      "title_raw": "Takový dopis jsem nezažil, říká k Rutteho vzkazu pro Česko diplomat Šedivý",
-      "lead_raw": "Pro ojedinělý krok se rozhodl šéf NATO Mark Rutte, když premiérovi Andreji Babišovi v dopise vytkl, že Česko dává na obranu nejméně z členů Aliance. Podle bývalého velvyslance ČR při NATO Jiřího Šedivého vláda armádu šidí.",
-      "title_en": "I have never experienced a letter like this, says diplomat Šedivý about Rutte's message to the Czech Republic",
-      "lead_en": "NATO chief Mark Rutte decided on this unique step when he reproached Prime Minister Andrej Babiš in a letter that the Czech Republic spends the least on defense among the Alliance members. According to former Czech ambassador to NATO Jiří Šedivý, the government is cheating the army.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [
-          "armed_forces",
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:42Z"
-    },
-    {
-      "id": "7ef892157a8b8a8f981862e0cd8972da647b03fb",
-      "fingerprint": "e3ec677e4b255fc457922a868a2817812f002089",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-komu-vlada-pristi-rok-ubere-a-komu-prilepsi-expert-odpovida-323279",
-      "published_utc": "2026-12-18T09:13:29Z",
-      "collected_at_utc": "2026-12-18T12:11:37Z",
-      "title_raw": "Za dva roky máme fiskální expanzi, jakou tady nepamatujeme, říká Hampl",
-      "lead_raw": "Vláda stihla za první rok naplánovat ve dvou státních rozpočtech, které se jí týkají, deficity za skoro 700 miliard korun. Ani přes rekordní schodky přitom Česko nezvládá ufinancovat rozvoj armády. Jakou známku si vláda zaslouží?",
-      "title_en": "In two years, we will have fiscal expansion unlike anything seen here, says Hampl",
-      "lead_en": "The government managed to plan deficits of nearly 700 billion crowns in two state budgets concerning it in the first year. Despite record deficits, the Czech Republic still fails to finance the development of the army. What grade does the government deserve?",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 19,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "public_finances",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "public_finances",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:42Z"
-    },
-    {
-      "id": "1ef0c04cba725300bcefc5ab015c8eeae98ff8c6",
-      "fingerprint": "b217c5820ec3704762747250c929c1c79ae0888d",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-ek-schvalila-dalsi-pujcky-z-programu-safe-pro-cr-potvrdila-23-miliardy-eur-323292",
-      "published_utc": "2026-12-18T08:54:23Z",
-      "collected_at_utc": "2026-12-18T12:11:37Z",
-      "title_raw": "EK schválila další půjčky z programu SAFE, pro ČR potvrdila 2,3 miliardy eur",
-      "lead_raw": "Peníze mají státům pomoci posílit obranné schopnosti a financovat společné nákupy vojenského vybavení. Česko chce prostředky využít mimo jiné na protivzdušnou obranu, bojová vozidla pěchoty a munici.",
-      "title_en": "The EC approved additional loans from the SAFE program, confirming 2.3 billion euros for the Czech Republic",
-      "lead_en": "The money is intended to help states strengthen their defense capabilities and finance joint purchases of military equipment. The Czech Republic wants to use the funds, among other things, for air defense, infantry fighting vehicles, and ammunition.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 22,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "weapons",
-          "air_defense",
-          "armored_vehicles"
-        ],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "armored_vehicles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-18T12:11:42Z"
     }
   ],
   "topic": "military"
