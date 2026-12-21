@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T04:35:57Z",
+  "updated_at_utc": "2026-12-21T14:32:54Z",
   "count": 6,
   "articles": [
+    {
+      "id": "46c16988b9f4ad5e507c31e991320fa001aec17f",
+      "fingerprint": "989aeb9060904862b2237580ef14602f1c5b37eb",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/pocasi/o-vanocich-bude-prset-snezit-ma-jen-ve-vyssich-polohach-380643",
+      "published_utc": "2026-12-21T07:51:57Z",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "O Vánocích bude pršet, sněžit má jen ve vyšších polohách",
+      "lead_raw": "Během vánočního týdne zůstane v tuzemsku převážně zatažená obloha, bude často pršet, ve vyšších polohách sněžit. Na Štědrý den se sněhové přeháňky objeví zpočátku od 600 metrů nad mořem, postupně se začne hranice sněžení zvyšovat. Nejvyšší teploty se budou celý týden pohybovat od dvou do sedmi stupňů Celsia, mrznout většinou nemá ani v noci, vyplývá z týdenní předpovědi počasí Českého hydrometeorologického ústavu (ČHMÚ).",
+      "title_en": "It will rain at Christmas, with snow expected only in higher elevations",
+      "lead_en": "During the Christmas week, the sky will remain mostly overcast in the country, with frequent rain and snow at higher elevations. On Christmas Eve, snow showers will initially appear from 600 meters above sea level, gradually starting to increase the snow line. The highest temperatures will range from two to seven degrees Celsius throughout the week, and it is generally not expected to freeze even at night, according to the weekly weather forecast from the Czech Hydrometeorological Institute (ČHMÚ).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "emergency_warning"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "emergency_warning",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:54Z"
+    },
     {
       "id": "2eac1c9bfe317dd80d748750a0f5daba1be12c71",
       "fingerprint": "12eeb089f880fcd5ac4efef9b6eba2002d37f427",
@@ -336,71 +401,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-12-20T11:46:41Z"
-    },
-    {
-      "id": "ab4ef56719cf4380451154cf8754f09c872b9029",
-      "fingerprint": "2a4f77707fd121003ad71278772f4b32226d1425",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/pocasi-dopoledne-pozor-na-ledovku-varovali-meteorologove-40614725",
-      "published_utc": "2026-12-19T07:51:58Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Vítr bude ještě silnější. Meteorologové zvýšili stupeň výstrahy",
-      "lead_raw": "Jižní vítr, který bude vát po celý víkend zejména ve východních oblastech republiky, může v neděli dosahovat v nárazech rychlosti až 90 kilometrů v hodině. Český hydrometeorologický ústav (ČHMÚ) proto v sobotu zvýšil stupeň výstrahy.",
-      "title_en": "The wind will be even stronger. Meteorologists have raised the warning level",
-      "lead_en": "The southern wind, which will blow throughout the weekend especially in the eastern parts of the country, may reach gusts of up to 90 kilometers per hour on Sunday. The Czech Hydrometeorological Institute (ČHMÚ) therefore raised the warning level on Saturday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
     }
   ],
   "topic": "local_events"

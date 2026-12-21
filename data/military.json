@@ -1,21 +1,651 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T04:35:57Z",
-  "count": 37,
+  "updated_at_utc": "2026-12-21T14:32:54Z",
+  "count": 27,
   "articles": [
     {
+      "id": "008702e5e43e872691d981a0f4827b711aa37e5a",
+      "fingerprint": "1106d5df73c82e7e13fcb17d84436a15870f7e84",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/armada-ma-poridit-novy-letoun-l410-ng-pro-prepravu-ustavnich-cinitelu/2918485",
+      "published_utc": "2026-12-21T14:15:00Z",
+      "collected_at_utc": "2026-12-21T14:32:46Z",
+      "title_raw": "Armáda má pořídit nový letoun L-410 NG pro přepravu ústavních činitelů",
+      "lead_raw": "Praha - Záměr na pořízení nového dopravního letounu L-410 NG, který má sloužit zejména k přepravě ústavních činitelů na cestách po Evropě, schválila vláda. Premiér Andrej Babiš (ANO) po jednání kabinetu...",
+      "title_en": "The army is to acquire a new L-410 NG aircraft for transporting constitutional officials",
+      "lead_en": "Prague - The plan to acquire a new L-410 NG transport aircraft, which is primarily intended for transporting constitutional officials traveling across Europe, has been approved by the government. Prime Minister Andrej Babiš (ANO), after the cabinet meeting...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "d4f240e6f07488a4eadca2bb22229cdd2603e8d2",
+      "fingerprint": "89f75ca6218f51c8d09c63644d9261cd7afc149f",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-nasledky-kybernetickych-utoku-pomuze-resit-70-vojaku-40614987",
+      "published_utc": "2026-12-21T13:51:07Z",
+      "collected_at_utc": "2026-12-21T14:32:48Z",
+      "title_raw": "Následky kybernetických útoků pomůže řešit 70 vojáků",
+      "lead_raw": "Vláda schválila nasazení až 70 vojáků na pomoc s odstraňováním následků kybernetického útoku na ministerstvo vnitra, oznámil po jednání kabinetu premiér Andrej Babiš (ANO).",
+      "title_en": "70 soldiers will help address the consequences of cyberattacks",
+      "lead_en": "The government approved the deployment of up to 70 soldiers to assist in dealing with the aftermath of the cyberattack on the Ministry of the Interior, Prime Minister Andrej Babiš (ANO) announced after the cabinet meeting.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "c244cc84487bc4408d011cdc0566af57cc938341",
+      "fingerprint": "a1a335fccdc2f71db1087d780ced524aa11b635d",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/vlada-schvalila-pomoc-az-70-vojaku-po-kybernetickem-utoku-na-vnitro/2916493",
+      "published_utc": "2026-12-21T13:51:00Z",
+      "collected_at_utc": "2026-12-21T14:32:46Z",
+      "title_raw": "Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro",
+      "lead_raw": "Praha - S odstraňováním následků kybernetického útoku na ministerstvo vnitra bude pomáhat až 70 vojáků. Jejich nasazení schválila vláda, oznámil po jednání kabinetu premiér Andrej Babiš (ANO). Armádní...",
+      "title_en": "The government approved aid for up to 70 soldiers following a cyberattack on the interior",
+      "lead_en": "Prague - Up to 70 soldiers will assist in dealing with the aftermath of the cyberattack on the Ministry of the Interior. Their deployment was approved by the government, announced Prime Minister Andrej Babiš (ANO) after the cabinet meeting. The military...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 20,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "a0576fc93f5469da78b1dc45e2a641b0898e6ed8",
+      "fingerprint": "6cf1a48ae4cba2f3e6bf210ce3da6cf4eb56b46f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-odvolala-sefa-nukibu-kintra-pisi-seznam-zpravy-380656",
+      "published_utc": "2026-12-21T13:04:49Z",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Vláda odvolala šéfa NÚKIBu Kintra, schválila pomoc vojáků po kyberútoku",
+      "lead_raw": "Vláda Andreje Babiše (ANO) odvolala ředitele Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáše Kintra. Informaci, kterou původně přinesly Seznam Zprávy, potvrdil premiér. Zdůvodnil to tím, že vláda není spokojena s fungováním úřadu. Úřad dočasně povede Kintrův náměstek Tomáš Krejčí. Babiš se nedávno střetl s Kintrem ohledně povinností NÚKIBu v kontextu nedávného kyberútoku na ministerstvo vnitra. Vláda podle Babiše schválila zvýšení počtu vojáků pomáhajících při odstraňování následků útoku.",
+      "title_en": "The government dismissed NÚKIB chief Kintra, approved military aid after the cyberattack",
+      "lead_en": "The government of Andrej Babiš (ANO) dismissed the director of the National Cyber and Information Security Authority (NÚKIB), Lukáš Kintra. The information originally reported by Seznam Zprávy was confirmed by the Prime Minister. He justified it by saying that the government is not satisfied with the functioning of the office. The office will be temporarily led by Kintra's deputy, Tomáš Krejčí. Babiš recently clashed with Kintra regarding NÚKIB's duties in the context of the recent cyberattack on the Ministry of the Interior. According to Babiš, the government approved an increase in the number of soldiers assisting in dealing with the aftermath of the attack.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 20,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "a4dca57a2d90e70ff011d27ffedc5cd694506d6e",
+      "fingerprint": "7f583d231f59b6d19569a7e829ed31119b342fb4",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-naridil-zadrzeni-exvelitele-libanonske-armady-za-obri-vybuch-v-bejrutu-380655",
+      "published_utc": "2026-12-21T12:27:34Z",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Soud nařídil zadržení exvelitele libanonské armády za obří výbuch v Bejrútu",
+      "lead_raw": "Libanonský soudce pověřený vyšetřováním ničivého výbuchu v bejrútském přístavu ze 4. srpna 2020, který si vyžádal přes dvě stě obětí, nařídil zadržet čtyři vysoce postavené vojenské činitele včetně bývalého velitele libanonské armády generála Jeana Kahúdžího. Informovaly o tom v pondělí agentura AFP a libanonská média. Přesné okolnosti exploze, která otřásla Libanonem, dosud nebyly objasněny.",
+      "title_en": "The court ordered the detention of the former Lebanese army commander for the massive explosion in Beirut",
+      "lead_en": "A Lebanese judge tasked with investigating the devastating explosion at the Beirut port on August 4, 2020, which claimed over two hundred lives, ordered the detention of four high-ranking military officials, including former Lebanese army commander General Jean Kahouji. This was reported on Monday by AFP and Lebanese media. The exact circumstances of the explosion that shook Lebanon have not yet been clarified.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "a5106061faf83b06145117acad8c074020e6c5e4",
+      "fingerprint": "dbf5a0e4bec1ed2234c1910446225e987cbaadd5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-krymskem-mostu-opet-jezdi-primestske-vlaky-dalkove-spoje-nahrazuji-trajekty-380650",
+      "published_utc": "2026-12-21T11:03:41Z",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Po Krymském mostu opět jezdí příměstské vlaky. Ukrajinci ukázali přípravy na útok",
+      "lead_raw": "Provoz příměstských vlaků po Krymském mostě byl obnoven a funguje podle jízdního řádu, uvedl šéf Moskvou dosazené okupační správy poloostrova Sergej Aksjonov. Cestující dálkových spojů však musí přestoupit na trajekty. Na most, který je důležitou trasou pro zásobování ruské okupační armády, v noci na neděli poněkolikáté zaútočila ukrajinská armáda. V listopadu zničila jeho silniční část. Nyní se objevily nové informace z příprav na listopadový útok.",
+      "title_en": "Suburban trains are running again on the Crimean Bridge. Ukrainians showed preparations for the attack",
+      "lead_en": "Suburban train operations over the Crimean Bridge have been resumed and are operating according to the timetable, said Sergei Aksyonov, head of the Moscow-appointed occupation administration of the peninsula. However, long-distance passengers must transfer to ferries. The Ukrainian army attacked the bridge, which is an important supply route for the Russian occupying army, several times during the night leading into Sunday. In November, they destroyed its road section. New information has now emerged from preparations for the November attack.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "08ae3e4ee5f122161912c89cc45bec46d97b1ea2",
+      "fingerprint": "94dbbfb0e56e8d72e66e6bafc6648aba4b13dc1b",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/mo-do-armady-letos-nastoupilo-pres-3800-vojaku-tedy-vice-nez-byl-plan/2918324",
+      "published_utc": "2026-12-21T09:37:00Z",
+      "collected_at_utc": "2026-12-21T14:32:46Z",
+      "title_raw": "MO: Do armády letos nastoupilo přes 3800 vojáků, tedy více, než byl plán",
+      "lead_raw": "Praha - Česká armáda letos zaznamenala rekordní nábor a současně se jí podařilo snížit počet odcházejících vojáků. Do služebního poměru v resortu obrany nastoupilo k dnešnímu dni 3839 lidí, téměř o 1600...",
+      "title_en": "MO: Over 3,800 soldiers joined the army this year, which is more than planned",
+      "lead_en": "Prague - The Czech Army recorded a record recruitment this year and at the same time managed to reduce the number of departing soldiers. To date, 3,839 people have joined the Ministry of Defense, nearly 1,600 more...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 18,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:54Z"
+    },
+    {
       "id": "7b37ab079158b69e35c528e72f78d3623bb4f14d",
-      "fingerprint": "b7ab209384cb47d8eb171af19e8a1fe9eea2ff74",
+      "fingerprint": "358b0fcdf18d50d551ca9182ee78bbd3489c6c0e",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/spojene-staty-udelaji-vse-aby-urychlily-zmeny-na-kube-rika-marco-rubio-380639",
       "published_utc": "2026-12-21T04:17:54Z",
-      "collected_at_utc": "2026-12-21T04:35:52Z",
-      "title_raw": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Marco Rubio",
-      "lead_raw": "Spojené státy udělají podle ministra zahraničí Marca Rubia všechno proto, aby urychlily změny na Kubě. Rubio označil ostrovní zemi za kolabující stát. Plánování americké vojenské invaze na Kubu probíhá podle tří obeznámených zdrojů stanice CNN na nejvyšší armádní úrovni. Deník The Atlantic v uplynulém týdnu uvedl, že plány vojenské akce na obměnu kubánského vedení jsou připraveny a že se jen čeká na schválení od prezidenta Trumpa.",
-      "title_en": "The United States will do everything to accelerate changes in Cuba, says Marco Rubio",
-      "lead_en": "According to Foreign Minister Marco Rubio, the United States will do everything to accelerate changes in Cuba. Rubio called the island nation a collapsing state. According to three sources familiar to CNN, the planning of the American military invasion is underway at the highest military level. The Atlantic reported last week that plans for military action to replace Cuba's leadership are ready and that they are just waiting for approval from President Trump.",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Rubio",
+      "lead_raw": "Spojené státy udělají dle tamního ministra zahraničí Marca Rubia všechno pro to, aby urychlily změny na Kubě. Rubio zároveň označil ostrovní zemi za kolabující stát. Podle tří zdrojů stanice CNN „na nejvyšší armádní úrovni“ probíhá plánování případné americké vojenské invaze na Kubu. Deník The Atlantic v uplynulém týdnu uvedl, že plány vojenské akce na obměnu kubánského vedení jsou připraveny a že se jen čeká na schválení od prezidenta USA Donalda Trumpa.",
+      "title_en": "The United States will do everything to accelerate changes in Cuba, says Rubio",
+      "lead_en": "According to the United States' Secretary of State, Marco Rubio, the United States will do everything to accelerate changes in Cuba. Rubio also described the island nation as a collapsing state. According to three CNN sources, planning is underway \"at the highest military level\" for a possible American military invasion of Cuba. The Atlantic reported last week that plans for military action to replace Cuba's leadership are ready and that approval from US President Donald Trump is only awaited.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -97,7 +727,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-21T04:35:57Z"
+      "translated_at_utc": "2026-12-21T14:32:54Z"
     },
     {
       "id": "8475953e97d40576534101348ed443f688405e9e",
@@ -1663,1236 +2293,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "905ed4624b0656470df2e4b7471018c09b61a4f0",
-      "fingerprint": "5ba36a56d90b2f4c4e63708a6fd306d21fdeb1ff",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/severske-zeme-buduji-spolecnou-leteckou-silu-chteji-odradit-rusko-380604",
-      "published_utc": "2026-12-19T13:52:27Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Severské země budují společnou leteckou sílu. Chtějí odradit Rusko",
-      "lead_raw": "Finsko, Švédsko, Norsko a Dánsko posilují vojenskou spolupráci. Společně budují leteckou sílu Nordic Air Power, jejíž jádro má tvořit přibližně 250 bojových letounů. Chtějí tak odradit případného agresora a v případě napadení zvýšit svou obranyschopnost. Čtveřice severských států reaguje na rostoucí hrozbu ze strany Ruska i nejistotu ohledně budoucí role Spojených států při zajišťování evropské bezpečnosti.",
-      "title_en": "The Nordic countries are building a joint air force. They want to deter Russia",
-      "lead_en": "Finland, Sweden, Norway, and Denmark are strengthening military cooperation. Together, they are building the Nordic Air Power, whose core is to consist of approximately 250 combat aircraft. They want to deter a potential aggressor and increase their defense capabilities in case of an attack. The quartet of Nordic states is responding to the growing threat from Russia and uncertainty about the future role of the United States in ensuring European security.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "27d16d3853dc2161838cddfe2a2c0f9ab18139e8",
-      "fingerprint": "0e92178551ad7b1c48820392efe8c0ba529bdbef",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/tovarna-pozar-francie-safran-molsheim-hasici-kour.A261219_140234_zahranicni_svm",
-      "published_utc": "2026-12-19T13:21:00Z",
-      "collected_at_utc": "2026-12-19T14:56:50Z",
-      "title_raw": "Ve Francii zachvátil požár továrnu vyrábějící pro obranný průmysl",
-      "lead_raw": "V průmyslovém areálu francouzské společnosti Safran v alsaském městě Molsheim blízko Štrasburku v sobotu vypukl požár. Úřady informovaly, že tři lidé utrpěli lehká zranění. Areál spadá pod evropskou směrnici o nakládání s nebezpečnými látkami. Úřady vyzvaly osoby žijící v blízkosti areálu, aby zůstaly doma a nechaly zavřená okna. Příčina požáru zatím není známa.",
-      "title_en": "A fire broke out in a factory producing for the defense industry in France",
-      "lead_en": "A fire broke out on Saturday at the industrial site of the French company Safran in the Alsatian town of Molsheim near Strasbourg. Authorities reported that three people sustained minor injuries. The site falls under the European directive on the management of hazardous substances. Authorities urged people living near the site to stay home and keep windows closed. The cause of the fire is not yet known.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_policy"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "a98a329c64af4745ef5c77173b088ad58e90d424",
-      "fingerprint": "dacd2cc0b051050a39e3fcb93099dd5d2963a03b",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-zrejme-posle-americke-namorni-jednotky-na-zakladnu-v-guantanamu-323387",
-      "published_utc": "2026-12-19T13:20:00Z",
-      "collected_at_utc": "2026-12-19T14:56:49Z",
-      "title_raw": "Trump chce zřejmě poslat americké námořní jednotky na základnu v Guantánamu",
-      "lead_raw": "Spolu s námořní jednotkou má nejspíš na základnu v Guantánamu v příštích týdnech dorazit i vojenská operační skupina. Informace přicházející z amerických médií v posledních dnech ukazují na možnost vojenské intervence na Kubě.",
-      "title_en": "Trump apparently wants to send U.S. naval units to the Guantánamo base",
-      "lead_en": "Along with the naval unit, a military operational group is likely to arrive at the Guantánamo base in the coming weeks. Information coming from American media in recent days points to the possibility of military intervention in Cuba.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "8aa141ae7d6219116eeacc6cdb628ad0b32c7bc4",
-      "fingerprint": "9b93df15d06ef10ddb896b2d3d3df554ace46034",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-ve-francii-hori-tovarna-vyrabejici-pro-obranny-prumysl-40614740",
-      "published_utc": "2026-12-19T12:35:18Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Ve Francii hoří továrna vyrábějící pro obranný průmysl",
-      "lead_raw": "Požár vypukl v sobotu v továrně v průmyslovém areálu poblíž Štrasburku. Podle listu Le Figaro jde o areál firmy Safran, která vyrábí mimo jiné pro francouzský obranný průmysl. Zranili se nejméně čtyři lidé. Areál spadá pod evropskou směrnici o nakládání s nebezpečnými látkami „Seveso“. Úřady vyzvaly lidi žijící v blízkosti areálu, aby zůstali doma a nechali zavřená okna.",
-      "title_en": "A factory producing for the defense industry is burning in France",
-      "lead_en": "The fire broke out on Saturday at a factory in an industrial area near Strasbourg. According to the newspaper Le Figaro, it is the site of the company Safran, which manufactures, among other things, for the French defense industry. At least four people were injured. The site falls under the European directive on the use of hazardous substances \"Seveso.\" Authorities have urged people living near the site to stay home and keep their windows closed.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_policy"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "15d99d63edd768cbef33229096dda6f9452eec3c",
-      "fingerprint": "c3379170001235b12e53d513780f4a52b069b5f2",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-v-ruskem-kursku-odhalili-pomnik-breznevovi-40614736",
-      "published_utc": "2026-12-19T11:51:51Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "V ruském Kursku odhalili pomník Brežněvovi",
-      "lead_raw": "Ruské město Kursk se rozhodlo uctít památku bývalého sovětského vůdce Leonida Brežněva vztyčením pomníku. Právě za jeho vlády v srpnu 1968 vtrhla vojska Varšavské smlouvy do Československa a ukončila reformní snahy pražského jara. V roce 1979 pak Sovětský svaz zahájil vojenskou intervenci v Afghánistánu, která přerostla v téměř deset let trvající krvavý konflikt.",
-      "title_en": "A monument to Brezhnev unveiled in Kursk, Russia",
-      "lead_en": "The Russian city of Kursk decided to honor the memory of former Soviet leader Leonid Brezhnev by erecting a monument. It was during his rule in August 1968 that Warsaw Pact troops invaded Czechoslovakia, ending the reform efforts of the Prague Spring. In 1979, the Soviet Union launched a military intervention in Afghanistan, which escalated into a bloody conflict lasting nearly ten years.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "feac272c4daca4f47e7358c36858500ce18f93c9",
-      "fingerprint": "e988222722ad90209fc70866c2764fb3d11008bf",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/misto-satu-oblekla-vojenskou-uniformu-reditelka-zlin-film-festivalu-se-pridala-k_2612191051_brz",
-      "published_utc": "2026-12-19T10:11:00Z",
-      "collected_at_utc": "2026-12-19T14:56:46Z",
-      "title_raw": "Místo šatů oblékla vojenskou uniformu. Ředitelka Zlín Film festivalu se přidala k armádě",
-      "lead_raw": "V posledním roce vypadala cesta Markéty Pášmové, programové ředitelky filmového festivalu pro děti a mládež ve Zlíně, dost netradičně. V prosinci složila s dalšími stovkami vojáků slavnostní vojenskou přísahu. Festivalové střevíčky tak na nějaký čas zůstaly ve skříni a místo nich obula vojenské kanady.",
-      "title_en": "Instead of a dress, she wore a military uniform. The director of the Zlín Film Festival joined the army",
-      "lead_en": "In the past year, the journey of Markéta Pášmová, the program director of the film festival for children and youth in Zlín, looked quite unusual. In December, she took a solemn military oath with hundreds of other soldiers. The festival shoes thus remained in the closet for a while, and she wore military boots instead.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "baef2177be5554d101dcfb948a70e03e33536894",
-      "fingerprint": "64c8dbba376ce8e5f88aea76243d236063487f19",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/kultura/literatura/na-talent-neverim-vsichni-mame-podobny-rika-novinar-ivan-hamsik.A261218_154832_literatura_nh",
-      "published_utc": "2026-12-19T10:00:00Z",
-      "collected_at_utc": "2026-12-19T14:56:50Z",
-      "title_raw": "Na talent nevěřím, všichni máme podobný, říká novinář Ivan Hamšík",
-      "lead_raw": "Ivan Hamšík se od sportovní žurnalistiky přes práci pro armádu dostal až ke knižním rozhovorům s osobnostmi, jako jsou psychiatr Cyril Höschl nebo generál Aleš Opata. „Mám rád češtinu, její hezké obraty,“ říká muž, který víc než v talent věří ve svou píli.",
-      "title_en": "I don't believe in talent; we all have something similar, says journalist Ivan Hamšík",
-      "lead_en": "Ivan Hamšík went from sports journalism through work for the army to book interviews with personalities such as psychiatrist Cyril Höschl and General Aleš Opata. \"I like Czech, its nice twists,\" says the man who believes more in his diligence than in talent.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "45b4f474659a107e29e033db651f531306b99d4c",
-      "fingerprint": "8e013d8608aea5ff53a859b629826baf173cf83a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-vyrazne-snizilo-ceny-za-ktere-nakupuje-zbrane-40614688",
-      "published_utc": "2026-12-19T09:57:40Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Rusko výrazně snížilo ceny, za které nakupuje zbraně",
-      "lead_raw": "Ruské ministerstvo obrany výrazně snížilo smluvní ceny, za které od podniků zbrojního průmyslu nakupuje zbraně a techniku. V pátek to oznámil ruský ministr obrany Andrej Belousov. Ruský prezident Vladimir Putin zároveň navýšil početní stavy ruské armády.",
-      "title_en": "Russia has significantly lowered the prices at which it buys weapons",
-      "lead_en": "The Russian Ministry of Defense has significantly reduced the contract prices at which it purchases weapons and equipment from arms industry companies. This was announced on Friday by Russian Defense Minister Andrey Belousov. Russian President Vladimir Putin simultaneously increased the strength of the Russian army.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry",
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "b41ebc2994402d61a98bd9c63a4e2953838aa29e",
-      "fingerprint": "23182b395d8db8e00d364ce0b41878a78596f95b",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/guantanamo-usa-migranti-deportace-trump-kuba-vyhosteni.A261219_085327_zahranicni_aya",
-      "published_utc": "2026-12-19T08:20:00Z",
-      "collected_at_utc": "2026-12-19T08:57:44Z",
-      "title_raw": "Konec deportací přes Guantánamo. Soud zarazil Trumpovo nařízení",
-      "lead_raw": "Americké federální úřady nesmějí používat vojenskou základnu na kubánském Guantánamu k zadržování migrantů, které chtějí vyhostit. V pátek o tom rozhodl federální soud, podle něhož lze deportační centra zřizovat jen na území USA a v dalších určených lokalitách, kam Guantánamo nepatří.",
-      "title_en": "End of deportations via Guantánamo. Court halted Trump's order",
-      "lead_en": "U.S. federal authorities are not allowed to use the military base at Cuban Guantánamo to detain migrants they want to deport. On Friday, a federal court ruled that deportation centers can only be established on U.S. territory and in other designated locations where Guantánamo does not belong.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "bd938fab62c9a7dbff9bbf84afa1ae094764de2f",
-      "fingerprint": "54958e06ac92bc7eeed654e5ae36d645f0ccf05a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinske-drony-zasahly-jednoho-z-nejvetsich-ruskych-vyrobcu-vojenskych-vrtulniku-40614727",
-      "published_utc": "2026-12-19T08:16:46Z",
-      "collected_at_utc": "2026-12-19T19:03:04Z",
-      "title_raw": "Ukrajinské drony zasáhly jednoho z největších ruských výrobců vojenských vrtulníků",
-      "lead_raw": "Ukrajinské síly v noci na sobotu zaútočily na ruské město Rostov na Donu. Terčem útoku měl být podle ruských telegramových kanálů letecký závod Rostvertol, který patří mezi největší výrobce vojenských vrtulníků v Rusku. Obyvatelé města hlásili exploze v blízkosti areálu, nad kterým poté stoupal hustý dým. Ukrajinské drony také zasáhly velkou rafinerii Ilskij v ruském Krasnodarském kraji.",
-      "title_en": "Ukrainian drones hit one of Russia's largest military helicopter manufacturers",
-      "lead_en": "Ukrainian forces attacked the Russian city of Rostov-on-Don overnight into Saturday. According to Russian Telegram channels, the target of the attack was the Rostvertol aircraft plant, one of the largest military helicopter manufacturers in Russia. City residents reported explosions near the site, above which thick smoke then rose. Ukrainian drones also hit the large Ilsky refinery in Russia's Krasnodar Krai.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "generic_drones"
-        ],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "2281f29d03e900c8a3f0443aa518a9d23abaccaa",
-      "fingerprint": "afd2cf1e1d812d5cbbdfc73e08cf1b0afff45228",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ukrajinsky-veteran-pece-o-zranene-vojaky-se-zlepsuje-ma-ale-rezervy/2917808",
-      "published_utc": "2026-12-19T07:45:00Z",
-      "collected_at_utc": "2026-12-19T08:57:39Z",
-      "title_raw": "Ukrajinský veterán: Péče o zraněné vojáky se zlepšuje, má ale rezervy",
-      "lead_raw": "Praha - Bezplatná zdravotní péče, psychologická pomoc či podpora při rozjezdu vlastního podnikání patří mezi možnosti, které Ukrajina nabízí válečným veteránům. Systém péče o ně se rok od roku zlepšuje,...",
-      "title_en": "Ukrainian veteran: Care for wounded soldiers is improving, but there is room for improvement",
-      "lead_en": "Prague - Free healthcare, psychological assistance, and support in starting your own business are among the options Ukraine offers to war veterans. The system of care for them improves year by year,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "0a92d688955acb2caddc5e20321a6afae35f1f34",
-      "fingerprint": "8cfc65d0b436d432c8b8fdeeb80fea632a1ec947",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-kim-cong-un-severni-korea-kldr-soul-usa-americka-armada.A261219_080239_zahranicni_aya",
-      "published_utc": "2026-12-19T07:28:00Z",
-      "collected_at_utc": "2026-12-19T08:57:44Z",
-      "title_raw": "Trump se chce příští rok setkat s Kim Čong-unem. Zkritizoval Jižní Koreu",
-      "lead_raw": "Americký prezident Donald Trump v pátek řekl, že by se v příštím roce chtěl setkat se severokorejským vůdcem Kim Čong-unem, s nímž má podle svých slov velmi dobré vztahy. Současně kritizoval Jižní Koreu za vysoký obchodní deficit se Spojenými státy i za to, že Soul údajně čerpá americkou vojenskou ochranu zadarmo. Trump se s jihokorejským prezidentem I Če-mjongem v pátek setkal na Floridě.",
-      "title_en": "Trump wants to meet with Kim Jong-un next year. He criticized South Korea",
-      "lead_en": "On Friday, U.S. President Donald Trump said he would like to meet next year with North Korean leader Kim Jong-un, with whom he says he has very good relations. At the same time, he criticized South Korea for its high trade deficit with the United States and for Seoul allegedly receiving American military protection for free. Trump met with South Korean President Yew Je-myung on Friday in Florida.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "375b32c8cf22b55508c83adadb139beadf7d92b9",
-      "fingerprint": "b7f81f35a5e6f9c8dc7561f33bd66400a8a1de53",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/izrael-donald-trump-gadi-eisenkot-usa-zbrane.A261219_074006_zahranicni_svm",
-      "published_utc": "2026-12-19T06:40:00Z",
-      "collected_at_utc": "2026-12-19T08:57:44Z",
-      "title_raw": "Rakety i letecké pumy. Izrael dostane od Trumpa zbraně za miliardy dolarů",
-      "lead_raw": "Administrativa amerického prezidenta Donalda Trumpa schválila dodávky zbraní za několik miliard dolarů Izraeli. Součástí dodávek jsou letecké pumy či rakety k protivzdušné obraně. Krok přichází krátce před jednáním mezi Trumpem a novým izraelským premiérem Gadim Eisenkotem.",
-      "title_en": "Missiles and aerial bombs. Israel will receive billions of dollars worth weapons from Trump",
-      "lead_en": "The administration of U.S. President Donald Trump approved arms deliveries worth several billion dollars to Israel. The deliveries include aerial bombs and air defense missiles. The move comes shortly before talks between Trump and the new Israeli Prime Minister Gadi Eisenkot.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "air_defense"
-        ],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "617d2bb7748b7c5fdb0f689a5a17472a9cb76ae0",
-      "fingerprint": "5982419cfb49ff71a808dde5bc6ba2ea6e17ac5b",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americke-urady-nesmi-pouzivat-guantanamo-pro-zadrzovani-migrantu-rozhodl-soud-323380",
-      "published_utc": "2026-12-19T06:37:43Z",
-      "collected_at_utc": "2026-12-19T08:57:42Z",
-      "title_raw": "Americké úřady nesmí používat Guantánamo pro zadržování migrantů, rozhodl soud",
-      "lead_raw": "Federální soud v USA rozhodl, že zadržování migrantů určených k vyhoštění na základně Guantánamo odporuje americkým zákonům. Prezident Donald Trump přitom chtěl na vojenskou základnu na Kubě umístit až 30 tisíc migrantů.",
-      "title_en": "U.S. authorities must not use Guantánamo to detain migrants, court ruled",
-      "lead_en": "A federal court in the USA ruled that detaining migrants designated for deportation at the Guantánamo base violates American laws. President Donald Trump wanted to place up to 30,000 migrants at a military base in Cuba.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "5211f913551ce95e44af29a25937bd796ae70411",
-      "fingerprint": "82862fef2edb896b7fd8a3c41729f5b88d9cbf77",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trumpova-administrativa-schvalila-dodavku-zbrani-izraeli-v-hodnote-miliard-dolaru-380607",
-      "published_utc": "2026-12-19T06:37:02Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Trumpova administrativa schválila dodávku zbraní Izraeli za miliardy dolarů",
-      "lead_raw": "Administrativa amerického prezidenta Donalda Trumpa schválila dodávky zbraní za několik miliard dolarů Izraeli. V sobotu to napsaly agentura AFP a deník The New York Times (NYT), podle kterého jsou součástí dodávek letecké pumy či rakety k protivzdušné obraně. Krok přichází krátce před jednáním mezi Trumpem a novým izraelským premiérem Gadim Eisenkotem.",
-      "title_en": "The Trump administration approved arms deliveries to Israel worth billions of dollars",
-      "lead_en": "The administration of U.S. President Donald Trump approved arms deliveries worth several billion dollars to Israel. On Saturday, AFP and The New York Times (NYT) reported that the deliveries include aerial bombs and missiles for air defense. The move comes shortly before talks between Trump and the new Israeli Prime Minister Gadi Eisenkot.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "air_defense"
-        ],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "d2c39782011432ba5a2ef8e394d2a0f6e4b84f98",
-      "fingerprint": "9db918b132caf9eb89ed3a7e875bd30c9cbe4a81",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-trump-hrozi-stazenim-americkych-vojsk-z-jizni-koreje-40614723",
-      "published_utc": "2026-12-19T06:29:25Z",
-      "collected_at_utc": "2026-12-19T08:57:41Z",
-      "title_raw": "Trump hrozí stažením amerických vojsk z Jižní Koreje",
-      "lead_raw": "Americký prezident Donald Trump prohlásil, že stáhne americké vojáky z Korejského poloostrova, pokud se Jižní Korea nezačne podílet na nákladech spojených s jejich přítomností. Zároveň oznámil, že se na začátku příštího roku setká se severokorejským vůdcem Kim Čong-unem.",
-      "title_en": "Trump threatens to withdraw American troops from South Korea",
-      "lead_en": "U.S. President Donald Trump declared that he will withdraw American troops from the Korean Peninsula if South Korea does not start sharing the costs associated with their presence. He also announced that he will meet with North Korean leader Kim Jong-un early next year.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "db21be59799d9c899a882ae024c1fe36f519fa95",
-      "fingerprint": "a05cbe6e0fa6c4a4f76eba06df56caaafbb77f3d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/dopustil-se-podvodu-soud-rozhodl-o-vojakovi-ktery-si-vsadil-na-unos-madura.A261219_071742_zahranicni_svm",
-      "published_utc": "2026-12-19T06:17:00Z",
-      "collected_at_utc": "2026-12-19T08:57:44Z",
-      "title_raw": "Dopustil se „jen“ podvodu. Soud rozhodl o vojákovi, který si vsadil na únos Madura",
-      "lead_raw": "Americký soud uznal vinným z podvodu vojáka, který si úspěšně vsadil na sesazení venezuelského prezidenta Nicoláse Madura, jehož v lednu unesly americké speciální síly. Soud muže ale zprostil v dalších čtyřech bodech obžaloby. Voják vyhrál díky úspěšným sázkám na 400 tisíc dolarů (9,2 milionu korun).",
-      "title_en": "He committed \"only\" fraud. The court ruled on a soldier who bet on Maduro's kidnapping",
-      "lead_en": "An American court found a soldier guilty of fraud who successfully bet on the removal of Venezuelan President Nicolás Maduro, who was kidnapped by American special forces in January. However, the court acquitted the man on four other counts. The soldier won thanks to successful bets of 400,000 dollars (9.2 million crowns).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
     }
   ],
   "topic": "military"

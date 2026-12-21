@@ -1,9 +1,824 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T04:35:57Z",
-  "count": 38,
+  "updated_at_utc": "2026-12-21T14:32:54Z",
+  "count": 34,
   "articles": [
+    {
+      "id": "81ee32ba68072d2eb8201a11dbcea51beb1d9721",
+      "fingerprint": "5fe0998deee5b1dde5b8ae4060b6ab90a2d6b0ec",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-rossotrudnicestvo-mezinarodni-pomoc-rozvoj-rusaid-usaid-usa-putin-trump-zahranicni-politika.A261221_124754_zahranicni_mikp",
+      "published_utc": "2026-12-21T14:21:00Z",
+      "collected_at_utc": "2026-12-21T14:32:50Z",
+      "title_raw": "RUSAID místo USAID. Kreml chce obsadit vakuum po Američanech a dobýt třetí svět",
+      "lead_raw": "Posílit postavení Ruska, zlepšit jeho vnímání ve světě, a vytvořit příznivé podmínky pro prosazování vlastních zájmů. To chystá Kreml v novém návrhu zákona, který má z tamní agentury pro mezinárodní spolupráci udělat hlavní nástroj zahraniční politiky. Moskva tak chce posílit svůj vliv v rozvojových zemích a využít omezené americké zahraniční pomoci, kterou zavedl Trump.",
+      "title_en": "RUSAID instead of USAID. The Kremlin wants to fill the vacuum left by Americans and conquer the Third World",
+      "lead_en": "Strengthen Russia's position, improve its perception in the world, and create favorable conditions for advancing its own interests. This is what the Kremlin is preparing in a new draft law that aims to make the local agency for international cooperation the main tool of foreign policy. Moscow wants to strengthen its influence in developing countries and use the limited American foreign aid introduced by Trump.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 18,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_relations",
+          "russia",
+          "foreign_aid"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_relations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "foreign_aid",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "03c0d6e7cd36caa7cf45a9f98ea00962362055dc",
+      "fingerprint": "033968166759a49eb0e62ebdc2e2605a8ca0ebb2",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-jednani-eu-o-spalovacich-motorech-po-roce-2035-ztroskotalo-40614978",
+      "published_utc": "2026-12-21T13:37:45Z",
+      "collected_at_utc": "2026-12-21T14:32:48Z",
+      "title_raw": "Jednání EU o spalovacích motorech po roce 2035 ztroskotalo",
+      "lead_raw": "Státy Evropské unie se v pondělí nedohodly, za jakých podmínek by se po roce 2035 mohla dál prodávat nová auta se spalovacími motory. Uvízl i návrh, který má při veřejných nákupech a dotacích zvýhodnit výrobu v Evropě. Podle agentury Reuters obě jednání v lednu převezme Litva, která vystřídá Irsko v čele Rady EU.",
+      "title_en": "EU negotiations on combustion engines after 2035 have failed",
+      "lead_en": "European Union countries did not agree on Monday under what conditions new combustion engine cars could continue to be sold after 2035. A proposal aimed at favoring production in Europe through public purchases and subsidies has also stalled. According to Reuters, Lithuania will take over both negotiations in January, replacing Ireland as head of the EU Council.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "700e72992e07668ee5145e33d62637e1d7fcf219",
+      "fingerprint": "caf8856230c3f4308a0b0e512d495f16a4f78383",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/nsz-odmita-novelu-tejcova-odskodnovaciho-zakona-bradacova-zada-jeji-stazeni.A261221_105901_domaci_tmps",
+      "published_utc": "2026-12-21T13:18:00Z",
+      "collected_at_utc": "2026-12-21T14:32:50Z",
+      "title_raw": "Bradáčová žádá stažení Tejcova návrhu na vymáhání škod. Ministr plán hájí",
+      "lead_raw": "Nejvyšší státní zastupitelství v pondělí odmítlo návrh novely odškodňovacího zákona, která mění pravidla vymáhání škod po soudcích a státních zástupcích. Návrh ministerstva spravedlnosti podle něj nerespektuje standardy nezávislosti justice a odporuje právu EU i mezinárodním závazkům Česka.",
+      "title_en": "Bradáčová is requesting the withdrawal of Tejc's claim for damages. The minister defends the plan",
+      "lead_en": "On Monday, the Supreme Public Prosecutor's Office rejected a proposal to amend the Compensation Act that changes the rules for enforcing damages from judges and prosecutors. According to them, the Ministry of Justice's proposal does not respect standards of judicial independence and contradicts EU law as well as the Czech Republic's international obligations.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 19,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "legislation",
+          "leadership",
+          "municipal_government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          },
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "ea3c0ea669b5c3107372f33cdc6a90557fe2b986",
+      "fingerprint": "e0b01f9cd2b0b1894775f1a3bc6804087515c3ad",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-slovenska-policie-oznamila-ze-odhalila-planovany-utok-s-vybusnym-zarizenim-323513",
+      "published_utc": "2026-12-21T12:42:39Z",
+      "collected_at_utc": "2026-12-21T14:32:49Z",
+      "title_raw": "Slovenská policie oznámila, že odhalila plánovaný útok s výbušným zařízením",
+      "lead_raw": "Slovenská policie zadržela osobu, která chtěla sestrojit výbušné zařízení a použít jej na měkkém cíli, čeká ji obvinění za čin související s terorismem.",
+      "title_en": "Slovak police announced that they have uncovered a planned attack with an explosive device",
+      "lead_en": "Slovak police detained a person who wanted to build an explosive device and use it on a soft target; he faces charges related to terrorism.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "817a4a7a9e1e47f653814ba8db3fbeab598f57a2",
+      "fingerprint": "ce937b923776485637fc92cd0c48b0f25a9b759f",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/slovenska-policie-odhalila-planovany-utok-obvineny-skoncil-ve-vazbe.A261221_130405_zahranicni_ijan",
+      "published_utc": "2026-12-21T12:26:00Z",
+      "collected_at_utc": "2026-12-21T14:32:50Z",
+      "title_raw": "Slovenská policie překazila teroristický útok, zadržený vykazoval známky radikalizace",
+      "lead_raw": "Odhalení připravovaného útoku s využitím výbušného systému oznámila v pondělí slovenská policie. V případu zadržela a obvinila jednoho člověka, kterého pak soud poslal do vazby. Detaily o plánovaném místě útoku policie nezveřejnila.",
+      "title_en": "Slovak police foiled a terrorist attack; the detainee showed signs of radicalization",
+      "lead_en": "The Slovak police announced the discovery of the planned attack using an explosive device on Monday. They detained and charged one person in the case, whom the court then sent to custody. The police did not disclose details about the planned location of the attack.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "2bf2bc520f7a666db04be49fb20839704721173f",
+      "fingerprint": "e41d9a6d0df98382c977ad4c70a3e4dab48bc1cf",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-na-slovensku-zadrzeli-nabozenskeho-fanatika-ktery-pripravoval-teroristicky-utok-40614943",
+      "published_utc": "2026-12-21T11:58:59Z",
+      "collected_at_utc": "2026-12-21T14:32:48Z",
+      "title_raw": "Na Slovensku zadrželi náboženského fanatika, který připravoval teroristický útok",
+      "lead_raw": "Slovenská policie v Trenčíně zadržela člověka, který chtěl sestrojit výbušné zařízení a použít ho k teroristickému útoku. Motiv měl souviset s jeho náboženským přesvědčením. Podezřelá osoba byla zadržena a obviněna z trestného činu souvisejícího s terorismem.",
+      "title_en": "A religious fanatic who was preparing a terrorist attack was detained in Slovakia",
+      "lead_en": "Slovak police in Trenčín detained a man who wanted to build an explosive device and use it for a terrorist attack. The motive was said to be related to his religious beliefs. The suspect was detained and charged with a terrorism-related crime.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "66ecdf5d9bb41eb42b8b0b57ee282f9fec515fd9",
+      "fingerprint": "168a4071d9d82daccd832ea5725c9e61bf71dbcc",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/cestovani-na-vanocni-trhy-pod-zem-nizozemske-mestecko-ukryva-evropsky-unikat-40614390",
+      "published_utc": "2026-12-21T11:58:00Z",
+      "collected_at_utc": "2026-12-21T14:32:48Z",
+      "title_raw": "Na vánoční trhy pod zem. Nizozemské městečko ukrývá evropský unikát",
+      "lead_raw": "Vánoční atmosféru tam návštěvníkům nepokazí déšť, ani sněhová vánice. V nizozemském Valkenburgu se za vůní cukroví a nákupy sestupuje do útrob někdejšího lomu, kde se teplota celoročně drží kolem 12 °C. Mezi nasvícenými skalními stěnami se ukrývají největší podzemní vánoční trhy v Evropě.",
+      "title_en": "Underground for the Christmas markets. A Dutch town hides a European unique feature",
+      "lead_en": "The Christmas atmosphere there is not spoiled by rain or snowstorms. In Valkenburg, Netherlands, people descend into the depths of a former quarry for the scent of cookies and shopping, where the temperature stays around 12 °C year-round. Hidden among illuminated rock walls are the largest underground Christmas markets in Europe.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "cfcccf7a52a7bdf02d34bf7c50171e645db63bb8",
+      "fingerprint": "86e329e4c2b22a59d6958b00b3967141785bd7b6",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/jsou-americane-stale-spojenci-evropane-jim-taji-cast-informaci-o-ukrajine.A261221_095502_zahranicni_kha",
+      "published_utc": "2026-12-21T11:53:00Z",
+      "collected_at_utc": "2026-12-21T14:32:50Z",
+      "title_raw": "Jsou Američané spojenci? Evropané jim raději tají, co chystá Ukrajina proti Rusku",
+      "lead_raw": "Nedůvěra evropských spojenců Ukrajiny vůči vyjednavačům Bílého domu už z politiky proniká i do jiných oblastí spolupráce Evropy a USA. Některé tajné služby začaly zadržovat zpravodajské informace o ukrajinských útočných plánech vůči Rusku. Američané při mírových jednáních měsíce vycházeli vstříc Rusům, Evropané tak mají obavu, že se utajované informace dostanou až do Kremlu.",
+      "title_en": "Are the Americans allies? Europeans prefer to keep secret what Ukraine is planning against Russia",
+      "lead_en": "The distrust of Ukraine's European allies towards White House negotiators is already penetrating other areas of cooperation between Europe and the USA from politics. Some intelligence services have begun withholding intelligence information about Ukrainian offensive plans against Russia. For months, the Americans have been accommodating to the Russians during peace talks, so Europeans fear that classified information will reach the Kremlin.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "peace_negotiations",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "peace_negotiations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "a5106061faf83b06145117acad8c074020e6c5e4",
+      "fingerprint": "dbf5a0e4bec1ed2234c1910446225e987cbaadd5",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-krymskem-mostu-opet-jezdi-primestske-vlaky-dalkove-spoje-nahrazuji-trajekty-380650",
+      "published_utc": "2026-12-21T11:03:41Z",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Po Krymském mostu opět jezdí příměstské vlaky. Ukrajinci ukázali přípravy na útok",
+      "lead_raw": "Provoz příměstských vlaků po Krymském mostě byl obnoven a funguje podle jízdního řádu, uvedl šéf Moskvou dosazené okupační správy poloostrova Sergej Aksjonov. Cestující dálkových spojů však musí přestoupit na trajekty. Na most, který je důležitou trasou pro zásobování ruské okupační armády, v noci na neděli poněkolikáté zaútočila ukrajinská armáda. V listopadu zničila jeho silniční část. Nyní se objevily nové informace z příprav na listopadový útok.",
+      "title_en": "Suburban trains are running again on the Crimean Bridge. Ukrainians showed preparations for the attack",
+      "lead_en": "Suburban train operations over the Crimean Bridge have been resumed and are operating according to the timetable, said Sergei Aksyonov, head of the Moscow-appointed occupation administration of the peninsula. However, long-distance passengers must transfer to ferries. The Ukrainian army attacked the bridge, which is an important supply route for the Russian occupying army, several times during the night leading into Sunday. In November, they destroyed its road section. New information has now emerged from preparations for the November attack.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:53Z"
+    },
+    {
+      "id": "b7506b2dab6aa96f227a2dc0b44d7736b564d8c6",
+      "fingerprint": "66cb4699b78f3dc2b946e48b7c4f59cb5998d77c",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/expert-valka-na-ukrajine-zustava-opotrebovavaci-primeri-by-bylo-jen-symbolicke/2918320",
+      "published_utc": "2026-12-21T09:31:00Z",
+      "collected_at_utc": "2026-12-21T14:32:46Z",
+      "title_raw": "Expert: Válka na Ukrajině zůstává opotřebovávací, příměří by bylo jen symbolické",
+      "lead_raw": "Brno - Boje na ukrajinské frontě mají podle odborníka z Univerzity obrany Zdeňka Petráše dál charakter opotřebovávací války, v níž ruské síly dosahují dílčích územních zisků za cenu vysokých ztrát. Moskva...",
+      "title_en": "Expert: The war in Ukraine remains a war of attrition; a ceasefire would be only symbolic",
+      "lead_en": "Brno - According to expert Zdeněk Petráš from the University of Defense, the fighting on the Ukrainian front continues to have the character of a war of attrition, in which Russian forces achieve partial territorial gains at the cost of heavy losses. Moscow...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:54Z"
+    },
+    {
+      "id": "1b2d789734a6888608d60011edadb4cd66fb0004",
+      "fingerprint": "f94bf41b5de80bb85d4c741e51543282df75a76d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropane-prichazeji-o-obcanske-svobody-v-cesku-roste-tlak-na-neziskovy-sektor-380534",
+      "published_utc": "2026-12-21T05:00:00Z",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Evropané přicházejí o občanské svobody. V Česku roste tlak na neziskový sektor",
+      "lead_raw": "Základní demokratické svobody v Evropské unii jsou vystavovány postupnému oslabování a více než polovina obyvatel unijní sedmadvacítky žije v zemích, kde je právo protestovat, svobodně se vyjadřovat a sdružovat nyní výrazně omezeno. Vyplývá to z prosincové zprávy organizace Civicus za rok 2026. Ačkoliv Česko zůstává mezi zeměmi s nejlepším hodnocením, lidskoprávní organizace varují před narůstajícím tlakem na neziskový sektor.",
+      "title_en": "Europeans are losing their civil liberties. Pressure on the nonprofit sector is growing in the Czech Republic",
+      "lead_en": "Fundamental democratic freedoms in the European Union are gradually weakening, and more than half of the population of the EU's twenty-seven member states live in countries where the right to protest, express freedom of expression, and associate is now significantly restricted. This is according to the December report of the organization Civicus for 2026. Although the Czech Republic remains among the best-rated countries, human rights organizations warn of increasing pressure on the nonprofit sector.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T14:32:54Z"
+    },
     {
       "id": "de2e5626f227aedd858dbba65888de2912b60cc6",
       "fingerprint": "d0fce861045e2c8189ffa6a99442ede8612b4248",
@@ -98,16 +913,16 @@
     },
     {
       "id": "7b37ab079158b69e35c528e72f78d3623bb4f14d",
-      "fingerprint": "b7ab209384cb47d8eb171af19e8a1fe9eea2ff74",
+      "fingerprint": "358b0fcdf18d50d551ca9182ee78bbd3489c6c0e",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/spojene-staty-udelaji-vse-aby-urychlily-zmeny-na-kube-rika-marco-rubio-380639",
       "published_utc": "2026-12-21T04:17:54Z",
-      "collected_at_utc": "2026-12-21T04:35:52Z",
-      "title_raw": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Marco Rubio",
-      "lead_raw": "Spojené státy udělají podle ministra zahraničí Marca Rubia všechno proto, aby urychlily změny na Kubě. Rubio označil ostrovní zemi za kolabující stát. Plánování americké vojenské invaze na Kubu probíhá podle tří obeznámených zdrojů stanice CNN na nejvyšší armádní úrovni. Deník The Atlantic v uplynulém týdnu uvedl, že plány vojenské akce na obměnu kubánského vedení jsou připraveny a že se jen čeká na schválení od prezidenta Trumpa.",
-      "title_en": "The United States will do everything to accelerate changes in Cuba, says Marco Rubio",
-      "lead_en": "According to Foreign Minister Marco Rubio, the United States will do everything to accelerate changes in Cuba. Rubio called the island nation a collapsing state. According to three sources familiar to CNN, the planning of the American military invasion is underway at the highest military level. The Atlantic reported last week that plans for military action to replace Cuba's leadership are ready and that they are just waiting for approval from President Trump.",
+      "collected_at_utc": "2026-12-21T14:32:47Z",
+      "title_raw": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Rubio",
+      "lead_raw": "Spojené státy udělají dle tamního ministra zahraničí Marca Rubia všechno pro to, aby urychlily změny na Kubě. Rubio zároveň označil ostrovní zemi za kolabující stát. Podle tří zdrojů stanice CNN „na nejvyšší armádní úrovni“ probíhá plánování případné americké vojenské invaze na Kubu. Deník The Atlantic v uplynulém týdnu uvedl, že plány vojenské akce na obměnu kubánského vedení jsou připraveny a že se jen čeká na schválení od prezidenta USA Donalda Trumpa.",
+      "title_en": "The United States will do everything to accelerate changes in Cuba, says Rubio",
+      "lead_en": "According to the United States' Secretary of State, Marco Rubio, the United States will do everything to accelerate changes in Cuba. Rubio also described the island nation as a collapsing state. According to three CNN sources, planning is underway \"at the highest military level\" for a possible American military invasion of Cuba. The Atlantic reported last week that plans for military action to replace Cuba's leadership are ready and that approval from US President Donald Trump is only awaited.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -189,7 +1004,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-21T04:35:57Z"
+      "translated_at_utc": "2026-12-21T14:32:54Z"
     },
     {
       "id": "defa7aa56353ac9a58fd21544bb0c58c1367dd5d",
@@ -1810,1160 +2625,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "6c4d67ed794271988a9c808909213d44ade324b1",
-      "fingerprint": "9f004ae381e57b93d73c224ae75a6245172b894a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-zmirnete-ton-vuci-trumpovi-radi-zelenskemu-evropsti-diplomate-40614747",
-      "published_utc": "2026-12-19T14:02:04Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Zmírněte tón vůči Trumpovi, radí Zelenskému evropští diplomaté",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj by měl zmírnit svou rétoriku vůči svému americkému protějšku Donaldu Trumpovi. Radí mu to evropští diplomaté, kteří se podle listu The Telegraph obávají, že Zelenského ostrá prohlášení by mohla vést k roztržce s Washingtonem a ohrozit budoucnost Ukrajiny.",
-      "title_en": "Soften your tone towards Trump, advise European diplomats to Zelenskyy",
-      "lead_en": "Ukrainian President Volodymyr Zelensky should tone down his rhetoric toward his American counterpart Donald Trump. European diplomats advise him to do so, who, according to The Telegraph, fear that Zelensky's sharp statements could lead to a rift with Washington and threaten Ukraine's future.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "22d43cf3b504f70134ff06066d878bf5873353b8",
-      "fingerprint": "629c78b29508010b8de5d5d50d2f5e161d979e42",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-zadne-telefonaty-a-e-maily-po-konci-pracovni-doby-navrhuje-eu-vondra-bije-na-poplach-40614744",
-      "published_utc": "2026-12-19T13:51:31Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Žádné telefonáty a e-maily po konci pracovní doby, navrhuje EU. Vondra bije na poplach",
-      "lead_raw": "Evropská komise představila návrh směrnice, která má posílit práva zaměstnanců a stanovit jasnější pravidla pro zaměstnavatele. Zaměstnanci by nově nemuseli po skončení pracovní doby odpovídat na pracovní e-maily nebo zvedat telefon. Návrh mimo jiné rozšíří pravidla bezpečnosti práce na home office. Návrh vyvolal kritiku například u českého europoslance Alexandra Vondry (ODS).",
-      "title_en": "No phone calls and emails after working hours, the EU proposes. Vondra sounds the alarm",
-      "lead_en": "The European Commission has presented a draft directive aimed at strengthening employees' rights and setting clearer rules for employers. Employees would no longer have to respond to work emails or answer the phone after working hours. Among other things, the proposal will extend safety rules to include home office. The proposal has drawn criticism, for example, from Czech MEP Alexander Vondra (ODS).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 6,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "political_parties"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "2611bfba739e9b8a1b242e02ee552f065bf5dc49",
-      "fingerprint": "a151d64c8c1b85ee8e6464cc7d0727e9bbe66396",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/podcasty-policheck-rajchl-chtel-ve-vysilani-ct-poucovat-moderatorku-pravdu-ale-nema-40614679",
-      "published_utc": "2026-12-19T12:11:10Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Rajchl chtěl ve vysílání ČT poučovat moderátorku. Pravdu ale nemá",
-      "lead_raw": "Poslanec Jindřich Rajchl (za SPD) se v rozhovoru České televize z 16. prosince dostal do sporu s moderátorkou kvůli možnosti uspořádat prezidentské volby na Ukrajině. Tvrdil, že ukrajinská legislativa jejich konání během válečného stavu nezakazuje a že za jejich neuskutečněním stojí především neochota prezidenta Volodymyra Zelenského. Jeho tvrzení jsou ale nepravdivá. Ukrajinské zákony totiž konání voleb během válečného stavu výslovně zakazují.",
-      "title_en": "Rajchl wanted to lecture the host on Czech Television. But he is wrong",
-      "lead_en": "MP Jindřich Rajchl (SPD) clashed with the host in an interview on Czech Television on December 16 over the possibility of holding presidential elections in Ukraine. He claimed that Ukrainian legislation does not prohibit holding elections during martial law and that the main reason for their non-holding was President Volodymyr Zelensky's unwillingness. However, his claims are false. Ukrainian laws explicitly prohibit elections during martial law.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 20,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "legislation",
-          "elections",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine",
-          "foreign_elections"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "foreign_elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "e33b533661ed8efe91ab21e06169f90c35628e23",
-      "fingerprint": "a798001bb35e1ed30d656eba3371e4627a6348e9",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/kvalitni-univerzity-je-treba-navysit-rozpocty-a-drzet-si-palce-s-reformou_2612191230_ako",
-      "published_utc": "2026-12-19T11:30:00Z",
-      "collected_at_utc": "2026-12-19T14:56:46Z",
-      "title_raw": "Kvalitní univerzity? ,Je třeba navýšit rozpočty a držet si palce s reformou vnitřního řízení,‘ radí ekonom",
-      "lead_raw": "Česko svým veřejným vysokým školám věří, přestože v mezinárodním hodnocení jsou daleko za špičkovými evropskými univerzitami. Tři čtvrtiny dotázaných si ale zároveň myslí, že by naše vysoké školství potřebovalo reformu. „České vysoké školství je poměrně hodně odtrženo od toho, co se děje ve společnosti a v ekonomice. Je dlouhodobě podfinancované a nepřipravuje na profesní praxi,“ říká v pořadu Řečí peněz Daniel Münich z CERGE-EI.",
-      "title_en": "Quality universities? 'Budgets need to be increased and efforts to reform internal governance,' advises the economist",
-      "lead_en": "The Czech Republic trusts its public universities, even though they are far behind top European universities in international rankings. However, three-quarters of respondents also believe that our higher education system needs reform. \"Czech higher education is quite detached from what is happening in society and the economy. It has long been underfunded and does not prepare for professional practice,\" says Daniel Münich from CERGE-EI in the program Money Language.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "d4386e084b7bd1d3442bdea842f06ea2060b3610",
-      "fingerprint": "f0654f7b84e200f0617d481ef12b598c25174817",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-dela-vse-pro-bezpeci-na-vanocnich-trzich-uvedl-merz-na-vyroci-atentatu-323392",
-      "published_utc": "2026-12-19T11:07:57Z",
-      "collected_at_utc": "2026-12-19T14:56:49Z",
-      "title_raw": "Německo dělá vše pro bezpečí na vánočních trzích, uvedl Merz na výročí atentátu",
-      "lead_raw": "Od teroristického útoku na berlínské vánoční trhy uplynulo deset let. Památku 13 obětí, mezi nimiž byla i Češka, uctí pozůstalí i němečtí politici. Kancléř Friedrich Merz ujistil, že země dbá na bezpečnost trhů.",
-      "title_en": "Germany is doing everything to ensure safety at the Christmas markets, Merz said on the anniversary of the assassination",
-      "lead_en": "Ten years have passed since the terrorist attack on Berlin's Christmas markets. The memory of the 13 victims, including a Czech woman, will be honored by the bereaved and German politicians. Chancellor Friedrich Merz assured that the country is committed to market security.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "2f4fb475e0ba2b55fbf41b0da9d15ccb3a1b6036",
-      "fingerprint": "589cc446d8e4739f2527b85f23a7523bc101b137",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/nemecko-dela-vse-pro-bezpecne-vanocni-trhy-uvedl-kancler-merz-na-vyroci-atentatu-380609",
-      "published_utc": "2026-12-19T10:39:21Z",
-      "collected_at_utc": "2026-12-19T23:45:45Z",
-      "title_raw": "Berlín si připomněl desáté výročí teroristického útoku na vánoční trhy",
-      "lead_raw": "Třináct úderů zvonu připomnělo v sobotu večer třináct obětí teroristického útoku na vánoční trhy v Berlíně, od kterého uplynulo deset let. Prezident Frank-Walter Steinmeier na pietní ceremonii vyjádřil lítost nad tím, že německý stát nebyl na podobný útok dostatečně připraven a nedokázal mu zabránit. Jednou z obětí atentátu byla i Češka Naďa Čižmár, která se stala první českou obětí teroristického útoku v Evropě.",
-      "title_en": "Berlin commemorated the tenth anniversary of the terrorist attack on the Christmas markets",
-      "lead_en": "Thirteen bell strikes commemorated thirteen victims of the terrorist attack on the Christmas markets in Berlin on Saturday evening, which marked ten years since then. President Frank-Walter Steinmeier expressed regret at the memorial ceremony that the German state was not sufficiently prepared for such an attack and failed to prevent it. One of the victims of the assassination attempt was Czech Naďa Čižmár, who became the first Czech victim of a terrorist attack in Europe.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T23:45:51Z"
-    },
-    {
-      "id": "0a32f3f6656aaa482ade0a82c7568ce5edaa8680",
-      "fingerprint": "238f0200b33e80d9c0414f20b54bf5cdc480bb97",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/koktejl-donald-by-mel-pouta-mit-skotsky-klavirista-zboril-internet-pisni-na-podporu-ukrajiny-40614731",
-      "published_utc": "2026-12-19T09:30:50Z",
-      "collected_at_utc": "2026-12-19T14:56:48Z",
-      "title_raw": "Donald by měl pouta mít. Skotský klavírista se stal senzací sociálních sítí",
-      "lead_raw": "Skotský pianista a skladatel Ian Rae se ve svých 79 letech stal hvězdou sociálních sítí. Ve své nové písni vyjádřil podporu Ukrajině a Kanadě a zároveň se ostře pustil do amerického prezidenta Donalda Trumpa. Své politické postoje přitom předává prostřednictvím zpěvu za doprovodu klavíru.",
-      "title_en": "Donald should have handcuffs. Scottish pianist became a social media sensation",
-      "lead_en": "Scottish pianist and composer Ian Rae became a social media star at the age of 79. In his new song, he expressed support for Ukraine and Canada while also sharply attacking U.S. President Donald Trump. He conveys his political views through singing accompanied by piano.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T14:56:52Z"
-    },
-    {
-      "id": "929c45dc56fe1e1d7a728dfe09c49cc846d47157",
-      "fingerprint": "77bf8c0cadbb8c2e1fdaa7f3ae802b5a13afb2ea",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-nemuzu-dceri-ukazat-svet-zena-mluvciho-kremlu-se-kvuli-sankcim-soudi-s-eu-40614544",
-      "published_utc": "2026-12-19T08:50:54Z",
-      "collected_at_utc": "2026-12-19T08:57:41Z",
-      "title_raw": "Nemůžu dceři ukázat svět. Manželka mluvčího Kremlu se kvůli sankcím soudí s EU",
-      "lead_raw": "Na trvající sankce a nemožnost cestovat s dětmi po světě si postěžovala manželka mluvčího Kremlu Dmitrije Peskova. Krasobruslařka Taťjána Navkovová přitom uvedla, že kvůli tomu stále vede právní spor s Evropskou unií, který však dle jejích slov postupuje velmi pomalu.",
-      "title_en": "I can't show my daughter the world. The Kremlin spokesman's wife is suing the EU over sanctions",
-      "lead_en": "The wife of Kremlin spokesman Dmitry Peskov complained about the ongoing sanctions and the inability to travel with children around the world. Figure skater Tatyana Navkova stated that she is still engaged in a legal dispute with the European Union because of this, which, according to her, is progressing very slowly.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 24,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy",
-          "russia",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "86816b183057894f0f03bfc575dae6bac3c03fe7",
-      "fingerprint": "664519b67d55dc9c17282b642ce22defb3756cce",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/osn-antonio-guterres-catherine-pollardova-eloy-alfaro-de-alba.A261219_081444_zahranicni_aya",
-      "published_utc": "2026-12-19T08:36:00Z",
-      "collected_at_utc": "2026-12-19T08:57:44Z",
-      "title_raw": "První dočasný šéf od letecké tragédie. Na OSN dopadá krize světového řádu",
-      "lead_raw": "V Radě bezpečnosti OSN je shoda na tom, že organizaci povede od ledna překlenovací generální tajemník s mandátem omezeným na několik měsíců. Jednání o tom se uskuteční v pondělí, řekl velvyslanec Panamy Eloy Alfaro de Alba. Mandát současného šéfa Antónia Guterrese končí 31. prosince, ani jedenácté kolo hlasování ale shodu na nástupci nepřineslo. Podle oslovených odborníků na mezinárodní organizace je to odrazem hlubokých rozporů mezi světovými velmocemi.",
-      "title_en": "The first interim chief since the air disaster. The UN is facing a crisis of the world order",
-      "lead_en": "There is consensus in the UN Security Council that the organization will be led from January by a bridging secretary-general with a mandate limited to several months. Talks on this will take place on Monday, said Panamanian ambassador Eloy Alfaro de Alba. The mandate of the current head António Guterres ends on December 31, but even the eleventh round of voting did not reach an agreement on a successor. According to experts on international organizations consulted, this reflects deep divisions among the world powers.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "d285b0977a7bd7cf232dc1b3c9b5866600afd9a0",
-      "fingerprint": "69a2f300ab6d81cd0510e57943a71cf6df79438c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-rade-bezpecnosti-je-shoda-na-preklenovacim-generalnim-tajemnikovi-osn-pise-ap-380608",
-      "published_utc": "2026-12-19T08:34:20Z",
-      "collected_at_utc": "2026-12-19T08:57:40Z",
-      "title_raw": "V Radě bezpečnosti je shoda na překlenovacím generálním tajemníkovi OSN, píše AP",
-      "lead_raw": "V Radě bezpečnosti je shoda na tom, že OSN povede od ledna překlenovací generální tajemník s mandátem omezeným na několik měsíců. Píše o tom agentura AP s odkazem na své zdroje. Příslušné jednání se uskuteční v pondělí, nastínil velvyslanec Panamy Eloy Alfaro de Alba. Oslovení odborníci se shodují na tom, že neshoda na novém generálním tajemníkovi OSN je odrazem hlubokých rozporů mezi velmocemi.",
-      "title_en": "There is consensus in the Security Council on a bridging UN Secretary-General, AP writes",
-      "lead_en": "There is consensus in the Security Council that from January the UN will be led by a bridging Secretary-General with a mandate limited to several months. This is reported by the AP agency, citing its sources. The relevant meeting will take place on Monday, outlined Panamanian Ambassador Eloy Alfaro de Alba. Experts consulted agree that the disagreement over the new UN Secretary-General reflects deep divisions among the great powers.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "bd938fab62c9a7dbff9bbf84afa1ae094764de2f",
-      "fingerprint": "54958e06ac92bc7eeed654e5ae36d645f0ccf05a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinske-drony-zasahly-jednoho-z-nejvetsich-ruskych-vyrobcu-vojenskych-vrtulniku-40614727",
-      "published_utc": "2026-12-19T08:16:46Z",
-      "collected_at_utc": "2026-12-19T19:03:04Z",
-      "title_raw": "Ukrajinské drony zasáhly jednoho z největších ruských výrobců vojenských vrtulníků",
-      "lead_raw": "Ukrajinské síly v noci na sobotu zaútočily na ruské město Rostov na Donu. Terčem útoku měl být podle ruských telegramových kanálů letecký závod Rostvertol, který patří mezi největší výrobce vojenských vrtulníků v Rusku. Obyvatelé města hlásili exploze v blízkosti areálu, nad kterým poté stoupal hustý dým. Ukrajinské drony také zasáhly velkou rafinerii Ilskij v ruském Krasnodarském kraji.",
-      "title_en": "Ukrainian drones hit one of Russia's largest military helicopter manufacturers",
-      "lead_en": "Ukrainian forces attacked the Russian city of Rostov-on-Don overnight into Saturday. According to Russian Telegram channels, the target of the attack was the Rostvertol aircraft plant, one of the largest military helicopter manufacturers in Russia. City residents reported explosions near the site, above which thick smoke then rose. Ukrainian drones also hit the large Ilsky refinery in Russia's Krasnodar Krai.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "generic_drones"
-        ],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "65069a925e0c32265321bde5b38717c4107b31f7",
-      "fingerprint": "3b8f6591fc824961a99430b0d98636a49c11542c",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-americke-urady-si-otevrely-cestu-k-vyhosteni-nekolik-tisic-somalcu-323382",
-      "published_utc": "2026-12-19T08:09:07Z",
-      "collected_at_utc": "2026-12-19T08:57:42Z",
-      "title_raw": "Americké úřady si otevřely cestu k vyhoštění několika tisíc Somálců",
-      "lead_raw": "Somálští obyvatelé, kteří v USA získali status uprchlíka, ale ne trvalý pobyt, podle amerického ministerstva zahraničí ohrožují zahraniční politiku země. Vyhoštění se může dotknout až 4400 somálských občanů.",
-      "title_en": "American authorities have paved the way for the deportation of several thousand Somalis",
-      "lead_en": "Somali residents who have obtained refugee status but not permanent residence in the U.S. State threaten the country's foreign policy, according to the U.S. State Department. The deportation may affect up to 4,400 Somali citizens.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_relations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "2281f29d03e900c8a3f0443aa518a9d23abaccaa",
-      "fingerprint": "afd2cf1e1d812d5cbbdfc73e08cf1b0afff45228",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ukrajinsky-veteran-pece-o-zranene-vojaky-se-zlepsuje-ma-ale-rezervy/2917808",
-      "published_utc": "2026-12-19T07:45:00Z",
-      "collected_at_utc": "2026-12-19T08:57:39Z",
-      "title_raw": "Ukrajinský veterán: Péče o zraněné vojáky se zlepšuje, má ale rezervy",
-      "lead_raw": "Praha - Bezplatná zdravotní péče, psychologická pomoc či podpora při rozjezdu vlastního podnikání patří mezi možnosti, které Ukrajina nabízí válečným veteránům. Systém péče o ně se rok od roku zlepšuje,...",
-      "title_en": "Ukrainian veteran: Care for wounded soldiers is improving, but there is room for improvement",
-      "lead_en": "Prague - Free healthcare, psychological assistance, and support in starting your own business are among the options Ukraine offers to war veterans. The system of care for them improves year by year,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "53c6f6f9244336227091f263c2fac039f4cc7536",
-      "fingerprint": "b3fdd7c5ab864b3fa164a5cf1f4ac777abd53538",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-osn-zrejme-od-ledna-povede-prozatimni-generalni-tajemnik-323378",
-      "published_utc": "2026-12-19T06:07:03Z",
-      "collected_at_utc": "2026-12-19T08:57:42Z",
-      "title_raw": "OSN zřejmě od ledna povede prozatímní generální tajemník",
-      "lead_raw": "Členové Rady bezpečnosti OSN se podle diplomatických zdrojů shodují na dočasném řešení. Mandát Antónia Guterrese vyprší na konci prosince, jeho nástupce zatím nevybrali. O překlenovacím mandátu bude rada jednat v pondělí.",
-      "title_en": "The UN will likely be led by an interim Secretary-General starting in January",
-      "lead_en": "According to diplomatic sources, members of the UN Security Council agree on a temporary solution. António Guterres' mandate expires at the end of December, and his successor has not yet been selected. The council will discuss the bridging mandate on Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:46Z"
-    },
-    {
-      "id": "45db28a0284bf6e5c91d9ce5b4db627af5b1d409",
-      "fingerprint": "aa64e1bdf98d5f2602ff88a882beaec0adc4f93b",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-americka-kongresmanka-predstavila-kuriozni-plan-na-ukonceni-valky-na-ukrajine-40614673",
-      "published_utc": "2026-12-19T04:40:00Z",
-      "collected_at_utc": "2026-12-19T08:57:41Z",
-      "title_raw": "Americká kongresmanka představila kuriózní plán na ukončení války na Ukrajině",
-      "lead_raw": "Americká demokratická kongresmanka Marcy Kapturová navrhla vytvoření demilitarizované zóny v šesti ruských oblastech sousedících s Ukrajinou. Do oblastí by pak byly vyslány mezinárodní mírové jednotky.",
-      "title_en": "American congresswoman presented a bizarre plan to end the war in Ukraine",
-      "lead_en": "American Democratic Congresswoman Marcy Kaptur proposed creating a demilitarized zone in six Russian regions bordering Ukraine. International peacekeeping forces would then be sent to these areas.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:47Z"
     }
   ],
   "topic": "foreign_affairs"
