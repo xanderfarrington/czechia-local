@@ -1,9 +1,351 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T14:32:54Z",
-  "count": 27,
+  "updated_at_utc": "2026-12-21T22:25:59Z",
+  "count": 23,
   "articles": [
+    {
+      "id": "663b75249da55707697ec01c0ad7993788cfc782",
+      "fingerprint": "83b10e90498924c7d2eca0e048a4b1d48a9324eb",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ruskych-vojenskych-letu-do-kaliningradu-v-prosinci-vyrazne-pribylo.A261221_194124_zahranicni_mikp",
+      "published_utc": "2026-12-21T19:48:00Z",
+      "collected_at_utc": "2026-12-21T22:25:56Z",
+      "title_raw": "Ruských vojenských letů do Kaliningradu výrazně přibylo. Mířil sem i nákladní obr",
+      "lead_raw": "V prosinci se výrazně zvýšil počet vojenských letů mezi Ruskem a kaliningradskou exklávou. K nárůstu dochází v době, kdy Rusko plánuje posilovat svou vojenskou přítomnost na tomto svém území u Baltského moře.",
+      "title_en": "Russian military flights to Kaliningrad have increased significantly. A cargo giant was also heading here",
+      "lead_en": "In December, the number of military flights between Russia and the Kaliningrad exclave increased significantly. The increase comes at a time when Russia plans to strengthen its military presence in this territory near the Baltic Sea.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 4,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:58Z"
+    },
+    {
+      "id": "2fba483e8b598b6679b385beffdb40125ed64b8f",
+      "fingerprint": "32aea91f93f4f77040e59f7bbceced879a13eff1",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-vystupujeme-fakticky-z-nato-a-ani-neni-treba-to-verejne-oznamovat-323478",
+      "published_utc": "2026-12-21T15:58:34Z",
+      "collected_at_utc": "2026-12-21T22:25:55Z",
+      "title_raw": "Vystupujeme fakticky z NATO a ani není třeba to veřejně oznamovat",
+      "lead_raw": "Česká pohádka o skvělé armádě zdarma skončí příští rok na summitu NATO tragédií. Není zas takový problém být podvodník, když podvádějí i ostatní. Opravdový problém je, když už podvádíte jako jediný a ostatní na to přijdou.",
+      "title_en": "We are effectively leaving NATO and there is no need to announce it publicly",
+      "lead_en": "The Czech fairy tale about a great army for free will end next year at the NATO summit in tragedy. It's not such a big problem to be a fraud when others cheat too. The real problem is when you're the only one cheating and others find out.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [
+          "armed_forces",
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "5a431130e36c628a671f74ac8f3b6037a5e8d424",
+      "fingerprint": "05014a594caa690e0675eff6474d90f4a124d464",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/pardubice/zpravy/pardubice-letiste-armada-draci-zuby-betonove-zatarasy-zakaz-fotografovani.A261221_150151_pardubice-zpravy_anel",
+      "published_utc": "2026-12-21T15:48:00Z",
+      "collected_at_utc": "2026-12-21T22:25:56Z",
+      "title_raw": "Pardubické letiště chrání „dračí zuby“, armáda zvyšuje bezpečnostní opatření",
+      "lead_raw": "Ještě před pár týdny byly v oplocení okolo pardubického letiště vystříhané díry, aby mohli letečtí nadšenci fotografovat přistávající a odlétající stroje. Nyní je přivítají betonové zábrany a páska Vojenské policie, která zakazuje vstup k plotu.",
+      "title_en": "Pardubice Airport is protected by the \"dragon's teeth,\" the army is increasing security measures",
+      "lead_en": "Just a few weeks ago, holes were cut in the fence around Pardubice Airport so that aviation enthusiasts could photograph landing and departing aircraft. Now they are greeted by concrete barriers and Military Police tape prohibiting entry to the fence.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "b8eec22f19a5139fe3a33f30800ba597ecd2e7e4",
+      "fingerprint": "a96469b44522c2b9962106d64d61582c01fb2052",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/armada-poridi-novy-letoun-pro-prepravu-ustavnich-cinitelu-jeho-nakup-schvalila_2612211541_jor",
+      "published_utc": "2026-12-21T15:05:00Z",
+      "collected_at_utc": "2026-12-21T22:25:50Z",
+      "title_raw": "Armáda pořídí nový letoun pro přepravu ústavních činitelů, jeho nákup schválila vláda",
+      "lead_raw": "Záměr na pořízení nového dopravního letounu L-410 NG, který má sloužit zejména k přepravě ústavních činitelů na cestách po Evropě, v pondělí schválila vláda. Premiér Andrej Babiš (ANO) po jednání kabinetu uvedl, že současná kapacita vládní letky není dostatečná. S výdaji na pořízení letounu se podle něj v rozpočtu počítalo. O nákupu jako první informovala v neděli redakce iROZHLAS.cz.",
+      "title_en": "The army will acquire a new aircraft for transporting constitutional officials, its purchase approved by the government",
+      "lead_en": "The plan to acquire a new L-410 NG transport aircraft, which is primarily intended for transporting constitutional officials traveling across Europe, was approved by the government on Monday. Prime Minister Andrej Babiš (ANO) stated after the cabinet meeting that the current capacity of the government fleet is insufficient. According to him, the expenses for acquiring the aircraft were included in the budget. The editorial office of iROZHLAS.cz was the first to report on the purchase on Sunday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 2,
+        "domestic_politics": 20,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
     {
       "id": "008702e5e43e872691d981a0f4827b711aa37e5a",
       "fingerprint": "1106d5df73c82e7e13fcb17d84436a15870f7e84",
@@ -414,16 +756,16 @@
     },
     {
       "id": "a4dca57a2d90e70ff011d27ffedc5cd694506d6e",
-      "fingerprint": "7f583d231f59b6d19569a7e829ed31119b342fb4",
+      "fingerprint": "14b672dfcc6a29c5d1bc2f96dfbe160712ed2750",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-naridil-zadrzeni-exvelitele-libanonske-armady-za-obri-vybuch-v-bejrutu-380655",
       "published_utc": "2026-12-21T12:27:34Z",
-      "collected_at_utc": "2026-12-21T14:32:47Z",
-      "title_raw": "Soud nařídil zadržení exvelitele libanonské armády za obří výbuch v Bejrútu",
-      "lead_raw": "Libanonský soudce pověřený vyšetřováním ničivého výbuchu v bejrútském přístavu ze 4. srpna 2020, který si vyžádal přes dvě stě obětí, nařídil zadržet čtyři vysoce postavené vojenské činitele včetně bývalého velitele libanonské armády generála Jeana Kahúdžího. Informovaly o tom v pondělí agentura AFP a libanonská média. Přesné okolnosti exploze, která otřásla Libanonem, dosud nebyly objasněny.",
-      "title_en": "The court ordered the detention of the former Lebanese army commander for the massive explosion in Beirut",
-      "lead_en": "A Lebanese judge tasked with investigating the devastating explosion at the Beirut port on August 4, 2020, which claimed over two hundred lives, ordered the detention of four high-ranking military officials, including former Lebanese army commander General Jean Kahouji. This was reported on Monday by AFP and Lebanese media. The exact circumstances of the explosion that shook Lebanon have not yet been clarified.",
+      "collected_at_utc": "2026-12-21T22:25:52Z",
+      "title_raw": "Mezi obžalovanými za výbuch v Bejrútu z roku 2020 je exprezident Aún",
+      "lead_raw": "Mezi obžalovanými v souvislosti s výbuchem v bejrútském přístavu v roce 2020, při kterém zemřelo přes dvě stě lidí, je podle agentury AFP i tehdejší prezident Michel Aún. Obžalobu v pondělí předložil soudce Tárik Bítár, který zároveň podle agentur Reuters a AFP vydal zatykače na deset lidí včetně bývalého velitele libanonské armády generála Jeana Kahúdžího a expremiéra Hasana Dijába. Přesné okolnosti exploze, která otřásla Libanonem, dosud nebyly objasněny.",
+      "title_en": "Among the accused in the 2020 Beirut explosion is former President Aoun",
+      "lead_en": "Among those accused in connection with the 2020 explosion at the Beirut port, which killed over two hundred people, is then-President Michel Aoun, according to AFP. The indictment was presented on Monday by Judge Tariq Bithar, who, according to Reuters and AFP, also issued arrest warrants for ten people, including former Lebanese army commander General Jean Kahuji and former Prime Minister Hassan Diab. The exact circumstances of the explosion that shook Lebanon have not yet been clarified.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -434,7 +776,7 @@
       "translation_warnings": [],
       "topic_scores": {
         "diplomacy": 0,
-        "military": 15,
+        "military": 6,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
@@ -444,8 +786,7 @@
       "matched_keywords": {
         "diplomacy": [],
         "military": [
-          "armed_forces",
-          "military_activity"
+          "armed_forces"
         ],
         "energy": [],
         "economy": [],
@@ -458,13 +799,6 @@
         "military": [
           {
             "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "military_activity",
             "strength": 3,
             "headline": false,
             "lead": true,
@@ -483,7 +817,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
+      "translated_at_utc": "2026-12-21T22:25:59Z"
     },
     {
       "id": "a5106061faf83b06145117acad8c074020e6c5e4",
@@ -1663,636 +1997,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-20T11:46:43Z"
-    },
-    {
-      "id": "a61dbf32fe13a4de81c1638e928f1760eda43862",
-      "fingerprint": "00a7db6679d15c7a0373118d4f2ecd914f3d2407",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ruske-ostrelovani-zabilo-podle-uradu-dva-lidi-v-zaporozi-rusko-hlasi-tri-mrtve-40614763",
-      "published_utc": "2026-12-19T22:07:33Z",
-      "collected_at_utc": "2026-12-20T11:46:35Z",
-      "title_raw": "Záporoží hlásí za posledních 24 hodin čtyři mrtvé a 65 zraněných, včetně dětí",
-      "lead_raw": "Ruské ostřelování v sobotu zabilo čtyři obyvatele Záporoží na jihovýchodě Ukrajiny. Úřady informují o zraněných, včetně dětí. Po jednom mrtvém po útocích ukrajinských dronů hlásí představitelé ruské Brjanské a Belgorodské oblasti a také Moskvou dosazený starosta okupovaného Doněcku.",
-      "title_en": "Zaporizhzhia reports four dead and 65 injured, including children, in the last 24 hours",
-      "lead_en": "Russian shelling on Saturday killed four residents of Zaporizhzhia in southeastern Ukraine. Authorities report injuries, including children. Officials from Russia's Bryansk and Belgorod regions, as well as the mayor of occupied Donetsk installed by Moscow, report one death each following attacks by Ukrainian drones.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "generic_drones",
-          "military_operations"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "military_operations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T11:46:43Z"
-    },
-    {
-      "id": "6bf8162b44309b7775f60e51c32e6e61ba41b89d",
-      "fingerprint": "e2bc05859e41960be4472b9ea9b102fd39eb3dc1",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/za-vybuchem-v-srbsku-stala-ruska-gru-mini-americke-tajne-sluzby.A261219_192413_zahranicni_bro",
-      "published_utc": "2026-12-19T18:52:00Z",
-      "collected_at_utc": "2026-12-19T19:03:07Z",
-      "title_raw": "Za výbuchem v Srbsku stála ruská GRU, míní americké tajné služby",
-      "lead_raw": "Za smrtícími explozemi v srbské továrně na výbušniny nedaleko Bělehradu stojí podle amerických zpravodajců Rusko, konkrétně vojenská tajná služba GRU. Napsal to web amerického deníku The New York Times (NYT). Výbuchy, které se odehrály před týdnem v noci na sobotu, si vyžádaly 16 životů a více než 1700 zraněných.",
-      "title_en": "The explosion in Serbia was caused by the Russian GRU, according to American intelligence services.",
-      "lead_en": "According to American intelligence, Russia is behind the deadly explosions at the Serbian explosives factory near Belgrade, specifically the military intelligence service GRU. This was reported by the website of the American newspaper The New York Times (NYT). The explosions that occurred a week ago on Saturday night claimed 16 lives and injured more than 1,700.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 4,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "b9b8fb2867e4420505a773e35bbac82d9f7b7884",
-      "fingerprint": "fb8af4cdac519e19c6c3902be2526e744ebb091a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-za-vybuchem-tovarny-na-vybusniny-stoji-rusko-uvedli-americti-zpravodajci-40614760",
-      "published_utc": "2026-12-19T18:24:37Z",
-      "collected_at_utc": "2026-12-19T19:03:04Z",
-      "title_raw": "Za ničivými výbuchy v Srbsku stála podle amerických zpravodajců ruská GRU",
-      "lead_raw": "Americké zpravodajské služby připisují výbuchy v srbské továrně na výbušniny Prva Iskra ruské vojenské rozvědce GRU. Informoval o tom deník The New York Times s odvoláním na americké činitele a představitele zpravodajské služby jedné ze spojeneckých zemí. Katastrofa si vyžádala nejméně 14 mrtvých a přes 1 700 zraněných.",
-      "title_en": "According to American intelligence, the Russian GRU was behind the devastating explosions in Serbia",
-      "lead_en": "American intelligence agencies attribute the explosions at the Serbian explosives factory Prva Iskra to the Russian military intelligence GRU. This was reported by The New York Times, citing American officials and intelligence officials from one of the allied countries. The disaster claimed at least 14 lives and injured over 1,700.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "intelligence"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "intelligence",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "031fe34e6ae1f4d936e599ee9f2c56a2918d7db7",
-      "fingerprint": "eca1453e3a8287e012466656860ab39fac845124",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/za-srbskymi-explozemi-stoji-ruska-gru-pise-americky-denik-380620",
-      "published_utc": "2026-12-19T17:50:51Z",
-      "collected_at_utc": "2026-12-19T19:03:03Z",
-      "title_raw": "Za srbskými explozemi stojí ruská GRU, píší New York Times",
-      "lead_raw": "Za masivními explozemi v srbské továrně na výbušniny v Bariči stojí ruská vojenská rozvědka GRU. K takovému závěru došli podle listu The New York Times (NYT) američtí zpravodajci. List se odvolává na americké a spojenecké představitele tajných služeb. Srbské úřady příčinu výbuchů oficiálně nesdělily, nevyloučily ale možnost sabotáže.",
-      "title_en": "The Russian GRU is behind the Serbian explosions, reports the New York Times",
-      "lead_en": "The massive explosions at the Serbian explosives factory in Barič are carried out by the Russian military intelligence GRU. According to The New York Times (NYT), American intelligence agencies reached this conclusion. The paper cites American and allied intelligence officials. Serbian authorities have not officially disclosed the cause of the explosions but have not ruled out the possibility of sabotage.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "d8f3582d40b1bf884325bc514cf19a2a44d33e41",
-      "fingerprint": "741209e05872b2b88b624a12d104b4d61262fdbf",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-slovinsko-po-rutteho-vytce-pridalo-na-obranu-cesko-zatim-chysta-odpoved-40614685",
-      "published_utc": "2026-12-19T17:28:01Z",
-      "collected_at_utc": "2026-12-19T19:03:04Z",
-      "title_raw": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
-      "lead_raw": "Generální tajemník NATO Mark Rutte v dopise premiérovi Andreji Babišovi (ANO) ostře kritizoval české výdaje na obranu. Česko si podle něj v tomto ohledu vede nejhůře ze všech členů Aliance. Ještě v červenci bylo poslední Slovinsko, které ale po podobném dopise z NATO zvýšilo obranný rozpočet a podle nových odhadů Česko předstihne.",
-      "title_en": "Slovenia increased their defense after Rutte's criticism. The Czech Republic is currently preparing a response",
-      "lead_en": "NATO Secretary General Mark Rutte sharply criticized Czech defense spending in a letter to Prime Minister Andrej Babiš (ANO). According to him, the Czech Republic performs worst in this regard among all Alliance members. Slovenia was last in July, but after a similar NATO letter, it increased its defense budget and, according to new estimates, will overtake the Czech Republic.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato",
-          "defense_policy",
-          "defense_spending"
-        ],
-        "energy": [],
-        "economy": [
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "ccb997d6af6ba55a7afe02b9070576491425c3a0",
-      "fingerprint": "5befe33d6b265dba5e321d2e0b0e9a6ec6820eba",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rumuni-sestrelili-nad-cernym-morem-dron-vini-rusy-ze-stupnovani-uderu.A261219_154439_zahranicni_bro",
-      "published_utc": "2026-12-19T15:14:00Z",
-      "collected_at_utc": "2026-12-19T19:03:07Z",
-      "title_raw": "Rumuni sestřelili nad Černým mořem dron, viní Rusy ze stupňování úderů",
-      "lead_raw": "Rumunská stíhačka F-16 sestřelila nad Černým mořem v rumunském vzdušném prostoru dron, oznámilo tamní ministerstvo obrany. Rumunský prezident Nicušor Dan obvinil Rusko z pátečních dronových útoků na trojici obchodních lodí poblíž rumunských vod v Černém moři a stupňování úderů v oblasti.",
-      "title_en": "Romanians shot down a drone over the Black Sea, blaming Russians for escalating strikes",
-      "lead_en": "A Romanian F-16 fighter jet shot down a drone over the Black Sea in Romanian airspace, the local Ministry of Defense announced. Romanian President Nicușor Dan accused Russia of Friday's drone attacks on a trio of commercial ships near Romanian waters in the Black Sea and of escalating strikes in the area.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 4,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "4f2ae4b8814a67c6b55c97d2e8f5cc650d06a01b",
-      "fingerprint": "9668ab53697c9dcd37174fba97180182bf2f216c",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rumunsko-sestrelilo-ve-svem-vzdusnem-prostoru-dron-380615",
-      "published_utc": "2026-12-19T14:52:13Z",
-      "collected_at_utc": "2026-12-19T19:03:03Z",
-      "title_raw": "Rumunsko sestřelilo ve svém vzdušném prostoru dron",
-      "lead_raw": "Rumunsko ve svém vzdušném prostoru nad Černým mořem sestřelilo dron, uvedlo ministerstvo obrany v Bukurešti. Úřady zatím nesdělily, zda byl tento konkrétní dron ruský. Rumunský prezident Nicušor Dan obvinil Moskvu z pátečních dronových útoků na trojici obchodních lodí poblíž rumunských vod v Černém moři a stupňování úderů v oblasti.",
-      "title_en": "Romania shot down a drone in its airspace",
-      "lead_en": "Romania shot down a drone in its airspace over the Black Sea, the Ministry of Defense in Bucharest said. Authorities have not yet disclosed whether this particular drone was Russian. Romanian President Nicușor Dan accused Moscow of Friday's drone attacks on a trio of commercial ships near Romanian waters in the Black Sea and of escalating strikes in the area.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
-    },
-    {
-      "id": "ce6bce2958af264b8d86a0463f7da7453d33f5c2",
-      "fingerprint": "ce5b7c676eec358fd70f9e2166459ba8a3f08b31",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-rumunsko-sestrelilo-dron-40614751",
-      "published_utc": "2026-12-19T14:44:54Z",
-      "collected_at_utc": "2026-12-19T19:03:04Z",
-      "title_raw": "Rumuni sestřelili dron ve svém vzdušném prostoru",
-      "lead_raw": "Rumunská stíhačka F-16 sestřelila nad Černým mořem dron, uvedlo v sobotu podle agentury Reuters rumunské ministerstvo obrany. Incident se odehrál v rumunském vzdušném prostoru. Rumunský prezident Nicušor Dan obvinil Rusko z pátečních dronových útoků na trojici obchodních lodí v Černém moři.",
-      "title_en": "Romanians shot down a drone in their airspace",
-      "lead_en": "A Romanian F-16 fighter jet shot down a drone over the Black Sea, the Romanian Ministry of Defense reported on Saturday, according to Reuters. The incident took place in Romanian airspace. Romanian President Nicușor Dan accused Russia of Friday's drone attacks on a trio of commercial ships in the Black Sea.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 4,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T19:03:09Z"
     }
   ],
   "topic": "military"

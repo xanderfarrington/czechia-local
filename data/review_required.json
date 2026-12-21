@@ -1,9 +1,163 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T14:32:54Z",
-  "count": 7,
+  "updated_at_utc": "2026-12-21T22:25:59Z",
+  "count": 8,
   "articles": [
+    {
+      "id": "a1e35f5dd5de8aec3879f8e1df159abe0fe0a8b5",
+      "fingerprint": "bc20c24d790ef8189ca8dd0a06c7c4cbfbef9fca",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-macinka-chce-zpoplatnit-dotazy-uradum-navrhuje-zmenu-stosestky-323555",
+      "published_utc": "2026-12-21T20:09:40Z",
+      "collected_at_utc": "2026-12-21T22:25:55Z",
+      "title_raw": "Macinka chce zpoplatnit dotazy úřadům, navrhuje změnu „stošestky“",
+      "lead_raw": "Ministr zahraničí Petr Macinka navrhuje změny v zákonu o svobodném přístupu k informacím. Dotazy lidí na státní úřady by podle jeho nápadu měly být nově zpoplatněné. Je jich totiž podle něj příliš.",
+      "title_en": "Macinka wants to charge fees for inquiries to authorities, proposes changing the \"106\"",
+      "lead_en": "Foreign Minister Petr Macinka proposes changes to the Act on Free Access to Information. According to his idea, people's inquiries to state authorities should be newly charged. He believes there are too many of them.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "legislation",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:58Z"
+    },
+    {
+      "id": "85eba9e6ec6cb68b0fab924486302a96aa892128",
+      "fingerprint": "19e90c72c487c71db76ce9af3b5f4834a1efc823",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-zemrel-radni-ct-vladimir-karmazin-40615050",
+      "published_utc": "2026-12-21T19:25:38Z",
+      "collected_at_utc": "2026-12-21T22:25:54Z",
+      "title_raw": "Zemřel bývalý ředitel brněnského studia ČT Vladimír Karmazín",
+      "lead_raw": "Minulý týden zemřel radní České televize (ČT) a bývalý ředitel brněnského studia Vladimír Karmazín. O jeho úmrtí informoval server Mediář. Karmazín funkci radního vykonával od letošního března, v Radě ČT působil i v letech 2018-24.",
+      "title_en": "Former director of the Brno Czech Television studio Vladimír Karmazín has died",
+      "lead_en": "Last week, Czech Television (ČT) councilor and former director of the Brno studio, Vladimír Karmazín, passed away. His death was reported by the Mediář website. Karmazín had served as a councilor since March this year and was also a member of the Czech Television Council from 2018 to 2024.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values",
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "municipal_government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "municipal_government",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:58Z"
+    },
     {
       "id": "0078bfaea20af0b0321dfd2b5f5a6fd3c1362146",
       "fingerprint": "22abefa7de69fd75b2efb1385a95bffc00161f4d",
@@ -475,73 +629,6 @@
       "primary_topic": "domestic_politics",
       "classification_version": 5,
       "translated_at_utc": "2026-12-20T11:46:43Z"
-    },
-    {
-      "id": "73a6afd84c4586cbda5c3ba1ab6b17a81bfbab4f",
-      "fingerprint": "a2a5f2c71de7659fe47812d1b202d6b1502035d4",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-izraelske-utoky-v-gaze-staly-zivot-osm-lidi-40614761",
-      "published_utc": "2026-12-19T19:37:07Z",
-      "collected_at_utc": "2026-12-19T23:45:46Z",
-      "title_raw": "Izraelské útoky v Gaze stály život osm lidí",
-      "lead_raw": "Izraelské útoky v okupovaném Pásmu Gazy v sobotu zabily nejméně osm lidí včetně 14leté dívky, informovala stanice Al-Džazíra. Izraelská armáda podle agentury AP tvrdí, že cílila na ozbrojence hnutí Hamás. V posledních deseti dnech kvůli zimě v Gaze také zemřely dvě děti ve věku 11 a 33 dnů, uvedlo podle agentury AFP tamní ministerstvo zdravotnictví.",
-      "title_en": "Israeli attacks in Gaza cost eight people their lives",
-      "lead_en": "Israeli attacks in the occupied Gaza Strip on Saturday killed at least eight people, including a 14-year-old girl, Al Jazeera reported. According to the AP agency, the Israeli army claims it targeted Hamas militants. In the last ten days, two children aged 11 and 33 days have also died in Gaza due to the cold, the local Ministry of Health said, according to AFP.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:unexpected_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T23:45:51Z"
     }
   ]
 }

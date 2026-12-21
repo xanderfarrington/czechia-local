@@ -1,9 +1,750 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T14:32:54Z",
-  "count": 16,
+  "updated_at_utc": "2026-12-21T22:25:59Z",
+  "count": 24,
   "articles": [
+    {
+      "id": "09af4189528deabc59d327de7b955d15af76b2a6",
+      "fingerprint": "4f76c1dc178ed5ab5b443a9ceccca59dce328eb5",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy-323548",
+      "published_utc": "2026-12-21T19:17:11Z",
+      "collected_at_utc": "2026-12-21T22:25:55Z",
+      "title_raw": "Křetínského EPH koupil německého producenta ropy a plynu Neptune Energy",
+      "lead_raw": "Německá společnost Neptune Energy je třetím největším producentem ropy a zemního plynu v Německu. Energetický a průmyslový holding miliardáře Daniela Křetínského v ní získal plný podíl.",
+      "title_en": "Křetín's EPH was bought by the German oil and gas producer Neptune Energy",
+      "lead_en": "The German company Neptune Energy is the third largest producer of oil and natural gas in Germany. The energy and industrial holding of billionaire Daniel Křetínský acquired a full stake in it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "natural_gas"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:58Z"
+    },
+    {
+      "id": "373523045c6af03c078c1e3250ca752c2aecdb00",
+      "fingerprint": "90309a348fec6646b617d5d7b3d585bfe4534fc4",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/tezba-ropy-v-rusku-klesla-nejniz-za-temer-ctvrt-stoleti-pise-bloomberg-380666",
+      "published_utc": "2026-12-21T18:30:00Z",
+      "collected_at_utc": "2026-12-21T22:25:52Z",
+      "title_raw": "Těžba ropy v Rusku klesla nejníž za téměř čtvrt století, píše Bloomberg",
+      "lead_raw": "Těžba ropy v Rusku v důsledku ukrajinských útoků na ruské rafinerie klesla na nejnižší úroveň za téměř čtvrt století, informovala agentura Bloomberg. Odvolává se na data Organizace zemí vyvážejících ropu (OPEC) a iniciativy Joint Organizations Data Initiative (JODI), která usiluje o zlepšování dostupnosti, transparentnosti a spolehlivosti statistik o globálním trhu s ropou a plynem.",
+      "title_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century, Bloomberg reports",
+      "lead_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century due to Ukrainian attacks on Russian refineries, Bloomberg reported. It refers to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (JODI), which aims to improve the availability, transparency, and reliability of statistics on the global oil and gas market.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:58Z"
+    },
+    {
+      "id": "d957000da773727306277e8b4fbb186bc05ded45",
+      "fingerprint": "0a0aafdb8c0e2874d1172ba6aafbe35f18c395a6",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy.A261221_174342_domaci_mikp",
+      "published_utc": "2026-12-21T17:58:00Z",
+      "collected_at_utc": "2026-12-21T22:25:56Z",
+      "title_raw": "Křetínského EPH koupil třetího největšího producenta ropy a plynu v Německu",
+      "lead_raw": "Energetický a průmyslový holding (EPH) miliardáře Daniela Křetínského koupil německou společnost Neptune Energy. Plný podíl ve třetím největším producentovi ropy a zemního plynu v Německu získal prostřednictvím dceřiné společnosti EP Terravis.",
+      "title_en": "Křetínský's EPH bought the third largest oil and gas producer in Germany",
+      "lead_en": "The energy and industrial holding (EPH) of billionaire Daniel Křetínský has acquired the German company Neptune Energy. It acquired full ownership in Germany's third-largest oil and gas producer through its subsidiary EP Terravis.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "natural_gas"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:58Z"
+    },
+    {
+      "id": "2a3431e203372d1e449f8414057174cc7b2ba2f2",
+      "fingerprint": "1733f9c93a5e9cfe754b3b78c5c5710c3b1cc25b",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-kretinskeho-eph-koupil-neptune-energy-40615030",
+      "published_utc": "2026-12-21T16:40:58Z",
+      "collected_at_utc": "2026-12-21T22:25:54Z",
+      "title_raw": "Křetínského EPH koupil Neptune Energy",
+      "lead_raw": "Energetický a průmyslový holding (EPH) miliardáře Daniela Křetínského koupil německou společnost Neptune Energy. Plný podíl ve třetím největším producentovi ropy a zemního plynu v Německu získal prostřednictvím dceřiné společnosti EP Terravis. EPH o tom informoval v pondělí v tiskové zprávě. Cenu akvizice společnost neuvedla, slibuje si ale od ní posílení pozice na německém trhu.",
+      "title_en": "Křetínský's EPH was bought by Neptune Energy",
+      "lead_en": "The energy and industrial holding (EPH) of billionaire Daniel Křetínský has bought the German company Neptune Energy. It acquired a full stake in Germany's third-largest oil and gas producer through its subsidiary EP Terravis. EPH announced this in a press release on Monday. The company did not disclose the acquisition price but expects it will strengthen its position in the German market.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 12,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "natural_gas"
+        ],
+        "economy": [
+          "mergers_acquisitions"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "mergers_acquisitions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "a810fc5f78967a50d3c6ea2a6131cd1c5efcfbd3",
+      "fingerprint": "9cd22393af1f348311415d1b02e07b6a4e91e067",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy/2918570",
+      "published_utc": "2026-12-21T16:40:00Z",
+      "collected_at_utc": "2026-12-21T22:25:51Z",
+      "title_raw": "Křetínského EPH koupil německého producenta ropy a plynu Neptune Energy",
+      "lead_raw": "Praha - Energetický a průmyslový holding (EPH) miliardáře Daniela Křetínského koupil německou společnost Neptune Energy. Plný podíl ve třetím největším producentovi ropy a zemního plynu v Německu získal...",
+      "title_en": "Křetín's EPH was bought by the German oil and gas producer Neptune Energy",
+      "lead_en": "Prague - The energy and industrial holding (EPH) of billionaire Daniel Křetínský has acquired the German company Neptune Energy. Full stake in the third largest producer of oil and natural gas in Germany was acquired by...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "natural_gas"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "af586b33780ab65b2e015a5cbc304ff61da5476b",
+      "fingerprint": "15d50f23873d24af0771c0e801b35f1dde7d326d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/tezba-ropy-v-rusku-klesla-nejnize-za-temer-ctvrt-stoleti.A261221_170821_eko-zahranicni_mikp",
+      "published_utc": "2026-12-21T16:33:00Z",
+      "collected_at_utc": "2026-12-21T22:25:56Z",
+      "title_raw": "Těžba ropy v Rusku klesla nejníže od roku 2003. Ukrajinci omezili provoz rafinérií",
+      "lead_raw": "Těžba ropy v Rusku v důsledku ukrajinských útoků na ruské rafinerie klesla na nejnižší úroveň za téměř čtvrt století, informovala agentura Bloomberg. Odvolává se na data Organizace zemí vyvážejících ropu (OPEC) a iniciativy Joint Organizations Data Initiative (JODI), která usiluje o zlepšování dostupnosti, transparentnosti a spolehlivosti statistik o globálním trhu s ropou a plynem.",
+      "title_en": "Oil production in Russia has fallen to its lowest level since 2003. Ukrainians have reduced refinery operations",
+      "lead_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century due to Ukrainian attacks on Russian refineries, Bloomberg reported. It refers to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (JODI), which aims to improve the availability, transparency, and reliability of statistics on the global oil and gas market.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 18,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "66503f389db51badeee85c32bf85e44e5dd00190",
+      "fingerprint": "ddf1cbc697a631a87dd14df3ad87cdbcc6f8a33b",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/tezba-ropy-v-rusku-klesla-nejnize-za-temer-ctvrt-stoleti/2918553",
+      "published_utc": "2026-12-21T16:02:00Z",
+      "collected_at_utc": "2026-12-21T22:25:51Z",
+      "title_raw": "Těžba ropy v Rusku klesla nejníže za téměř čtvrt století",
+      "lead_raw": "Londýn/Moskva - Těžba ropy v Rusku v důsledku ukrajinských útoků na ruské rafinerie klesla na nejnižší úroveň za téměř čtvrt století. Informovala o tom dnes agentura Bloomberg. Odvolává se na data Organizace...",
+      "title_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century",
+      "lead_en": "London/Moscow - Oil production in Russia has fallen to its lowest level in nearly a quarter of a century due to Ukrainian attacks on Russian refineries. This was reported today by the Bloomberg agency. It refers to data from the Organization...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "refining"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "3e456d7887cadd3a55029594fa6b533ca95cd478",
+      "fingerprint": "89b9beba8b23a7cfad8f34bb1f1894e3ddf2227a",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/analytici-ukonceni-regulace-cen-paliv-zvysi-tlak-na-ceny/2918249",
+      "published_utc": "2026-12-21T15:55:00Z",
+      "collected_at_utc": "2026-12-21T22:25:51Z",
+      "title_raw": "Analytici: Ukončení regulace cen paliv zvýší tlak na ceny",
+      "lead_raw": "Praha - Ukončení vládní regulace cen pohonných hmot zvýší po novém roce tlak na ceny, zejména pak u nafty, u níž se zvýší spotřební daň. Případný růst ceny by ovšem mohl zmírnit další pokles ceny ropy...",
+      "title_en": "Analysts: Ending fuel price regulation will increase price pressure",
+      "lead_en": "Prague - The end of government fuel price regulation will increase price pressure after the New Year, especially for diesel, which will see an increase in excise tax. However, a potential price increase could be mitigated by a further drop in oil prices...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 12,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil",
+          "fuel_prices"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
+    {
+      "id": "32da8d41388af60618f522eafe3ebbf224219b75",
+      "fingerprint": "67fe467302804fab4974a9f8bbed165cdf5fd450",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-pokud-by-orlen-odesel-z-ceska-vlada-rada-rafinerie-koupi-rekl-babis-323532",
+      "published_utc": "2026-12-21T15:23:09Z",
+      "collected_at_utc": "2026-12-21T22:25:55Z",
+      "title_raw": "Pokud by Orlen odešel z Česka, vláda ráda rafinerie koupí, řekl Babiš",
+      "lead_raw": "Premiér Andrej Babiš neočekává, že by polská společnost Orlen Unipetrol v důsledku zavedení speciální daně na rafinérské marže opustila český trh. Pokud by k tomu došlo, vláda podle něj rafinerie ráda koupí.",
+      "title_en": "If Orlen were to leave the Czech Republic, the government would gladly buy the refineries, said Babiš",
+      "lead_en": "Prime Minister Andrej Babiš does not expect the Polish company Orlen Unipetrol to leave the Czech market as a result of introducing a special tax on refiners' margins. If that happens, the government is happy to buy the refineries, according to him.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 6,
+        "domestic_politics": 17,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "refining"
+        ],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [
+          "government",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "refining",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T22:25:59Z"
+    },
     {
       "id": "05c8cfee0be7e606f2580a13533078b3b008112b",
       "fingerprint": "00a800b41775b210c12311f2a1ce1fdfa78523e6",
@@ -1242,79 +1983,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-21T04:35:57Z"
-    },
-    {
-      "id": "b655452c31ac4eb70e54b2c902291f36ef756f37",
-      "fingerprint": "4abaf6818e45a3b0ddc1f8180a25992331fcb227",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/temelinsky-prvni-blok-je-zpatky-v-provozu-kvuli-vymene-paliva-a-udrzbe-2-mesice_2612192018_brz",
-      "published_utc": "2026-12-19T19:18:00Z",
-      "collected_at_utc": "2026-12-19T23:45:42Z",
-      "title_raw": "Temelínský první blok je zpátky v provozu. Kvůli výměně paliva a údržbě 2 měsíce nevyráběl elektřinu",
-      "lead_raw": "První temelínský blok po dvouměsíční pravidelné odstávce znovu začal vyrábět elektřinu. Operátoři ho k rozvodné síti připojili po výměně části paliva, 66 z celkem 163 palivových souborů nahradili novým palivem od společnosti Westinghouse. Dosud Temelín využívá palivo od ruské firmy TVEL. Technici od 16. října také zkontrolovali bezpečnost elektrárny a provedli na 23 tisíc různých činností.",
-      "title_en": "The first Temelín unit is back in operation. Due to fuel changes and maintenance, it did not produce electricity for 2 months",
-      "lead_en": "The first Temelín unit has resumed electricity production after a two-month regular shutdown. Operators connected it to the grid after replacing part of the fuel, replacing 66 out of a total of 163 fuel assemblies with new fuel from Westinghouse. So far, Temelín uses fuel from the Russian company TVEL. Since October 16, technicians have also checked the plant's safety and carried out around 23,000 different operations.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T23:45:51Z"
     }
   ],
   "topic": "energy"
