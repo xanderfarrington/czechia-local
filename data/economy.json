@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-20T21:14:45Z",
+  "updated_at_utc": "2026-12-21T04:35:57Z",
   "count": 11,
   "articles": [
+    {
+      "id": "0bcd63bb6a9473ac48d2d1e80a6a4b826a117a5f",
+      "fingerprint": "e7428d16ddd50710a6125f96eca6b4767cc4b14b",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/auto-policiste-dostali-novy-special-zakladem-je-ford-ktery-v-cesku-nekoupite-40614812",
+      "published_utc": "2026-12-21T04:20:00Z",
+      "collected_at_utc": "2026-12-21T04:35:53Z",
+      "title_raw": "Policisté dostali nový speciál. Základem je Ford, který v Česku nekoupíte",
+      "lead_raw": "Pražská společnost Unitesta se roky specializuje na dovoz, prodej a servis amerických automobilů, zejména značky Ford. Během víkendu se však na svých sociálních sítích pochlubila velmi neobvyklým projektem.",
+      "title_en": "Police received a new special. The base is a Ford, which you cannot buy in the Czech Republic",
+      "lead_en": "The Prague-based company Unitesta has specialized for years in the import, sale, and servicing of American cars, especially Ford brands. However, over the weekend, they proudly shared a very unusual project on their social media.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T04:35:57Z"
+    },
     {
       "id": "b6cfc30a6ba89fe5e3e4927b1295033420473af1",
       "fingerprint": "52210cb78e5e55f756f0339afea1487d48a06f63",
@@ -698,79 +763,6 @@
             "points": 6
           }
         ],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T08:57:47Z"
-    },
-    {
-      "id": "ca7c9d788c6b23faee0ecef9942d63b7d32839a3",
-      "fingerprint": "93c96748c70698cc2e78a3b8b9f7fda185ade94d",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-kdo-pozada-o-podporu-v-lednu-muze-ziskat-tisice-navic-urad-prace-ceka-napor-40614604",
-      "published_utc": "2026-12-19T04:30:00Z",
-      "collected_at_utc": "2026-12-19T08:57:41Z",
-      "title_raw": "Kdo požádá o podporu v lednu, může získat tisíce navíc. Úřad práce čeká nápor",
-      "lead_raw": "Lidé, kteří v lednu požádají o podporu v nezaměstnanosti, mohou díky odkladu chystaných změn získat tisíce korun navíc. Úřad práce proto v lednu čeká víc žádostí než obvykle. Naopak zaměstnanci veřejného sektoru si na nové platové tabulky počkají nejméně o měsíc déle, než se počítalo. Některým z nich podle odborů nemusí plat vzrůst ani potom.",
-      "title_en": "Those who apply for benefits in January can receive thousands more. The labor office faces a surge",
-      "lead_en": "People who apply for unemployment benefits in January can receive thousands of crowns more thanks to the postponement of the planned changes. Therefore, the labor office expects more applications than usual in January. On the other hand, public sector employees will have to wait at least a month longer for the new pay scales than expected. According to the unions, some of them may not see a salary increase even afterward.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "unemployment",
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "unemployment",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
         "local_events": []
       },
       "topics": [

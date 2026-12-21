@@ -1,9 +1,196 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-20T21:14:45Z",
+  "updated_at_utc": "2026-12-21T04:35:57Z",
   "count": 38,
   "articles": [
+    {
+      "id": "de2e5626f227aedd858dbba65888de2912b60cc6",
+      "fingerprint": "d0fce861045e2c8189ffa6a99442ede8612b4248",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-prekazkou-miru-jsou-ukrajinsti-politici-40614842",
+      "published_utc": "2026-12-21T04:30:00Z",
+      "collected_at_utc": "2026-12-21T04:35:53Z",
+      "title_raw": "Fico: Překážkou míru jsou ukrajinští politici",
+      "lead_raw": "Slovenský premiér Robert Fico (Směr) v obvinil ukrajinské vedení, že brání míru a slepě poslouchá velké evropské zastánce války, především Německo. Válku přitom začalo Rusko, které v roce 2022 zaútočilo na Ukrajinu a zatím odmítá mírová jednání.",
+      "title_en": "Fico: Ukrainian politicians are an obstacle to peace",
+      "lead_en": "Slovak Prime Minister Robert Fico (Smer) accused the Ukrainian leadership of defending peace and blindly obeying major European supporters of the war, especially Germany. The war was started by Russia, which attacked Ukraine in 2022 and has so far refused peace talks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "peace_negotiations",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "peace_negotiations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T04:35:57Z"
+    },
+    {
+      "id": "7b37ab079158b69e35c528e72f78d3623bb4f14d",
+      "fingerprint": "b7ab209384cb47d8eb171af19e8a1fe9eea2ff74",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/spojene-staty-udelaji-vse-aby-urychlily-zmeny-na-kube-rika-marco-rubio-380639",
+      "published_utc": "2026-12-21T04:17:54Z",
+      "collected_at_utc": "2026-12-21T04:35:52Z",
+      "title_raw": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Marco Rubio",
+      "lead_raw": "Spojené státy udělají podle ministra zahraničí Marca Rubia všechno proto, aby urychlily změny na Kubě. Rubio označil ostrovní zemi za kolabující stát. Plánování americké vojenské invaze na Kubu probíhá podle tří obeznámených zdrojů stanice CNN na nejvyšší armádní úrovni. Deník The Atlantic v uplynulém týdnu uvedl, že plány vojenské akce na obměnu kubánského vedení jsou připraveny a že se jen čeká na schválení od prezidenta Trumpa.",
+      "title_en": "The United States will do everything to accelerate changes in Cuba, says Marco Rubio",
+      "lead_en": "According to Foreign Minister Marco Rubio, the United States will do everything to accelerate changes in Cuba. Rubio called the island nation a collapsing state. According to three sources familiar to CNN, the planning of the American military invasion is underway at the highest military level. The Atlantic reported last week that plans for military action to replace Cuba's leadership are ready and that they are just waiting for approval from President Trump.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-21T04:35:57Z"
+    },
     {
       "id": "defa7aa56353ac9a58fd21544bb0c58c1367dd5d",
       "fingerprint": "691d113c7c46d8eab7cf20ddcb6512461d6812b7",
@@ -2777,136 +2964,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-19T08:57:47Z"
-    },
-    {
-      "id": "c31901a3030fe8541e2567161837f08f27ca5b24",
-      "fingerprint": "a99aac9ecd730cc7a08e8e14ca2ec2c6370f8403",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-svedsko-je-prvni-unijni-zemi-kde-kouri-mene-nez-pet-procent-obyvatel-40614702",
-      "published_utc": "2026-12-18T21:34:25Z",
-      "collected_at_utc": "2026-12-19T00:10:03Z",
-      "title_raw": "Švédsko je první unijní zemí, kde kouří méně než pět procent obyvatel",
-      "lead_raw": "Švédsko se stalo prvním členským státem Evropské unie, v němž podíl každodenních kuřáků klesl pod pět procent. S čtrnáctiletým předstihem tak dosáhlo unijního cíle stanoveného pro rok 2040, informoval web Eunews. Podle údajů švédského Úřadu pro veřejné zdraví kouří denně 4,6 procenta tamní populace.",
-      "title_en": "Sweden is the first EU country where less than five percent of the population smokes",
-      "lead_en": "Sweden became the first European Union member state where the share of daily smokers fell below five percent. Fourteen years in advance it thus achieved the EU target set for 2040, reported the website Eunews. According to data from the Swedish Public Health Authority, 4.6 percent of the local population smokes daily.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T00:10:07Z"
-    },
-    {
-      "id": "227aaa839df413358ac066e8c9d91da4fb6de0cc",
-      "fingerprint": "fa65253fd94eb9eb0f49a37373a1604bffdc1c4d",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-krym-a-dalsi-ruskem-okupovana-ukrajinska-uzemi-jsou-bez-proudu-40614718",
-      "published_utc": "2026-12-18T21:28:34Z",
-      "collected_at_utc": "2026-12-19T00:10:03Z",
-      "title_raw": "Krym a další Ruskem okupovaná ukrajinská území jsou bez proudu",
-      "lead_raw": "Anektovaný Krym a Ruskem okupované části Chersonské a Záporožské oblasti čelí výpadku elektrické energie, napsala agentura Reuters s odvoláním na tamní Moskvou dosazené úřady. Důvodem je incident, který se odehrál mimo tyto regiony.",
-      "title_en": "Crimea and other Russian-occupied Ukrainian territories are without electricity",
-      "lead_en": "The annexed Crimea and the Russian-occupied parts of the Kherson and Zaporizhzhia regions are facing power outages, Reuters reported, citing Moscow-appointed authorities there. The reason is an incident that occurred outside these regions.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T00:10:07Z"
     }
   ],
   "topic": "foreign_affairs"
