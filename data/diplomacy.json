@@ -1,9 +1,416 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-22T13:40:28Z",
-  "count": 34,
+  "updated_at_utc": "2026-12-22T20:43:40Z",
+  "count": 33,
   "articles": [
+    {
+      "id": "067d9b06621e9a25a60f8b68b033b8d40f80e0cb",
+      "fingerprint": "9c7ceb5ecd881baaf3db74139f5b8a4513075e7c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/lipavsky-rozhovor-konec-v-politice-vstup-do-ods-metro-fotka.A261222_165700_domaci_mul",
+      "published_utc": "2026-12-22T17:11:00Z",
+      "collected_at_utc": "2026-12-22T20:43:38Z",
+      "title_raw": "Už bych sám před sebou neobstál. Lipavský vysvětluje, proč opouští politiku",
+      "lead_raw": "Bývalý ministr zahraničí Jan Lipavský nejprve oznámil vstup do ODS, aby hned nato doplnil, že odchází z vrcholné politiky. „Nikdy neříkej nikdy,“ reaguje pro iDNES.cz na otázku, zda by se vrátil, kdyby o to předseda strany Martin Kupka stál. Dále v rozhovoru prozrazuje, jakou knížku píše, a vrací se i ke svému virálnímu příspěvku z jízdy metrem.",
+      "title_en": "I wouldn't stand alone anymore. Lipavský explains why he is leaving politics",
+      "lead_en": "Former Foreign Minister Jan Lipavský first announced his entry into ODS, only to immediately add that he is leaving top politics. \"Never say never,\" he responds to iDNES.cz when asked if he would return if the party chairman Martin Kupka wanted it. He further reveals in the interview what kind of book he is writing and returns to his viral post from a metro ride.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "foreign_ministers"
+        ],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "foreign_ministers",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T20:43:40Z"
+    },
+    {
+      "id": "b8e432ce5fb3b1bffaae782cc087d370d7c653ef",
+      "fingerprint": "06f87628a214e949bd9272c2a34c592002c0985a",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zelenskyj-si-telefonoval-s-trumpem-zaznely-dobre-myslenky-uvedl-323635",
+      "published_utc": "2026-12-22T16:45:30Z",
+      "collected_at_utc": "2026-12-22T20:43:36Z",
+      "title_raw": "Zelenskyj si telefonoval s Trumpem. Zazněly dobré myšlenky, uvedl",
+      "lead_raw": "Volodymyr Zelenskyj a Donald Trump telefonicky probrali sváteční příměří, chystanou výměnu 700 zajatců, dodávky amerických střel i další diplomatické návrhy. Hovor přichází po období vzájemného napětí a kritiky.",
+      "title_en": "Zelensky spoke on the phone with Trump. Good ideas were expressed, he said",
+      "lead_en": "Volodymyr Zelensky and Donald Trump discussed the holiday ceasefire, the planned exchange of 700 prisoners, deliveries of American missiles, and other diplomatic proposals by phone. The call comes after a period of mutual tension and criticism.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T20:43:40Z"
+    },
+    {
+      "id": "f9e0efd6e14ed37661f5f5ae7637add69703c54f",
+      "fingerprint": "9bf5032bbb4ebff981c487c90502ef5382bf51bb",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-zelenskyj-primeri-vymena-zajatcu-diplomacie.A261222_162410_zahranicni_aya",
+      "published_utc": "2026-12-22T16:19:00Z",
+      "collected_at_utc": "2026-12-22T20:43:38Z",
+      "title_raw": "Zelenskyj mluvil s Trumpem. Probírali příměří, zajatce i střely pro Ukrajinu",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v úterý oznámil, že telefonicky hovořil se svým americkým protějškem Donaldem Trumpem. Tématem bylo nastávající vánoční a novoroční příměří, které s Ruskem pomohl dojednat právě šéf Bílého domu, dále výměna válečných zajatců, dodávky střel pro protivzdušnou obranu i blíže neupřesněné diplomatické návrhy.",
+      "title_en": "Zelensky spoke with Trump. They discussed the ceasefire, prisoners, and missiles for Ukraine",
+      "lead_en": "Ukrainian President Volodymyr Zelensky announced on Tuesday that he had spoken by phone with his American counterpart Donald Trump. The topics included the upcoming Christmas and New Year truces, which the White House chief helped negotiate with Russia, as well as the exchange of prisoners of war, deliveries of missiles for air defense, and unspecified diplomatic proposals.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "air_defense"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T20:43:40Z"
+    },
+    {
+      "id": "b98ae558099fbbaf8b6f9cd9ebc42fd2d097a8cd",
+      "fingerprint": "f9f5254d3d5d439463c7f5756909243b334661e1",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-si-volal-s-trumpem-40615236",
+      "published_utc": "2026-12-22T15:42:20Z",
+      "collected_at_utc": "2026-12-22T20:43:35Z",
+      "title_raw": "Zelenskyj si volal s Trumpem",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v úterý telefonicky hovořil se svým americkým protějškem Donaldem Trumpem. Zelenskyj to oznámil na síti X s tím, že spolu mluvili mimo jiné o mírových jednáních nebo o připravované výměně válečných zajatců mezi Ruskem a Ukrajinou.",
+      "title_en": "Zelensky spoke with Trump",
+      "lead_en": "Ukrainian President Volodymyr Zelensky spoke by phone on Tuesday with his American counterpart Donald Trump. Zelensky announced this on the X network, saying they discussed, among other things, peace talks and the planned prisoner of war exchange between Russia and Ukraine.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 8,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "peace_negotiations",
+          "negotiations"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "peace_negotiations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "negotiations",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T20:43:40Z"
+    },
+    {
+      "id": "820bca0d15aced1aa8b32acd389a88626888884a",
+      "fingerprint": "a57c7f33c58df1a4eb7a2c752f684c846795df50",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zaluznyj-mi-o-svem-prani-odstoupit-nerekl-rekl-zelenskyj-323622",
+      "published_utc": "2026-12-22T14:15:35Z",
+      "collected_at_utc": "2026-12-22T20:43:36Z",
+      "title_raw": "Zalužnyj mi o svém přání odstoupit neřekl, řekl Zelenskyj",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj se o odstoupení Valerije Zalužného z postu velvyslance v Londýně dozvěděl od ministerstva zahraničí. Podle prezidenta je takový postup vzácný.",
+      "title_en": "Zaluzhny did not tell me about his desire to resign, Zelensky said",
+      "lead_en": "Ukrainian President Volodymyr Zelensky learned about Valeriy Zaluzhny's resignation from the post of ambassador to London from the Ministry of Foreign Affairs. According to the president, such a procedure is rare.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T20:43:40Z"
+    },
     {
       "id": "7b0279a2f91dd7354f6a075e35f72efffa3a1309",
       "fingerprint": "a7f29d0965980982887066bff1fa7fb385da5264",
@@ -2374,475 +2781,6 @@
       "primary_topic": "diplomacy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-21T14:32:54Z"
-    },
-    {
-      "id": "8475953e97d40576534101348ed443f688405e9e",
-      "fingerprint": "1e40f6317018f072017c440d07712275bcac9329",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/o-kompetencni-zalobe-prezidenta-ustavni-soud-mohl-rozhodnout-v-lednu-rekl-baxa_2612202035_bod",
-      "published_utc": "2026-12-20T19:35:00Z",
-      "collected_at_utc": "2026-12-20T21:14:37Z",
-      "title_raw": "O kompetenční žalobě prezidenta by Ústavní soud mohl rozhodnout v lednu, řekl Baxa",
-      "lead_raw": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr Pavel. České televizi (ČT) to řekl předseda ÚS Josef Baxa. Prezident žalobu podal proto, že ho vláda nezařadila do delegace na červencový summit Severoatlantické aliance (NATO) v Ankaře.",
-      "title_en": "The Constitutional Court could decide on the president's jurisdictional complaint in January, Baxa said",
-      "lead_en": "The Constitutional Court (CC) could decide in January on the competence lawsuit filed in June by President Petr Pavel due to a dispute with the government over the state's external representation. This was stated to Czech Television (ČT) by the chairman of the CC, Josef Baxa. The president filed the lawsuit because the government did not include him in the delegation to the July NATO summit in Ankara.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 16,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "international_summits"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "leadership",
-          "constitutional_affairs"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "international_summits",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          },
-          {
-            "concept": "constitutional_affairs",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T21:14:45Z"
-    },
-    {
-      "id": "d9e060db188e73c24c57aba4a414232dc488c4dc",
-      "fingerprint": "a3be290fd18ec235c7980cbeee7c734966ff4719",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/i-petr-pavel-se-da-porazit-cyril-svoboda-o-mozne-kandidature-na-hrad-i-o-rusku.A261220_191449_domaci_bury",
-      "published_utc": "2026-12-20T19:07:00Z",
-      "collected_at_utc": "2026-12-20T21:14:43Z",
-      "title_raw": "I Petr Pavel se dá porazit. Cyril Svoboda o možné kandidatuře na Hrad i o Rusku",
-      "lead_raw": "Na žádost ministra zahraničí Macinky přednesl v Ženevě projev o migraci. Když ho za to chtěl šéf lidovců vyloučit ze strany, rezignoval Cyril Svoboda sám. „Křesťanským demokratem v hloubi duše stále jsem. Ale nechtěl jsem znovu zažít trapné chvilky, že něco řeknete a pak se hlasuje o vašem vyloučení,“ říká bývalý ministr vnitra i zahraničí.",
-      "title_en": "Even Petr Pavel can be beaten. Cyril Svoboda on a possible candidacy for the Castle and on Russia",
-      "lead_en": "At the request of Foreign Minister Macinka, he gave a speech on migration in Geneva. When the leader of the Christian Democrats wanted to expel him from the party for this, Cyril Svoboda resigned himself. \"Deep down, I am still a Christian Democrat. But I didn't want to go through awkward moments again when you say something and then vote on your expulsion,\" says the former Minister of the Interior and Foreign Affairs.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T21:14:45Z"
-    },
-    {
-      "id": "512d4f3e38dad6feb6c4ab9c892c5362a5bf203c",
-      "fingerprint": "a4ea03ce6112464554bb855db68afd33f1eadfb4",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/ambassador-ukraine-has-signed-deal-four-czech-skyfox-aircraft-8905756",
-      "published_utc": "2026-12-20T16:22:00Z",
-      "collected_at_utc": "2026-12-20T16:59:08Z",
-      "title_raw": "Ambassador: Ukraine has signed deal for four Czech Skyfox aircraft",
-      "lead_raw": "Ambassador: Ukraine has signed deal for four Czech Skyfox aircraft",
-      "title_en": "Ambassador: Ukraine has signed deal for four Czech Skyfox aircraft",
-      "lead_en": "Ambassador: Ukraine has signed deal for four Czech Skyfox aircraft",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "1928439900dc9bfeeaad3be9ce79b6cd673cc76c",
-      "fingerprint": "84d1406935742dad22ef0a4bf9cecd9c557af51a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/kultura-knihy-foto-moda-britske-kralovske-rodiny-jako-jemna-sila-a-diplomacie-beze-slov-40611181",
-      "published_utc": "2026-12-20T16:06:00Z",
-      "collected_at_utc": "2026-12-20T16:59:04Z",
-      "title_raw": "FOTO: Móda britské královské rodiny jako jemná síla a diplomacie beze slov",
-      "lead_raw": "Víc než jen vyjádření osobního vkusu a estetická záležitost znamená móda v prostředí britské královské rodiny. Funguje jako nástroj takzvané soft power, tedy jemné síly. Justine Picardieová, bývalá šéfredaktorka módního časopisu Harper’s Bazaar UK, se tématu věnuje v knize Královský styl: Móda ve službách koruny, která nedávno vyšla v českém překladu.",
-      "title_en": "PHOTO: British royal family fashion as subtle strength and wordless diplomacy",
-      "lead_en": "Fashion means more than just an expression of personal taste and an aesthetic matter in the environment of the British royal family. It functions as a tool of so-called soft power. Justine Picardie, former editor-in-chief of the fashion magazine Harper's Bazaar UK, addresses the topic in the book Royal Style: Fashion in the Service of the Crown, which was recently published in Czech translation.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T16:59:09Z"
-    },
-    {
-      "id": "d25ab7960bb158af2e97f097994220f07886cc06",
-      "fingerprint": "d2deccbf107b40389253511534b189d1c5bc31bb",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-zelensky-nemuze-sehnat-velvyslance-do-usa-nikdo-tam-nechce-40614816",
-      "published_utc": "2026-12-20T14:42:36Z",
-      "collected_at_utc": "2026-12-20T16:59:04Z",
-      "title_raw": "Nikdo tam nechce. Zelenskyj nemůže sehnat velvyslance do USA",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj se zatím nedokázal dohodnout s žádným z kandidátů, kteří by připadali v úvahu na post ukrajinského velvyslance ve Spojených státech. Podle listu Financial Times tam žádný z nich nechce. Ukrajina tak v jedné ze svých nejdůležitějších partnerských zemí zůstává bez ambasadora.",
-      "title_en": "No one wants to go there. Zelensky cannot find an ambassador to the USA",
-      "lead_en": "Ukrainian President Volodymyr Zelenskyy has so far been unable to reach an agreement with any candidates who would be considered for the post of Ukrainian ambassador to the United States. According to the Financial Times, none of them want to be there. Ukraine thus remains without an ambassador in one of its most important partner countries.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T16:59:09Z"
-    },
-    {
-      "id": "dde60e64bc80a85302d2871fb6e721ac80ad6fa2",
-      "fingerprint": "c4bfb427f50090b30d76e0bd687a00ded4c8b26a",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-na-demonstraci-hizballahu-v-bejrutu-se-seslo-pres-150-000-podporovatelu-hnuti-323441",
-      "published_utc": "2026-12-20T14:10:23Z",
-      "collected_at_utc": "2026-12-20T16:59:05Z",
-      "title_raw": "Na demonstraci Hizballáhu v Bejrútu se sešlo přes 150 000 podporovatelů hnutí",
-      "lead_raw": "Přes 150 tisíc příznivců Hizballáhu se v centru Bejrútu sešlo na protest proti vládě. Vůdce hnutí Naím Kásim v projevu obvinil amerického velvyslance ze vměšování do vnitřních záležitostí a vyzval k jeho vyhoštění.",
-      "title_en": "Over 150,000 supporters of the movement gathered at the Hezbollah demonstration in Beirut",
-      "lead_en": "Over 150,000 Hezbollah supporters gathered in central Beirut to protest against the government. The movement's leader, Naim Qasim, accused the American ambassador of interfering in internal affairs in his speech and called for his expulsion.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T16:59:09Z"
     }
   ],
   "topic": "diplomacy"
