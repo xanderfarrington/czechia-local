@@ -1,9 +1,695 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-22T05:55:21Z",
-  "count": 24,
+  "updated_at_utc": "2026-12-22T13:40:28Z",
+  "count": 32,
   "articles": [
+    {
+      "id": "98d9b7a25ec03a2e3376a29c38b0be6c3b4588bd",
+      "fingerprint": "669e3fddfe0fb995fb13767f30b572880f1e19e2",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-pohonne-hmoty-ve-stredu-opet-vzrostou-benzin-bude-pres-39-kc/2918439",
+      "published_utc": "2026-12-22T13:15:00Z",
+      "collected_at_utc": "2026-12-22T13:40:21Z",
+      "title_raw": "Cenové stropy na pohonné hmoty ve středu opět vzrostou, benzin bude přes 39 Kč",
+      "lead_raw": "Praha - Cenové stropy na pohonné hmoty ve středu opět vzrostou. Nejvyšší přípustná cena nafty se oproti dnešku zvýší o 16 haléřů na 40,76 koruny za litr. Benzin pak zdraží o 12 haléřů na 39,09 koruny...",
+      "title_en": "Fuel price caps will rise again on Wednesday, gasoline will exceed 39 CZK",
+      "lead_en": "Prague - Fuel price caps will rise again on Wednesday. The highest permissible price of diesel will increase by 16 haléřů compared to today to 40.76 crowns per liter. Gasoline will then increase by 12 haléřů to 39.09 crowns...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 3,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "0aa5472aadd3e6e28983f98a3a0956ff17827d5d",
+      "fingerprint": "58052129955b156d99f72e8b054a1bea04728f5a",
+      "source": "iROZHLAS - Economy",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/ekonomika/rychleji-nez-jsme-predpokladali-evropska-komise-schvalila-ceske-financovani_2612221233_kvr",
+      "published_utc": "2026-12-22T11:33:00Z",
+      "collected_at_utc": "2026-12-22T13:40:19Z",
+      "title_raw": "‚Rychleji, než jsme předpokládali.‘ Evropská komise schválila české financování nových bloků Dukovan",
+      "lead_raw": "Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II, v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny. Česko tím splnilo jednu z klíčových podmínek, notifikace od Komise byla totiž nezbytná pro financování projektu. V úterý o tom informovalo ministerstvo průmyslu a obchodu.",
+      "title_en": "'Faster than we expected.' The European Commission approved Czech funding for new Dukovany units",
+      "lead_en": "The European Commission has approved Czech financing for the construction of two new nuclear units in Dukovany. This will allow the state to provide the company Elektrárna Dukovany II, in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant. By doing so, the Czech Republic fulfilled one of the key conditions, as notification from the Commission was necessary for financing the project. The Ministry of Industry and Trade announced this on Tuesday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants",
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "490d2dac5792af0f6717e3f8249f9e52d29e6fc9",
+      "fingerprint": "5bf25d81dd064cfff8b13db134eaecc8ae667b09",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/domaci/brusel-schvalil-financovani-dukovan-cesko-tak-splnilo-jednu-z-klicovych-podminek.A261222_120823_ekonomika_hyk",
+      "published_utc": "2026-12-22T11:28:00Z",
+      "collected_at_utc": "2026-12-22T13:40:25Z",
+      "title_raw": "Brusel schválil financování nových bloků v Dukovanech, stát firmě půjčí",
+      "lead_raw": "Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny, potvrdilo ministerstvo průmyslu a obchodu.",
+      "title_en": "Brussels approved financing of new units in Dukovany, state will lend to the company",
+      "lead_en": "The European Commission has approved Czech financing for the construction of two new nuclear units in Dukovany. This will allow the state to provide the company Elektrárna Dukovany II (EDU II), in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant, confirmed the Ministry of Industry and Trade.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants",
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "820791ee5401363bf563eb0e69ad27d2572a8bd2",
+      "fingerprint": "64a8232867ed6b7bffa7635c13ea73a58ce27e54",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/european-commission-approves-czech-state-funding-new-dukovany-nuclear-units-8905947",
+      "published_utc": "2026-12-22T11:09:00Z",
+      "collected_at_utc": "2026-12-22T13:40:25Z",
+      "title_raw": "European Commission approves Czech state funding for new Dukovany nuclear units",
+      "lead_raw": "European Commission approves Czech state funding for new Dukovany nuclear units",
+      "title_en": "European Commission approves Czech state funding for new Dukovany nuclear units",
+      "lead_en": "European Commission approves Czech state funding for new Dukovany nuclear units",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    },
+    {
+      "id": "b9de12b2c95c24ac4e9ef7cdbe42d97a1a9c266a",
+      "fingerprint": "fb71fca5f00c8394e45576db223e89835c74be18",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ek-schvalila-ceske-financovani-vystavby-jadernych-bloku-v-dukovanech-380682",
+      "published_utc": "2026-12-22T10:58:45Z",
+      "collected_at_utc": "2026-12-22T13:40:22Z",
+      "title_raw": "EK schválila české financování výstavby jaderných bloků v Dukovanech",
+      "lead_raw": "Evropská komise (EK) schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny. Česko tím splnilo jednu z klíčových podmínek, notifikace od EK byla totiž nezbytná pro financování projektu. V úterý o tom informovalo ministerstvo průmyslu a obchodu (MPO).",
+      "title_en": "The European Commission approved Czech financing for the construction of nuclear units in Dukovany",
+      "lead_en": "The European Commission (EC) has approved Czech financing for the construction of two new nuclear units in Dukovany. This will allow the state to provide the company Elektrárna Dukovany II (EDU II), in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant. With this, the Czech Republic fulfilled one of the key conditions, as notification from the EC was necessary for financing the project. The Ministry of Industry and Trade (MPO) announced this on Tuesday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants",
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "87b222850912ae1b2e678fc4d61bab6bb374e880",
+      "fingerprint": "5dd8a085e961ab3719ca2a3b8f345407dd23ea89",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-evropska-komise-schvalila-financovani-dukovan-40615148",
+      "published_utc": "2026-12-22T10:52:03Z",
+      "collected_at_utc": "2026-12-22T13:40:23Z",
+      "title_raw": "Klíčová podmínka splněna. Evropská komise schválila financování dostavby Dukovan",
+      "lead_raw": "Cesta k dostavbě Dukovan se otevřela. Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny. Česko tím splnilo jednu z klíčových podmínek, notifikace od Komise byla totiž nezbytná pro financování projektu. Informovalo o tom ministerstvo průmyslu a obchodu.",
+      "title_en": "Key condition met. The European Commission approved financing for the completion of Dukovany",
+      "lead_en": "The path to completing Dukovany has opened up. The European Commission approved Czech financing for the construction of two new nuclear units in Dukovany. This allows the state to provide the company Elektrárna Dukovany II (EDU II), in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant. The Czech Republic thus fulfilled one of the key conditions, as notification from the Commission was necessary for financing the project. This was reported by the Ministry of Industry and Trade.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants",
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "b8d0e39f91a73f215b38f6594f53d829f241473e",
+      "fingerprint": "1a77510968a342497d762555612054876089a4c7",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ek-schvalila-ceske-financovani-vystavby-jadernych-bloku-v-dukovanech/2918811",
+      "published_utc": "2026-12-22T10:51:00Z",
+      "collected_at_utc": "2026-12-22T13:40:21Z",
+      "title_raw": "EK schválila české financování výstavby jaderných bloků v Dukovanech",
+      "lead_raw": "Praha - Evropská komise (EK) schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní...",
+      "title_en": "The European Commission approved Czech financing for the construction of nuclear units in Dukovany",
+      "lead_en": "Prague - The European Commission (EC) has approved Czech financing for the construction of two new nuclear units in Dukovany. The state will thus be able to provide funding for the project to the company Elektrárna Dukovany II (EDU II), in which it holds a majority...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 15,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants",
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "2ebaefa2c9c52d548f8c4cdf9a309d42faa8adbf",
+      "fingerprint": "6c5dd7e56f71b49dfa6b57a0def397164e4e18c9",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-evropska-komise-schvalila-statni-podporu-na-nove-bloky-dukovan-323597",
+      "published_utc": "2026-12-22T10:48:50Z",
+      "collected_at_utc": "2026-12-22T13:40:24Z",
+      "title_raw": "Česká podpora pro Dukovany je v pořádku. Evropská komise ji schválila",
+      "lead_raw": "Brusel schválil český podpůrný balíček na výstavbu a provoz dvou nových jaderných bloků v Dukovanech v souladu s pravidly EU pro státní podporu.",
+      "title_en": "Czech support for Dukovany is fine. The European Commission approved it",
+      "lead_en": "Brussels approved the Czech support package for the construction and operation of two new nuclear units in Dukovany in accordance with EU state aid rules.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "czech_nuclear_plants"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "czech_nuclear_plants",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
     {
       "id": "09af4189528deabc59d327de7b955d15af76b2a6",
       "fingerprint": "4f76c1dc178ed5ab5b443a9ceccca59dce328eb5",

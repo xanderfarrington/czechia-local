@@ -1,9 +1,985 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-22T05:55:21Z",
-  "count": 26,
+  "updated_at_utc": "2026-12-22T13:40:28Z",
+  "count": 33,
   "articles": [
+    {
+      "id": "b896b381790308d8d3611e65c1cac106b9a646a4",
+      "fingerprint": "59c5a722b2285e93d3051514ac703534bb3e1a32",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/ve-veku-74-let-zemrel-nekdejsi-ministr-obrany-a-byvaly-soudce-ustavniho-soudu-a-nejvyssiho-spravniho.A261222_123232_domaci_aoc",
+      "published_utc": "2026-12-22T13:15:00Z",
+      "collected_at_utc": "2026-12-22T13:40:25Z",
+      "title_raw": "Zemřel bývalý ministr obrany a ústavní soudce Miloslav Výborný",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na síti X to dnes oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "title_en": "Former Minister of Defense and Constitutional Court Judge Miloslav Výborný has died",
+      "lead_en": "At the age of 74, Christian Democratic politician, former Minister of Defense, and former judge of the Constitutional Court and the Supreme Administrative Court Miloslav Výborný died. His son and current KDU-ČSL MP Marek Výborný announced this today on the X network.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership",
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "32596f82dad4ea1bfe77468db2f86b9ba0f4b7b9",
+      "fingerprint": "33abf89e1e8b022731d33b045588acfb0aa327e1",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-v-thajsku-obvinili-muze-podezreleho-z-naboru-rekrutu-do-valky-na-strane-ruska-323613",
+      "published_utc": "2026-12-22T13:03:08Z",
+      "collected_at_utc": "2026-12-22T13:40:24Z",
+      "title_raw": "V Thajsku obvinili muže podezřelého z náboru rekrutů do války na straně Ruska",
+      "lead_raw": "Muže známého pod jménem Nitchipchong zatkla policie kvůli obvinění z nelegálního náboru vojáků do ruské armády. Muž byl propuštěn na kauci. Na straně Ruska se podle informací thajských úřadů mělo v bojích zapojit asi 35 rekrutů.",
+      "title_en": "In Thailand, a man suspected of recruiting recruits for the war on Russia's side was charged",
+      "lead_en": "A man known as Nitchipchong was arrested by the police on charges of illegally recruiting soldiers into the Russian army. The man was released on bail. According to Thai authorities, about 35 recruits were involved in the fighting on the Russian side.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "af91ff3d377a197835935b5e1178d0f985e75128",
+      "fingerprint": "28c8878d9176869adde932ca6a9428ad16585297",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zemrel-exministr-obrany-a-byvaly-ustavni-soudce-vyborny-podilel-se-na-referendu_2612221355_kvr",
+      "published_utc": "2026-12-22T12:55:00Z",
+      "collected_at_utc": "2026-12-22T13:40:19Z",
+      "title_raw": "Zemřel exministr obrany a bývalý ústavní soudce Výborný. Podílel se na referendu o vstupu Česka do EU",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na sociální síti X to v úterý oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "title_en": "Former Minister of Defense and former constitutional judge Výborný has died. He participated in the referendum on the Czech Republic's accession to the EU",
+      "lead_en": "At the age of 74, Christian Democrat politician, former Minister of Defense, and former judge of the Constitutional Court and the Supreme Administrative Court, Miloslav Výborný, passed away. His son and current KDU-ČSL MP Marek Výborný announced this on the social network X on Tuesday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 17,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership",
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "2cf7d9c95b61596938c7f8da0334560c4a47292a",
+      "fingerprint": "2c87a1a65cce0099a21577b1d903e1424b066d92",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zemrel-byvaly-soudce-a-exministr-obrany-miloslav-vyborny-380688",
+      "published_utc": "2026-12-22T12:50:15Z",
+      "collected_at_utc": "2026-12-22T13:40:22Z",
+      "title_raw": "Zemřel bývalý soudce a exministr obrany Miloslav Výborný",
+      "lead_raw": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na síti X to v úterý oznámil jeho syn a nynější poslanec KDU-ČSL Marek Výborný.",
+      "title_en": "Former judge and former Minister of Defense Miloslav Výborný has died",
+      "lead_en": "At the age of 74, Christian Democrat politician, former Minister of Defense and former judge of the Constitutional Court and the Supreme Administrative Court, Miloslav Výborný, passed away. This was announced on Tuesday on the X network by his son and current KDU-ČSL MP Marek Výborný.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "leadership",
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "8af580c494f4a1d52df8feb36afc7e311dc2e9b2",
+      "fingerprint": "15ac4896abb95a981182a8a64156da1e864703a7",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/thajsko-ruska-armada-valka-na-ukrajine-nelegalni-nabor-sihasak-pchuangketkeov.A261222_133350_zahranicni_aya",
+      "published_utc": "2026-12-22T12:49:00Z",
+      "collected_at_utc": "2026-12-22T13:40:25Z",
+      "title_raw": "V Thajsku zatkli muže, který verboval pro ruskou armádu",
+      "lead_raw": "Thajská justice obvinila muže podezřelého z náboru žoldnéřů pro ruskou armádu na Ukrajině. S odvoláním na policii o tom v úterý informovala agentura AFP. K obvinění došlo poté, co úřady potvrdily smrt jednoho z rekrutů. Rodiny dalších dvou mužů navíc už několik měsíců nemají o svých blízkých žádné zprávy.",
+      "title_en": "A man who recruited for the Russian army was arrested in Thailand",
+      "lead_en": "Thai justice has charged a man suspected of recruiting mercenaries for the Russian army in Ukraine. AFP reported this on Tuesday, citing the police. The charges came after authorities confirmed the death of one of the recruits. The families of the other two men have also had no news of their loved ones for several months.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "20ff023be2c452fae2bd4970531c2f85f4750889",
+      "fingerprint": "fd116c5364a46f342a3e767a9e9d9a5992d9bb8a",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/zemrel-lidovecky-politik-byvaly-soudce-a-exministr-obrany-miloslav-vyborny/2918856",
+      "published_utc": "2026-12-22T12:10:00Z",
+      "collected_at_utc": "2026-12-22T13:40:20Z",
+      "title_raw": "Zemřel lidovecký politik, bývalý soudce a exministr obrany Miloslav Výborný",
+      "lead_raw": "Praha - Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na síti X to dnes oznámil jeho syn a nynější poslanec...",
+      "title_en": "Christian Democrat politician, former judge and ex-Minister of Defense Miloslav Výborný has died",
+      "lead_en": "Prague - At the age of 74, Christian Democratic politician, former Minister of Defense, and former judge of the Constitutional Court and the Supreme Administrative Court, Miloslav Výborný, has died. His son and current MP announced this today on the X network...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership",
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "473d8647ba6e23a516c959969d9a048ce803c984",
+      "fingerprint": "a253f4cc402f6ca4a8a07032c70eb9783d7a63de",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zemrel-byvaly-ministr-obrany-a-soudce-miloslav-vyborny-323605",
+      "published_utc": "2026-12-22T11:51:00Z",
+      "collected_at_utc": "2026-12-22T13:40:24Z",
+      "title_raw": "Zemřel bývalý lidovecký politik a soudce Miloslav Výborný",
+      "lead_raw": "Ve věku 74 let zemřel někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný, oznámil v úterý jeho syn.",
+      "title_en": "Former Christian Democrat politician and judge Miloslav Výborný has died",
+      "lead_en": "At the age of 74, former Minister of Defense and former judge of the Constitutional Court and the Supreme Administrative Court, Miloslav Výborný, has died, his son announced on Tuesday.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 8,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "leadership",
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          },
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "c55e4092fb578b67f5d969ba488ff770fdfa1696",
+      "fingerprint": "78f99a2a00ea4fcdcc665bd48eb5f2c507bfa87f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/obeti-vybuchu-v-srbske-tovarne-je-uz-dvacet-380684",
+      "published_utc": "2026-12-22T11:10:39Z",
+      "collected_at_utc": "2026-12-22T13:40:22Z",
+      "title_raw": "Obětí výbuchu v srbské továrně je už dvacet",
+      "lead_raw": "Počet obětí exploze v továrně na výbušniny v srbském Bariči podle srbských úřadů vzrostl na dvacet. Rusko pak podle mluvčího Kremlu Dmitrije Peskova odmítá obvinění, že se na incidentu podílelo. K závěru, že za tím stojí ruská vojenská rozvědka GRU, totiž podle listu The New York Times (NYT) došli američtí zpravodajci.",
+      "title_en": "There are already twenty victims of the explosion at the Serbian factory",
+      "lead_en": "According to Serbian authorities, the number of victims of the explosion at the explosives factory in Barič, Serbia, has risen to twenty. Russia then denies accusations of involvement in the incident, according to Kremlin spokesman Dmitry Peskov. According to The New York Times (NYT), American intelligence agencies concluded that the Russian military intelligence GRU was behind it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 4,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "70a00c8118ea1e233afae90c57ddf5f897def125",
+      "fingerprint": "1209df8a6a76c836c49c2ddb1ae9ac50fc093927",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-rusko-lakalo-cizince-do-sluzby-v-armade-pomoci-ai-moc-jich-nenaverbovalo-40615106",
+      "published_utc": "2026-12-22T11:09:01Z",
+      "collected_at_utc": "2026-12-22T13:40:23Z",
+      "title_raw": "Rusko lákalo cizince do služby v armádě pomocí AI. Moc jich nenaverbovalo",
+      "lead_raw": "Rusko podnikalo rozsáhlou operaci na sítích s cílem obludit a naverbovat cizince do služby ve své armádě. Používalo k tomu několik modelů AI, sociální sítě a další internetové služby, ale s malým úspěchem. Jejich činnost odhalily tři velké americké firmy věnující se AI.",
+      "title_en": "Russia lured foreigners into military service using AI. It did not recruit many of them",
+      "lead_en": "Russia undertook a large-scale operation on networks aimed at monstering and recruiting foreigners into service in its army. It used several AI models, social networks, and other internet services, but with little success. Their activities were uncovered by three large American AI companies.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "27509fa4a6f215c2cd520d68d59b32c4dee4cad2",
+      "fingerprint": "ddf91df54251251e7592dce82d26f269ba45e85e",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-vubec-poprve-uderila-balistickou-strelou-fp-7-na-rusky-vojensky-cil-40615144",
+      "published_utc": "2026-12-22T11:05:10Z",
+      "collected_at_utc": "2026-12-22T13:40:23Z",
+      "title_raw": "Ukrajina vůbec poprvé udeřila balistickou střelou FP-7 na ruský vojenský cíl",
+      "lead_raw": "Ukrajinská armáda v noci na úterý vůbec poprvé úspěšně zasáhla balistickou raketou FP-7 vlastní výroby ruský vojenský cíl. Na Telegramu to oznámil ukrajinský prezident Volodymyr Zelenskyj. Podle listu Ukrajinska pravda ji Ukrajinci použili v okupované části Chersonské oblasti.",
+      "title_en": "Ukraine struck a Russian military target with an FP-7 ballistic missile for the very first time",
+      "lead_en": "The Ukrainian army successfully struck a Russian military target for the very first time on Tuesday night, using an FP-7 ballistic missile of its own manufacture. This was announced on Telegram by Ukrainian President Volodymyr Zelenskyy. According to the newspaper Ukrainska Pravda, Ukrainians used it in the occupied part of the Kherson region.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 24,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity",
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "3b4e291ebd38c03f4629fcaaef46f35bea538420",
+      "fingerprint": "8b96cd5c8ed62e9c4dfbedf8a193c7153178e1c3",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-v-nemecku-zadrzeli-dvojici-podezrelou-z-pripravy-utoku-na-zbrojni-firmu-323598",
+      "published_utc": "2026-12-22T10:53:32Z",
+      "collected_at_utc": "2026-12-22T13:40:24Z",
+      "title_raw": "V Německu zadrželi dvojici podezřelou z přípravy útoku na zbrojní firmu",
+      "lead_raw": "Kvůli pokusu o žhářský útok na zbrojní firmu na jihozápadě Německa skončili ve vazbě dva muži. Policie zatím nevylučuje ani zadavatele z Ruska. Zadržení čelí obvinění ze špionáže a sabotáže.",
+      "title_en": "In Germany, a couple suspected of preparing an attack on an arms company was detained",
+      "lead_en": "Two men ended up in custody due to an attempted arson attack on a weapons company in southwestern Germany. The police have not yet ruled out the Russian instigator. The detainees face charges of espionage and sabotage.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "intelligence"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "0bc6b234109f286718fc082d3755bb5133aa7b74",
+      "fingerprint": "4187c5385e79544ed4ebb5fb7a3df9c01da16d8c",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/lidem-kteri-zasvetili-svuj-zivot-sluzbe-nasi-zemi-hejtman-olomouckeho-kraje_2612220600_vsn",
+      "published_utc": "2026-12-22T09:45:00Z",
+      "collected_at_utc": "2026-12-22T13:40:19Z",
+      "title_raw": "‚Lidem, kteří zasvětili svůj život službě naší zemi.‘ Hejtman Olomouckého kraje ocenil dva veterány",
+      "lead_raw": "Mají za sebou vojenské mise v zahraničí, doma pomohli zachránit dva lidské životy. Řeč je o válečných veteránech, které na konci roku ocenil hejtman Olomouckého kraje. Za pomoc vážně zraněným lidem jim předal medaili.",
+      "title_en": "'To people who have dedicated their lives to serving our country.' The governor of the Olomouc Region honored two veterans",
+      "lead_en": "They have completed military missions abroad and helped save two lives at home. We are talking about war veterans who were honored at the end of the year by the governor of the Olomouc Region. For their help to seriously injured people, he awarded them a medal.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:28Z"
+    },
     {
       "id": "d8c00e7a479faf3e04c072cf9c8caa160240f87c",
       "fingerprint": "cc0847e5e2bedb47801b0206377d449bba615052",
@@ -1895,406 +2871,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-20T16:59:09Z"
-    },
-    {
-      "id": "f605270d35839dd2a3a002a0da9cbcd3efc7031a",
-      "fingerprint": "72ebe823b63a8c1429bbbeb118151ea281b8e035",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-vladni-letadla-opakovane-selhavaji-obrana-proto-chce-poridit-novy-letoun-323420",
-      "published_utc": "2026-12-20T10:15:00Z",
-      "collected_at_utc": "2026-12-20T11:46:37Z",
-      "title_raw": "Vládní letadla opakovaně selhávají. Obrana proto chce pořídit nový letoun",
-      "lead_raw": "Ministerstvo obrany koupí nové letadlo, sloužit by mělo k přepravě ústavních činitelů. Jde o nový typ klasického letounu. Nákup vláda projedná na pondělním jednání.",
-      "title_en": "Government planes repeatedly fail. Therefore, the defense wants to acquire a new aircraft",
-      "lead_en": "The Ministry of Defense will purchase a new aircraft, which should serve to transport constitutional officials. It is a new type of conventional aircraft. The government will discuss the purchase at a meeting on Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T11:46:41Z"
-    },
-    {
-      "id": "32253a84f60160a39985ea7a86ec6f13505268a4",
-      "fingerprint": "65ca6ce4467e5c42655fa7ce92b4fd23a8a3ba3f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-znovu-zautocila-na-krymsky-most-doprava-je-zastavena-40614771",
-      "published_utc": "2026-12-20T07:59:52Z",
-      "collected_at_utc": "2026-12-20T11:46:35Z",
-      "title_raw": "Ukrajina znovu zaútočila na Krymský most. Doprava je zastavena",
-      "lead_raw": "Krymský most se v noci na neděli znovu stal cílem útoku ukrajinské armády. Na mostě je přerušena železniční doprava. Informoval o tom šéf Moskvou dosazené okupační správy poloostrova Sergej Aksjonov. Ukrajina podle něj použila více než 200 dronů a raket. Most je terčem útoků již podruhé během tří dnů. Strategicky významná spojnice s Ruskem už byla poškozena při dřívějších útocích.",
-      "title_en": "Ukraine attacked the Crimean Bridge again. Traffic is halted",
-      "lead_en": "The Crimean Bridge became the target of an attack by the Ukrainian army again on Sunday night. Rail traffic on the bridge is interrupted. This was reported by Sergei Aksyonov, head of the Moscow-installed occupation administration of the peninsula. According to him, Ukraine used more than 200 drones and missiles. The bridge is the target of attacks for the second time in three days. The strategically important connection to Russia has already been damaged in previous attacks.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T11:46:41Z"
-    },
-    {
-      "id": "4fe353cd36a584cf544abec0d2d3a00f40e788ca",
-      "fingerprint": "dd81b80fa462894a8bcddac48105b9e0d674ec67",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajina-znovu-cilila-na-krymsky-most-rusove-utocili-v-charkove-380625",
-      "published_utc": "2026-12-20T07:37:52Z",
-      "collected_at_utc": "2026-12-20T16:59:03Z",
-      "title_raw": "Ukrajina znovu zasáhla Krymský most, doprava stojí. Rusové zabíjeli v Záporoží",
-      "lead_raw": "Krymský most se v noci na neděli znovu stal cílem útoků ukrajinské armády, které si vynutily přerušení dopravy, tvrdí šéf okupační správy poloostrova Sergej Aksjonov. Kyjev úder potvrdil s tím, že doprava přes most kompletně stojí. Ruské útoky na město Záporoží během 24 hodin zabily podle ukrajinského prezidenta Volodymyra Zelenského čtyři lidi, dalších 65 osob utrpělo zranění. Moskva zaútočila i na Charkov. V noci na neděli zněly poplachy kvůli ruským dronům i v Kyjevě, napsala ruskojazyčná verze stanice BBC.",
-      "title_en": "Ukraine hit the Crimean Bridge again, traffic is at a standstill. Russians were killing in Zaporizhzhia",
-      "lead_en": "The Crimean Bridge again became the target of attacks by the Ukrainian army overnight Sunday, forcing traffic disruptions, according to the head of the peninsula's occupation administration, Sergei Aksyonov. Kyiv confirmed the strike, stating that traffic across the bridge is completely at a standstill. According to Ukrainian President Volodymyr Zelensky, Russian attacks on the city of Zaporizhzhia killed four people and injured another 65 within 24 hours. Moscow also attacked Kharkiv. On Sunday night, alarms were sounded in Kyiv due to Russian drones, the Russian-language version of the BBC reported.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 8,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T16:59:09Z"
-    },
-    {
-      "id": "804714472d8e6d171114408867b5ae55863dc296",
-      "fingerprint": "ee89c2ee391719f1ee3fe9a72a7ad3b795b2ea8b",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/world-ahead-cesko-bude-donald-trump-v-roce-2027-spis-chroma-kachna-nebo-angry_2612200805_tje",
-      "published_utc": "2026-12-20T07:05:00Z",
-      "collected_at_utc": "2026-12-20T11:46:32Z",
-      "title_raw": "The World Ahead Česko: Bude Donald Trump v roce 2027 spíš chromá kachna, nebo angry bird?",
-      "lead_raw": "Ve druhém funkčním období zanechal Donald Trump v americké zahraniční politice nesmazatelnou stopu. Jeho nebývalé výhrůžky Kanadě a Dánsku podryly důvěru mezi spojenci v NATO. Vojenské operace v Karibiku vrátily západní polokouli do středu americké diplomacie. A válka s Íránem těžce poškodila americké vojenské zásoby i postavení USA ve světě, píše Shashank Joshi v ročence The Economist, jejíž české vydání The World Ahead 2027 Česko právě vyšlo.",
-      "title_en": "The World Ahead Czech Republic: Will Donald Trump be more of a lame duck or an angry bird in 2027?",
-      "lead_en": "In his second term, Donald Trump left an indelible mark on American foreign policy. His unprecedented threats to Canada and Denmark undermined trust among NATO allies. Military operations in the Caribbean brought the Western Hemisphere back to the center of American diplomacy. And the war with Iran severely damaged American military supplies and the US position in the world, writes Shashank Joshi in The Economist yearbook, whose Czech edition The World Ahead 2027 Czech Republic has just been published.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations"
-        ],
-        "military": [
-          "military_activity",
-          "nato",
-          "military_operations"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_operations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T11:46:41Z"
-    },
-    {
-      "id": "451c3b23838805cf0f8b3e3db797a5c43d692af5",
-      "fingerprint": "5d66e95401c4d76a9605c4ef6b7717a6061ab95a",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-armada-usa-pri-utoku-na-plavidlo-zabila-ctyri-lidi-jini-tri-jeji-utok-prezili-323418",
-      "published_utc": "2026-12-20T06:50:05Z",
-      "collected_at_utc": "2026-12-20T11:46:37Z",
-      "title_raw": "Armáda USA při útoku na plavidlo zabila čtyři lidi, jiní tři její útok přežili",
-      "lead_raw": "Armáda Spojených států v Karibském moři zabila čtyři osoby. Útok byl součástí kampaně Donalda Trumpa proti údajným obchodníkům s drogami v Latinské Americe. Kolumbijský úředník uvedl, že se útok stal v mezinárodních vodách.",
-      "title_en": "The US military killed four people during an attack on a vessel, while three others survived the attack",
-      "lead_en": "The United States military in the Caribbean Sea killed four people. The attack was part of Donald Trump's campaign against alleged drug traffickers in Latin America. A Colombian official stated that the attack occurred in international waters.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T11:46:43Z"
     }
   ],
   "topic": "military"

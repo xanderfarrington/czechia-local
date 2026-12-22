@@ -1,9 +1,267 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-22T05:55:21Z",
-  "count": 10,
+  "updated_at_utc": "2026-12-22T13:40:28Z",
+  "count": 13,
   "articles": [
+    {
+      "id": "ab245f82286e44bfd341c6111795299bd9d6b62e",
+      "fingerprint": "1e6b8d9b5ec2d1a573f490f5da50aa951f921f20",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/bundeswehr-otestoval-ukrajinsky-system-delta-a-planuje-zaclenit-jeho-prvky-do-vlastnich-it-siti-380689",
+      "published_utc": "2026-12-22T13:28:31Z",
+      "collected_at_utc": "2026-12-22T13:40:22Z",
+      "title_raw": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
+      "lead_raw": "Vojáci 31. výsadkového pluku německých ozbrojených sil otestovali ukrajinský digitální bojový ekosystém DELTA. Systém se setkal s velmi pozitivním hodnocením a Německo plánuje začlenit jeho prvky do vlastních IT sítí.",
+      "title_en": "The Bundeswehr tested the Ukrainian DELTA system and plans to integrate its elements into its own IT networks",
+      "lead_en": "Soldiers of the 31st Airborne Regiment of the German Armed Forces tested the Ukrainian digital combat ecosystem DELTA. The system received very positive evaluations, and Germany plans to integrate its elements into its own IT networks.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:26Z"
+    },
+    {
+      "id": "17fe7375a14c0251ded305ed5eaa2b4dd745c404",
+      "fingerprint": "7ff25a635bbbfdad15dde9d51e79c868d3a7858d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-zemrel-miloslav-vyborny-byvaly-ministr-obrany-a-ustavni-soudce-40615156",
+      "published_utc": "2026-12-22T11:19:58Z",
+      "collected_at_utc": "2026-12-22T13:40:23Z",
+      "title_raw": "Zemřel Miloslav Výborný, bývalý ministr obrany a ústavní soudce",
+      "lead_raw": "Ve věku 74 let zemřel bývalý ministr obrany, ústavní soudce a dlouholetý politik KDU-ČSL Miloslav Výborný. V 90. letech působil také jako poslanec a člen vlád Václava Klause a Josefa Tošovského.",
+      "title_en": "Miloslav Výborný, former Minister of Defense and constitutional judge, has died",
+      "lead_en": "At the age of 74, former Minister of Defense, constitutional judge, and longtime KDU-ČSL politician Miloslav Výborný passed away. In the 1990s, he also served as a member of parliament and in the governments of Václav Klaus and Josef Tošovský.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 22,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership",
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          },
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
+    {
+      "id": "a279c2c68cc02ada0f228032e06a283f554000b4",
+      "fingerprint": "5d62e178059e27f55714409cb0a099499d9d8b5f",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-pri-pate-fazi-operace-vivaldi-osvobodili-100-km-ctverecnich-40615084",
+      "published_utc": "2026-12-22T10:33:40Z",
+      "collected_at_utc": "2026-12-22T13:40:23Z",
+      "title_raw": "Ukrajinci při páté fázi operace Vivaldi osvobodili 100 kilometrů čtverečních",
+      "lead_raw": "Ukrajina pokračovala v prosinci v operaci v severovýchodně od Lymanu. Velitel 3. armádního sboru generál Andrij Bileckyj uvedl v neděli, že v páté, původně neplánované, fázi se podařilo osvobodit 100 km čtverečných kilometrů území včetně obcí Myrne, Ivanivka, Novoljubivka a Bilohorivka.",
+      "title_en": "Ukrainians liberated 100 square kilometers during the fifth phase of Operation Vivaldi",
+      "lead_en": "Ukraine continued its operation northeast of Lyman in December. Commander of the 3rd Army Corps, General Andriy Biletsky, said on Sunday that in the fifth, originally unplanned, phase, 100 square kilometers of territory including the villages of Myrne, Ivanivka, Novolyubivka, and Bilohorivka was liberated.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:missing_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T13:40:27Z"
+    },
     {
       "id": "f3e77cff5ccf0b9a16cc32ccaa72c171dff33fca",
       "fingerprint": "aeb74328227e8f7b1f1bedb122520c6b11a6da42",
