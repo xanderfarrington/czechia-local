@@ -1,9 +1,342 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T22:25:59Z",
-  "count": 27,
+  "updated_at_utc": "2026-12-22T05:55:21Z",
+  "count": 29,
   "articles": [
+    {
+      "id": "866e5453309a1eaf2297465cf3cd1d70a2a4320c",
+      "fingerprint": "e8b537e990af18c9b63c41c5257b5ad903891849",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-kongres-usa-po-skandalu-nvidie-prijal-omezeni-vyvozu-cipu-navrh-miri-k-trumpovi-323560",
+      "published_utc": "2026-12-22T05:23:54Z",
+      "collected_at_utc": "2026-12-22T05:55:18Z",
+      "title_raw": "Kongres USA po skandálu Nvidie přijal omezení vývozu čipů, návrh míří k Trumpovi",
+      "lead_raw": "Po jednomyslném schválení návrhu zákona americkým Kongresem a Senátem ho musí schválit i prezident Donald Trump. Ten zatím přijetí návrhu nepotvrdil. Návrh zákona by umožnil Kongresu sledovat pohyb čipů a zabránit tak pašování.",
+      "title_en": "The US Congress passed chip export restrictions after the Nvidia scandal, the proposal is now aimed at Trump",
+      "lead_en": "After the bill is unanimously approved by the U.S. Congress and the Senate, it must also be approved by President Donald Trump. He has not yet confirmed the adoption of the bill. The bill would allow Congress to track chip movements and thus prevent smuggling.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
+    {
+      "id": "574b3f53a229cc07ce08d4f7ba81802fa9598fa8",
+      "fingerprint": "34ebf180d4d2591a29b66500994e2e955d247f4f",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-vlada-riskuje-ze-s-vydaji-na-obranu-zustaneme-na-chvostu-upozornuje-ekonom-40614662",
+      "published_utc": "2026-12-22T04:31:00Z",
+      "collected_at_utc": "2026-12-22T05:55:17Z",
+      "title_raw": "Vláda riskuje, že s výdaji na obranu zůstaneme na chvostu, upozorňuje ekonom",
+      "lead_raw": "Generální tajemník NATO Mark Rutte v polovině prosince upozornil premiéra Andreje Babiše (ANO), že si Česko v obranných výdajích vede špatně a je mezi spojenci v plnění závazků nejhorší. Výtka od NATO naznačuje, že Aliance postrádá důvěru v Česko, říká v rozhovoru pro Novinky ekonom Jan Pavel z Centra veřejných financí. Zároveň upozorňuje, že nejenže minimální požadavek vydat dvě procenta HDP na obranu nesplníme letos, ale vládní dokumenty naznačují, že ho nehodláme plnit ani v dalších letech.",
+      "title_en": "The government risks remaining at the bottom in defense spending, warns an economist",
+      "lead_en": "NATO Secretary General Mark Rutte warned Prime Minister Andrej Babiš (ANO) in mid-December that the Czech Republic is performing poorly in defense spending and is the worst among allies in fulfilling commitments. The reproach from NATO suggests that the Alliance lacks trust in the Czech Republic, says economist Jan Pavel from the Public Finance Center in an interview for Novinky. He also points out that not only will the minimum requirement to spend two percent of GDP on defense not be met this year, but government documents suggest that we do not intend to meet it in the coming years either.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 12,
+        "domestic_politics": 20,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato",
+          "defense_spending"
+        ],
+        "energy": [],
+        "economy": [
+          "macroeconomics",
+          "public_finances"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_spending",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "macroeconomics",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "public_finances",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
+    {
+      "id": "60619d1d6aa500f341257fb04b8ec30507032349",
+      "fingerprint": "05aebd454440ccde0c7ae11f82f078e2dc599765",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-akcie-fondy-dividendove-zne-letos-v-praze-zeslably-za-propadem-stoji-erste-323470",
+      "published_utc": "2026-12-22T04:30:00Z",
+      "collected_at_utc": "2026-12-22T05:55:18Z",
+      "title_raw": "Dividendové žně letos v Praze zeslábly. Za propadem stojí Erste",
+      "lead_raw": "Rozhodnutí jediné banky výrazně ovlivnilo celou letošní dividendovou bilanci pražské burzy. Především kvůli rakouské Erste totiž klesl celkový objem vyplacených dividend o více než čtvrtinu.",
+      "title_en": "Dividend harvests weakened in Prague this year. Erste is behind the decline",
+      "lead_en": "The decision of a single bank significantly affected the entire dividend balance of the Prague Stock Exchange this year. Primarily due to the Austrian company Erste, the total volume of dividends paid fell by more than a quarter.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "capital_markets"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "capital_markets",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
+    {
+      "id": "83d80c9953360afb97a404b7be97f9d6b4b0f799",
+      "fingerprint": "addfc3bd275e91c6855bd2f2568f482384f06c03",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-kongres-odsouhlasil-omezeni-vyvozu-cipu-navrh-miri-k-trumpovi-40615064",
+      "published_utc": "2026-12-22T03:53:04Z",
+      "collected_at_utc": "2026-12-22T05:55:17Z",
+      "title_raw": "Kongres odsouhlasil omezení vývozu čipů, návrh míří k Trumpovi",
+      "lead_raw": "Americký Kongres schválil zákon, který omezuje vývoz čipů. Předloha nyní míří k podpisu prezidenta Donalda Trumpa. Jde o reakci na skandál technologické společnosti Nvidia, jejíž šéf Jensen Huang měl poměr s čínskou podnikatelkou, kterou americké zpravodajské služby podezírají ze špionáže.",
+      "title_en": "Congress approved chip export restrictions, proposal headed to Trump",
+      "lead_en": "The U.S. Congress passed a law restricting chip exports. The draft is now heading for President Donald Trump's signature. This is a reaction to the scandal involving the technology company Nvidia, whose CEO Jensen Huang had an affair with a Chinese businesswoman whom American intelligence agencies suspect of espionage.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "intelligence"
+        ],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
     {
       "id": "0931b30315b70801d155ada59bd34a94ffa021b7",
       "fingerprint": "f8c249f1ab792226731d95bc1c58e1d24c5e5bb3",
@@ -2170,144 +2503,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-20T11:46:43Z"
-    },
-    {
-      "id": "961fcc5f8a480a623a1d8b755f8aec914bc61fa4",
-      "fingerprint": "5e0961c73170b99ae1f85bc09a15ffc5b4624951",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/schillerova-zvazuje-dan-z-bytu-podle-ekonomu-by-cast-zaplatili-i-najemnici.A261208_121208_ekonomika_jla",
-      "published_utc": "2026-12-19T23:00:00Z",
-      "collected_at_utc": "2026-12-19T23:45:49Z",
-      "title_raw": "Schillerová zvažuje daň z bytů. Podle ekonomů by část zaplatili i nájemníci",
-      "lead_raw": "Alena Schillerová hledá způsob, jak v dalších letech dostat víc peněz do českého státního rozpočtu. Mezi možnostmi zmínila i vyšší zdanění majitelů desítek bytů. I když přesná podoba tohoto opatření ještě není známá, ekonomové varují, že část nákladů tohoto zdanění by v konečném důsledku mohli nést i nájemníci.",
-      "title_en": "Schillerová is considering a tax on apartments. According to economists, tenants would also pay part of it",
-      "lead_en": "Alena Schillerová is looking for a way to bring more money into the Czech state budget in the coming years. Among the options, she mentioned higher taxation of owners of dozens of apartments. Although the exact form of this measure is not yet known, economists warn that part of the costs of this taxation could ultimately be borne by tenants.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 8,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "government_budget",
-          "generic_budget"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T23:45:51Z"
-    },
-    {
-      "id": "1cadcc481519fde6666076c8952a192164ea918a",
-      "fingerprint": "fee85788384f82eded416fe3cfbceeed006b7f95",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/finance/kolik-vazi-zlata-cihla-otestujte-se-co-vite-o-zlate.Q261209_074137_fincentrum_sov",
-      "published_utc": "2026-12-19T23:00:00Z",
-      "collected_at_utc": "2026-12-19T23:45:49Z",
-      "title_raw": "Kolik váží zlatá cihla? Otestujte se, co víte o zlatě",
-      "lead_raw": "Zlato je po staletí považováno za symbol bohatství, stability a bezpečného uchovatele hodnoty. Vedle toho je spojováno se slavnostními okamžiky a patří k tradičním symbolům Vánoc, kdy jeho zlatavá barva zdobí vánoční stromy i sváteční dekorace.Patří také mezi oblíbené investiční nástroje, po kterých lidé sahají nejen v obdobích ekonomické nejistoty. Významnou roli hraje i ve světě centrálních bank. Ty ho drží jako součást svých devizových rezerv a v posledních letech patří k jeho významným kupcům na světovém trhu.Symbolem zlata bývá zlatá cihla. Věděli byste, kolik váží? A kolik zlata obsahuje zlatá olympijská medaile? Udělejte si kvíz a zjistěte, co všechno víte o tomto žlutém kovu.Kvíz vznikl ve spolupráci s experty České národní banky. Přečtete si více o zlatě v jejích devizových rezervách.",
-      "title_en": "How much does a gold bar weigh? Test yourself to see what you know about gold",
-      "lead_en": "Gold has been considered a symbol of wealth, stability, and a secure store of value for centuries. Besides that, it is associated with festive moments and is one of the traditional symbols of Christmas, when its golden color decorates Christmas trees and festive decorations. It is also among the popular investment tools that people turn to not only during times of economic uncertainty. It also plays a significant role in the world of central banks. They hold it as part of their foreign exchange reserves and in recent years have been one of its significant buyers on the global market. The symbol of gold is usually the gold bar. Would you know how much it weighs? And how much gold does an Olympic gold medal contain? Take the quiz and find out everything you know about this yellow metal. The quiz was created in cooperation with experts from the Czech National Bank. Read more about gold in its foreign exchange reserves.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "central_banking"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "central_banking",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-19T23:45:51Z"
     }
   ],
   "topic": "economy"

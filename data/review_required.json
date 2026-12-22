@@ -1,9 +1,266 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-21T22:25:59Z",
-  "count": 8,
+  "updated_at_utc": "2026-12-22T05:55:21Z",
+  "count": 10,
   "articles": [
+    {
+      "id": "f3e77cff5ccf0b9a16cc32ccaa72c171dff33fca",
+      "fingerprint": "aeb74328227e8f7b1f1bedb122520c6b11a6da42",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-trump-naridil-stoprocentni-clo-na-dovoz-antracitu-do-spojenych-statu-323562",
+      "published_utc": "2026-12-22T05:48:03Z",
+      "collected_at_utc": "2026-12-22T05:55:18Z",
+      "title_raw": "Trump nařídil stoprocentní clo na dovoz antracitu do Spojených států",
+      "lead_raw": "Americký prezident Donald Trump chce zavedením cla na černé uhlí s vysokým obsahem uhlíku omezit zahraniční dovoz a naopak podpořit národní uhelný průmysl. Clo má začít platit v lednu.",
+      "title_en": "Trump ordered a 100% tariff on anthracite imports into the United States",
+      "lead_en": "U.S. President Donald Trump wants to limit foreign imports by imposing tariffs on high-carbon hard coal and, conversely, support the national coal industry. The tariff is set to take effect in January.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 15,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "coal"
+        ],
+        "economy": [
+          "tariffs",
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "coal",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "tariffs",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
+    {
+      "id": "fb385625be6cf2603af334e54250e2e7f5e3b822",
+      "fingerprint": "30cdce01c774d153c19337e7ab67b5c3a10d3436",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/usa-donald-trump-clo-dovoz-evropska-unie-japonsko-jizni-korea.A261222_062214_zahranicni_pluh",
+      "published_utc": "2026-12-22T05:45:00Z",
+      "collected_at_utc": "2026-12-22T05:55:19Z",
+      "title_raw": "USA zavádějí clo na dovoz antracitu. Vysvětlují to obavou o národní bezpečnost",
+      "lead_raw": "Americký prezident Donald Trump v pondělí podepsal výnos, který zavádí stoprocentní clo na dovoz antracitu, černého uhlí s vysokým obsahem uhlíku, do Spojených států. Bílý dům tento krok zdůvodnil obavami o národní bezpečnost v souvislosti s využitím této suroviny v domácím ocelářství. Clo, které se přičte k již platným poplatkům, začne platit 11. ledna.",
+      "title_en": "The USA is imposing tariffs on anthracite imports. They explain this by concerns about national security",
+      "lead_en": "On Monday, U.S. President Donald Trump signed an order imposing a 100% tariff on imports of anthracite, high-carbon black coal, into the United States. The White House justified this move by citing national security concerns related to the use of this raw material in domestic steelmaking. The tariff, which will be added to the already applicable fees, will take effect on January 11.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "coal"
+        ],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "coal",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
+    {
+      "id": "40140df17f00bf46bda1468d4219de274c4c6000",
+      "fingerprint": "6237c24efeb14b5b3024a2e598e88b99b6be7940",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/prvni-rok-plagy-hodnoti-skolske-organizace-prevazne-kladne-kritizuji-rozpocet/2918710",
+      "published_utc": "2026-12-22T05:30:00Z",
+      "collected_at_utc": "2026-12-22T05:55:15Z",
+      "title_raw": "První rok Plagy hodnotí školské organizace převážně kladně, kritizují rozpočet",
+      "lead_raw": "Praha - Na prvním roce ministra školství Roberta Plagy (za ANO) ve funkci oceňují odborníci na školství i zástupci odborů a školských asociací návaznost na jeho dřívější působení na ministerstvu, komunikaci...",
+      "title_en": "In the first year, educational organizations mostly evaluate Plagy positively, criticizing the budget",
+      "lead_en": "Prague - In his first year as Minister of Education Robert Plaga (for ANO) in office, education experts as well as representatives of trade unions and school associations praise the continuity of his previous tenure at the ministry, communication...",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:missing_proper_name:Plaga"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 3,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "generic_budget"
+        ],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "generic_budget",
+            "strength": 1,
+            "headline": true,
+            "lead": false,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-22T05:55:21Z"
+    },
     {
       "id": "a1e35f5dd5de8aec3879f8e1df159abe0fe0a8b5",
       "fingerprint": "bc20c24d790ef8189ca8dd0a06c7c4cbfbef9fca",
@@ -546,89 +803,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-20T21:14:45Z"
-    },
-    {
-      "id": "4f62d6587ee267a07086b7eedaac7ecd75f1dd47",
-      "fingerprint": "84979049a2e19c04a240bbeeb94cbb0a57630a15",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/udzenija-kdyby-praha-nebyla-bohata-zhrouti-se-sit-socialnich-sluzeb-vzit-nam_2612200600_jgr",
-      "published_utc": "2026-12-20T05:00:00Z",
-      "collected_at_utc": "2026-12-20T11:46:32Z",
-      "title_raw": "Udženija: Kdyby Praha nebyla bohatá, zhroutí se síť sociálních služeb. Vzít nám peníze by poškodilo celé Česko",
-      "lead_raw": "V pražské městské radě je po boku 1. náměstka primátora Tomáše Portlíka jedinou zástupkyní ODS. Alexandra Udženija pokračuje v započaté práci v gescích zdravotnictví, sociálních věcí a nájemního bydlení. V rozhovoru pro iROZHLAS.cz popisuje, jak se skládala pražská koalice, na co má v plánu navázat z minulého období i co by pro „bohatou“ Prahu znamenalo, kdyby přišla o peníze, na které si brousí zuby ministryně financí Alena Schillerová (ANO).",
-      "title_en": "Udženija: If Prague weren't rich, the social services network would collapse. Taking our money would harm the whole Czech Republic.",
-      "lead_en": "In the Prague city council, alongside the first deputy mayor Tomáš Portlík, she is the only representative of ODS. Alexandra Udženija continues the work she started in healthcare, social affairs, and rental housing. In an interview for iROZHLAS.cz, she describes how the Prague coalition was formed, what she plans to build on from the previous term, and what it would mean for \"wealthy\" Prague if it lost the money that Finance Minister Alena Schillerová (ANO) is eyeing.",
-      "translation_status": "review_required",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [
-        "lead:missing_numeric_values"
-      ],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "coalition",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-20T11:46:43Z"
     }
   ]
 }
