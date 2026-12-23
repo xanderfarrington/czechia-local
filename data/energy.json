@@ -1,9 +1,157 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T01:07:39Z",
+  "updated_at_utc": "2026-12-23T09:40:16Z",
   "count": 34,
   "articles": [
+    {
+      "id": "65303f7a570e4a00640fac19063e16cc7a937ce9",
+      "fingerprint": "e28d333fed8985d5a8e6a35e21990f4dd1c81fa8",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/maximum-fuel-prices-rise-again-wednesday-8906009",
+      "published_utc": "2026-12-23T06:38:00Z",
+      "collected_at_utc": "2026-12-23T09:40:14Z",
+      "title_raw": "Maximum fuel prices to rise again on Wednesday",
+      "lead_raw": "Maximum fuel prices to rise again on Wednesday",
+      "title_en": "Maximum fuel prices to rise again on Wednesday",
+      "lead_en": "Maximum fuel prices to rise again on Wednesday",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    },
+    {
+      "id": "9be15a032cd424e4fb2b414ce5349820e7701137",
+      "fingerprint": "ca02edff5406aef801d9899021a9ee67bf7319a2",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-v-kyjeve-a-zaporozi-urady-informuji-o-obetech-380706",
+      "published_utc": "2026-12-22T23:20:37Z",
+      "collected_at_utc": "2026-12-23T09:40:10Z",
+      "title_raw": "Po ruských útocích zůstaly bez proudu statisíce domácností v Kyjevě",
+      "lead_raw": "Více než 360 tisíc domácností se v Kyjevě ocitlo bez elektřiny poté, co ruské útoky v noci z úterý na středu poškodily klíčovou infrastrukturu. Zasaženo bylo několik budov včetně výškového obytného domu, na místech zásahů podle starosty Vitalije Klyčka vypukly požáry. V ukrajinském hlavním městě zemřeli nejméně dva lidé a dalších 18 utrpělo zranění. Rusko udeřilo také v Záporoží, místní úřady informují o sedmi obětech a devíti raněných.",
+      "title_en": "Hundreds of thousands of households in Kyiv were left without power after the Russian attacks.",
+      "lead_en": "More than 360,000 households in Kyiv were left without electricity after Russian attacks damaged key infrastructure overnight from Tuesday to Wednesday. Several buildings were hit, including a high-rise residential building, and fires broke out at the sites of the interventions, according to Mayor Vitali Klitschko. At least two people died and 18 others were injured in the Ukrainian capital. Russia also struck in Zaporizhzhia, with local authorities reporting seven casualties and nine injured.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
     {
       "id": "a16d84ecd458ee2e639f246d2bfc4f725b9597e7",
       "fingerprint": "8814a65afe4e26a929460008052b234f898745fc",
@@ -2678,147 +2826,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "f46146529c8e89f88b02cf1eea66dd8a97caba31",
-      "fingerprint": "ccd76c8669928f59e053a780dfa8eb4889c33dac",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/world-ahead-cesko-svetove-energeticke-trhy-se-v-roce-2027-do-normalu-nevrati_2612210700_tje",
-      "published_utc": "2026-12-21T06:00:00Z",
-      "collected_at_utc": "2026-12-21T14:32:45Z",
-      "title_raw": "The World Ahead Česko: Světové energetické trhy se v roce 2027 do normálu nevrátí",
-      "lead_raw": "Íránská válka změnila přístup k energetické bezpečnosti, píše šéf Mezinárodní agentury pro energii Fatih Birol exkluzivně v prestižní ročence týdeníku The Economist, jejíž české vydání The World Ahead 2027 Česko právě vyšlo v digitální i tištěné verzi.",
-      "title_en": "The World Ahead Czech Republic: Global energy markets will not return to normal in 2027",
-      "lead_en": "The Iranian war has changed the approach to energy security, writes the head of the International Energy Agency, Fatih Birol, exclusively in the prestigious annual of The Economist, whose Czech edition The World Ahead 2027 Czech Republic has just been published in both digital and print versions.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_policy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:54Z"
-    },
-    {
-      "id": "21d76d05e4d7fe7d60e9a1c815d6829addbf7191",
-      "fingerprint": "c26d7908eac7bdfc76ec9615afa80c0f06539f5b",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/bagdad-a-iracky-kurdistan-se-prou-o-kontrolu-nad-ropou-380632",
-      "published_utc": "2026-12-21T05:30:00Z",
-      "collected_at_utc": "2026-12-21T14:32:47Z",
-      "title_raw": "Bagdád a irácký Kurdistán se přou o kontrolu nad ropou",
-      "lead_raw": "Turecko vyzvalo Bagdád a irácký Kurdistán k urovnání sporu o kontrolu nad ropným průmyslem. Centrální irácká vláda chce získat větší dohled nad těžbou i příjmy z ní, zdůvodňuje to bojem proti pašování suroviny. Kurdové se obávají, že tím oslabí jejich více než dvacet let trvající autonomie. Zájem Bagdádu o kurdskou ropnou infrastrukturu posílila i krize v Hormuzu: Irák hledá alternativní cesty na světové trhy a vedle přepravy ropy v cisternách přes Sýrii je to právě vývoz ropovody přes Turecko.",
-      "title_en": "Baghdad and Iraqi Kurdistan dispute control over oil",
-      "lead_en": "Turkey has called on Baghdad and Iraqi Kurdistan to settle the dispute over control of the oil industry. The central Iraqi government wants to gain greater oversight over extraction and its revenues, justifying this by the fight against smuggling of raw materials. The Kurds fear this will weaken their autonomy, which has lasted more than twenty years. Baghdad's interest in Kurdish oil infrastructure has also been strengthened by the crisis in Hormuz: Iraq is seeking alternative routes to world markets, and besides transporting oil in tankers through Syria, it is precisely the export of oil pipelines through Turkey.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil"
-        ],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:54Z"
     }
   ],
   "topic": "energy"

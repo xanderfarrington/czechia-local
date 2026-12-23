@@ -1,21 +1,21 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T01:07:39Z",
-  "count": 87,
+  "updated_at_utc": "2026-12-23T09:40:16Z",
+  "count": 91,
   "articles": [
     {
-      "id": "9be15a032cd424e4fb2b414ce5349820e7701137",
-      "fingerprint": "c44fad65f0b5ebb1360c7127e9351b9fbf011860",
-      "source": "ČT24",
+      "id": "b938fd49108f78355c60ec0bd77d3bacd1d50ce5",
+      "fingerprint": "092bdc35a4e79ff0bed202e5a10f817b8d22bff3",
+      "source": "iDNES.cz",
       "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-v-kyjeve-a-zaporozi-urady-informuji-o-obetech-380706",
-      "published_utc": "2026-12-22T23:20:37Z",
-      "collected_at_utc": "2026-12-23T01:07:35Z",
-      "title_raw": "Rusko udeřilo v Kyjevě a Záporoží, úřady informují o obětech",
-      "lead_raw": "Nejméně jeden člověk zemřel po ruském raketovém útoku, který invazní jednotky provedly v úterý večer. Dalších osm lidí utrpělo zranění, uvedl starosta ukrajinské metropole Vitalij Klyčko. Zasaženo bylo několik budov včetně výškového obytného domu, na místech zásahů podle starosty vypukly požáry. Rusko udeřilo také v Záporoží, místní úřady informují o šesti obětech a devíti raněných.",
-      "title_en": "Russia struck in Kyiv and Zaporizhzhia, authorities report casualties",
-      "lead_en": "At least one person died after a Russian missile attack carried out by invading forces on Tuesday evening. Another eight people were injured, said the mayor of the Ukrainian capital, Vitali Klitschko. Several buildings, including a high-rise residential building, were hit, and fires broke out at the sites of the interventions, according to the mayor. Russia also struck in Zaporizhzhia, with local authorities reporting six casualties and nine injured.",
+      "url": "https://www.idnes.cz/zpravy/nato/munice-granaty-delostrelec-smart-tanky-bundeswehr-nemecko-ukrajina.A261223_091726_zpr_nato_inc",
+      "published_utc": "2026-12-23T09:05:00Z",
+      "collected_at_utc": "2026-12-23T09:40:13Z",
+      "title_raw": "Německo „oprášilo“ munici proti valícím se tankům Varšavské smlouvy",
+      "lead_raw": "Německá armáda zadala sériovou výrobu přesně naváděné dělostřelecké munice SMArt155. Ta byla původně vyvinuta na sklonku studené války k ničení „valícího se železa“ v podobě tankových svazků Varšavské smlouvy. Vystřelený granát nad cílovou oblastí vypustí dvě samostatné hlavice na padácích, jež si samy najdou a zničí nepřátelskou techniku. Německo z dosavadních zásob dodává munici také ukrajinským obráncům.",
+      "title_en": "Germany \"dusted off\" ammunition against the rolling Warsaw Pact tanks",
+      "lead_en": "The German army ordered serial production of the precision-guided SMArt155 artillery ammunition. It was originally developed at the end of the Cold War to destroy the \"rolling iron\" in the form of Warsaw Pact tank clusters. A shell fired over the target area releases two separate warheads on parachutes, which independently locate and destroy enemy equipment. Germany also supplies ammunition to Ukrainian defenders from its existing stockpiles.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -26,25 +26,24 @@
       "translation_warnings": [],
       "topic_scores": {
         "diplomacy": 0,
-        "military": 6,
+        "military": 12,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 18,
+        "foreign_affairs": 6,
         "local_events": 0
       },
       "matched_keywords": {
         "diplomacy": [],
         "military": [
-          "missiles"
+          "armed_forces",
+          "weapons"
         ],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
         "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "international_conflict"
+          "ukraine"
         ],
         "local_events": []
       },
@@ -52,9 +51,16 @@
         "diplomacy": [],
         "military": [
           {
-            "concept": "missiles",
+            "concept": "armed_forces",
             "strength": 3,
             "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": true,
             "lead": true,
             "points": 6
           }
@@ -69,20 +75,6 @@
             "headline": false,
             "lead": true,
             "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
           }
         ],
         "local_events": []
@@ -92,9 +84,668 @@
         "foreign_affairs"
       ],
       "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "03e4a7c42d9bff2be4ff69daf2a34635400b2fdb",
+      "fingerprint": "3f464ffb8df2896a087b36072cdec1540524d75f",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-utoky-na-ukrajine-v-noci-zabily-nejmene-devet-lidi-323655",
+      "published_utc": "2026-12-23T08:31:44Z",
+      "collected_at_utc": "2026-12-23T09:40:12Z",
+      "title_raw": "Ruské útoky na Ukrajině v noci zabily nejméně devět lidí",
+      "lead_raw": "Rusko v úterý večer zaútočilo drony na Záporoží a Kyjev, údery zasáhly kromě mostů a energetické infrastruktury i obytné domy. Zemřelo nejméně devět lidí.",
+      "title_en": "Russian attacks in Ukraine killed at least nine people overnight",
+      "lead_en": "On Tuesday evening, Russia attacked Zaporizhzhia and Kyiv with drones, hitting not only bridges and energy infrastructure but also residential buildings. At least nine people died.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-23T01:07:39Z"
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "97391252f7f6070acd361f23d99c1c331a0ab635",
+      "fingerprint": "71dbc5b2406dd6a146dd9154e84ec61754300383",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-evropsti-predstavitele-ostre-zkritizovali-kushnerovo-ultimatum-40615280",
+      "published_utc": "2026-12-23T07:55:24Z",
+      "collected_at_utc": "2026-12-23T09:40:11Z",
+      "title_raw": "Evropští představitelé ostře zkritizovali Kushnerovo ultimátum",
+      "lead_raw": "Jako prázdná slova a projev frustrace uvnitř americké administrativy označují evropští představitelé ultimátum vyjednavače Jareda Kushnera. Ten listu Politico sdělil, že se Evropa musí s Ruskem nejprve dohodnout na nové bezpečnostní architektuře, aby USA poskytly Ukrajině bezpečnostní garance.",
+      "title_en": "European officials sharply criticized Kushner's ultimatum",
+      "lead_en": "European officials describe the ultimatum of negotiator Jared Kushner as empty words and a sign of frustration within the American administration. Kushner told Politico that Europe must first agree with Russia on a new security architecture for the US to provide Ukraine with security guarantees.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "9540808a9761d40390d476634c3139792cda9c83",
+      "fingerprint": "58b483d6b4388d307abb186cc15991b584050da9",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zaluznyj-se-vraci-na-ukrajinu-podle-zelenskeho-ma-politicke-ambice-380707",
+      "published_utc": "2026-12-23T07:44:40Z",
+      "collected_at_utc": "2026-12-23T09:40:10Z",
+      "title_raw": "Zalužnyj se vrací na Ukrajinu, podle Zelenského má politické ambice",
+      "lead_raw": "Ukrajinský generál Valerij Zalužnyj se vrací zpět do Kyjeva. Populární bývalý šéf generálního štábu tamní armády v minulém týdnu rezignoval na funkci velvyslance ve Spojeném království. Ukrajinský prezident Volodymyr Zelenskyj tvrdí, že má Zalužnyj politické ambice. V nejnovějších průzkumech současnou hlavu státu předstihl.",
+      "title_en": "Zaluzhny returns to Ukraine, according to Zelensky he has political ambitions",
+      "lead_en": "Ukrainian General Valeriy Zaluzhny is returning to Kyiv. The popular former chief of the general staff of the local army resigned last week from his position as ambassador to the United Kingdom. Ukrainian President Volodymyr Zelensky claims that Zaluzhny has political ambitions. In the latest polls, he has surpassed the current head of state.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "bed66f5397c35ab3dd10ec1c4878b064d548b680",
+      "fingerprint": "2e49728714edcceb719e0a883f94854a328e4708",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-po-jednani-s-eisenkotem-usa-a-izrael-nechystaji-akci-proti-iranu.A261223_005735_zahranicni_air",
+      "published_utc": "2026-12-23T06:58:00Z",
+      "collected_at_utc": "2026-12-23T09:40:13Z",
+      "title_raw": "USA a Izrael nechystají akci proti Íránu, řekl Trump po jednání s Eisenkotem",
+      "lead_raw": "Spojené státy a Izrael neplánují bezprostřední akci proti Íránu, řekl americký prezident Donald Trump po svém prvním jednání s novým izraelským premiérem Gadim Eisenkotem. Uvedl také, že Izrael podle jeho názoru vrátí území Sýrii, která má „velmi dobrý“ přístup k židovskému státu. Zmínil rovněž, že USA podpoří izraelský postup vůči palestinskému teroristickému hnutí Hamás, pokud bude třeba jej odzbrojit silou.",
+      "title_en": "The US and Israel are not planning action against Iran, Trump said after talks with Eisenkot.",
+      "lead_en": "The United States and Israel do not plan immediate action against Iran, said U.S. President Donald Trump after his first meeting with the new Israeli Prime Minister Gadi Eisenkot. He also stated that, in his opinion, Israel will return territory to Syria, which has \"very good\" access to the Jewish state. He also mentioned that the U.S. will support Israeli action against the Palestinian terrorist movement Hamas if it needs to be disarmed by force.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "dfda14cf375a21b94c349e8379f9317430ff9066",
+      "fingerprint": "c45d8ab83b4c71b5b6b7db7eac956c57e6168acd",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/usa-karibik-lode-utok-boje-more-narkoteroriste-osn.A261223_064135_zahranicni_pluh",
+      "published_utc": "2026-12-23T06:33:00Z",
+      "collected_at_utc": "2026-12-23T09:40:13Z",
+      "title_raw": "Američané udeřili na další loď v Karibiku. Zásahy proti „narkoteroristům“ čelí kritice",
+      "lead_raw": "Spojené státy v noci na středu oznámily provedení dalšího útoku na plavidlo v Karibském moři, který označují za zásah proti narkoteroristům. Při útoku zemřeli dva lidé. Experti a představitelé OSN americké útočné akce, při nichž již zemřely více než dvě stovky lidí, kritizují jako mimosoudní popravy.",
+      "title_en": "Americans struck another ship in the Caribbean. Crackdowns against \"narcoterrorists\" face criticism",
+      "lead_en": "The United States announced another attack on a vessel in the Caribbean Sea overnight into Wednesday, calling it a strike against narco-terrorists. Two people died in the attack. Experts and UN officials criticize the American strikes, which have already killed more than two hundred people, as extrajudicial executions.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "8c2ac94f7c51012c81e39918631cf4e7ad4cb363",
+      "fingerprint": "425126ec042400354a4c78279cb372199c6309ae",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-prosinci-nebo-dvakrat-ukrajinci-uz-slavi-vanoce-s-vetsinou-krestanu-380667",
+      "published_utc": "2026-12-23T05:00:00Z",
+      "collected_at_utc": "2026-12-23T09:40:10Z",
+      "title_raw": "V prosinci nebo dvakrát. Ukrajinci už slaví Vánoce s většinou křesťanů",
+      "lead_raw": "Když americký prezident Donald Trump dříve tento měsíc oznámil, že se s ním šéf Kremlu Vladimir Putin dohodl na dvou svátečních příměřích v ruské válce proti Ukrajině, týkala se napřed jen přelomu roku a lednového termínu Vánoc. Teprve později Moskva souhlasila s klidem zbraní také v prosincovém termínu svátků. Právě v prosinci už přitom slaví Vánoce většina Ukrajinců, případně je někteří slaví dvakrát. Moskva předchozí dohodnutá příměří včetně vánočních nicméně opakovaně porušovala.",
+      "title_en": "In December or twice. Ukrainians are already celebrating Christmas with most Christians",
+      "lead_en": "When U.S. President Donald Trump announced earlier this month that Kremlin chief Vladimir Putin had agreed with him on two holiday ceasefires in Russia's war against Ukraine, it initially concerned only the turn of the year and the January Christmas date. Only later did Moscow agree to a ceasefire also for the December holiday period. It is precisely in December that most Ukrainians already celebrate Christmas, or some celebrate it twice. However, Moscow repeatedly violated previously agreed ceasefires, including Christmas ones.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "d19464d033c89eff83d39e1337fe2b05dfa9d481",
+      "fingerprint": "4e69464d7f63b707383de19462d6c5ff44c2776a",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/opatreni-zmeny-zakony-ve-prospech-babise-agrofertu-zdravotnictvi-stret-zajmu_2612230500_tec",
+      "published_utc": "2026-12-23T04:00:00Z",
+      "collected_at_utc": "2026-12-23T09:40:08Z",
+      "title_raw": "Ku prospěchu všech, nebo premiéra? Experti hodnotí, z jakých kroků vlády může profitovat Babiš i ‚jeho byznys‘",
+      "lead_raw": "Dotace, poslanecké návrhy, reformy ve zdravotnictví a novela zákona o střetu zájmů jen jako pomyslný vrchol. Současná vládní koalice prosazuje řadu změn, které podle expertů nemají za cíl veřejné blaho, ale může z nich profitovat přímo premiér Andrej Babiš (ANO), jeho zdravotnický byznys nebo Agrofert, který sice vložil do svěřenského fondu, ale podle Evropské komise tím svůj střet zájmů nevyřešil. Jaká opatření jsou podle expertů nejkřiklavější?",
+      "title_en": "For the benefit of all, or the prime minister? Experts assess which government steps Babiš and 'his business' can benefit",
+      "lead_en": "Subsidies, parliamentary proposals, healthcare reforms, and the amendment to the conflict of interest law are just the symbolic highlights. The current government coalition is pushing a number of changes that, according to experts, do not aim at the public good but could directly benefit Prime Minister Andrej Babiš (ANO), his healthcare business, or Agrofert, which he invested in a trust fund but, according to the European Commission, did not resolve his conflict of interest. Which measures do experts consider the most glaring?",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 36,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "legislation",
+          "coalition",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
+    {
+      "id": "9be15a032cd424e4fb2b414ce5349820e7701137",
+      "fingerprint": "ca02edff5406aef801d9899021a9ee67bf7319a2",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-v-kyjeve-a-zaporozi-urady-informuji-o-obetech-380706",
+      "published_utc": "2026-12-22T23:20:37Z",
+      "collected_at_utc": "2026-12-23T09:40:10Z",
+      "title_raw": "Po ruských útocích zůstaly bez proudu statisíce domácností v Kyjevě",
+      "lead_raw": "Více než 360 tisíc domácností se v Kyjevě ocitlo bez elektřiny poté, co ruské útoky v noci z úterý na středu poškodily klíčovou infrastrukturu. Zasaženo bylo několik budov včetně výškového obytného domu, na místech zásahů podle starosty Vitalije Klyčka vypukly požáry. V ukrajinském hlavním městě zemřeli nejméně dva lidé a dalších 18 utrpělo zranění. Rusko udeřilo také v Záporoží, místní úřady informují o sedmi obětech a devíti raněných.",
+      "title_en": "Hundreds of thousands of households in Kyiv were left without power after the Russian attacks.",
+      "lead_en": "More than 360,000 households in Kyiv were left without electricity after Russian attacks damaged key infrastructure overnight from Tuesday to Wednesday. Several buildings were hit, including a high-rise residential building, and fires broke out at the sites of the interventions, according to Mayor Vitali Klitschko. At least two people died and 18 others were injured in the Ukrainian capital. Russia also struck in Zaporizhzhia, with local authorities reporting seven casualties and nine injured.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
     },
     {
       "id": "b1c407304a9e751615f6d520f86501307f9678b7",
@@ -6696,334 +7347,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "b7506b2dab6aa96f227a2dc0b44d7736b564d8c6",
-      "fingerprint": "66cb4699b78f3dc2b946e48b7c4f59cb5998d77c",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/expert-valka-na-ukrajine-zustava-opotrebovavaci-primeri-by-bylo-jen-symbolicke/2918320",
-      "published_utc": "2026-12-21T09:31:00Z",
-      "collected_at_utc": "2026-12-21T14:32:46Z",
-      "title_raw": "Expert: Válka na Ukrajině zůstává opotřebovávací, příměří by bylo jen symbolické",
-      "lead_raw": "Brno - Boje na ukrajinské frontě mají podle odborníka z Univerzity obrany Zdeňka Petráše dál charakter opotřebovávací války, v níž ruské síly dosahují dílčích územních zisků za cenu vysokých ztrát. Moskva...",
-      "title_en": "Expert: The war in Ukraine remains a war of attrition; a ceasefire would be only symbolic",
-      "lead_en": "Brno - According to expert Zdeněk Petráš from the University of Defense, the fighting on the Ukrainian front continues to have the character of a war of attrition, in which Russian forces achieve partial territorial gains at the cost of heavy losses. Moscow...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:54Z"
-    },
-    {
-      "id": "1b2d789734a6888608d60011edadb4cd66fb0004",
-      "fingerprint": "f94bf41b5de80bb85d4c741e51543282df75a76d",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropane-prichazeji-o-obcanske-svobody-v-cesku-roste-tlak-na-neziskovy-sektor-380534",
-      "published_utc": "2026-12-21T05:00:00Z",
-      "collected_at_utc": "2026-12-21T14:32:47Z",
-      "title_raw": "Evropané přicházejí o občanské svobody. V Česku roste tlak na neziskový sektor",
-      "lead_raw": "Základní demokratické svobody v Evropské unii jsou vystavovány postupnému oslabování a více než polovina obyvatel unijní sedmadvacítky žije v zemích, kde je právo protestovat, svobodně se vyjadřovat a sdružovat nyní výrazně omezeno. Vyplývá to z prosincové zprávy organizace Civicus za rok 2026. Ačkoliv Česko zůstává mezi zeměmi s nejlepším hodnocením, lidskoprávní organizace varují před narůstajícím tlakem na neziskový sektor.",
-      "title_en": "Europeans are losing their civil liberties. Pressure on the nonprofit sector is growing in the Czech Republic",
-      "lead_en": "Fundamental democratic freedoms in the European Union are gradually weakening, and more than half of the population of the EU's twenty-seven member states live in countries where the right to protest, express freedom of expression, and associate is now significantly restricted. This is according to the December report of the organization Civicus for 2026. Although the Czech Republic remains among the best-rated countries, human rights organizations warn of increasing pressure on the nonprofit sector.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:54Z"
-    },
-    {
-      "id": "de2e5626f227aedd858dbba65888de2912b60cc6",
-      "fingerprint": "d0fce861045e2c8189ffa6a99442ede8612b4248",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-prekazkou-miru-jsou-ukrajinsti-politici-40614842",
-      "published_utc": "2026-12-21T04:30:00Z",
-      "collected_at_utc": "2026-12-21T04:35:53Z",
-      "title_raw": "Fico: Překážkou míru jsou ukrajinští politici",
-      "lead_raw": "Slovenský premiér Robert Fico (Směr) v obvinil ukrajinské vedení, že brání míru a slepě poslouchá velké evropské zastánce války, především Německo. Válku přitom začalo Rusko, které v roce 2022 zaútočilo na Ukrajinu a zatím odmítá mírová jednání.",
-      "title_en": "Fico: Ukrainian politicians are an obstacle to peace",
-      "lead_en": "Slovak Prime Minister Robert Fico (Smer) accused the Ukrainian leadership of defending peace and blindly obeying major European supporters of the war, especially Germany. The war was started by Russia, which attacked Ukraine in 2022 and has so far refused peace talks.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "peace_negotiations",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "peace_negotiations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T04:35:57Z"
-    },
-    {
-      "id": "7b37ab079158b69e35c528e72f78d3623bb4f14d",
-      "fingerprint": "358b0fcdf18d50d551ca9182ee78bbd3489c6c0e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/spojene-staty-udelaji-vse-aby-urychlily-zmeny-na-kube-rika-marco-rubio-380639",
-      "published_utc": "2026-12-21T04:17:54Z",
-      "collected_at_utc": "2026-12-21T14:32:47Z",
-      "title_raw": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Rubio",
-      "lead_raw": "Spojené státy udělají dle tamního ministra zahraničí Marca Rubia všechno pro to, aby urychlily změny na Kubě. Rubio zároveň označil ostrovní zemi za kolabující stát. Podle tří zdrojů stanice CNN „na nejvyšší armádní úrovni“ probíhá plánování případné americké vojenské invaze na Kubu. Deník The Atlantic v uplynulém týdnu uvedl, že plány vojenské akce na obměnu kubánského vedení jsou připraveny a že se jen čeká na schválení od prezidenta USA Donalda Trumpa.",
-      "title_en": "The United States will do everything to accelerate changes in Cuba, says Rubio",
-      "lead_en": "According to the United States' Secretary of State, Marco Rubio, the United States will do everything to accelerate changes in Cuba. Rubio also described the island nation as a collapsing state. According to three CNN sources, planning is underway \"at the highest military level\" for a possible American military invasion of Cuba. The Atlantic reported last week that plans for military action to replace Cuba's leadership are ready and that approval from US President Donald Trump is only awaited.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:54Z"
     }
   ],
   "topic": "foreign_affairs"

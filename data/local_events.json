@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T01:07:39Z",
+  "updated_at_utc": "2026-12-23T09:40:16Z",
   "count": 3,
   "articles": [
+    {
+      "id": "d6998601aa5e3b84c9d997a3b6ebb190ccccbaf1",
+      "fingerprint": "681e586005daf6fae701720c42ea770f982bc978",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/pocasi-na-stedry-den-se-rozfouka-meteorologove-vydali-vystrahu-40615302",
+      "published_utc": "2026-12-23T09:08:34Z",
+      "collected_at_utc": "2026-12-23T09:40:11Z",
+      "title_raw": "Na Štědrý den se rozfouká. Meteorologové vydali výstrahu",
+      "lead_raw": "Štědrý den bude v Česku větrný. Nejsilnější nárazy větru očekávají meteorologové na severozápadě Čech, kde mohou dosahovat rychlosti kolem 70 km/h. Český hydrometeorologický ústav (ČHMÚ) vydal výstrahu před silným větrem.",
+      "title_en": "On Christmas Eve, the wind will clear. Meteorologists have issued a warning",
+      "lead_en": "Christmas Eve will be windy in the Czech Republic. Meteorologists expect the strongest wind gusts in northwest Bohemia, where speeds may reach around 70 km/h. The Czech Hydrometeorological Institute (ČHMÚ) has issued a warning for strong winds.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "emergency_warning"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "emergency_warning",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T09:40:15Z"
+    },
     {
       "id": "b5c9d5766bd944cda597d4f3ed54d52503e50bc0",
       "fingerprint": "98ae1dd87d29926f52c204c672588ccee38f99c4",
@@ -153,71 +218,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T13:40:28Z"
-    },
-    {
-      "id": "46c16988b9f4ad5e507c31e991320fa001aec17f",
-      "fingerprint": "989aeb9060904862b2237580ef14602f1c5b37eb",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/pocasi/o-vanocich-bude-prset-snezit-ma-jen-ve-vyssich-polohach-380643",
-      "published_utc": "2026-12-21T07:51:57Z",
-      "collected_at_utc": "2026-12-21T14:32:47Z",
-      "title_raw": "O Vánocích bude pršet, sněžit má jen ve vyšších polohách",
-      "lead_raw": "Během vánočního týdne zůstane v tuzemsku převážně zatažená obloha, bude často pršet, ve vyšších polohách sněžit. Na Štědrý den se sněhové přeháňky objeví zpočátku od 600 metrů nad mořem, postupně se začne hranice sněžení zvyšovat. Nejvyšší teploty se budou celý týden pohybovat od dvou do sedmi stupňů Celsia, mrznout většinou nemá ani v noci, vyplývá z týdenní předpovědi počasí Českého hydrometeorologického ústavu (ČHMÚ).",
-      "title_en": "It will rain at Christmas, with snow expected only in higher elevations",
-      "lead_en": "During the Christmas week, the sky will remain mostly overcast in the country, with frequent rain and snow at higher elevations. On Christmas Eve, snow showers will initially appear from 600 meters above sea level, gradually starting to increase the snow line. The highest temperatures will range from two to seven degrees Celsius throughout the week, and it is generally not expected to freeze even at night, according to the weekly weather forecast from the Czech Hydrometeorological Institute (ČHMÚ).",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 6
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "emergency_warning"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "emergency_warning",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:54Z"
     }
   ],
   "topic": "local_events"
