@@ -1,9 +1,597 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T09:40:16Z",
-  "count": 34,
+  "updated_at_utc": "2026-12-23T18:47:33Z",
+  "count": 23,
   "articles": [
+    {
+      "id": "b92dc71c896161a3c8eee38ea16615a295c50e0d",
+      "fingerprint": "c4c5a882383b9bd5ea8b6aa13a4abef29a902ca8",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ropa-vyrazne-zlevnuje-po-trumpovych-slovech-ohledne-iranu-323674",
+      "published_utc": "2026-12-23T16:20:07Z",
+      "collected_at_utc": "2026-12-23T18:47:30Z",
+      "title_raw": "Ropa výrazně zlevňuje po Trumpových slovech ohledně Íránu",
+      "lead_raw": "Ceny ropy po úterním nárůstu klesly o zhruba čtyři procenta. Trh reaguje na slova amerického prezidenta Donalda Trumpa, že USA a Izrael neplánují bezprostřední akci proti Íránu. Poklesu pomáhá i silnější dolar.",
+      "title_en": "Oil prices drop significantly after Trump's remarks about Iran",
+      "lead_en": "Oil prices fell by about four percent after Tuesday's increase. The market reacts to U.S. President Donald Trump's words that the U.S. and Israel do not plan immediate action against Iran. The decline is also supported by a stronger dollar.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:32Z"
+    },
+    {
+      "id": "2acd503d7390a2adb67ce07709b07a87e170a850",
+      "fingerprint": "24eb6f41e08ad3e07e1ffe91e7e2bce412aa8379",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ropa-vyrazne-zlevnuje-po-trumpovych-slovech-ohledne-iranu/2919331",
+      "published_utc": "2026-12-23T16:02:00Z",
+      "collected_at_utc": "2026-12-23T18:47:27Z",
+      "title_raw": "Ropa výrazně zlevňuje po Trumpových slovech ohledně Íránu",
+      "lead_raw": "Londýn/New York - Ceny ropy se dnes výrazně snižují. Reagují tak na prohlášení amerického prezidenta Donalda Trumpa, že Spojené státy a Izrael neplánují žádnou bezprostřední akci proti Íránu. Severomořská...",
+      "title_en": "Oil prices drop significantly after Trump's remarks about Iran",
+      "lead_en": "London/New York - Oil prices are falling significantly today. They are responding to statements by U.S. President Donald Trump that the United States and Israel do not plan any immediate action against Iran. The North Sea...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:32Z"
+    },
+    {
+      "id": "bab4491aa71f37090aae072cd87ca2ba5cacda19",
+      "fingerprint": "eebfa639393ecaca009b7e908e1393e8419bd8f4",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-pohonne-hmoty-na-dalsich-pet-dni-opet-mirne-vzrostou/2918439",
+      "published_utc": "2026-12-23T13:10:00Z",
+      "collected_at_utc": "2026-12-23T18:47:27Z",
+      "title_raw": "Cenové stropy na pohonné hmoty na dalších pět dní opět mírně vzrostou",
+      "lead_raw": "Praha - Cenové stropy na pohonné hmoty ve čtvrtek opět mírně vzrostou. Nejvyšší přípustná cena nafty se oproti dnešku zvýší o 16 haléřů na 40,92 koruny za litr. U benzinu pak stoupne o osm haléřů na 39,17...",
+      "title_en": "Fuel price caps will rise slightly again for the next five days",
+      "lead_en": "Prague - Fuel price caps will rise slightly again on Thursday. The highest allowable price of diesel will increase by 16 haléřů compared to today to 40.92 crowns per liter. For gasoline, it will rise by eight haléřů to 39.17...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:32Z"
+    },
+    {
+      "id": "9b196ef93f641b2d3ffc400fe3f6f33391394c52",
+      "fingerprint": "e2d6fba9ec11226dc83ecbfa477df4c029b3348b",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-maximalni-ceny-benzinu-a-nafty-o-svatcich-stoupnou-40615345",
+      "published_utc": "2026-12-23T13:07:54Z",
+      "collected_at_utc": "2026-12-23T18:47:29Z",
+      "title_raw": "Maximální ceny benzínu a nafty o svátcích stoupnou",
+      "lead_raw": "Benzín se bude moci od čtvrtka prodávat maximálně za 39,17 koruny za litr, nafta za 40,92 Kč za litr. Oproti středě půjde o zdražení. Nejvyšší ceny paliv stanovené státem na středu totiž činily 39,09 koruny za litr benzínu a 40,76 koruny za litr nafty. Nové ceny budou platit až do pondělí. Vyplývá to z výnosu ministerstva financí.",
+      "title_en": "Maximum gasoline and diesel prices will rise during the holidays",
+      "lead_en": "From Thursday, gasoline will be sold for a maximum of 39.17 crowns per liter, diesel for 40.92 CZK per liter. Compared to Wednesday, this will be a price increase. The highest fuel prices set by the state for Wednesday were 39.09 crowns per liter of gasoline and 40.76 crowns per liter of diesel. The new prices will apply until Monday. This is according to the Ministry of Finance's decree.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "fuel_prices"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "fuel_prices",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:32Z"
+    },
+    {
+      "id": "0981a67b90174e6b33e89d3a74a17f773902bcf8",
+      "fingerprint": "55af77634275846a3743d053af44164a7b1fd47a",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/americane-odmitaji-datova-centra-usa-presto-ceka-rekordni-rozmach-vystavby.A261222_150947_eko-zahranicni_jla",
+      "published_utc": "2026-12-23T12:50:00Z",
+      "collected_at_utc": "2026-12-23T18:47:31Z",
+      "title_raw": "Američané odmítají datová centra. USA přesto čeká rekordní rozmach výstavby",
+      "lead_raw": "Obyvatelé Spojených států se stále častěji stavějí proti výstavbě datových center, která jsou mimořádně náročná na spotřebu elektřiny i vody. Technologické firmy jich přesto plánují v příštím roce zprovoznit dalších pět stovek. Řada z nich je totiž již ve výstavbě a jejich dokončení mohou politici jen těžko zabránit.",
+      "title_en": "Americans reject data centers. Nevertheless, the USA faces a record boom in construction",
+      "lead_en": "Residents of the United States are increasingly opposing the construction of data centers, which are extremely demanding in terms of electricity and water consumption. Nevertheless, technology companies plan to launch another five hundred next year. Many of them are already under construction, and politicians can hardly prevent their completion.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:33Z"
+    },
+    {
+      "id": "0d8ced53180ad8ac256ebb28b3e087ea460c08b0",
+      "fingerprint": "685fac0efcf5074008436d7e33ad036d5ab302b5",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-v-roce-2027-si-priplatime-zdrazi-energie-potraviny-i-bydleni-40615097",
+      "published_utc": "2026-12-23T12:35:15Z",
+      "collected_at_utc": "2026-12-23T18:47:29Z",
+      "title_raw": "V novém roce si připlatíme. Zdraží energie, jídlo i bydlení",
+      "lead_raw": "Dražší elektřina a plyn, rostoucí nájmy, vyšší ceny služeb i potravin. Zdražení energií na světových trzích, k němuž přispěly války v Íránu a na Ukrajině, se v příštím roce výrazněji promítne do výdajů českých domácností i firem. Dopady zdražování mnohým pomohou zmírnit rostoucí mzdy, vyšší důchody či obnovené daňové úlevy. Ne všichni si ale reálně polepší.",
+      "title_en": "In the new year, we will pay more. Energy, food, and housing will become more expensive",
+      "lead_en": "More expensive electricity and gas, rising rents, higher prices for services and food. The rising energy prices on world markets, contributed to by the wars in Iran and Ukraine, will have a more significant impact next year on the expenses of Czech households and companies. The impacts of price increases will help many to be mitigated by rising wages, higher pensions, or renewed tax reliefs. However, not everyone will actually benefit.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 18,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [
+          "taxation",
+          "wages",
+          "housing_market"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "wages",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "housing_market",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:33Z"
+    },
+    {
+      "id": "cca0b5c0ff093cfab4a0470e178694e46e297e3d",
+      "fingerprint": "64118ca8bf7d1c4e6b8697b41a549013a66cb334",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-manipulace-jako-nastroj-svate-valky-proti-uhli-323663",
+      "published_utc": "2026-12-23T12:30:00Z",
+      "collected_at_utc": "2026-12-23T18:47:30Z",
+      "title_raw": "Manipulace jako nástroj svaté války proti uhlí",
+      "lead_raw": "Audit renomované společnosti potvrdil, že Pavel Tykač do puntíku plní všechny dohody se státem ohledně ukončení těžby, píše v polemickém textu jeho mluvčí.",
+      "title_en": "Manipulation as a tool of the holy war against coal",
+      "lead_en": "An audit by a reputable company confirmed that Pavel Tykač is fully fulfilling all agreements with the state regarding the end of mining, writes his spokesperson in a polemical article.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "coal"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "coal",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:33Z"
+    },
+    {
+      "id": "167c8f28784d34916db91049f309456e85f4c325",
+      "fingerprint": "6dd44ffe29110c2ea7bb9a666552a328a861eeee",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/eset-v-pristim-roce-lze-cekat-kyberutoky-na-kritickou-infrastrukturu-pomoci-ai/2919206",
+      "published_utc": "2026-12-23T09:44:00Z",
+      "collected_at_utc": "2026-12-23T18:47:27Z",
+      "title_raw": "Eset: V příštím roce lze čekat kyberútoky na kritickou infrastrukturu pomocí AI",
+      "lead_raw": "Praha - V příštím roce lze očekávat kybernetické útoky na kritickou infrastrukturu za pomoci umělé inteligence (AI). Zasaženy mohou být například distribuční sítě elektřiny nebo zásobování vodou. Útoky...",
+      "title_en": "ESET: Cyberattacks on critical infrastructure using AI can be expected next year",
+      "lead_en": "Prague - Next year, cyberattacks on critical infrastructure using artificial intelligence (AI) can be expected. Affected may be, for example, electricity distribution networks or water supply systems. The attacks...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-23T18:47:33Z"
+    },
     {
       "id": "65303f7a570e4a00640fac19063e16cc7a937ce9",
       "fingerprint": "e28d333fed8985d5a8e6a35e21990f4dd1c81fa8",
@@ -70,16 +658,16 @@
     },
     {
       "id": "9be15a032cd424e4fb2b414ce5349820e7701137",
-      "fingerprint": "ca02edff5406aef801d9899021a9ee67bf7319a2",
+      "fingerprint": "cabd78aed005b1bb886d26f3b9662a2eacc1ecc8",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-v-kyjeve-a-zaporozi-urady-informuji-o-obetech-380706",
       "published_utc": "2026-12-22T23:20:37Z",
-      "collected_at_utc": "2026-12-23T09:40:10Z",
-      "title_raw": "Po ruských útocích zůstaly bez proudu statisíce domácností v Kyjevě",
-      "lead_raw": "Více než 360 tisíc domácností se v Kyjevě ocitlo bez elektřiny poté, co ruské útoky v noci z úterý na středu poškodily klíčovou infrastrukturu. Zasaženo bylo několik budov včetně výškového obytného domu, na místech zásahů podle starosty Vitalije Klyčka vypukly požáry. V ukrajinském hlavním městě zemřeli nejméně dva lidé a dalších 18 utrpělo zranění. Rusko udeřilo také v Záporoží, místní úřady informují o sedmi obětech a devíti raněných.",
-      "title_en": "Hundreds of thousands of households in Kyiv were left without power after the Russian attacks.",
-      "lead_en": "More than 360,000 households in Kyiv were left without electricity after Russian attacks damaged key infrastructure overnight from Tuesday to Wednesday. Several buildings were hit, including a high-rise residential building, and fires broke out at the sites of the interventions, according to Mayor Vitali Klitschko. At least two people died and 18 others were injured in the Ukrainian capital. Russia also struck in Zaporizhzhia, with local authorities reporting seven casualties and nine injured.",
+      "collected_at_utc": "2026-12-23T18:47:28Z",
+      "title_raw": "Rusové zabíjeli v Záporoží a Kyjevě. Tam se statisíce domácností ocitly bez proudu",
+      "lead_raw": "Více než 360 tisíc domácností se v Kyjevě ocitlo bez elektřiny poté, co ruské útoky v noci z úterý na středu poškodily klíčovou infrastrukturu. V ukrajinském hlavním městě od úterního večera zemřelo nejméně osm lidí a další utrpěli zranění. Rusko udeřilo také v Záporoží, místní úřady informují o jedenácti obětech a několika raněných. Celkem rozsáhlé ruské útoky na Ukrajinu v předvečer vánočního příměří připravily o život podle dostupných údajů téměř dvě desítky lidí. Na okupované území i samotné Rusko útočili také Ukrajinci.",
+      "title_en": "Russians were killing in Zaporizhzhia and Kyiv. There, hundreds of thousands of households were left without power",
+      "lead_en": "More than 360,000 households in Kyiv were left without electricity after Russian attacks damaged key infrastructure overnight from Tuesday to Wednesday. At least eight people have died and others were injured since Tuesday evening in the Ukrainian capital. Russia also struck in Zaporizhzhia, with local authorities reporting eleven casualties and several wounded. Extensive Russian attacks on Ukraine on the eve of the Christmas ceasefire have claimed nearly twenty lives, according to available data. Ukrainians also attacked the occupied territory and Russia itself.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -89,7 +677,7 @@
       "translation_error": null,
       "translation_warnings": [],
       "topic_scores": {
-        "diplomacy": 0,
+        "diplomacy": 6,
         "military": 0,
         "energy": 6,
         "economy": 0,
@@ -98,7 +686,9 @@
         "local_events": 0
       },
       "matched_keywords": {
-        "diplomacy": [],
+        "diplomacy": [
+          "ceasefire"
+        ],
         "military": [],
         "energy": [
           "electricity"
@@ -112,7 +702,15 @@
         "local_events": []
       },
       "classification_details": {
-        "diplomacy": [],
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
         "military": [],
         "energy": [
           {
@@ -144,13 +742,14 @@
         "local_events": []
       },
       "topics": [
+        "diplomacy",
         "energy",
         "foreign_affairs"
       ],
       "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
+      "translated_at_utc": "2026-12-23T18:47:33Z"
     },
     {
       "id": "a16d84ecd458ee2e639f246d2bfc4f725b9597e7",
@@ -1216,1616 +1815,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "373523045c6af03c078c1e3250ca752c2aecdb00",
-      "fingerprint": "90309a348fec6646b617d5d7b3d585bfe4534fc4",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/tezba-ropy-v-rusku-klesla-nejniz-za-temer-ctvrt-stoleti-pise-bloomberg-380666",
-      "published_utc": "2026-12-21T18:30:00Z",
-      "collected_at_utc": "2026-12-21T22:25:52Z",
-      "title_raw": "Těžba ropy v Rusku klesla nejníž za téměř čtvrt století, píše Bloomberg",
-      "lead_raw": "Těžba ropy v Rusku v důsledku ukrajinských útoků na ruské rafinerie klesla na nejnižší úroveň za téměř čtvrt století, informovala agentura Bloomberg. Odvolává se na data Organizace zemí vyvážejících ropu (OPEC) a iniciativy Joint Organizations Data Initiative (JODI), která usiluje o zlepšování dostupnosti, transparentnosti a spolehlivosti statistik o globálním trhu s ropou a plynem.",
-      "title_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century, Bloomberg reports",
-      "lead_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century due to Ukrainian attacks on Russian refineries, Bloomberg reported. It refers to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (JODI), which aims to improve the availability, transparency, and reliability of statistics on the global oil and gas market.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "d957000da773727306277e8b4fbb186bc05ded45",
-      "fingerprint": "0a0aafdb8c0e2874d1172ba6aafbe35f18c395a6",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy.A261221_174342_domaci_mikp",
-      "published_utc": "2026-12-21T17:58:00Z",
-      "collected_at_utc": "2026-12-21T22:25:56Z",
-      "title_raw": "Křetínského EPH koupil třetího největšího producenta ropy a plynu v Německu",
-      "lead_raw": "Energetický a průmyslový holding (EPH) miliardáře Daniela Křetínského koupil německou společnost Neptune Energy. Plný podíl ve třetím největším producentovi ropy a zemního plynu v Německu získal prostřednictvím dceřiné společnosti EP Terravis.",
-      "title_en": "Křetínský's EPH bought the third largest oil and gas producer in Germany",
-      "lead_en": "The energy and industrial holding (EPH) of billionaire Daniel Křetínský has acquired the German company Neptune Energy. It acquired full ownership in Germany's third-largest oil and gas producer through its subsidiary EP Terravis.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "2a3431e203372d1e449f8414057174cc7b2ba2f2",
-      "fingerprint": "1733f9c93a5e9cfe754b3b78c5c5710c3b1cc25b",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-kretinskeho-eph-koupil-neptune-energy-40615030",
-      "published_utc": "2026-12-21T16:40:58Z",
-      "collected_at_utc": "2026-12-21T22:25:54Z",
-      "title_raw": "Křetínského EPH koupil Neptune Energy",
-      "lead_raw": "Energetický a průmyslový holding (EPH) miliardáře Daniela Křetínského koupil německou společnost Neptune Energy. Plný podíl ve třetím největším producentovi ropy a zemního plynu v Německu získal prostřednictvím dceřiné společnosti EP Terravis. EPH o tom informoval v pondělí v tiskové zprávě. Cenu akvizice společnost neuvedla, slibuje si ale od ní posílení pozice na německém trhu.",
-      "title_en": "Křetínský's EPH was bought by Neptune Energy",
-      "lead_en": "The energy and industrial holding (EPH) of billionaire Daniel Křetínský has bought the German company Neptune Energy. It acquired a full stake in Germany's third-largest oil and gas producer through its subsidiary EP Terravis. EPH announced this in a press release on Monday. The company did not disclose the acquisition price but expects it will strengthen its position in the German market.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 12,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [
-          "mergers_acquisitions"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "mergers_acquisitions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:59Z"
-    },
-    {
-      "id": "a810fc5f78967a50d3c6ea2a6131cd1c5efcfbd3",
-      "fingerprint": "9cd22393af1f348311415d1b02e07b6a4e91e067",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy/2918570",
-      "published_utc": "2026-12-21T16:40:00Z",
-      "collected_at_utc": "2026-12-21T22:25:51Z",
-      "title_raw": "Křetínského EPH koupil německého producenta ropy a plynu Neptune Energy",
-      "lead_raw": "Praha - Energetický a průmyslový holding (EPH) miliardáře Daniela Křetínského koupil německou společnost Neptune Energy. Plný podíl ve třetím největším producentovi ropy a zemního plynu v Německu získal...",
-      "title_en": "Křetín's EPH was bought by the German oil and gas producer Neptune Energy",
-      "lead_en": "Prague - The energy and industrial holding (EPH) of billionaire Daniel Křetínský has acquired the German company Neptune Energy. Full stake in the third largest producer of oil and natural gas in Germany was acquired by...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:59Z"
-    },
-    {
-      "id": "af586b33780ab65b2e015a5cbc304ff61da5476b",
-      "fingerprint": "15d50f23873d24af0771c0e801b35f1dde7d326d",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/tezba-ropy-v-rusku-klesla-nejnize-za-temer-ctvrt-stoleti.A261221_170821_eko-zahranicni_mikp",
-      "published_utc": "2026-12-21T16:33:00Z",
-      "collected_at_utc": "2026-12-21T22:25:56Z",
-      "title_raw": "Těžba ropy v Rusku klesla nejníže od roku 2003. Ukrajinci omezili provoz rafinérií",
-      "lead_raw": "Těžba ropy v Rusku v důsledku ukrajinských útoků na ruské rafinerie klesla na nejnižší úroveň za téměř čtvrt století, informovala agentura Bloomberg. Odvolává se na data Organizace zemí vyvážejících ropu (OPEC) a iniciativy Joint Organizations Data Initiative (JODI), která usiluje o zlepšování dostupnosti, transparentnosti a spolehlivosti statistik o globálním trhu s ropou a plynem.",
-      "title_en": "Oil production in Russia has fallen to its lowest level since 2003. Ukrainians have reduced refinery operations",
-      "lead_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century due to Ukrainian attacks on Russian refineries, Bloomberg reported. It refers to data from the Organization of the Petroleum Exporting Countries (OPEC) and the Joint Organizations Data Initiative (JODI), which aims to improve the availability, transparency, and reliability of statistics on the global oil and gas market.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 18,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:59Z"
-    },
-    {
-      "id": "66503f389db51badeee85c32bf85e44e5dd00190",
-      "fingerprint": "ddf1cbc697a631a87dd14df3ad87cdbcc6f8a33b",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/tezba-ropy-v-rusku-klesla-nejnize-za-temer-ctvrt-stoleti/2918553",
-      "published_utc": "2026-12-21T16:02:00Z",
-      "collected_at_utc": "2026-12-21T22:25:51Z",
-      "title_raw": "Těžba ropy v Rusku klesla nejníže za téměř čtvrt století",
-      "lead_raw": "Londýn/Moskva - Těžba ropy v Rusku v důsledku ukrajinských útoků na ruské rafinerie klesla na nejnižší úroveň za téměř čtvrt století. Informovala o tom dnes agentura Bloomberg. Odvolává se na data Organizace...",
-      "title_en": "Oil production in Russia has fallen to its lowest level in nearly a quarter of a century",
-      "lead_en": "London/Moscow - Oil production in Russia has fallen to its lowest level in nearly a quarter of a century due to Ukrainian attacks on Russian refineries. This was reported today by the Bloomberg agency. It refers to data from the Organization...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:59Z"
-    },
-    {
-      "id": "3e456d7887cadd3a55029594fa6b533ca95cd478",
-      "fingerprint": "89b9beba8b23a7cfad8f34bb1f1894e3ddf2227a",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/analytici-ukonceni-regulace-cen-paliv-zvysi-tlak-na-ceny/2918249",
-      "published_utc": "2026-12-21T15:55:00Z",
-      "collected_at_utc": "2026-12-21T22:25:51Z",
-      "title_raw": "Analytici: Ukončení regulace cen paliv zvýší tlak na ceny",
-      "lead_raw": "Praha - Ukončení vládní regulace cen pohonných hmot zvýší po novém roce tlak na ceny, zejména pak u nafty, u níž se zvýší spotřební daň. Případný růst ceny by ovšem mohl zmírnit další pokles ceny ropy...",
-      "title_en": "Analysts: Ending fuel price regulation will increase price pressure",
-      "lead_en": "Prague - The end of government fuel price regulation will increase price pressure after the New Year, especially for diesel, which will see an increase in excise tax. However, a potential price increase could be mitigated by a further drop in oil prices...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 12,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "fuel_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:59Z"
-    },
-    {
-      "id": "32da8d41388af60618f522eafe3ebbf224219b75",
-      "fingerprint": "67fe467302804fab4974a9f8bbed165cdf5fd450",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-pokud-by-orlen-odesel-z-ceska-vlada-rada-rafinerie-koupi-rekl-babis-323532",
-      "published_utc": "2026-12-21T15:23:09Z",
-      "collected_at_utc": "2026-12-21T22:25:55Z",
-      "title_raw": "Pokud by Orlen odešel z Česka, vláda ráda rafinerie koupí, řekl Babiš",
-      "lead_raw": "Premiér Andrej Babiš neočekává, že by polská společnost Orlen Unipetrol v důsledku zavedení speciální daně na rafinérské marže opustila český trh. Pokud by k tomu došlo, vláda podle něj rafinerie ráda koupí.",
-      "title_en": "If Orlen were to leave the Czech Republic, the government would gladly buy the refineries, said Babiš",
-      "lead_en": "Prime Minister Andrej Babiš does not expect the Polish company Orlen Unipetrol to leave the Czech market as a result of introducing a special tax on refiners' margins. If that happens, the government is happy to buy the refineries, according to him.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 6,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [
-          "taxation"
-        ],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:59Z"
-    },
-    {
-      "id": "05c8cfee0be7e606f2580a13533078b3b008112b",
-      "fingerprint": "00a800b41775b210c12311f2a1ce1fdfa78523e6",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-o-rafinerie-orlen-by-mela-vlada-zajem-40615001",
-      "published_utc": "2026-12-21T14:25:10Z",
-      "collected_at_utc": "2026-12-21T14:32:48Z",
-      "title_raw": "O rafinerie Orlen by měla vláda zájem",
-      "lead_raw": "Pokud by polská společnost Orlen prodávala své rafinerie v Česku, vláda je ráda koupí, řekl premiér Andrej Babiš. Média spekulují o odchodu Orlenu kvůli rafinerské dani.",
-      "title_en": "The government is interested in the Orlen refineries",
-      "lead_en": "If the Polish company Orlen were to sell its refineries in the Czech Republic, the government would gladly buy them, said Prime Minister Andrej Babiš. The media speculate about Orlen leaving due to the refinery tax.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "refining"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "refining",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "4581adaa8d4039af53e1bcd1977828462600921f",
-      "fingerprint": "a5fea6f207ac3ff02457e80ee2bf76b52b338ae4",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-hmot.A261221_053128_domaci_kop",
-      "published_utc": "2026-12-21T14:25:00Z",
-      "collected_at_utc": "2026-12-21T14:32:50Z",
-      "title_raw": "Regulace cen nafty a benzinu na konci roku končí, oznámila Schillerová",
-      "lead_raw": "Regulace cen nafty a benzinu skončí na konci roku. Rozhodla o tom vláda. „Benzin od října zlevnil o 7,63 Kč, nafta o 9,20 Kč na litr. Situace na světových trzích se stabilizuje, vývoz ropy se z velké části obnovil,“ uvedla ministryně financí za ANO Alena Schillerová.",
-      "title_en": "Diesel and gasoline price regulation ends at the end of the year, Schillerová announced",
-      "lead_en": "The regulation of diesel and gasoline prices will end at the end of the year. The government decided on this. \"Since October, gasoline has dropped by 7.63 CZK, diesel by 9.20 CZK per liter. The situation on world markets is stabilizing, and oil exports have largely resumed,\" said ANO Finance Minister Alena Schillerová.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 8,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "fuel_prices"
-        ],
-        "economy": [
-          "imports_exports",
-          "currency"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "45caee83cd4fd39c6642ba094414527f23179c3a",
-      "fingerprint": "0508d35f30c6ef99fa006cca30ad66bb79b3a6f6",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/pro-energetiky-svatky-neplati-cast-bude-v-praci-zbytek-drzi-pohotovost.A261221_121741_ekonomika_hyk",
-      "published_utc": "2026-12-21T13:49:00Z",
-      "collected_at_utc": "2026-12-21T14:32:50Z",
-      "title_raw": "Pro energetiky svátky neplatí. Část bude v práci, zbytek drží pohotovost",
-      "lead_raw": "Vánoční svátky jsou pro energetiky pracovními dny, elektřina a teplo musí proudit neustále. Týká se to i Silvestra a Nového roku. Jen během Štědrého dne půjde v rámci celé republiky do práce více než 1 900 zaměstnanců Skupiny ČEZ, potvrzuje tiskový mluvčí společnosti.",
-      "title_en": "Holidays do not apply to energy workers. Part will be at work, the rest will be on standby",
-      "lead_en": "Christmas holidays are working days for energy professionals; electricity and heat must flow continuously. This also applies to New Year's Eve and New Year's Day. On Christmas Eve alone, more than 1,900 employees of the ČEZ Group across the country will go to work, confirms the company's press spokesperson.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "989cdba629d06db2502aa324ab16264bbdd7e678",
-      "fingerprint": "bd03e1d9fe9a7f1ac2c737be0f5a048052bae0da",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-vladni-opatreni-proti-vysokym-cenam-pohonnych-hmot-koncem-roku-skonci-323521",
-      "published_utc": "2026-12-21T13:17:28Z",
-      "collected_at_utc": "2026-12-21T14:32:49Z",
-      "title_raw": "Vládní opatření proti vysokým cenám pohonných hmot koncem roku skončí",
-      "lead_raw": "Ministryně financí Alena Schillerová (ANO) uvedla, že se situace na světových trzích stabilizovala a vývoz ropy se z velké části obnovil. Vláda proto rozhodla, že s koncem roku ukončí opatření proti vysokým cenám pohonných hmot.",
-      "title_en": "Government measures against high fuel prices will end by the end of the year",
-      "lead_en": "Finance Minister Alena Schillerová (ANO) stated that the situation on world markets has stabilized and oil exports have largely resumed. Therefore, the government decided to end measures against high fuel prices by the end of the year.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 6,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "fuel_prices"
-        ],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "5274641dda1783fac6973d5b8748f6468546f00c",
-      "fingerprint": "3bdf7745008f03eafe43b5ffedf7c51b747926d7",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/government-end-measures-aimed-curbing-fuel-price-rises-year-end-8905853",
-      "published_utc": "2026-12-21T13:16:00Z",
-      "collected_at_utc": "2026-12-21T14:32:52Z",
-      "title_raw": "Government to end measures aimed at curbing fuel price rises at year-end",
-      "lead_raw": "Government to end measures aimed at curbing fuel price rises at year-end",
-      "title_en": "Government to end measures aimed at curbing fuel price rises at year-end",
-      "lead_en": "Government to end measures aimed at curbing fuel price rises at year-end",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5
-    },
-    {
-      "id": "fc0a354aa08d4d1b35c67d92d8650c175ba4e2b4",
-      "fingerprint": "0fb953a0cea6b639f8db90f2bd9b45b7a35ffbbe",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-maximalni-ceny-paliv-v-utery-o-desitky-haleru-vzrostou-40614972",
-      "published_utc": "2026-12-21T13:13:49Z",
-      "collected_at_utc": "2026-12-21T14:32:48Z",
-      "title_raw": "Maximální ceny paliv v úterý o desítky haléřů vzrostou",
-      "lead_raw": "Nejvyšší povolená cena nafta stoupne oproti dnešku o 30 haléřů na 40,60 koruny za litr a benzínu o 24 haléřů na 38,97 koruny za litr.",
-      "title_en": "Maximum fuel prices will rise by tens of haléřů on Tuesday",
-      "lead_en": "The highest allowed price for diesel will rise by 30 haléřů compared to today to 40.60 crowns per liter, and gasoline by 24 haléřů to 38.97 crowns per liter.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "15d3647f518997578e223d0097421f46507b92e1",
-      "fingerprint": "48afb372156a3dc72e0301be3797c5dd4b11b043",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/maximalni-ceny-nafty-a-benzinu-v-utery-o-desitky-haleru-vzrostou/2918439",
-      "published_utc": "2026-12-21T13:12:00Z",
-      "collected_at_utc": "2026-12-21T14:32:46Z",
-      "title_raw": "Maximální ceny nafty a benzinu v úterý o desítky haléřů vzrostou",
-      "lead_raw": "Praha - Maximální ceny pohonných hmot v úterý o desítky haléřů vzrostou. Nejvyšší přípustná cena nafty se oproti dnešku zvýší o 30 haléřů na 40,60 koruny za litr. Benzin pak zdraží o 24 haléřů na 38,97...",
-      "title_en": "Maximum diesel and gasoline prices will rise by tens of haléřů on Tuesday",
-      "lead_en": "Prague - Maximum fuel prices will increase by tens of haléřů on Tuesday. The maximum permissible price of diesel will increase by 30 haléřů compared to today to 40.60 crowns per liter. Gasoline will then increase by 24 haléřů to 38.97...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "4256705cf5e5aa18f917daa9979ace0c0f27d69c",
-      "fingerprint": "96c1d6a15b60e9547cec2a5ab45385d04575fe8e",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/vladni-opatreni-proti-vysokym-cenam-paliv-koncem-roku-skonci/2918249",
-      "published_utc": "2026-12-21T12:54:00Z",
-      "collected_at_utc": "2026-12-21T14:32:46Z",
-      "title_raw": "Vládní opatření proti vysokým cenám paliv koncem roku skončí",
-      "lead_raw": "Praha - Vládní opatření proti vysokým cenám pohonných hmot koncem roku skončí. Rozhodla o tom dnes vláda. Na sociální síti X to oznámila ministryně financí Alena Schillerová (ANO). Současná opatření platí...",
-      "title_en": "Government measures against high fuel prices will end by the end of the year",
-      "lead_en": "Prague - Government measures against high fuel prices will end at the end of the year. The government decided on this today. Finance Minister Alena Schillerová (ANO) announced this on the social network X. The current measures apply...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "c798b5e2f71e4e39c332b7acaa38a843a15184a3",
-      "fingerprint": "639c145ade3fdf4f7baa2d7a3c3a1fb3f34a8b07",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/regulace-cen-paliv-od-ledna-skonci-rozhodla-vlada-380642",
-      "published_utc": "2026-12-21T12:29:18Z",
-      "collected_at_utc": "2026-12-21T14:32:47Z",
-      "title_raw": "Regulace cen paliv od ledna skončí, rozhodla vláda",
-      "lead_raw": "Vláda se rozhodla opětovně neprodloužit opatření pro omezení cen pohonných hmot, oznámila ministryně financí Alena Schillerová (ANO). Její resort tak s koncem roku přestane stanovovat cenové stropy a skončí i úleva na spotřební dani z nafty. Současná regulace cen platí od začátku října. Podle Schillerové státní rozpočet vyšla, včetně období regulace na jaře, na sedm miliard korun. Kabinet také probral další kroky po kyberútoku na systémy ministerstva vnitra nebo mimo jiné schválil záměr na pořízení nového letounu pro přepravu ústavních činitelů.",
-      "title_en": "The government has decided that fuel price regulation will end from January.",
-      "lead_en": "The government has decided not to extend the fuel price restriction measures again, announced Finance Minister Alena Schillerová (ANO). Her ministry will thus stop setting price caps at the end of the year, and the excise tax relief on diesel will also end. The current price regulation has been in effect since the beginning of October. According to Schillerová, the state budget, including the regulation period in spring, spent seven billion crowns. The cabinet also discussed further steps following the cyberattack on the Ministry of the Interior's systems and, among other things, approved the plan to acquire a new aircraft for transporting constitutional officials.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 10,
-        "domestic_politics": 14,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "government_budget",
-          "currency",
-          "generic_budget"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "government_budget",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          },
-          {
-            "concept": "generic_budget",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "eed9c564b7f99665e1309c9a8872c8a70785f035",
-      "fingerprint": "97f782888aaebbb8f5faefc3098f1c4078d8bfc9",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-regulace-cen-benzinu-a-nafty-od-noveho-roku-skonci-40614955",
-      "published_utc": "2026-12-21T12:26:17Z",
-      "collected_at_utc": "2026-12-21T14:32:48Z",
-      "title_raw": "Regulace cen benzínu a nafty od ledna skončí",
-      "lead_raw": "Od 1. ledna skončí denní stropy i regulovaná marže u pohonných hmot. Shodla se na tom vláda.",
-      "title_en": "Gasoline and diesel price regulation will end in January",
-      "lead_en": "From January 1, daily caps and regulated margins on fuels will end. The government agreed on this.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
-    },
-    {
-      "id": "a64a3fba1eaacdee76497db7552dc137b1b42052",
-      "fingerprint": "46e409d79ba36e1787c32c36edd4064010699a04",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-fond-j-t-arch-investments-vydelava-na-energetice-dolu-ho-ale-srazi-allwyn-323476",
-      "published_utc": "2026-12-21T10:30:00Z",
-      "collected_at_utc": "2026-12-21T14:32:49Z",
-      "title_raw": "Fond J&T Arch Investments vydělává na energetice, dolů ho ale sráží Allwyn",
-      "lead_raw": "Konflikt v Íránu vyhnal cenu energií nahoru, což zhodnotilo investici fondu J&T Arch Investments ve francouzské firmě TotalEnergies. Výsledky největšího fondu na českém a slovenském trhu naopak sráží propad akcií Allwynu.",
-      "title_en": "The J&T Arch Investments fund is profiting from energy, but Allwyn is pushing it down",
-      "lead_en": "The conflict in Iran pushed energy prices up, which appreciated the investment of the J&T Arch Investments fund in the French company TotalEnergies. The results of the largest fund on the Czech and Slovak markets, on the other hand, are being dragged down by the drop in Allwyn shares.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T14:32:53Z"
     }
   ],
   "topic": "energy"
