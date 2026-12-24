@@ -1,9 +1,634 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T18:47:33Z",
-  "count": 215,
+  "updated_at_utc": "2026-12-24T01:14:04Z",
+  "count": 204,
   "articles": [
+    {
+      "id": "bfd7f9e7fdb083d07761aeb31caa006829bbbd00",
+      "fingerprint": "8b2b593dafa965c246b42b9904574c6d981ffc6a",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/afghanistan-udajne-uderil-na-objekt-v-pakistanu-je-pry-o-odvetu-za-drivejsi-nalety-380731",
+      "published_utc": "2026-12-24T00:11:54Z",
+      "collected_at_utc": "2026-12-24T01:14:00Z",
+      "title_raw": "Afghánistán údajně udeřil na objekt v Pákistánu, je prý o „odvetu za dřívější nálety“",
+      "lead_raw": "Afghánské ministerstvo obrany podle agentury Reuters tvrdí, že tamní armáda udeřila na objekt v severozápadním Pákistánu. Podle Kábulu jej využívali příslušníci pákistánských zpravodajských služeb a bojovníci Islámského státu (IS). Afghánské vládnoucí hnutí Taliban tvrdí, že se v zařízení v oblasti Severní Vazíristán nacházelo přibližně 60 osob, z nichž většina byla zřejmě zabita či zraněna. Reuters nemohla tato tvrzení nezávisle ověřit. Dle Kábulu jde o odvetu za pákistánské údery na území Afghánistánu.",
+      "title_en": "Afghanistan allegedly struck a target in Pakistan, claiming it is \"retaliation for earlier airstrikes.\"",
+      "lead_en": "According to Reuters, the Afghan Ministry of Defense claims that the local army struck a target in northwestern Pakistan. According to Kabul, it was used by members of Pakistani intelligence services and Islamic State (IS) fighters. The Afghan ruling Taliban movement claims that approximately 60 people were present at the facility in the North Waziristan area, most of whom were likely killed or injured. Reuters could not independently verify these claims. According to Kabul, this is retaliation for Pakistani strikes on Afghan territory.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 12,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "73ae8ea170cde8d7d59e6cfcf27d45dcd29889da",
+      "fingerprint": "55ccccb5ac0576ed2f144be02a629ec5778b183c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/domaci/kapr-vanocka-a-kilowatty-stedry-den-zene-spotrebu-elektriny-na-maximum.A261223_101808_ekonomika_hyk",
+      "published_utc": "2026-12-23T23:00:00Z",
+      "collected_at_utc": "2026-12-24T01:14:02Z",
+      "title_raw": "Kapr, vánočka a kilowatty: Štědrý den žene spotřebu elektřiny na maximum",
+      "lead_raw": "Domácí spotřebiče a v některých domech i elektrické vytápění jede na plné obrátky, zatímco výroba v podnicích stojí. Právě tento kontrast určuje spotřebu elektřiny v Česku na konci roku. Sváteční křivka dosahuje maxima na Štědrý večer a také na Silvestra. V sousedních zemích se mírně liší.",
+      "title_en": "Carp, Christmas Bread, and Kilowatts: Christmas Eve Pushes Electricity Consumption to the Maximum",
+      "lead_en": "Home appliances and, in some homes, electric heating are running at full capacity, while production in companies is at a standstill. This contrast determines electricity consumption in the Czech Republic at the end of the year. The holiday curve peaks on Christmas Eve and also on New Year's Eve. It differs slightly in neighboring countries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "f091121d71459caf28eb749ee760f0e519a00534",
+      "fingerprint": "33e52b7a09761a3e496d93262ddc690db4282cc4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-osn-povede-poprve-zena-na-dva-mesice-stane-v-cele-diplomatka-z-guyany-323683",
+      "published_utc": "2026-12-23T22:21:26Z",
+      "collected_at_utc": "2026-12-24T01:14:01Z",
+      "title_raw": "OSN povede poprvé žena. Na dva měsíce stane v čele diplomatka z Guyany",
+      "lead_raw": "Prozatímní generální tajemnicí OSN bude od 1. ledna 2027 na dva měsíce guyanská diplomatka Catherine Pollardová.",
+      "title_en": "For the first time, the UN will be led by a woman. For two months, a diplomat from Guyana will lead the position",
+      "lead_en": "The interim UN Secretary-General will be Guyanese diplomat Catherine Pollard for two months starting January 1, 2027.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "9c1936dfa86c8309c39cbb72e6b4d5cef7b53091",
+      "fingerprint": "7412fb22926666a34c8d369bfd8975c029f5757f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/mezi-ruskem-a-ukrajinou-zacalo-primeri-pise-afp-380729",
+      "published_utc": "2026-12-23T21:26:07Z",
+      "collected_at_utc": "2026-12-24T01:14:00Z",
+      "title_raw": "Mezi Ruskem a Ukrajinou začalo příměří, píše AFP",
+      "lead_raw": "Mezi Ruskem a Ukrajinou začalo ve středu večer platit příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce po 22:00 SEČ, že klid zbraní dodržuje. Mezi koncem prosince a začátkem ledna by takto boje měly utichnout ještě dvakrát. Před klidem zbraní ukrajinské úřady informovaly o rozsáhlých ruských útocích, při kterých zahynulo devatenáct lidí.",
+      "title_en": "A ceasefire has begun between Russia and Ukraine, AFP reports",
+      "lead_en": "A ceasefire between Russia and Ukraine came into effect on Wednesday evening, AFP reported. According to previous agreements, it is supposed to last 48 hours. The Russian Ministry of Defense stated shortly after 10:00 PM CET that it is observing the ceasefire. Between the end of December and the beginning of January, fighting is expected to cease two more times. Before the ceasefire, Ukrainian authorities reported extensive Russian attacks in which nineteen people were killed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "2f2b8ccc42bb299e6b9d9f3cba662a92e70c7df8",
+      "fingerprint": "03301cbe7164afb6f6d3fd850888d252ab27f966",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-vanocni-primeri-volodymyr-zelenskyj-valka.A261223_212103_zahranicni_aya",
+      "published_utc": "2026-12-23T21:25:00Z",
+      "collected_at_utc": "2026-12-24T01:14:02Z",
+      "title_raw": "Vánoční příměří začalo. Ukrajina je připravena, porušení oplatíme, řekl Zelenskyj",
+      "lead_raw": "Ukrajina je připravena zajistit vše potřebné pro nadcházející příměří o vánočních svátcích. Pokud se Rusko dopustí jakéhokoli porušení klidu zbraní, oplatíme stejnou mincí, prohlásil ukrajinský prezident Volodymyr Zelenskyj ve večerním příspěvku. Zbraně utichly na příštích 48 hodin ve 22:01 SEČ.",
+      "title_en": "The Christmas truce has begun. Ukraine is ready, we will retaliate for violations, Zelensky said",
+      "lead_en": "Ukraine is ready to provide everything necessary for the upcoming Christmas ceasefire. If Russia violates any ceasefire, we will retaliate in kind, declared Ukrainian President Volodymyr Zelensky in an evening post. Weapons were silenced for the next 48 hours at 22:01 CET.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "935d8f92273752507e30b09a6b49d4fa7860fb57",
+      "fingerprint": "e3ca9f5cfdad0e5e5865a7744b9a7eb4a95302f0",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-mezi-ruskem-a-ukrajinou-zacalo-primeri-40615393",
+      "published_utc": "2026-12-23T21:19:05Z",
+      "collected_at_utc": "2026-12-24T01:14:00Z",
+      "title_raw": "Mezi Ruskem a Ukrajinou začalo příměří",
+      "lead_raw": "Mezi Ruskem a Ukrajinou začalo ve středu večer příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce po 22:00 SEČ, že klid zbraní dodržuje. Mezi koncem prosince a začátkem ledna by takto boje měly utichnout ještě dvakrát. Před klidem zbraní ukrajinské úřady informovaly o rozsáhlých ruských útocích, při kterých zahynulo 19 lidí.",
+      "title_en": "A ceasefire has begun between Russia and Ukraine",
+      "lead_en": "A ceasefire between Russia and Ukraine began on Wednesday evening, AFP reported. According to previous agreements, it is supposed to last 48 hours. The Russian Ministry of Defense stated shortly after 10:00 PM CET that it is observing the ceasefire. Between the end of December and the beginning of January, fighting is expected to cease twice more. Before the ceasefire, Ukrainian authorities reported extensive Russian attacks in which 19 people were killed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "430259a57f79565b258dc9922dbebb033287969c",
+      "fingerprint": "0f28391c3594a2d458f0a7e6a5fedadef95d6a04",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/petr-pavel-poutnicky-betlem-kostel-panny-marie-vitezne.A261223_202411_domaci_aya",
+      "published_utc": "2026-12-23T19:49:00Z",
+      "collected_at_utc": "2026-12-24T01:14:02Z",
+      "title_raw": "Petra Pavla polili červenou barvou! Figurku v kostele poničil vandal",
+      "lead_raw": "Neobvyklá figurka prezidenta Petra Pavla na motorce, kterou autorka letos doplnila do Poutnického betléma v pražském kostele Panny Marie Vítězné, se stala terčem útoku. Neznámý vandal ji v úterý večer polil červenou barvou. O incidentu informoval deník Blesk, případem se zabývá policie. Betlém je v kostele na Malé Straně vystaven od 7. prosince.",
+      "title_en": "Petr Pavel was doused with red paint! A vandal damaged the figurine in the church",
+      "lead_en": "An unusual figurine of President Petr Pavel on a motorcycle, which the artist added this year to the Pilgrimage Nativity Scene in the Church of Our Lady Victorious in Prague, became the target of an attack. An unknown vandal poured red paint on it on Tuesday evening. The incident was reported by the newspaper Blesk, and the case is being investigated by the police. The nativity scene has been on display in the church in Malá Strana since December 7.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 11,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "9f63858d22b5c8c15cbe96f4bd7997c87ee8f681",
+      "fingerprint": "8cfe0292088240761547cd4ab4c90722383bb673",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-dejan-soskic-bude-sestavovat-novou-srbskou-vladu-323679",
+      "published_utc": "2026-12-23T19:35:22Z",
+      "collected_at_utc": "2026-12-24T01:14:01Z",
+      "title_raw": "Dejan Šoškić bude sestavovat novou srbskou vládu",
+      "lead_raw": "Novou srbskou vládu sestaví bývalý guvernér centrální banky Dejan Šoškić, zvolený za studentské hnutí. Je jednou z mála osobností ve hnutí, která má zkušenosti s veřejnou funkcí. Šoškić zatím nepředstavil program své vlády.",
+      "title_en": "Dejan Šoškić will form the new Serbian government",
+      "lead_en": "The new Serbian government will be formed by former central bank governor Dejan Šoškić, elected from the student movement. He is one of the few figures in the movement with experience in public office. Šoškić has not yet presented his government's program.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
     {
       "id": "fbdb83f71844211b5af952c57ec7bd12deea3166",
       "fingerprint": "c7b685951341a03b6749e749d069558a01596938",
@@ -15717,1463 +16342,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "176db15efe2c9ef857a3fc258f80eecd85a4db31",
-      "fingerprint": "2e6a56700c469f08fb50cb63e06d9d58807b4188",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/us-rozhodne-o-stiznosti-jirikovskeho-kvuli-premisteni-na-pankrac/2918694",
-      "published_utc": "2026-12-21T23:04:00Z",
-      "collected_at_utc": "2026-12-22T05:55:15Z",
-      "title_raw": "ÚS rozhodne o stížnosti Jiřikovského kvůli přemístění na Pankrác",
-      "lead_raw": "Brno - Ústavní soud (ÚS) dnes vyhlásí, jak rozhodl o stížnosti Tomáše Jiřikovského proti dočasnému přemístění z brněnské vazební věznice do Prahy. Hlavní aktér bitcoinové kauzy byl ve věznici na Pankráci...",
-      "title_en": "The Constitutional Court will decide on Jiřikovský's complaint regarding transfer to Pankrác",
-      "lead_en": "Brno - The Constitutional Court (CC) will announce today how it ruled on Tomáš Jiřikovský's complaint against the temporary transfer from the Brno remand prison to Prague. The main actor in the bitcoin case was in the Pankrác prison...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "constitutional_affairs"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "constitutional_affairs",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "d657ce75f459aceeed81ac4fd26ed8aefca6ca38",
-      "fingerprint": "84586a81aa62df67258ebb68d644108497e9cefd",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/vanocni-trhy-v-nemecku-dal-sviraji-obavy-vymytit-hrozbu-terorismu-se-nedari.A261221_192821_zahranicni_bury",
-      "published_utc": "2026-12-21T23:00:00Z",
-      "collected_at_utc": "2026-12-22T05:55:19Z",
-      "title_raw": "Vánoční trhy v Německu dál svírají obavy. Vymýtit hrozbu terorismu se nedaří",
-      "lead_raw": "Pocit bezstarostnosti je pryč. Vánoční trhy v německých městech dál voní praženými mandlemi a svařeným vínem, idylu ale ruší masivní bezpečnostní zábrany z betonových bloků a varovná představa, že právě tady by mohl přijít další vražedný útok. Nejsou to vůbec přehnané obavy.",
-      "title_en": "Christmas markets in Germany continue to be gripped by concerns. Eradicating the threat of terrorism is not being achieved",
-      "lead_en": "The feeling of carefreeness is gone. Christmas markets in German cities still smell of roasted almonds and mulled wine, but the idyll is disturbed by massive security barriers made of concrete blocks and the warning idea that another deadly attack could come right here. These are not excessive fears at all.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "fad4738b525f83d3c080b717a82a4df1f0e76f2d",
-      "fingerprint": "3c4b69cd0246898056b061feadedb7671408fc8e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/docasnou-sefkou-osn-ma-byt-guyanska-diplomatka-pollardova-navrhla-rada-bezpecnosti-380673",
-      "published_utc": "2026-12-21T22:40:03Z",
-      "collected_at_utc": "2026-12-22T05:55:16Z",
-      "title_raw": "Dočasnou šéfkou OSN má být guyanská diplomatka Pollardová, navrhla Rada bezpečnosti",
-      "lead_raw": "Rada bezpečnosti OSN (RB) v pondělí doporučila jako dočasnou generální tajemnici OSN diplomatku Catherine Pollardovou z jihoamerické Guyany. Podle vyjádření RB, která se v minulých měsících opakovaně neshodla na novém šéfovi světové organizace, by měla Pollardová OSN vést dva měsíce od ledna, informují tiskové agentury.",
-      "title_en": "The interim head of the UN is to be Guyanese diplomat Pollard, the Security Council proposed",
-      "lead_en": "On Monday, the UN Security Council (SBC) recommended diplomat Catherine Pollard from South American Guiana as interim UN Secretary-General. According to statements from the UN Security Council, which has repeatedly disagreed in recent months on a new head of the world organization, Pollard is expected to lead the UN for two months starting in January, news agencies report.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "e93d2e27132b3e1509f095f8ec03658509d1600c",
-      "fingerprint": "83c39fc15b8649463fccdfedd4a780a8d2237602",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-docasnou-sefkou-osn-se-ma-stat-guyanska-diplomatka-pollardova-323558",
-      "published_utc": "2026-12-21T22:15:04Z",
-      "collected_at_utc": "2026-12-22T05:55:18Z",
-      "title_raw": "Dočasnou šéfkou OSN se má stát guyanská diplomatka Pollardová",
-      "lead_raw": "Ani na jedenáctý pokus se velmocím nepodařilo najít kandidáta na místo generálního tajemníka OSN. Rada bezpečnosti proto přichází s dočasným řešením.",
-      "title_en": "The interim head of the UN is to be Guyanese diplomat Pollard",
-      "lead_en": "Even on the eleventh attempt, the great powers failed to find a candidate for the position of UN Secretary-General. Therefore, the Security Council comes up with a temporary solution.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "8537416a0a14defef97b7107d5ddde7372863890",
-      "fingerprint": "bb0db116fd0a400f130715d6f623b06d2a1bdd00",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/kintr-upozornoval-ministr-vnitra-kyber-bezpecnost-site.A261221_195610_domaci_fohl",
-      "published_utc": "2026-12-21T21:57:00Z",
-      "collected_at_utc": "2026-12-21T22:25:56Z",
-      "title_raw": "Na problém sítí jsem upozorňoval Metnara i Rakušana, říká odvolaný šéf NÚKIB",
-      "lead_raw": "Odvolaný ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr upozorňoval na nedostatečně oddělené vnitřní sítě ministerstva vnitra současného i minulého ministra, tedy Lubomíra Metnara (ANO) i Víta Rakušana (STAN). NÚKIB standardně žádal vládu Andreje Babiše (ANO) o více peněz i lidí, ale nebyl úspěšný, řekl Kintr.",
-      "title_en": "I warned Metnar and Rakušan about the network problems, says the dismissed head of NÚKIB",
-      "lead_en": "The dismissed director of the National Office for Cyber and Information Security (NÚKIB), Lukáš Kintr, pointed out the insufficiently separated internal networks of the Ministry of the Interior of both the current and former ministers, namely Lubomír Metnar (ANO) and Vít Rakušan (STAN). NÚKIB routinely asked Andrej Babiš's (ANO) government for more money and personnel but was unsuccessful, Kintr said.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 18,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "5ed8fb5cfcd6b16739ecbb73392c75ac36da40bd",
-      "fingerprint": "df7b849e814dd0d7e0278763e8f96b66035f3618",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/soud-predbezne-zakazal-alze-vydej-leku-predpis-zasilkovna.A261221_203059_domaci_fohl",
-      "published_utc": "2026-12-21T21:02:00Z",
-      "collected_at_utc": "2026-12-21T22:25:56Z",
-      "title_raw": "Soud předběžným opatřením zakázal Alze doručování léků na předpis do boxů",
-      "lead_raw": "Městský soud v Praze v pondělí předběžným opatřením zakázal společnosti Alza doručování léků na předpis do výdejních boxů, které nabízela v pilotním provozu. Alza podle rozhodnutí soudu předešla výsledek legislativního procesu a službu začala nabízet dřív, než byla chystaným zákonem legalizovaná. Alza podle vyjádření zatím rozhodnutí soudu neobdržela. O jeho vydání se dozvěděla z médií.",
-      "title_en": "The court issued a preliminary injunction prohibiting Alza from delivering prescription medicines to the boxes",
-      "lead_en": "On Monday, the Municipal Court in Prague issued a preliminary injunction prohibiting Alza from delivering prescription drugs to dispensary boxes it offered during the pilot operation. According to the court's decision, Alza anticipated the outcome of the legislative process and began offering the service before it was legalized by the upcoming law. Alza has not yet received the court's decision, according to statements. It learned about its issuance from the media.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "legislation"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "0f9aff11e6311541c545335ba1ab0e1de98cef05",
-      "fingerprint": "53ed0b11b1091c9625ec3939b492e23d7fefb5d2",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-vyrobky-ceske-firmy-ziskaly-i-pres-sankce-ruske-zbrojovky-pise-the-kyiv-independent-40615051",
-      "published_utc": "2026-12-21T20:50:23Z",
-      "collected_at_utc": "2026-12-21T22:25:54Z",
-      "title_raw": "Výrobky české firmy získaly i přes sankce ruské zbrojovky, píše The Kyiv Independent",
-      "lead_raw": "Ruská federace i přes unijní sankce získala v roce 2024 výrobky české strojírenské firmy Pegas-Gonda, která se zaměřuje na výrobu pásových pil. Ve své investigaci o tom informoval ukrajinský list The Kyiv Independent. Zakladatel podniku Josef Gonda listu sdělil, že firma do Ruska přestala vyvážet v roce 2022 a že neví o tom, že by tam výrobky posílaly jiné subjekty.",
-      "title_en": "Despite sanctions, the products of the Czech company were acquired by the Russian arms manufacturer, writes The Kyiv Independent.",
-      "lead_en": "Despite EU sanctions, the Russian Federation acquired products from the Czech engineering company Pegas-Gonda, which focuses on the production of band saws, in 2024. This was reported in its investigation by the Ukrainian newspaper The Kyiv Independent. The company's founder, Josef Gonda, told the newspaper that the company stopped exporting to Russia in 2022 and that he is not aware of any other entities sending products there.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 19,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "14203c715788cba63afe61a05207c1ebdeeef3c8",
-      "fingerprint": "c942c2327d4f483c654aabcec6620841512b3f1f",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/nove-popelnice-na-gastroodpad-ve-zline-do-budoucna-chce-mesto-poridit_2612212112_vsn",
-      "published_utc": "2026-12-21T20:12:00Z",
-      "collected_at_utc": "2026-12-21T22:25:50Z",
-      "title_raw": "Nové popelnice na gastroodpad ve Zlíně. Do budoucna chce město pořídit bioplynovou stanici za 800 milionů",
-      "lead_raw": "Magistrát ve Zlíně společně s technickými službami testují nové popelnice na gastroodpad. Radnice chce tímto způsobem snížit množství kuchyňského odpadu v běžných černých popelnicích. Při jednom z posledních svozů pracovníci technických služeb zjistili, že obsah jedné z nádob zmizel.",
-      "title_en": "New gastro waste bins in Zlín. In the future, the city plans to acquire a biogas plant worth 800 million",
-      "lead_en": "The Zlín City Hall, together with technical services, is testing new trash bins for gastro waste. The city hall aims to reduce the amount of kitchen waste in regular black bins in this way. During one of the latest collections, technical service workers discovered that the contents of one of the bins had disappeared.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "452aa90ce0478c03b1454bd832cd5d6d7e9cbd6f",
-      "fingerprint": "9da2398e6227211f3e5119472401d237f9905fed",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/politicka-prace-je-neskutecne-tvrda-lipavsky-konci-ve-vysoke-politice-prejde-do_2612212105_jor",
-      "published_utc": "2026-12-21T20:05:00Z",
-      "collected_at_utc": "2026-12-21T22:25:50Z",
-      "title_raw": "‚Politická práce je neskutečně tvrdá.‘ Lipavský končí ve vysoké politice, přejde do soukromé sféry",
-      "lead_raw": "Poslanec za ODS a bývalý ministr zahraničí Jan Lipavský na začátku roku 2027 skončí ve vysoké politice a přejde do soukromé sféry. Zároveň vstoupí do ODS. Uvedl to v pondělí na síti X. Zdůraznil, že jeho rozhodnutí není politickým vzkazem a vedou ho k němu čistě osobní důvody. Později potvrdil, že se vzdá i poslaneckého mandátu, přesný termín ale zatím neví.",
-      "title_en": "'Political work is incredibly hard.' Lipavský is ending his career in high politics, moving into the private sphere",
-      "lead_en": "MP for ODS and former foreign minister Jan Lipavský will leave high politics at the beginning of 2027 and move to the private sector. At the same time, he will join ODS. He stated this on Monday on the X network. He emphasized that his decision is not a political message and is driven purely by personal reasons. He later confirmed that he will also resign his parliamentary mandate, but he does not yet know the exact date.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "6653739bd7ceebe2352d0ed82b8f88a86a6d085f",
-      "fingerprint": "b37e1a2db7527908e39c09a6b9f98240b26302ab",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/vtipy-to-je-rychlost-okamura-ukazal-sve-zbrusu-nove-porsche-40615028",
-      "published_utc": "2026-12-21T19:59:00Z",
-      "collected_at_utc": "2026-12-21T22:25:54Z",
-      "title_raw": "To je rychlost! Okamura ukázal své zbrusu nové porsche",
-      "lead_raw": "",
-      "title_en": "That's speed! Okamura showed off his brand-new Porsche",
-      "lead_en": "",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 9,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "9c0cf6beee589cd94a5d87fe4d8e40840c8183ea",
-      "fingerprint": "d26d21c6d36d32cfe7d57ec77f9a694a39e4f4a1",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-soud-predbeznym-opatrenim-zakazal-alze-zasilkovy-vydej-leku-na-predpis-40615055",
-      "published_utc": "2026-12-21T19:58:21Z",
-      "collected_at_utc": "2026-12-21T22:25:54Z",
-      "title_raw": "Soud předběžným opatřením zakázal Alze zásilkový výdej léků na předpis",
-      "lead_raw": "Městský soud v Praze předběžným opatřením zakázal společnosti Alza doručování léků na předpis do výdejních boxů, které nabízela v pilotním provozu. Alza podle rozhodnutí soudu předešla výsledek legislativního procesu a službu začala nabízet dřív, než byla chystaným zákonem legalizovaná. Informoval o tom web Aktuálně.cz.",
-      "title_en": "The court issued a preliminary injunction prohibiting Alza from mail-order dispensing of prescription medicines",
-      "lead_en": "The Municipal Court in Prague has issued a preliminary injunction prohibiting Alza from delivering prescription medicines to dispensing boxes it offered during the pilot operation. According to the court's decision, Alza anticipated the outcome of the legislative process and began offering the service before it was legalized by the upcoming law. This was reported by the website Aktuálně.cz.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "legislation"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "663b75249da55707697ec01c0ad7993788cfc782",
-      "fingerprint": "83b10e90498924c7d2eca0e048a4b1d48a9324eb",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ruskych-vojenskych-letu-do-kaliningradu-v-prosinci-vyrazne-pribylo.A261221_194124_zahranicni_mikp",
-      "published_utc": "2026-12-21T19:48:00Z",
-      "collected_at_utc": "2026-12-21T22:25:56Z",
-      "title_raw": "Ruských vojenských letů do Kaliningradu výrazně přibylo. Mířil sem i nákladní obr",
-      "lead_raw": "V prosinci se výrazně zvýšil počet vojenských letů mezi Ruskem a kaliningradskou exklávou. K nárůstu dochází v době, kdy Rusko plánuje posilovat svou vojenskou přítomnost na tomto svém území u Baltského moře.",
-      "title_en": "Russian military flights to Kaliningrad have increased significantly. A cargo giant was also heading here",
-      "lead_en": "In December, the number of military flights between Russia and the Kaliningrad exclave increased significantly. The increase comes at a time when Russia plans to strengthen its military presence in this territory near the Baltic Sea.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 4,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "8135b0dcb3de68c4bd5dc11598a9a96b439179f2",
-      "fingerprint": "ab23d86be173ee7951129475a9c53ad52557254e",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/jan-lipavsky-byvaly-ministr-zahranici-ods-konec-v-politice.A261221_194442_domaci_jira",
-      "published_utc": "2026-12-21T19:32:00Z",
-      "collected_at_utc": "2026-12-21T22:25:56Z",
-      "title_raw": "Lipavský končí ve vrcholné politice, ale míří do ODS. Přesune se do privátní sféry",
-      "lead_raw": "Bývalý ministr zahraničí a nynější poslanec Jan Lipavský oznámil konec vrcholné politické kariéry. Dojít k němu má začátkem roku 2027. Ačkoli se podle něj nejedná o lehké rozhodnutí, chce se navrátit k občanskému životu, věnovat se studiu a pracovat plánuje i na nové knize. Také se rozhodl oficiálně vstoupit do ODS, za kterou nyní jako nestraník působí ve Sněmovně.",
-      "title_en": "Lipavský is ending his career in high-level politics but is heading to ODS. He will move to the private sphere",
-      "lead_en": "Former Foreign Minister and current MP Jan Lipavský announced the end of his peak political career. It is expected to take place at the beginning of 2027. Although he considers it not an easy decision, he wants to return to civilian life, devote himself to study, and work on a new book. He has also decided to officially join ODS, for which he now serves as a non-party member in the Chamber of Deputies.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "09af4189528deabc59d327de7b955d15af76b2a6",
-      "fingerprint": "4f76c1dc178ed5ab5b443a9ceccca59dce328eb5",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy-323548",
-      "published_utc": "2026-12-21T19:17:11Z",
-      "collected_at_utc": "2026-12-21T22:25:55Z",
-      "title_raw": "Křetínského EPH koupil německého producenta ropy a plynu Neptune Energy",
-      "lead_raw": "Německá společnost Neptune Energy je třetím největším producentem ropy a zemního plynu v Německu. Energetický a průmyslový holding miliardáře Daniela Křetínského v ní získal plný podíl.",
-      "title_en": "Křetín's EPH was bought by the German oil and gas producer Neptune Energy",
-      "lead_en": "The German company Neptune Energy is the third largest producer of oil and natural gas in Germany. The energy and industrial holding of billionaire Daniel Křetínský acquired a full stake in it.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "53ad0ef926841a4d4df823a4ca2f79eaba6d7824",
-      "fingerprint": "408f557b468ffb453a1b9b038b28680a958eac08",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/lipavsky-konci-ve-vysoke-politice-prejde-do-soukrome-sfery/2918637",
-      "published_utc": "2026-12-21T19:16:00Z",
-      "collected_at_utc": "2026-12-21T22:25:51Z",
-      "title_raw": "Lipavský končí ve vysoké politice, přejde do soukromé sféry",
-      "lead_raw": "Praha - Poslanec za ODS a bývalý ministr zahraničí Jan Lipavský na začátku roku 2027 skončí ve vysoké politice a přejde do soukromé sféry. Zároveň vstoupí do ODS. Uvedl to dnes na síti X. Zdůraznil, že...",
-      "title_en": "Lipavský is ending his high political career, moving into the private sector",
-      "lead_en": "Prague - MP for ODS and former foreign minister Jan Lipavský will leave high politics at the beginning of 2027 and move into the private sector. At the same time, he will join ODS. He stated this today on the X network. He emphasized that...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "b7fc4a3994d2a819e29b9882ba7e625b7f3a4bee",
-      "fingerprint": "a0808ee68b55ee423fb55b66fba3da3158708ccc",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zelenskyj-odvolal-ukrajinskeho-velvyslance-v-cesku-zvaryce-380669",
-      "published_utc": "2026-12-21T19:07:08Z",
-      "collected_at_utc": "2026-12-21T22:25:52Z",
-      "title_raw": "Zelenskyj odvolal ukrajinského velvyslance v Česku Zvaryče",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v pondělí odvolal ukrajinské velvyslance v České republice Vasyla Zvaryče a v Polsku Vasyla Bodnara. Vyplývá to z dekretů, které byly zveřejněny na webových stránkách ukrajinské hlavy státu.",
-      "title_en": "Zelensky recalled the Ukrainian ambassador to the Czech Republic, Zvarych",
-      "lead_en": "Ukrainian President Volodymyr Zelenskyy on Monday recalled Ukrainian ambassadors to the Czech Republic Vasyl Zvarych and to Poland Vasyl Bodnar. This follows from decrees published on the website of the Ukrainian head of state.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "78cd8416c733b44117bac7f758315aba6a4bc2f6",
-      "fingerprint": "759c7546a7a69410c55fc2eddea54a594c108d84",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-exministr-lipavsky-konci-ve-vrcholne-politice-zaroven-vstoupil-do-ods-323549",
-      "published_utc": "2026-12-21T18:59:56Z",
-      "collected_at_utc": "2026-12-21T22:25:55Z",
-      "title_raw": "Exministr Lipavský končí ve vrcholné politice. Zároveň vstoupil do ODS",
-      "lead_raw": "Bývalý ministr zahraničí ve vládě Petra Fialy Jan Lipavský oznámil, že na konci roku skončí ve vrcholné politice. Na začátku příštího roku se vzdá i mandátu poslance.",
-      "title_en": "Former minister Lipavský is ending his career in high-level politics. At the same time, he joined ODS",
-      "lead_en": "Former Foreign Minister in Petr Fiala's government, Jan Lipavský, announced that he will leave high-level politics at the end of the year. At the beginning of next year, he will also resign his parliamentary mandate.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 27,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "65fef4197f76359a51f4d42ce45777b4844b2448",
-      "fingerprint": "14436c9cbacd6ebb51ea5545bc510070ab2c8907",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-lipavsky-konci-ve-vrcholne-politice-40615048",
-      "published_utc": "2026-12-21T18:59:01Z",
-      "collected_at_utc": "2026-12-21T22:25:54Z",
-      "title_raw": "Lipavský končí ve vrcholné politice",
-      "lead_raw": "Poslanec a bývalý ministr zahraničí Jan Lipavský končí ve vrcholné politice. Zároveň se ale rozhodl vstoupit do ODS, za kterou již kandidoval v posledních sněmovních volbách. Jak uvedl, za jeho rozhodnutím opustit politiku stojí osobní důvody. Agentuře ČTK uvedl, že se vzdá i poslaneckého mandátu.",
-      "title_en": "Lipavský is ending his career in high-level politics",
-      "lead_en": "MP and former Foreign Minister Jan Lipavský is ending his career in high-level politics. At the same time, he decided to join ODS, for which he had already run in the last parliamentary elections. As he stated, his decision to leave politics is driven by personal reasons. He told the Czech News Agency agency that he will also give up his parliamentary mandate.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 20,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "elections",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "0931b30315b70801d155ada59bd34a94ffa021b7",
-      "fingerprint": "e3a5c9b613db84a970ac34e941bb23268de8fdf7",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/kdo-letos-investoval-do-akcii-ceskych-firem-ten-vetsinou-litoval-prazska-burza_2612211950_vsn",
-      "published_utc": "2026-12-21T18:50:00Z",
-      "collected_at_utc": "2026-12-22T13:40:19Z",
-      "title_raw": "Kdo letos investoval do akcií českých firem, ten většinou litoval. Pražská burza asi uzavře rok ve ztrátě",
-      "lead_raw": "Světové trhy za sebou mají náročný rok. Nejprve jimi otřásl konflikt na Blízkém východě, pak zase obavy z vývoje umělé inteligence. Příliš se nedařilo ani pražské burze. Její PX index začínal v lednu na rekordních 2700 bodech, teď s blížícím se koncem roku se ale pohybuje asi o 108 bodů níže.",
-      "title_en": "Those who invested in shares of Czech companies this year mostly regretted it. The Prague Stock Exchange will likely close the year in a loss",
-      "lead_en": "Global markets have had a challenging year. First, they were shaken by the conflict in the Middle East, then by concerns about the development of artificial intelligence. The Prague Stock Exchange also struggled. Its PX index started in January at a record 2700 points, but now, as the year approaches its end, it is about 108 points lower.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "capital_markets"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "capital_markets",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:28Z"
     }
   ]
 }

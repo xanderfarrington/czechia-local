@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T18:47:33Z",
+  "updated_at_utc": "2026-12-24T01:14:04Z",
   "count": 30,
   "articles": [
+    {
+      "id": "9f63858d22b5c8c15cbe96f4bd7997c87ee8f681",
+      "fingerprint": "8cfe0292088240761547cd4ab4c90722383bb673",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-dejan-soskic-bude-sestavovat-novou-srbskou-vladu-323679",
+      "published_utc": "2026-12-23T19:35:22Z",
+      "collected_at_utc": "2026-12-24T01:14:01Z",
+      "title_raw": "Dejan Šoškić bude sestavovat novou srbskou vládu",
+      "lead_raw": "Novou srbskou vládu sestaví bývalý guvernér centrální banky Dejan Šoškić, zvolený za studentské hnutí. Je jednou z mála osobností ve hnutí, která má zkušenosti s veřejnou funkcí. Šoškić zatím nepředstavil program své vlády.",
+      "title_en": "Dejan Šoškić will form the new Serbian government",
+      "lead_en": "The new Serbian government will be formed by former central bank governor Dejan Šoškić, elected from the student movement. He is one of the few figures in the movement with experience in public office. Šoškić has not yet presented his government's program.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "central_banking"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "central_banking",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
     {
       "id": "1bb0487ed25bf1c735a07789fac0c418bb059b52",
       "fingerprint": "b4518a1216b660d296f48eb590eaedeb56892610",
@@ -2508,71 +2573,6 @@
       "primary_topic": "economy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "0931b30315b70801d155ada59bd34a94ffa021b7",
-      "fingerprint": "e3a5c9b613db84a970ac34e941bb23268de8fdf7",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/kdo-letos-investoval-do-akcii-ceskych-firem-ten-vetsinou-litoval-prazska-burza_2612211950_vsn",
-      "published_utc": "2026-12-21T18:50:00Z",
-      "collected_at_utc": "2026-12-22T13:40:19Z",
-      "title_raw": "Kdo letos investoval do akcií českých firem, ten většinou litoval. Pražská burza asi uzavře rok ve ztrátě",
-      "lead_raw": "Světové trhy za sebou mají náročný rok. Nejprve jimi otřásl konflikt na Blízkém východě, pak zase obavy z vývoje umělé inteligence. Příliš se nedařilo ani pražské burze. Její PX index začínal v lednu na rekordních 2700 bodech, teď s blížícím se koncem roku se ale pohybuje asi o 108 bodů níže.",
-      "title_en": "Those who invested in shares of Czech companies this year mostly regretted it. The Prague Stock Exchange will likely close the year in a loss",
-      "lead_en": "Global markets have had a challenging year. First, they were shaken by the conflict in the Middle East, then by concerns about the development of artificial intelligence. The Prague Stock Exchange also struggled. Its PX index started in January at a record 2700 points, but now, as the year approaches its end, it is about 108 points lower.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "capital_markets"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "capital_markets",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:28Z"
     }
   ],
   "topic": "economy"

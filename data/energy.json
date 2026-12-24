@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T18:47:33Z",
+  "updated_at_utc": "2026-12-24T01:14:04Z",
   "count": 23,
   "articles": [
+    {
+      "id": "73ae8ea170cde8d7d59e6cfcf27d45dcd29889da",
+      "fingerprint": "55ccccb5ac0576ed2f144be02a629ec5778b183c",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/domaci/kapr-vanocka-a-kilowatty-stedry-den-zene-spotrebu-elektriny-na-maximum.A261223_101808_ekonomika_hyk",
+      "published_utc": "2026-12-23T23:00:00Z",
+      "collected_at_utc": "2026-12-24T01:14:02Z",
+      "title_raw": "Kapr, vánočka a kilowatty: Štědrý den žene spotřebu elektřiny na maximum",
+      "lead_raw": "Domácí spotřebiče a v některých domech i elektrické vytápění jede na plné obrátky, zatímco výroba v podnicích stojí. Právě tento kontrast určuje spotřebu elektřiny v Česku na konci roku. Sváteční křivka dosahuje maxima na Štědrý večer a také na Silvestra. V sousedních zemích se mírně liší.",
+      "title_en": "Carp, Christmas Bread, and Kilowatts: Christmas Eve Pushes Electricity Consumption to the Maximum",
+      "lead_en": "Home appliances and, in some homes, electric heating are running at full capacity, while production in companies is at a standstill. This contrast determines electricity consumption in the Czech Republic at the end of the year. The holiday curve peaks on Christmas Eve and also on New Year's Eve. It differs slightly in neighboring countries.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
     {
       "id": "b92dc71c896161a3c8eee38ea16615a295c50e0d",
       "fingerprint": "c4c5a882383b9bd5ea8b6aa13a4abef29a902ca8",
@@ -1742,79 +1807,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "09af4189528deabc59d327de7b955d15af76b2a6",
-      "fingerprint": "4f76c1dc178ed5ab5b443a9ceccca59dce328eb5",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-kretinskeho-eph-koupil-nemeckeho-producenta-ropy-a-plynu-neptune-energy-323548",
-      "published_utc": "2026-12-21T19:17:11Z",
-      "collected_at_utc": "2026-12-21T22:25:55Z",
-      "title_raw": "Křetínského EPH koupil německého producenta ropy a plynu Neptune Energy",
-      "lead_raw": "Německá společnost Neptune Energy je třetím největším producentem ropy a zemního plynu v Německu. Energetický a průmyslový holding miliardáře Daniela Křetínského v ní získal plný podíl.",
-      "title_en": "Křetín's EPH was bought by the German oil and gas producer Neptune Energy",
-      "lead_en": "The German company Neptune Energy is the third largest producer of oil and natural gas in Germany. The energy and industrial holding of billionaire Daniel Křetínský acquired a full stake in it.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "oil",
-          "natural_gas"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "oil",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "natural_gas",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
     }
   ],
   "topic": "energy"

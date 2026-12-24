@@ -1,9 +1,358 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-23T18:47:33Z",
-  "count": 75,
+  "updated_at_utc": "2026-12-24T01:14:04Z",
+  "count": 74,
   "articles": [
+    {
+      "id": "f091121d71459caf28eb749ee760f0e519a00534",
+      "fingerprint": "33e52b7a09761a3e496d93262ddc690db4282cc4",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-osn-povede-poprve-zena-na-dva-mesice-stane-v-cele-diplomatka-z-guyany-323683",
+      "published_utc": "2026-12-23T22:21:26Z",
+      "collected_at_utc": "2026-12-24T01:14:01Z",
+      "title_raw": "OSN povede poprvé žena. Na dva měsíce stane v čele diplomatka z Guyany",
+      "lead_raw": "Prozatímní generální tajemnicí OSN bude od 1. ledna 2027 na dva měsíce guyanská diplomatka Catherine Pollardová.",
+      "title_en": "For the first time, the UN will be led by a woman. For two months, a diplomat from Guyana will lead the position",
+      "lead_en": "The interim UN Secretary-General will be Guyanese diplomat Catherine Pollard for two months starting January 1, 2027.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_organizations"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_organizations",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "9c1936dfa86c8309c39cbb72e6b4d5cef7b53091",
+      "fingerprint": "7412fb22926666a34c8d369bfd8975c029f5757f",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/mezi-ruskem-a-ukrajinou-zacalo-primeri-pise-afp-380729",
+      "published_utc": "2026-12-23T21:26:07Z",
+      "collected_at_utc": "2026-12-24T01:14:00Z",
+      "title_raw": "Mezi Ruskem a Ukrajinou začalo příměří, píše AFP",
+      "lead_raw": "Mezi Ruskem a Ukrajinou začalo ve středu večer platit příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce po 22:00 SEČ, že klid zbraní dodržuje. Mezi koncem prosince a začátkem ledna by takto boje měly utichnout ještě dvakrát. Před klidem zbraní ukrajinské úřady informovaly o rozsáhlých ruských útocích, při kterých zahynulo devatenáct lidí.",
+      "title_en": "A ceasefire has begun between Russia and Ukraine, AFP reports",
+      "lead_en": "A ceasefire between Russia and Ukraine came into effect on Wednesday evening, AFP reported. According to previous agreements, it is supposed to last 48 hours. The Russian Ministry of Defense stated shortly after 10:00 PM CET that it is observing the ceasefire. Between the end of December and the beginning of January, fighting is expected to cease two more times. Before the ceasefire, Ukrainian authorities reported extensive Russian attacks in which nineteen people were killed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "2f2b8ccc42bb299e6b9d9f3cba662a92e70c7df8",
+      "fingerprint": "03301cbe7164afb6f6d3fd850888d252ab27f966",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-vanocni-primeri-volodymyr-zelenskyj-valka.A261223_212103_zahranicni_aya",
+      "published_utc": "2026-12-23T21:25:00Z",
+      "collected_at_utc": "2026-12-24T01:14:02Z",
+      "title_raw": "Vánoční příměří začalo. Ukrajina je připravena, porušení oplatíme, řekl Zelenskyj",
+      "lead_raw": "Ukrajina je připravena zajistit vše potřebné pro nadcházející příměří o vánočních svátcích. Pokud se Rusko dopustí jakéhokoli porušení klidu zbraní, oplatíme stejnou mincí, prohlásil ukrajinský prezident Volodymyr Zelenskyj ve večerním příspěvku. Zbraně utichly na příštích 48 hodin ve 22:01 SEČ.",
+      "title_en": "The Christmas truce has begun. Ukraine is ready, we will retaliate for violations, Zelensky said",
+      "lead_en": "Ukraine is ready to provide everything necessary for the upcoming Christmas ceasefire. If Russia violates any ceasefire, we will retaliate in kind, declared Ukrainian President Volodymyr Zelensky in an evening post. Weapons were silenced for the next 48 hours at 22:01 CET.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
+    {
+      "id": "935d8f92273752507e30b09a6b49d4fa7860fb57",
+      "fingerprint": "e3ca9f5cfdad0e5e5865a7744b9a7eb4a95302f0",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-mezi-ruskem-a-ukrajinou-zacalo-primeri-40615393",
+      "published_utc": "2026-12-23T21:19:05Z",
+      "collected_at_utc": "2026-12-24T01:14:00Z",
+      "title_raw": "Mezi Ruskem a Ukrajinou začalo příměří",
+      "lead_raw": "Mezi Ruskem a Ukrajinou začalo ve středu večer příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce po 22:00 SEČ, že klid zbraní dodržuje. Mezi koncem prosince a začátkem ledna by takto boje měly utichnout ještě dvakrát. Před klidem zbraní ukrajinské úřady informovaly o rozsáhlých ruských útocích, při kterých zahynulo 19 lidí.",
+      "title_en": "A ceasefire has begun between Russia and Ukraine",
+      "lead_en": "A ceasefire between Russia and Ukraine began on Wednesday evening, AFP reported. According to previous agreements, it is supposed to last 48 hours. The Russian Ministry of Defense stated shortly after 10:00 PM CET that it is observing the ceasefire. Between the end of December and the beginning of January, fighting is expected to cease twice more. Before the ceasefire, Ukrainian authorities reported extensive Russian attacks in which 19 people were killed.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T01:14:04Z"
+    },
     {
       "id": "fbdb83f71844211b5af952c57ec7bd12deea3166",
       "fingerprint": "c7b685951341a03b6749e749d069558a01596938",
@@ -5826,368 +6175,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "d657ce75f459aceeed81ac4fd26ed8aefca6ca38",
-      "fingerprint": "84586a81aa62df67258ebb68d644108497e9cefd",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/vanocni-trhy-v-nemecku-dal-sviraji-obavy-vymytit-hrozbu-terorismu-se-nedari.A261221_192821_zahranicni_bury",
-      "published_utc": "2026-12-21T23:00:00Z",
-      "collected_at_utc": "2026-12-22T05:55:19Z",
-      "title_raw": "Vánoční trhy v Německu dál svírají obavy. Vymýtit hrozbu terorismu se nedaří",
-      "lead_raw": "Pocit bezstarostnosti je pryč. Vánoční trhy v německých městech dál voní praženými mandlemi a svařeným vínem, idylu ale ruší masivní bezpečnostní zábrany z betonových bloků a varovná představa, že právě tady by mohl přijít další vražedný útok. Nejsou to vůbec přehnané obavy.",
-      "title_en": "Christmas markets in Germany continue to be gripped by concerns. Eradicating the threat of terrorism is not being achieved",
-      "lead_en": "The feeling of carefreeness is gone. Christmas markets in German cities still smell of roasted almonds and mulled wine, but the idyll is disturbed by massive security barriers made of concrete blocks and the warning idea that another deadly attack could come right here. These are not excessive fears at all.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "terrorism"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "terrorism",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "fad4738b525f83d3c080b717a82a4df1f0e76f2d",
-      "fingerprint": "3c4b69cd0246898056b061feadedb7671408fc8e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/docasnou-sefkou-osn-ma-byt-guyanska-diplomatka-pollardova-navrhla-rada-bezpecnosti-380673",
-      "published_utc": "2026-12-21T22:40:03Z",
-      "collected_at_utc": "2026-12-22T05:55:16Z",
-      "title_raw": "Dočasnou šéfkou OSN má být guyanská diplomatka Pollardová, navrhla Rada bezpečnosti",
-      "lead_raw": "Rada bezpečnosti OSN (RB) v pondělí doporučila jako dočasnou generální tajemnici OSN diplomatku Catherine Pollardovou z jihoamerické Guyany. Podle vyjádření RB, která se v minulých měsících opakovaně neshodla na novém šéfovi světové organizace, by měla Pollardová OSN vést dva měsíce od ledna, informují tiskové agentury.",
-      "title_en": "The interim head of the UN is to be Guyanese diplomat Pollard, the Security Council proposed",
-      "lead_en": "On Monday, the UN Security Council (SBC) recommended diplomat Catherine Pollard from South American Guiana as interim UN Secretary-General. According to statements from the UN Security Council, which has repeatedly disagreed in recent months on a new head of the world organization, Pollard is expected to lead the UN for two months starting in January, news agencies report.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "e93d2e27132b3e1509f095f8ec03658509d1600c",
-      "fingerprint": "83c39fc15b8649463fccdfedd4a780a8d2237602",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-docasnou-sefkou-osn-se-ma-stat-guyanska-diplomatka-pollardova-323558",
-      "published_utc": "2026-12-21T22:15:04Z",
-      "collected_at_utc": "2026-12-22T05:55:18Z",
-      "title_raw": "Dočasnou šéfkou OSN se má stát guyanská diplomatka Pollardová",
-      "lead_raw": "Ani na jedenáctý pokus se velmocím nepodařilo najít kandidáta na místo generálního tajemníka OSN. Rada bezpečnosti proto přichází s dočasným řešením.",
-      "title_en": "The interim head of the UN is to be Guyanese diplomat Pollard",
-      "lead_en": "Even on the eleventh attempt, the great powers failed to find a candidate for the position of UN Secretary-General. Therefore, the Security Council comes up with a temporary solution.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_organizations"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_organizations",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "0f9aff11e6311541c545335ba1ab0e1de98cef05",
-      "fingerprint": "53ed0b11b1091c9625ec3939b492e23d7fefb5d2",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-vyrobky-ceske-firmy-ziskaly-i-pres-sankce-ruske-zbrojovky-pise-the-kyiv-independent-40615051",
-      "published_utc": "2026-12-21T20:50:23Z",
-      "collected_at_utc": "2026-12-21T22:25:54Z",
-      "title_raw": "Výrobky české firmy získaly i přes sankce ruské zbrojovky, píše The Kyiv Independent",
-      "lead_raw": "Ruská federace i přes unijní sankce získala v roce 2024 výrobky české strojírenské firmy Pegas-Gonda, která se zaměřuje na výrobu pásových pil. Ve své investigaci o tom informoval ukrajinský list The Kyiv Independent. Zakladatel podniku Josef Gonda listu sdělil, že firma do Ruska přestala vyvážet v roce 2022 a že neví o tom, že by tam výrobky posílaly jiné subjekty.",
-      "title_en": "Despite sanctions, the products of the Czech company were acquired by the Russian arms manufacturer, writes The Kyiv Independent.",
-      "lead_en": "Despite EU sanctions, the Russian Federation acquired products from the Czech engineering company Pegas-Gonda, which focuses on the production of band saws, in 2024. This was reported in its investigation by the Ukrainian newspaper The Kyiv Independent. The company's founder, Josef Gonda, told the newspaper that the company stopped exporting to Russia in 2022 and that he is not aware of any other entities sending products there.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 19,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia",
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
-    },
-    {
-      "id": "b7fc4a3994d2a819e29b9882ba7e625b7f3a4bee",
-      "fingerprint": "a0808ee68b55ee423fb55b66fba3da3158708ccc",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zelenskyj-odvolal-ukrajinskeho-velvyslance-v-cesku-zvaryce-380669",
-      "published_utc": "2026-12-21T19:07:08Z",
-      "collected_at_utc": "2026-12-21T22:25:52Z",
-      "title_raw": "Zelenskyj odvolal ukrajinského velvyslance v Česku Zvaryče",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v pondělí odvolal ukrajinské velvyslance v České republice Vasyla Zvaryče a v Polsku Vasyla Bodnara. Vyplývá to z dekretů, které byly zveřejněny na webových stránkách ukrajinské hlavy státu.",
-      "title_en": "Zelensky recalled the Ukrainian ambassador to the Czech Republic, Zvarych",
-      "lead_en": "Ukrainian President Volodymyr Zelenskyy on Monday recalled Ukrainian ambassadors to the Czech Republic Vasyl Zvarych and to Poland Vasyl Bodnar. This follows from decrees published on the website of the Ukrainian head of state.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-21T22:25:58Z"
     }
   ],
   "topic": "foreign_affairs"
