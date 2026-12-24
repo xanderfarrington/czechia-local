@@ -1,9 +1,415 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-24T09:56:54Z",
-  "count": 24,
+  "updated_at_utc": "2026-12-24T18:26:42Z",
+  "count": 18,
   "articles": [
+    {
+      "id": "05aa6a8e9a26dcc67e578bb59279df8810237ec8",
+      "fingerprint": "3a3278623135ae5055ee942358d22bc911eef940",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/gazprom-ocekava-ze-letos-vyveze-do-ciny-rekordni-objem-plynu/2919517",
+      "published_utc": "2026-12-24T14:51:00Z",
+      "collected_at_utc": "2026-12-24T18:26:36Z",
+      "title_raw": "Gazprom očekává, že letos vyveze do Číny rekordní objem plynu",
+      "lead_raw": "Moskva - Ruský energetický kolos Gazprom očekává, že v letošním roce vyveze do Číny rekordních 39,5 miliardy metrů krychlových zemního plynu. V loňském roce vývoz činil 38,8 miliardy metrů krychlových....",
+      "title_en": "Gazprom expects to export a record volume of gas to China this year",
+      "lead_en": "Moscow - The Russian energy giant Gazprom expects to export a record 39.5 billion cubic meters of natural gas to China this year. Last year, exports amounted to 38.8 billion cubic meters....",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "natural_gas"
+        ],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "61b5b90b9eb94b576e13ea63a27469b6078b87fe",
+      "fingerprint": "ecbb671f1f92fd34b1d2fd02aaecbc1c401ed08c",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-spojene-staty-planuji-evrope-prodat-plyn-za-miliardy-dolaru-323700",
+      "published_utc": "2026-12-24T13:56:24Z",
+      "collected_at_utc": "2026-12-24T18:26:39Z",
+      "title_raw": "Spojené státy plánují Evropě prodat plyn za miliardy dolarů",
+      "lead_raw": "Spojené státy plánují v příštích 13 letech prodat Evropě zkapalněný zemní plyn (LNG) v hodnotě 45 miliard dolarů (1,03 bilionu korun). Američané tak využijí zákazu dovozu LNG z Ruska, který začne platit od ledna.",
+      "title_en": "The United States plans to sell gas worth billions of dollars to Europe",
+      "lead_en": "The United States plans to sell Europe liquefied natural gas (LNG) worth 45 billion dollars (1.03 trillion CZK) over the next 13 years. The Americans will thus take advantage of the ban on LNG imports from Russia, which will take effect in January.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "natural_gas"
+        ],
+        "economy": [
+          "imports_exports",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "36aaf821e862b59e511f17e59a4700c5f7652ecd",
+      "fingerprint": "7ae138a5efcd8050c63aaadbe8d8a0d363c20572",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ft-usa-planuji-evrope-do-roku-2039-prodat-lng-za-45-miliard-usd/2919510",
+      "published_utc": "2026-12-24T13:45:00Z",
+      "collected_at_utc": "2026-12-24T18:26:36Z",
+      "title_raw": "FT: USA plánují Evropě do roku 2039 prodat LNG za 45 miliard USD",
+      "lead_raw": "Brusel - Spojené státy plánují v příštích 13 letech prodat Evropě zkapalněný zemní plyn (LNG) v hodnotě 45 miliard dolarů (1,03 bilionu Kč). S odvoláním na amerického velvyslance v Belgii to dnes napsal...",
+      "title_en": "FT: The USA plans to sell LNG worth 45 billion USD to Europe by 2039",
+      "lead_en": "Brussels - The United States plans to sell liquefied natural gas (LNG) worth 45 billion dollars (1.03 trillion CZK) to Europe over the next 13 years. Citing the US ambassador to Belgium, he wrote this today...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [],
+        "energy": [
+          "natural_gas"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "8b56cc910975e3e8e1c8066b04763318921d8d35",
+      "fingerprint": "5cf706d931369268b3f0a5793a01ab350870b06d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-americane-chteji-vydelat-desitky-miliard-dolaru-na-konci-dovozu-ruskeho-lng-do-evropy-40615414",
+      "published_utc": "2026-12-24T13:30:31Z",
+      "collected_at_utc": "2026-12-24T18:26:38Z",
+      "title_raw": "Američané chtějí vydělat desítky miliard dolarů na konci dovozu ruského LNG do Evropy",
+      "lead_raw": "Spojené státy odhadují, že v příštích 13 letech prodají Evropě zkapalněný zemní plyn (LNG) v hodnotě nejméně 45 miliard dolarů (1,03 bilionu korun). Tímto způsobem by se měl zaplnit výpadek po zákazu dovozu ruského plynu v zemích Evropské unie, který začne platit od ledna příštího roku.",
+      "title_en": "Americans want to earn tens of billions of dollars at the end of Russian LNG imports into Europe",
+      "lead_en": "The United States estimates that over the next 13 years it will sell Europe liquefied natural gas (LNG) worth at least 45 billion dollars (1.03 trillion crowns). This approach should fill the shortfall caused by the ban on Russian gas imports in European Union countries, which will take effect from January next year.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 6,
+        "economy": 12,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "natural_gas"
+        ],
+        "economy": [
+          "imports_exports",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "eu_policy"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "eu_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "energy",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "6366223872eb0a7d0b193d6ed58e2520b9dafd68",
+      "fingerprint": "5e8c8a180626b8de3691408670bd86947c95aa5e",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/na-stedry-vecer-energetici-ocekavaji-tradicne-nejvyssi-spicku-spotreby-elektriny/2919493",
+      "published_utc": "2026-12-24T11:20:00Z",
+      "collected_at_utc": "2026-12-24T18:26:36Z",
+      "title_raw": "Na Štědrý večer energetici očekávají tradičně nejvyšší špičku spotřeby elektřiny",
+      "lead_raw": "Praha - Štědrý večer tradičně vyhrává pomyslnou zlatou medaili ve špičce spotřeby elektřiny v domácnostech. Spotřeba je nejvyšší většinou mezi 16:30 a 16:45, kdy vrcholí přípravy štědrovečerní večeře...",
+      "title_en": "On Christmas Eve, energy experts traditionally expect the highest peak electricity consumption",
+      "lead_en": "Prague - Christmas Eve traditionally wins the figurative gold medal at the peak electricity consumption in households. Consumption is usually highest between 4:30 PM and 4:45 PM, when preparations for Christmas Eve dinner peak...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
     {
       "id": "34bf13c3b28b4c2763f638087f795c453c21b21d",
       "fingerprint": "888639e403f863be5a034f670bda461e2282d64a",
@@ -971,917 +1377,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-23T01:07:39Z"
-    },
-    {
-      "id": "58af54e365162e8f8c69bfef167f63adfb568030",
-      "fingerprint": "75a013230dbba7184e5d6bfd533906ea8c3c1b43",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/pocasi-usa-zasahla-zimni-boure-arabella-hrozi-vanocni-kalamita-40614912",
-      "published_utc": "2026-12-22T17:25:43Z",
-      "collected_at_utc": "2026-12-22T20:43:35Z",
-      "title_raw": "USA zasáhla zimní bouře Arabella. Hrozí vánoční kalamita",
-      "lead_raw": "Spojené státy zasáhla zimní bouře Arabella, která už způsobila rozsáhlé komplikace. Sněžení v Seattlu vedlo ke zrušení stovek letů a statisíce odběratelů se ocitly bez elektřiny. Bouře bude v dalších dnech postupovat napříč USA a přinese sněžení, silný vítr, bouřky i vpád arktického vzduchu.",
-      "title_en": "The USA was hit by the winter storm Arabella. A Christmas calamity threatens",
-      "lead_en": "The United States was hit by the winter storm Arabella, which has already caused extensive complications. Snowfall in Seattle led to the cancellation of hundreds of flights and left hundreds of thousands of customers without electricity. The storm will move across the USA in the coming days, bringing snowfall, strong winds, thunderstorms, and an influx of Arctic air.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "7b144173aad851face0b06f16eec74600555ce86",
-      "fingerprint": "a85e79aab86f258ecee3ebc5390c27446406db3e",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ruske-mesto-na-sibiri-zustalo-bez-tepla-v-noci-tam-ma-byt-minus-28-stupnu-323629",
-      "published_utc": "2026-12-22T15:24:27Z",
-      "collected_at_utc": "2026-12-22T20:43:36Z",
-      "title_raw": "Ruské město na Sibiři zůstalo bez tepla. V noci tam má být minus 28 stupňů",
-      "lead_raw": "V ruské Dudince se bez elektřiny kvůli havárii vedení ocitlo 126 paneláků. Úřady vyhlásily ve městě stav nouze.",
-      "title_en": "The Russian city in Siberia was left without heat. At night, it is expected to be minus 28 degrees there",
-      "lead_en": "In Dudinka, Russia, 126 panel buildings were left without electricity due to a power line failure. Authorities declared a state of emergency in the city.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "6583586721dc3466af873888ce017c652a97eef0",
-      "fingerprint": "a4c13beaa64f2e6e102d766a462eb83f0185eae2",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-poslal-von-der-leyenove-dopis-zada-odklad-prvnich-drazeb-povolenek-ets2-323621",
-      "published_utc": "2026-12-22T14:23:00Z",
-      "collected_at_utc": "2026-12-22T20:43:36Z",
-      "title_raw": "Babiš poslal von der Leyenové dopis. Žádá odklad prvních dražeb povolenek ETS2",
-      "lead_raw": "Premiér Andrej Babiš varoval Evropskou komisi před rizikem růstu cen energií, pohonných hmot, zboží a služeb, které podle něj přinesou dražby emisních povolenek ETS2.",
-      "title_en": "Babiš sent a letter to von der Leyen. He calls for a postponement of the first ETS2 allowance auctions",
-      "lead_en": "Prime Minister Andrej Babiš warned the European Commission about the risk of rising prices of energy, fuel, goods, and services, which he believes will result from ETS2 emission allowance auctions.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 11,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "energy_prices"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "energy_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "98d9b7a25ec03a2e3376a29c38b0be6c3b4588bd",
-      "fingerprint": "669e3fddfe0fb995fb13767f30b572880f1e19e2",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-pohonne-hmoty-ve-stredu-opet-vzrostou-benzin-bude-pres-39-kc/2918439",
-      "published_utc": "2026-12-22T13:15:00Z",
-      "collected_at_utc": "2026-12-22T13:40:21Z",
-      "title_raw": "Cenové stropy na pohonné hmoty ve středu opět vzrostou, benzin bude přes 39 Kč",
-      "lead_raw": "Praha - Cenové stropy na pohonné hmoty ve středu opět vzrostou. Nejvyšší přípustná cena nafty se oproti dnešku zvýší o 16 haléřů na 40,76 koruny za litr. Benzin pak zdraží o 12 haléřů na 39,09 koruny...",
-      "title_en": "Fuel price caps will rise again on Wednesday, gasoline will exceed 39 CZK",
-      "lead_en": "Prague - Fuel price caps will rise again on Wednesday. The highest permissible price of diesel will increase by 16 haléřů compared to today to 40.76 crowns per liter. Gasoline will then increase by 12 haléřů to 39.09 crowns...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 3,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "fuel_prices"
-        ],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "fuel_prices",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:26Z"
-    },
-    {
-      "id": "0aa5472aadd3e6e28983f98a3a0956ff17827d5d",
-      "fingerprint": "58052129955b156d99f72e8b054a1bea04728f5a",
-      "source": "iROZHLAS - Economy",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/ekonomika/rychleji-nez-jsme-predpokladali-evropska-komise-schvalila-ceske-financovani_2612221233_kvr",
-      "published_utc": "2026-12-22T11:33:00Z",
-      "collected_at_utc": "2026-12-22T13:40:19Z",
-      "title_raw": "‚Rychleji, než jsme předpokládali.‘ Evropská komise schválila české financování nových bloků Dukovan",
-      "lead_raw": "Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II, v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny. Česko tím splnilo jednu z klíčových podmínek, notifikace od Komise byla totiž nezbytná pro financování projektu. V úterý o tom informovalo ministerstvo průmyslu a obchodu.",
-      "title_en": "'Faster than we expected.' The European Commission approved Czech funding for new Dukovany units",
-      "lead_en": "The European Commission has approved Czech financing for the construction of two new nuclear units in Dukovany. This will allow the state to provide the company Elektrárna Dukovany II, in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant. By doing so, the Czech Republic fulfilled one of the key conditions, as notification from the Commission was necessary for financing the project. The Ministry of Industry and Trade announced this on Tuesday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "490d2dac5792af0f6717e3f8249f9e52d29e6fc9",
-      "fingerprint": "5bf25d81dd064cfff8b13db134eaecc8ae667b09",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/brusel-schvalil-financovani-dukovan-cesko-tak-splnilo-jednu-z-klicovych-podminek.A261222_120823_ekonomika_hyk",
-      "published_utc": "2026-12-22T11:28:00Z",
-      "collected_at_utc": "2026-12-22T13:40:25Z",
-      "title_raw": "Brusel schválil financování nových bloků v Dukovanech, stát firmě půjčí",
-      "lead_raw": "Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny, potvrdilo ministerstvo průmyslu a obchodu.",
-      "title_en": "Brussels approved financing of new units in Dukovany, state will lend to the company",
-      "lead_en": "The European Commission has approved Czech financing for the construction of two new nuclear units in Dukovany. This will allow the state to provide the company Elektrárna Dukovany II (EDU II), in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant, confirmed the Ministry of Industry and Trade.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "820791ee5401363bf563eb0e69ad27d2572a8bd2",
-      "fingerprint": "64a8232867ed6b7bffa7635c13ea73a58ce27e54",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/european-commission-approves-czech-state-funding-new-dukovany-nuclear-units-8905947",
-      "published_utc": "2026-12-22T11:09:00Z",
-      "collected_at_utc": "2026-12-22T13:40:25Z",
-      "title_raw": "European Commission approves Czech state funding for new Dukovany nuclear units",
-      "lead_raw": "European Commission approves Czech state funding for new Dukovany nuclear units",
-      "title_en": "European Commission approves Czech state funding for new Dukovany nuclear units",
-      "lead_en": "European Commission approves Czech state funding for new Dukovany nuclear units",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5
-    },
-    {
-      "id": "b9de12b2c95c24ac4e9ef7cdbe42d97a1a9c266a",
-      "fingerprint": "fb71fca5f00c8394e45576db223e89835c74be18",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ek-schvalila-ceske-financovani-vystavby-jadernych-bloku-v-dukovanech-380682",
-      "published_utc": "2026-12-22T10:58:45Z",
-      "collected_at_utc": "2026-12-22T13:40:22Z",
-      "title_raw": "EK schválila české financování výstavby jaderných bloků v Dukovanech",
-      "lead_raw": "Evropská komise (EK) schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny. Česko tím splnilo jednu z klíčových podmínek, notifikace od EK byla totiž nezbytná pro financování projektu. V úterý o tom informovalo ministerstvo průmyslu a obchodu (MPO).",
-      "title_en": "The European Commission approved Czech financing for the construction of nuclear units in Dukovany",
-      "lead_en": "The European Commission (EC) has approved Czech financing for the construction of two new nuclear units in Dukovany. This will allow the state to provide the company Elektrárna Dukovany II (EDU II), in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant. With this, the Czech Republic fulfilled one of the key conditions, as notification from the EC was necessary for financing the project. The Ministry of Industry and Trade (MPO) announced this on Tuesday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "87b222850912ae1b2e678fc4d61bab6bb374e880",
-      "fingerprint": "5dd8a085e961ab3719ca2a3b8f345407dd23ea89",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-evropska-komise-schvalila-financovani-dukovan-40615148",
-      "published_utc": "2026-12-22T10:52:03Z",
-      "collected_at_utc": "2026-12-22T13:40:23Z",
-      "title_raw": "Klíčová podmínka splněna. Evropská komise schválila financování dostavby Dukovan",
-      "lead_raw": "Cesta k dostavbě Dukovan se otevřela. Evropská komise schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní podíl, zvýhodněnou půjčku na přípravu a výstavbu elektrárny. Česko tím splnilo jednu z klíčových podmínek, notifikace od Komise byla totiž nezbytná pro financování projektu. Informovalo o tom ministerstvo průmyslu a obchodu.",
-      "title_en": "Key condition met. The European Commission approved financing for the completion of Dukovany",
-      "lead_en": "The path to completing Dukovany has opened up. The European Commission approved Czech financing for the construction of two new nuclear units in Dukovany. This allows the state to provide the company Elektrárna Dukovany II (EDU II), in which it holds a majority stake, with a preferential loan for the preparation and construction of the power plant. The Czech Republic thus fulfilled one of the key conditions, as notification from the Commission was necessary for financing the project. This was reported by the Ministry of Industry and Trade.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 4,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "b8d0e39f91a73f215b38f6594f53d829f241473e",
-      "fingerprint": "1a77510968a342497d762555612054876089a4c7",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/ek-schvalila-ceske-financovani-vystavby-jadernych-bloku-v-dukovanech/2918811",
-      "published_utc": "2026-12-22T10:51:00Z",
-      "collected_at_utc": "2026-12-22T13:40:21Z",
-      "title_raw": "EK schválila české financování výstavby jaderných bloků v Dukovanech",
-      "lead_raw": "Praha - Evropská komise (EK) schválila české financování výstavby dvou nových jaderných bloků v Dukovanech. Stát tak bude moci na projekt poskytnout firmě Elektrárna Dukovany II (EDU II), v níž drží majoritní...",
-      "title_en": "The European Commission approved Czech financing for the construction of nuclear units in Dukovany",
-      "lead_en": "Prague - The European Commission (EC) has approved Czech financing for the construction of two new nuclear units in Dukovany. The state will thus be able to provide funding for the project to the company Elektrárna Dukovany II (EDU II), in which it holds a majority...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 15,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants",
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "2ebaefa2c9c52d548f8c4cdf9a309d42faa8adbf",
-      "fingerprint": "6c5dd7e56f71b49dfa6b57a0def397164e4e18c9",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-evropska-komise-schvalila-statni-podporu-na-nove-bloky-dukovan-323597",
-      "published_utc": "2026-12-22T10:48:50Z",
-      "collected_at_utc": "2026-12-22T13:40:24Z",
-      "title_raw": "Česká podpora pro Dukovany je v pořádku. Evropská komise ji schválila",
-      "lead_raw": "Brusel schválil český podpůrný balíček na výstavbu a provoz dvou nových jaderných bloků v Dukovanech v souladu s pravidly EU pro státní podporu.",
-      "title_en": "Czech support for Dukovany is fine. The European Commission approved it",
-      "lead_en": "Brussels approved the Czech support package for the construction and operation of two new nuclear units in Dukovany in accordance with EU state aid rules.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 9,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "czech_nuclear_plants"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "eu_policy"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "czech_nuclear_plants",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "eu_policy",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
     }
   ],
   "topic": "energy"

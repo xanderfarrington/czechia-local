@@ -1,21 +1,21 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-24T09:56:54Z",
-  "count": 29,
+  "updated_at_utc": "2026-12-24T18:26:42Z",
+  "count": 22,
   "articles": [
     {
-      "id": "0f675b7aca3b966e80f63368fdddc8cb2f1e2354",
-      "fingerprint": "b123e8bbcecc2572e9811dd99b9215d4e482fbc2",
-      "source": "ČT24",
+      "id": "65579444e44c37679e70ea662578e30a6c8a5866",
+      "fingerprint": "f155b0f0f06a9849a42d2388047182264b98851b",
+      "source": "Novinky",
       "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-podle-kyjeva-dohlizeji-na-primeri-zelenskyj-navrhl-jeho-prodlouzeni-380735",
-      "published_utc": "2026-12-24T09:41:51Z",
-      "collected_at_utc": "2026-12-24T09:56:50Z",
-      "title_raw": "USA podle Kyjeva dohlížejí na příměří, Zelenskyj navrhl jeho prodloužení",
-      "lead_raw": "Spojené státy spustily mechanismus pro dohled nad vánočním příměřím mezi Ukrajinou a Ruskem, uvedl ukrajinský vyjednavač Davyd Arachamija. Ukrajinský prezident Volodymyr Zelenskyj i evropští lídři navrhují klid zbraní prodloužit.",
-      "title_en": "According to Kyiv, the US is overseeing the ceasefire, Zelensky proposed extending it",
-      "lead_en": "The United States has activated a mechanism to monitor the Christmas truce between Ukraine and Russia, said Ukrainian negotiator Davyd Arachamiya. Ukrainian President Volodymyr Zelensky and European leaders propose extending the ceasefire.",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-putin-rusko-a-ukrajina-dohodnute-primeri-dodrzuji-dilci-poruseni-nejsou-velka-40615427",
+      "published_utc": "2026-12-24T17:32:38Z",
+      "collected_at_utc": "2026-12-24T18:26:38Z",
+      "title_raw": "Putin: Rusko a Ukrajina dohodnuté příměří dodržují, dílčí porušení nejsou velká",
+      "lead_raw": "Vánoční příměří dohodnuté mezi Ruskem a Ukrajinou obě strany v zásadě dodržují. V televizním rozhovoru to dnes řekl ruský prezident Vladimir Putin. Menší porušení, která se objevila, podle něj nemají významné důsledky. Putin také připustil, že dobytí zbytku Doněcké oblasti je pro Rusko těžkým úkolem, uvedla agentura Reuters.",
+      "title_en": "Putin: Russia and Ukraine are respecting the agreed ceasefire, partial violations are not significant",
+      "lead_en": "Both sides are basically respecting the Christmas truce agreed upon between Russia and Ukraine. Russian President Vladimir Putin said this in a television interview today. According to him, minor violations that have appeared do not have significant consequences. Putin also admitted that capturing the rest of the Donetsk region is a difficult task for Russia, Reuters reported.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -26,25 +26,24 @@
       "translation_warnings": [],
       "topic_scores": {
         "diplomacy": 9,
-        "military": 4,
+        "military": 0,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 6,
+        "foreign_affairs": 15,
         "local_events": 0
       },
       "matched_keywords": {
         "diplomacy": [
           "ceasefire"
         ],
-        "military": [
-          "weapons"
-        ],
+        "military": [],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
         "foreign_affairs": [
-          "ukraine"
+          "ukraine",
+          "russia"
         ],
         "local_events": []
       },
@@ -58,15 +57,7 @@
             "points": 9
           }
         ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
+        "military": [],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
@@ -74,7 +65,14 @@
           {
             "concept": "ukraine",
             "strength": 3,
-            "headline": false,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
             "lead": true,
             "points": 6
           }
@@ -86,22 +84,257 @@
         "foreign_affairs"
       ],
       "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "16a8e930db5430cdbbacb5ab0dd67fd78e7fb627",
+      "fingerprint": "fa5b76ef1a40cd99f21a28c1885babc5312e0cb8",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-rusko-a-ukrajina-dohodnute-primeri-dodrzuji-dilci-poruseni-nejsou-velka.A261224_182119_zahranicni_remy",
+      "published_utc": "2026-12-24T17:23:00Z",
+      "collected_at_utc": "2026-12-24T18:26:40Z",
+      "title_raw": "Rusko a Ukrajina příměří dodržují. Dílčí porušení nejsou velká, oznámil Putin",
+      "lead_raw": "Vánoční příměří dohodnuté mezi Ruskem a Ukrajinou obě strany v zásadě dodržují. V televizním rozhovoru to dnes řekl ruský prezident Vladimir Putin.",
+      "title_en": "Russia and Ukraine are respecting the ceasefire. Partial violations are not major, Putin announced",
+      "lead_en": "Both sides are basically respecting the Christmas truce agreed upon between Russia and Ukraine. Russian President Vladimir Putin said this in a television interview today.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "3807a96b2c634c9a8451c6d57b3fcd4f83244d67",
+      "fingerprint": "4eee816ab2be21e202579d316b39057ca98c769b",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/koktejl-v-missouri-jiz-10-let-o-vanocich-zdobi-mobilni-toaletu-pomaha-charite-40615421",
+      "published_utc": "2026-12-24T15:52:40Z",
+      "collected_at_utc": "2026-12-24T18:26:38Z",
+      "title_raw": "V Missouri již 10 let o Vánocích zdobí mobilní toaletu, pomáhá charitě",
+      "lead_raw": "V americkém městě Lee's Summit již deset let udržují nezvyklou vánoční tradici, když tam vyzdobí mobilní toaletu. Z původního švihlého nápadu se totiž postupně stala tradiční komunitní akce, kam lidé nosí jídlo pro potřebné.",
+      "title_en": "In Missouri, she has been decorating a mobile toilet at Christmas for 10 years and helping charity",
+      "lead_en": "In the American city of Lee's Summit, they have been maintaining an unusual Christmas tradition for ten years by decorating a portable toilet. What started as a wild idea gradually became a traditional community event where people bring food for those in need.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
       "primary_topic": "diplomacy",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-24T09:56:54Z"
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "36aaf821e862b59e511f17e59a4700c5f7652ecd",
+      "fingerprint": "7ae138a5efcd8050c63aaadbe8d8a0d363c20572",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/ft-usa-planuji-evrope-do-roku-2039-prodat-lng-za-45-miliard-usd/2919510",
+      "published_utc": "2026-12-24T13:45:00Z",
+      "collected_at_utc": "2026-12-24T18:26:36Z",
+      "title_raw": "FT: USA plánují Evropě do roku 2039 prodat LNG za 45 miliard USD",
+      "lead_raw": "Brusel - Spojené státy plánují v příštích 13 letech prodat Evropě zkapalněný zemní plyn (LNG) v hodnotě 45 miliard dolarů (1,03 bilionu Kč). S odvoláním na amerického velvyslance v Belgii to dnes napsal...",
+      "title_en": "FT: The USA plans to sell LNG worth 45 billion USD to Europe by 2039",
+      "lead_en": "Brussels - The United States plans to sell liquefied natural gas (LNG) worth 45 billion dollars (1.03 trillion CZK) to Europe over the next 13 years. Citing the US ambassador to Belgium, he wrote this today...",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 6,
+        "military": 0,
+        "energy": 6,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [],
+        "energy": [
+          "natural_gas"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [
+          {
+            "concept": "natural_gas",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
     },
     {
       "id": "96ccdc4583762d817db62bfc0cd3d21d5c0d55aa",
-      "fingerprint": "07f835f9040f32d5a955576fb69a77355576db67",
+      "fingerprint": "8529509fffd6b34f18bcd447ef11d104f34b9d2a",
       "source": "iDNES.cz",
       "source_language": "cs",
       "url": "https://www.idnes.cz/zpravy/zahranicni/trump-rusko-i-ukrajina-primeri-vanoce.A261224_081355_zahranicni_jhr",
-      "published_utc": "2026-12-24T09:40:00Z",
-      "collected_at_utc": "2026-12-24T09:56:53Z",
-      "title_raw": "Trump věří v dodržování vánočního příměří. Moskva Ukrajinu obviňuje z porušování",
-      "lead_raw": "Americký prezident Donald Trump očekává, že Rusko i Ukrajina budou plně dodržovat příměří, které začalo ve středu večer. Klid zbraní podle něj představuje krok k ukončení války. Ruské ministerstvo obrany uvedlo, že zaznamenalo 346 případů porušení příměří ze strany Ukrajiny. Ruské síly podle něj klid zbraní dodržují. Ukrajinský prezident Volodymyr Zelenskyj navrhl klid zbraní prodloužit.",
-      "title_en": "Trump believes in respecting the Christmas truce. Moscow accuses Ukraine of violations",
-      "lead_en": "U.S. President Donald Trump expects both Russia and Ukraine to fully respect the ceasefire that began on Wednesday evening. According to him, the ceasefire represents a step toward ending the war. The Russian Ministry of Defense stated that it recorded 346 cases of ceasefire violations by Ukraine. According to him, Russian forces are respecting the ceasefire. Ukrainian President Volodymyr Zelensky proposed extending the ceasefire.",
+      "published_utc": "2026-12-24T13:02:00Z",
+      "collected_at_utc": "2026-12-24T18:26:40Z",
+      "title_raw": "Trump věří v dodržování příměří. Rusko a Ukrajina se obviňují z jeho porušování",
+      "lead_raw": "Americký prezident Donald Trump očekává, že Rusko i Ukrajina budou plně dodržovat příměří, které začalo ve středu večer. Klid zbraní podle něj představuje krok k ukončení války. Ukrajinský prezident Volodymyr Zelenskyj obvinil Rusko z porušování příměří,ruské ministerstvo obrany tvrdí, že zaznamenalo 346 případů porušení příměří ze strany Ukrajiny.",
+      "title_en": "Trump believes in respecting the ceasefire. Russia and Ukraine accuse each other of violating it",
+      "lead_en": "U.S. President Donald Trump expects both Russia and Ukraine to fully respect the ceasefire that began on Wednesday evening. According to him, the ceasefire represents a step toward ending the war. Ukrainian President Volodymyr Zelensky accused Russia of violating the ceasefire, and the Russian Ministry of Defense claims to have recorded 346 cases of ceasefire violations by Ukraine.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -116,7 +349,7 @@
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 13,
+        "foreign_affairs": 15,
         "local_events": 0
       },
       "matched_keywords": {
@@ -176,9 +409,9 @@
           {
             "concept": "russia",
             "strength": 2,
-            "headline": false,
+            "headline": true,
             "lead": true,
-            "points": 4
+            "points": 6
           }
         ],
         "local_events": []
@@ -191,20 +424,114 @@
       "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-24T09:56:54Z"
+      "translated_at_utc": "2026-12-24T18:26:42Z"
+    },
+    {
+      "id": "0f675b7aca3b966e80f63368fdddc8cb2f1e2354",
+      "fingerprint": "c873d11d5a33c7f484ef4e8213a37dd4146fe616",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-podle-kyjeva-dohlizeji-na-primeri-zelenskyj-navrhl-jeho-prodlouzeni-380735",
+      "published_utc": "2026-12-24T09:41:51Z",
+      "collected_at_utc": "2026-12-24T18:26:37Z",
+      "title_raw": "Kyjev i Moskva reportují incidenty, příměří ale obecně dodržují",
+      "lead_raw": "Klid zbraní v rusko-ukrajinské válce je obecně dodržován, i když obě strany registrují případy jeho porušení, zní z Kyjeva i Moskvy. Ukrajinský prezident Volodymyr Zelenskyj i evropští lídři navrhli příměří prodloužit. Podle Moskvy to ale nebylo předmětem jednání.",
+      "title_en": "Kyiv and Moscow report incidents, but generally observe the ceasefire",
+      "lead_en": "The ceasefire in the Russia-Ukraine war is generally observed, although both sides report cases of its violation, say both Kyiv and Moscow. Ukrainian President Volodymyr Zelensky and European leaders proposed extending the ceasefire. According to Moscow, however, this was not the subject of negotiations.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T18:26:42Z"
     },
     {
       "id": "a6520cbac182479b33ee9435dcb18543e0146e2d",
-      "fingerprint": "4e43f4c25c00d18c140bf99ca4fa2a1d9118574f",
+      "fingerprint": "d0cdcb5a4429d6b3a6e43896dbdd2923d110e6c7",
       "source": "Novinky",
       "source_language": "cs",
       "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-narusuji-primeri-tvrdi-moskva-40615402",
       "published_utc": "2026-12-24T09:24:10Z",
-      "collected_at_utc": "2026-12-24T09:56:51Z",
-      "title_raw": "Ukrajinci narušují příměří, tvrdí Moskva",
-      "lead_raw": "Ruské ministerstvo obrany uvedlo, že zaznamenalo 346 případů porušení příměří ze strany Ukrajiny. Ruské síly podle něj klid zbraní dodržují.",
-      "title_en": "Ukrainians violate the ceasefire, Moscow claims",
-      "lead_en": "The Russian Ministry of Defense reported 346 cases of ceasefire violations by Ukraine. According to it, Russian forces are respecting the ceasefire.",
+      "collected_at_utc": "2026-12-24T18:26:38Z",
+      "title_raw": "Ukrajinci a Rusové se navzájem obviňují z porušování příměří",
+      "lead_raw": "Ruské ministerstvo obrany ve čtvrtek ráno uvedlo, že zaznamenalo 346 případů porušení příměří ze strany Ukrajiny. Ruské síly podle něj klid zbraní dodržují. O několik hodin později obvinil ukrajinský prezident Volodymyr Zelenskyj z porušování příměří Moskvu.",
+      "title_en": "Ukrainians and Russians accuse each other of violating the ceasefire",
+      "lead_en": "The Russian Ministry of Defense reported on Thursday morning that it had recorded 346 cases of ceasefire violations by Ukraine. According to it, Russian forces are respecting the ceasefire. A few hours later, Ukrainian President Volodymyr Zelensky accused Moscow of violating the ceasefire.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -286,20 +613,20 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-24T09:56:54Z"
+      "translated_at_utc": "2026-12-24T18:26:42Z"
     },
     {
       "id": "b67f47ded302cd14513363acc00516653b6b9e48",
-      "fingerprint": "e1b005984ec8534b14de66c3373ca47946710b91",
+      "fingerprint": "2028fa2975677d1d4d7f6e06fe4ba71aa8a7ff90",
       "source": "Seznam Zprávy",
       "source_language": "cs",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-usa-podle-kyjeva-dohlizeji-na-primeri-zelenskyj-navrhoval-jeho-prodlouzeni-323690",
       "published_utc": "2026-12-24T09:07:43Z",
-      "collected_at_utc": "2026-12-24T09:56:52Z",
-      "title_raw": "USA podle Kyjeva dohlížejí na příměří. Moskva obvinila Ukrajinu z jeho porušení",
-      "lead_raw": "Američané budou podle ukrajinského vyjednavače Davyda Arachamiji dohlížet na dodržování příměří a několikrát denně vypracovávat zprávy o aktuálním stavu. Rusko a Ukrajina se dohodly celkem na třech příměřích v délce 48 hodin.",
-      "title_en": "According to Kyiv, the US is overseeing the ceasefire. Moscow accused Ukraine of violating it",
-      "lead_en": "According to Ukrainian negotiator Davyd Arachamiya, the Americans will oversee compliance with the ceasefire and prepare reports on the current situation several times a day. Russia and Ukraine agreed on a total of three ceasefires lasting 48 hours.",
+      "collected_at_utc": "2026-12-24T18:26:39Z",
+      "title_raw": "Putin: Rusko a Ukrajina příměří dodržují, dílčí porušení nejsou velká",
+      "lead_raw": "Američané budou podle ukrajinského vyjednavače Davyda Arachamiji dohlížet na dodržování příměří. Z jeho porušování se obviňují obě strany.",
+      "title_en": "Putin: Russia and Ukraine are respecting the ceasefire, partial violations are not significant",
+      "lead_en": "According to Ukrainian negotiator Davyd Arachamiya, the Americans will oversee the ceasefire observance. Both sides are accused of violating it.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -314,7 +641,7 @@
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 13,
+        "foreign_affairs": 15,
         "local_events": 0
       },
       "matched_keywords": {
@@ -356,9 +683,9 @@
           {
             "concept": "russia",
             "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
+            "headline": true,
+            "lead": false,
+            "points": 6
           }
         ],
         "local_events": []
@@ -370,7 +697,7 @@
       "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-24T09:56:54Z"
+      "translated_at_utc": "2026-12-24T18:26:42Z"
     },
     {
       "id": "804e1a29be00433f69f7d9124aa0d33186a2c713",
@@ -1549,910 +1876,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-23T18:47:33Z"
-    },
-    {
-      "id": "067d9b06621e9a25a60f8b68b033b8d40f80e0cb",
-      "fingerprint": "9c7ceb5ecd881baaf3db74139f5b8a4513075e7c",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/lipavsky-rozhovor-konec-v-politice-vstup-do-ods-metro-fotka.A261222_165700_domaci_mul",
-      "published_utc": "2026-12-22T17:11:00Z",
-      "collected_at_utc": "2026-12-22T20:43:38Z",
-      "title_raw": "Už bych sám před sebou neobstál. Lipavský vysvětluje, proč opouští politiku",
-      "lead_raw": "Bývalý ministr zahraničí Jan Lipavský nejprve oznámil vstup do ODS, aby hned nato doplnil, že odchází z vrcholné politiky. „Nikdy neříkej nikdy,“ reaguje pro iDNES.cz na otázku, zda by se vrátil, kdyby o to předseda strany Martin Kupka stál. Dále v rozhovoru prozrazuje, jakou knížku píše, a vrací se i ke svému virálnímu příspěvku z jízdy metrem.",
-      "title_en": "I wouldn't stand alone anymore. Lipavský explains why he is leaving politics",
-      "lead_en": "Former Foreign Minister Jan Lipavský first announced his entry into ODS, only to immediately add that he is leaving top politics. \"Never say never,\" he responds to iDNES.cz when asked if he would return if the party chairman Martin Kupka wanted it. He further reveals in the interview what kind of book he is writing and returns to his viral post from a metro ride.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [
-          "nato"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "b8e432ce5fb3b1bffaae782cc087d370d7c653ef",
-      "fingerprint": "06f87628a214e949bd9272c2a34c592002c0985a",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zelenskyj-si-telefonoval-s-trumpem-zaznely-dobre-myslenky-uvedl-323635",
-      "published_utc": "2026-12-22T16:45:30Z",
-      "collected_at_utc": "2026-12-22T20:43:36Z",
-      "title_raw": "Zelenskyj si telefonoval s Trumpem. Zazněly dobré myšlenky, uvedl",
-      "lead_raw": "Volodymyr Zelenskyj a Donald Trump telefonicky probrali sváteční příměří, chystanou výměnu 700 zajatců, dodávky amerických střel i další diplomatické návrhy. Hovor přichází po období vzájemného napětí a kritiky.",
-      "title_en": "Zelensky spoke on the phone with Trump. Good ideas were expressed, he said",
-      "lead_en": "Volodymyr Zelensky and Donald Trump discussed the holiday ceasefire, the planned exchange of 700 prisoners, deliveries of American missiles, and other diplomatic proposals by phone. The call comes after a period of mutual tension and criticism.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "f9e0efd6e14ed37661f5f5ae7637add69703c54f",
-      "fingerprint": "9bf5032bbb4ebff981c487c90502ef5382bf51bb",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-zelenskyj-primeri-vymena-zajatcu-diplomacie.A261222_162410_zahranicni_aya",
-      "published_utc": "2026-12-22T16:19:00Z",
-      "collected_at_utc": "2026-12-22T20:43:38Z",
-      "title_raw": "Zelenskyj mluvil s Trumpem. Probírali příměří, zajatce i střely pro Ukrajinu",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v úterý oznámil, že telefonicky hovořil se svým americkým protějškem Donaldem Trumpem. Tématem bylo nastávající vánoční a novoroční příměří, které s Ruskem pomohl dojednat právě šéf Bílého domu, dále výměna válečných zajatců, dodávky střel pro protivzdušnou obranu i blíže neupřesněné diplomatické návrhy.",
-      "title_en": "Zelensky spoke with Trump. They discussed the ceasefire, prisoners, and missiles for Ukraine",
-      "lead_en": "Ukrainian President Volodymyr Zelensky announced on Tuesday that he had spoken by phone with his American counterpart Donald Trump. The topics included the upcoming Christmas and New Year truces, which the White House chief helped negotiate with Russia, as well as the exchange of prisoners of war, deliveries of missiles for air defense, and unspecified diplomatic proposals.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "air_defense"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "b98ae558099fbbaf8b6f9cd9ebc42fd2d097a8cd",
-      "fingerprint": "f9f5254d3d5d439463c7f5756909243b334661e1",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-si-volal-s-trumpem-40615236",
-      "published_utc": "2026-12-22T15:42:20Z",
-      "collected_at_utc": "2026-12-22T20:43:35Z",
-      "title_raw": "Zelenskyj si volal s Trumpem",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v úterý telefonicky hovořil se svým americkým protějškem Donaldem Trumpem. Zelenskyj to oznámil na síti X s tím, že spolu mluvili mimo jiné o mírových jednáních nebo o připravované výměně válečných zajatců mezi Ruskem a Ukrajinou.",
-      "title_en": "Zelensky spoke with Trump",
-      "lead_en": "Ukrainian President Volodymyr Zelensky spoke by phone on Tuesday with his American counterpart Donald Trump. Zelensky announced this on the X network, saying they discussed, among other things, peace talks and the planned prisoner of war exchange between Russia and Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 8,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "peace_negotiations",
-          "negotiations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "peace_negotiations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "negotiations",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "820bca0d15aced1aa8b32acd389a88626888884a",
-      "fingerprint": "a57c7f33c58df1a4eb7a2c752f684c846795df50",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-zaluznyj-mi-o-svem-prani-odstoupit-nerekl-rekl-zelenskyj-323622",
-      "published_utc": "2026-12-22T14:15:35Z",
-      "collected_at_utc": "2026-12-22T20:43:36Z",
-      "title_raw": "Zalužnyj mi o svém přání odstoupit neřekl, řekl Zelenskyj",
-      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj se o odstoupení Valerije Zalužného z postu velvyslance v Londýně dozvěděl od ministerstva zahraničí. Podle prezidenta je takový postup vzácný.",
-      "title_en": "Zaluzhny did not tell me about his desire to resign, Zelensky said",
-      "lead_en": "Ukrainian President Volodymyr Zelensky learned about Valeriy Zaluzhny's resignation from the post of ambassador to London from the Ministry of Foreign Affairs. According to the president, such a procedure is rare.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T20:43:40Z"
-    },
-    {
-      "id": "7b0279a2f91dd7354f6a075e35f72efffa3a1309",
-      "fingerprint": "a7f29d0965980982887066bff1fa7fb385da5264",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/novym-ukrajinskym-velvyslancem-v-praze-bude-jevhen-perebyjnis-oznamil-zelenskyj.A261222_123413_zahranicni_ijan",
-      "published_utc": "2026-12-22T12:27:00Z",
-      "collected_at_utc": "2026-12-22T13:40:25Z",
-      "title_raw": "Velvyslanec, který už Prahu zná. Ukrajinu bude v Česku zastupovat Perebyjnis",
-      "lead_raw": "Novým ukrajinským velvyslancem v Praze se stane náměstek ministra zahraničí Jevhen Perebyjnis, řekl dnes podle webu Jevropeska pravda prezident Volodymyr Zelenskyj. Ten v pondělí z pozice velvyslance v České republice odvolal Vasyla Zvaryče, který funkci do té doby zastával. Perebyjnis ukrajinskou diplomatickou misi už v Praze vedl, konkrétně mezi lety 2017 a 2022.",
-      "title_en": "An ambassador who already knows Prague. Perebyjnis will represent Ukraine in the Czech Republic",
-      "lead_en": "The new Ukrainian ambassador to Prague will be Deputy Foreign Minister Yevhen Perebyinis, President Volodymyr Zelenskyy said today according to the website Jevropeska Pravda. On Monday, Zelenskyy dismissed Vasyl Zvarych from his position as ambassador to the Czech Republic, who had held the position until then. Perebyinis has already led the Ukrainian diplomatic mission in Prague, specifically between 2017 and 2022.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:26Z"
-    },
-    {
-      "id": "82b051b313bde72cc67cc9909864089ab6132e6f",
-      "fingerprint": "0a78066c3f942f72112b9ce301eb57570aee133b",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/perebyjnis-se-vraci-do-ceska-nahradi-zvaryce-na-pozici-ukrajinskeho-velvyslance_2612221313_kvr",
-      "published_utc": "2026-12-22T12:13:00Z",
-      "collected_at_utc": "2026-12-22T13:40:19Z",
-      "title_raw": "Perebyjnis se vrací do Česka. Nahradí Zvaryče na pozici ukrajinského velvyslance v Praze",
-      "lead_raw": "Novým ukrajinským velvyslancem v Praze se stane náměstek ministra zahraničí Jevhen Perebyjnis, řekl v úterý podle webu Jevropejska pravda prezident Volodymyr Zelenskyj. Ten v pondělí z pozice velvyslance v České republice odvolal Vasyla Zvaryče, který funkci do té doby zastával. Perebyjnis ukrajinskou diplomatickou misi už v Praze vedl, konkrétně mezi lety 2017 a 2022.",
-      "title_en": "Perebyjnis returns to the Czech Republic. He will replace Zvarych as Ukraine's ambassador to Prague",
-      "lead_en": "The new Ukrainian ambassador to Prague will be Deputy Foreign Minister Yevhen Perebyinis, President Volodymyr Zelenskyy said on Tuesday, according to the website Jevropejska Pravda. On Monday, Zelenskyy dismissed Vasyl Zvarych from his position as ambassador to the Czech Republic, who had held the position until then. Perebyinis has already led the Ukrainian diplomatic mission in Prague, specifically between 2017 and 2022.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:26Z"
-    },
-    {
-      "id": "19c27f7cf63688fac05b1d57ca2e25fbdcdfdfed",
-      "fingerprint": "46d1379116a5e912931e6f4d27f46da42d1c803a",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/president-zelensky-appoint-former-ambassador-yevhen-perebyinis-new-envoy-czechia-8905963",
-      "published_utc": "2026-12-22T12:11:00Z",
-      "collected_at_utc": "2026-12-22T13:40:25Z",
-      "title_raw": "President Zelensky to appoint former ambassador Yevhen Perebyinis as new envoy to Czechia",
-      "lead_raw": "President Zelensky to appoint former ambassador Yevhen Perebyinis as new envoy to Czechia",
-      "title_en": "President Zelensky to appoint former ambassador Yevhen Perebyinis as new envoy to Czechia",
-      "lead_en": "President Zelensky to appoint former ambassador Yevhen Perebyinis as new envoy to Czechia",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 3,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "de29aad18648674c628baf26887fff49175839bc",
-      "fingerprint": "e5e54643a7a1b30d5c5387e698c09ec9254252cd",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-do-funkce-ukrajinskeho-velvyslance-v-cesku-se-vrati-jevhen-perebyjnis-323603",
-      "published_utc": "2026-12-22T11:43:29Z",
-      "collected_at_utc": "2026-12-22T13:40:24Z",
-      "title_raw": "Do funkce ukrajinského velvyslance v Česku se vrátí Jevhen Perebyjnis",
-      "lead_raw": "Jevhen Perebyjnis se opět stane ukrajinským velvyslancem v Praze. Nahradí Vasyla Zvaryče, který byl odvolán v pondělí.",
-      "title_en": "Yevhen Perebyjnis will return as the Ukrainian ambassador to the Czech Republic",
-      "lead_en": "Yevhen Perebyjnis will once again become Ukraine's ambassador to Prague. He will replace Vasyl Zvarych, who was recalled on Monday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "3083fd1cc3bd0fa7ec4045a8b5c8c7d418cc63d2",
-      "fingerprint": "a89c91d12036d0d9360b01dc6ded47cdc40cec3c",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-novym-ukrajinskym-velvyslancem-v-cr-bude-perebyjnis-40615167",
-      "published_utc": "2026-12-22T11:35:47Z",
-      "collected_at_utc": "2026-12-22T13:40:23Z",
-      "title_raw": "Ukrajinským velvyslancem v ČR bude opět Perebyjnis",
-      "lead_raw": "Novým ukrajinským velvyslancem v Praze bude náměstek ministra zahraničí Jevhen Perebyjnis, řekl podle webu Jevropejska pravda prezident Volodymyr Zelenskyj. Perebyjnis již diplomatickou misi v Praze v minulosti vedl.",
-      "title_en": "Perebyinis will again be the Ukrainian ambassador to the Czech Republic",
-      "lead_en": "The new Ukrainian ambassador to Prague will be Deputy Foreign Minister Yevhen Perebyinis, President Volodymyr Zelenskyy said, according to the website Jevropejska Pravda. Perebyinis has previously led a diplomatic mission in Prague.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors",
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "64a04aeec47779019204400567db2c66a65544bf",
-      "fingerprint": "37364b7eff0d59ac22fcdcc6a756d9d61e64ec45",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-prestizni-predsednictvi-cesko-povede-radu-oecd-se-spojenymi-staty-i-japonskem-323596",
-      "published_utc": "2026-12-22T11:04:51Z",
-      "collected_at_utc": "2026-12-22T13:40:24Z",
-      "title_raw": "Česko povede Radu OECD se Spojenými státy i Japonskem",
-      "lead_raw": "Hlavní politické těleso OECD bude česká diplomacie v roce 2027 řídit společně se Spojenými státy, Japonskem a Chile, zjistily Seznam Zprávy.",
-      "title_en": "The Czech Republic will chair the OECD Council together with the United States and Japan",
-      "lead_en": "The main political body of the OECD will lead Czech diplomacy in 2027 together with the United States, Japan, and Chile, Seznam Zprávy has found.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:27Z"
     }
   ],
   "topic": "diplomacy"
