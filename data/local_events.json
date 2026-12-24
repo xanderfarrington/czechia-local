@@ -1,9 +1,74 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-24T01:14:04Z",
+  "updated_at_utc": "2026-12-24T09:56:54Z",
   "count": 5,
   "articles": [
+    {
+      "id": "42237697e147300602795f61f8919ad764bfe55e",
+      "fingerprint": "c8c5edb7a4907547e4afdef24e4e624272add3be",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/teplotni-nadprumer-pokracuje-ale-na-horach-ma-vetsinou-snezit.A261224_082823_domaci_vank",
+      "published_utc": "2026-12-24T07:46:00Z",
+      "collected_at_utc": "2026-12-24T09:56:53Z",
+      "title_raw": "Teplotní nadprůměr pokračuje, ale na horách má většinou sněžit",
+      "lead_raw": "Štědrý den bude nejdřív deštivý a větrný, postupně se počasí uklidní a další dny vánočních svátků už budou se slabým nebo mírným větrem. Teploty v noci zůstanou většinou nad nulou, přes den budou lehce nadprůměrné, informovala Marie Odstrčilová z Českého hydrometeorologického ústavu (ČHMÚ).",
+      "title_en": "The above-average temperature continues, but it is expected to snow mostly in the mountains",
+      "lead_en": "Christmas Eve will initially be rainy and windy, but gradually the weather will calm down, and the following days of the Christmas holidays will have light or moderate winds. Nighttime temperatures will mostly remain above zero, while during the day they will be slightly above average, reported Marie Odstrčilová from the Czech Hydrometeorological Institute (ČHMÚ).",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "emergency_warning"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "emergency_warning",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T09:56:54Z"
+    },
     {
       "id": "90b530f5c283a315c8e83536a32f0410c74acbf8",
       "fingerprint": "f432a49c997c5140984c01ce7a0b95ffbdbe679d",
@@ -283,81 +348,6 @@
       "primary_topic": "local_events",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T13:40:26Z"
-    },
-    {
-      "id": "d3263adad08b86b6a1aa6150f25d42ad2ef89fed",
-      "fingerprint": "ed41a85e9193163df68dc8f77f1c5395c0fd1bb3",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/oprava-prehrady-za-80-milionu-ma-mesto-ochranit-pred-povodni-koupaliste-se-uz-do_2612220600_zfr",
-      "published_utc": "2026-12-22T07:33:00Z",
-      "collected_at_utc": "2026-12-22T13:40:19Z",
-      "title_raw": "Oprava přehrady za 80 milionů má město ochránit před povodní. Koupaliště se už do Brušperka nevrátí",
-      "lead_raw": "Brušperk chystá opravu vodní nádrže za zhruba 80 milionů korun. Investice má zlepšit ochranu města před povodněmi. Koupání, které dřív k přehradě lákalo místní, se sem oficiálně nevrátí. Hygienici ho kvůli kvalitě vody po většinu sezony zakazují.",
-      "title_en": "The 80 million reservoir repair is intended to protect the city from flooding. The swimming pool will not return to Brušperk",
-      "lead_en": "Brušperk is preparing to repair the reservoir for about 80 million CZK. The investment aims to improve the city's flood protection. Swimming, which once attracted locals to the reservoir, will not officially return here. Hygienists ban it for most of the season due to water quality.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 9
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          "natural_disasters"
-        ]
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": [
-          {
-            "concept": "natural_disasters",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ]
-      },
-      "topics": [
-        "local_events"
-      ],
-      "relevant": true,
-      "primary_topic": "local_events",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:28Z"
     }
   ],
   "topic": "local_events"

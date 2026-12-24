@@ -1,20 +1,449 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-24T01:14:04Z",
-  "count": 57,
+  "updated_at_utc": "2026-12-24T09:56:54Z",
+  "count": 56,
   "articles": [
     {
+      "id": "96ccdc4583762d817db62bfc0cd3d21d5c0d55aa",
+      "fingerprint": "07f835f9040f32d5a955576fb69a77355576db67",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-rusko-i-ukrajina-primeri-vanoce.A261224_081355_zahranicni_jhr",
+      "published_utc": "2026-12-24T09:40:00Z",
+      "collected_at_utc": "2026-12-24T09:56:53Z",
+      "title_raw": "Trump věří v dodržování vánočního příměří. Moskva Ukrajinu obviňuje z porušování",
+      "lead_raw": "Americký prezident Donald Trump očekává, že Rusko i Ukrajina budou plně dodržovat příměří, které začalo ve středu večer. Klid zbraní podle něj představuje krok k ukončení války. Ruské ministerstvo obrany uvedlo, že zaznamenalo 346 případů porušení příměří ze strany Ukrajiny. Ruské síly podle něj klid zbraní dodržují. Ukrajinský prezident Volodymyr Zelenskyj navrhl klid zbraní prodloužit.",
+      "title_en": "Trump believes in respecting the Christmas truce. Moscow accuses Ukraine of violations",
+      "lead_en": "U.S. President Donald Trump expects both Russia and Ukraine to fully respect the ceasefire that began on Wednesday evening. According to him, the ceasefire represents a step toward ending the war. The Russian Ministry of Defense stated that it recorded 346 cases of ceasefire violations by Ukraine. According to him, Russian forces are respecting the ceasefire. Ukrainian President Volodymyr Zelensky proposed extending the ceasefire.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 13,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T09:56:54Z"
+    },
+    {
+      "id": "a6520cbac182479b33ee9435dcb18543e0146e2d",
+      "fingerprint": "4e43f4c25c00d18c140bf99ca4fa2a1d9118574f",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-narusuji-primeri-tvrdi-moskva-40615402",
+      "published_utc": "2026-12-24T09:24:10Z",
+      "collected_at_utc": "2026-12-24T09:56:51Z",
+      "title_raw": "Ukrajinci narušují příměří, tvrdí Moskva",
+      "lead_raw": "Ruské ministerstvo obrany uvedlo, že zaznamenalo 346 případů porušení příměří ze strany Ukrajiny. Ruské síly podle něj klid zbraní dodržují.",
+      "title_en": "Ukrainians violate the ceasefire, Moscow claims",
+      "lead_en": "The Russian Ministry of Defense reported 346 cases of ceasefire violations by Ukraine. According to it, Russian forces are respecting the ceasefire.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T09:56:54Z"
+    },
+    {
+      "id": "e2aecc7dcd9dd0367c1d967e2bc1928b87fbac44",
+      "fingerprint": "00a091570e318719b728f41162d0e4d4cd6af3e0",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/gripeny-v-pohotovosti-piloti-a-vojaci-drzi-straz-nad-ceskym-vzdusnym-prostorem-i_2612240905_lbl",
+      "published_utc": "2026-12-24T08:05:00Z",
+      "collected_at_utc": "2026-12-24T09:56:48Z",
+      "title_raw": "Gripeny v pohotovosti. Piloti a vojáci drží stráž nad českým vzdušným prostorem i o svátcích",
+      "lead_raw": "Vánoce jsou svátky klidu a rodinné pohody – ale ne nutně pro všechny profese. Kromě policistů, hasičů a záchranářů musejí sloužit pohotovost na Štědrý den i bojoví piloti gripenů, kteří chrání české nebe nepřetržitě. Podle mluvčí Správy letiště Pardubice Elišky Kopánkové bude ve službě přibližně také 20 % vojáků.",
+      "title_en": "Gripens on standby. Pilots and soldiers keep watch over Czech airspace even during holidays",
+      "lead_en": "Christmas is a holiday of peace and family harmony – but not necessarily for all professions. Besides police officers, firefighters, and rescuers, combat pilots of Gripens must also be on standby on Christmas Eve, protecting Czech skies continuously. According to Eliška Kopánková, spokesperson for the Pardubice Airport Authority, approximately 20% of soldiers will also be on duty.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T09:56:54Z"
+    },
+    {
+      "id": "a164eec564eed21473a524fecf9d2e1446e345dd",
+      "fingerprint": "8f597f5fd768cc75548ecf3c21994b135481262f",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-tajny-trumf-proti-cine-spionazni-program-pentagonu-ma-na-starosti-cech-321385",
+      "published_utc": "2026-12-24T05:30:00Z",
+      "collected_at_utc": "2026-12-24T09:56:52Z",
+      "title_raw": "Tajný trumf proti Číně. Špionážní program Pentagonu má na starosti Čech",
+      "lead_raw": "Americké ministerstvo obrany chce zřídit utajený špionážní program, prostřednictvím nějž by vedlo ekonomickou válku proti Číně. Na starosti jej má syn českých emigrantů, který dříve zastával jednu z nejvyšších funkcí v CIA.",
+      "title_en": "A secret trump card against China. The Pentagon's espionage program is in charge of a Czech",
+      "lead_en": "The U.S. Department of Defense wants to establish a secret espionage program to wage an economic war against China. It is handled by the son of Czech emigrants, who previously held one of the highest positions in the CIA.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 4,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "defense_ministry",
+          "intelligence"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "intelligence",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T09:56:54Z"
+    },
+    {
+      "id": "a852b52bf3b4e186cd4df76464870e807093537f",
+      "fingerprint": "7e5503423b3a77a56a4e7f4d2001502b89575181",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-nato-je-silnejsi-a-rusky-prezident-putin-to-vi-tvrdi-sef-aliance-rutte-40615375",
+      "published_utc": "2026-12-24T04:42:00Z",
+      "collected_at_utc": "2026-12-24T09:56:51Z",
+      "title_raw": "NATO je silnější a ruský prezident Putin to ví, tvrdí šéf aliance Rutte",
+      "lead_raw": "Severoatlantická aliance je mnohem silnější a ruský prezident Vladimir Putin to ví, uvedl sebevědomě v rozhovoru s německou agenturou DPA generální tajemník NATO Mark Rutte. Nepředpokládá, že v příštím roce by se mohl odehrát s Ruskem vojenský konflikt, ale je nutné, aby to platilo i za pět let, dodal.",
+      "title_en": "NATO is stronger, and Russian President Putin knows it, says alliance chief Rutte",
+      "lead_en": "The North Atlantic Alliance is much stronger, and Russian President Vladimir Putin knows this, NATO Secretary General Mark Rutte said confidently in an interview with the German agency DPA. He does not expect a military conflict with Russia to take place next year, but it is necessary that it still holds true in five years, he added.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-24T09:56:54Z"
+    },
+    {
       "id": "bfd7f9e7fdb083d07761aeb31caa006829bbbd00",
-      "fingerprint": "8b2b593dafa965c246b42b9904574c6d981ffc6a",
+      "fingerprint": "ec340e59ff8155e1b30cd9a248d1f8ddd8f92a89",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/afghanistan-udajne-uderil-na-objekt-v-pakistanu-je-pry-o-odvetu-za-drivejsi-nalety-380731",
       "published_utc": "2026-12-24T00:11:54Z",
-      "collected_at_utc": "2026-12-24T01:14:00Z",
-      "title_raw": "Afghánistán údajně udeřil na objekt v Pákistánu, je prý o „odvetu za dřívější nálety“",
+      "collected_at_utc": "2026-12-24T09:56:50Z",
+      "title_raw": "Afghánistán tvrdí, že udeřil na objekt v Pákistánu v odvetě „za dřívější nálety“",
       "lead_raw": "Afghánské ministerstvo obrany podle agentury Reuters tvrdí, že tamní armáda udeřila na objekt v severozápadním Pákistánu. Podle Kábulu jej využívali příslušníci pákistánských zpravodajských služeb a bojovníci Islámského státu (IS). Afghánské vládnoucí hnutí Taliban tvrdí, že se v zařízení v oblasti Severní Vazíristán nacházelo přibližně 60 osob, z nichž většina byla zřejmě zabita či zraněna. Reuters nemohla tato tvrzení nezávisle ověřit. Dle Kábulu jde o odvetu za pákistánské údery na území Afghánistánu.",
-      "title_en": "Afghanistan allegedly struck a target in Pakistan, claiming it is \"retaliation for earlier airstrikes.\"",
+      "title_en": "Afghanistan claims it struck a target in Pakistan in retaliation \"for earlier airstrikes.\"",
       "lead_en": "According to Reuters, the Afghan Ministry of Defense claims that the local army struck a target in northwestern Pakistan. According to Kabul, it was used by members of Pakistani intelligence services and Islamic State (IS) fighters. The Afghan ruling Taliban movement claims that approximately 60 people were present at the facility in the North Waziristan area, most of whom were likely killed or injured. Reuters could not independently verify these claims. According to Kabul, this is retaliation for Pakistani strikes on Afghan territory.",
       "translation_status": "completed",
       "translation_version": 5,
@@ -75,19 +504,19 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-24T01:14:04Z"
+      "translated_at_utc": "2026-12-24T09:56:54Z"
     },
     {
       "id": "9c1936dfa86c8309c39cbb72e6b4d5cef7b53091",
-      "fingerprint": "7412fb22926666a34c8d369bfd8975c029f5757f",
+      "fingerprint": "b5387716fcf6618086eb7f0c3455df4d6ddf4a8f",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/mezi-ruskem-a-ukrajinou-zacalo-primeri-pise-afp-380729",
       "published_utc": "2026-12-23T21:26:07Z",
-      "collected_at_utc": "2026-12-24T01:14:00Z",
-      "title_raw": "Mezi Ruskem a Ukrajinou začalo příměří, píše AFP",
+      "collected_at_utc": "2026-12-24T09:56:50Z",
+      "title_raw": "Mezi Ruskem a Ukrajinou začalo příměří",
       "lead_raw": "Mezi Ruskem a Ukrajinou začalo ve středu večer platit příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce po 22:00 SEČ, že klid zbraní dodržuje. Mezi koncem prosince a začátkem ledna by takto boje měly utichnout ještě dvakrát. Před klidem zbraní ukrajinské úřady informovaly o rozsáhlých ruských útocích, při kterých zahynulo devatenáct lidí.",
-      "title_en": "A ceasefire has begun between Russia and Ukraine, AFP reports",
+      "title_en": "A ceasefire has begun between Russia and Ukraine",
       "lead_en": "A ceasefire between Russia and Ukraine came into effect on Wednesday evening, AFP reported. According to previous agreements, it is supposed to last 48 hours. The Russian Ministry of Defense stated shortly after 10:00 PM CET that it is observing the ceasefire. Between the end of December and the beginning of January, fighting is expected to cease two more times. Before the ceasefire, Ukrainian authorities reported extensive Russian attacks in which nineteen people were killed.",
       "translation_status": "completed",
       "translation_version": 5,
@@ -170,7 +599,7 @@
       "relevant": true,
       "primary_topic": "military",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-24T01:14:04Z"
+      "translated_at_utc": "2026-12-24T09:56:54Z"
     },
     {
       "id": "935d8f92273752507e30b09a6b49d4fa7860fb57",
@@ -4409,552 +4838,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-22T13:40:27Z"
-    },
-    {
-      "id": "0bc6b234109f286718fc082d3755bb5133aa7b74",
-      "fingerprint": "4187c5385e79544ed4ebb5fb7a3df9c01da16d8c",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/lidem-kteri-zasvetili-svuj-zivot-sluzbe-nasi-zemi-hejtman-olomouckeho-kraje_2612220600_vsn",
-      "published_utc": "2026-12-22T09:45:00Z",
-      "collected_at_utc": "2026-12-22T13:40:19Z",
-      "title_raw": "‚Lidem, kteří zasvětili svůj život službě naší zemi.‘ Hejtman Olomouckého kraje ocenil dva veterány",
-      "lead_raw": "Mají za sebou vojenské mise v zahraničí, doma pomohli zachránit dva lidské životy. Řeč je o válečných veteránech, které na konci roku ocenil hejtman Olomouckého kraje. Za pomoc vážně zraněným lidem jim předal medaili.",
-      "title_en": "'To people who have dedicated their lives to serving our country.' The governor of the Olomouc Region honored two veterans",
-      "lead_en": "They have completed military missions abroad and helped save two lives at home. We are talking about war veterans who were honored at the end of the year by the governor of the Olomouc Region. For their help to seriously injured people, he awarded them a medal.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T13:40:28Z"
-    },
-    {
-      "id": "d8c00e7a479faf3e04c072cf9c8caa160240f87c",
-      "fingerprint": "cc0847e5e2bedb47801b0206377d449bba615052",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-cilene-nici-zaporozi-40614885",
-      "published_utc": "2026-12-22T04:42:41Z",
-      "collected_at_utc": "2026-12-22T05:55:17Z",
-      "title_raw": "Rusko cíleně ničí Záporoží",
-      "lead_raw": "Zavěšený most v Záporoží byl v neděli zasažen při ruském útoku, oznámilo ruské ministerstvo obrany. Ruské nálety si vyžádaly v neděli pět mrtvých a 14 zraněných. Rusko od začátku prosince soustředí své vzdušné údery na Zaporoží, kde ničí infrastrukturu a zabíjí civilisty.",
-      "title_en": "Russia is deliberately destroying Zaporizhzhia",
-      "lead_en": "The suspended bridge in Zaporizhzhia was hit on Sunday during a Russian attack, the Russian Ministry of Defense announced. Russian airstrikes on Sunday resulted in five deaths and 14 injuries. Since early December, Russia has been focusing its airstrikes on Zaporizhzhia, where it is destroying infrastructure and killing civilians.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "574b3f53a229cc07ce08d4f7ba81802fa9598fa8",
-      "fingerprint": "34ebf180d4d2591a29b66500994e2e955d247f4f",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-vlada-riskuje-ze-s-vydaji-na-obranu-zustaneme-na-chvostu-upozornuje-ekonom-40614662",
-      "published_utc": "2026-12-22T04:31:00Z",
-      "collected_at_utc": "2026-12-22T05:55:17Z",
-      "title_raw": "Vláda riskuje, že s výdaji na obranu zůstaneme na chvostu, upozorňuje ekonom",
-      "lead_raw": "Generální tajemník NATO Mark Rutte v polovině prosince upozornil premiéra Andreje Babiše (ANO), že si Česko v obranných výdajích vede špatně a je mezi spojenci v plnění závazků nejhorší. Výtka od NATO naznačuje, že Aliance postrádá důvěru v Česko, říká v rozhovoru pro Novinky ekonom Jan Pavel z Centra veřejných financí. Zároveň upozorňuje, že nejenže minimální požadavek vydat dvě procenta HDP na obranu nesplníme letos, ale vládní dokumenty naznačují, že ho nehodláme plnit ani v dalších letech.",
-      "title_en": "The government risks remaining at the bottom in defense spending, warns an economist",
-      "lead_en": "NATO Secretary General Mark Rutte warned Prime Minister Andrej Babiš (ANO) in mid-December that the Czech Republic is performing poorly in defense spending and is the worst among allies in fulfilling commitments. The reproach from NATO suggests that the Alliance lacks trust in the Czech Republic, says economist Jan Pavel from the Public Finance Center in an interview for Novinky. He also points out that not only will the minimum requirement to spend two percent of GDP on defense not be met this year, but government documents suggest that we do not intend to meet it in the coming years either.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 12,
-        "domestic_politics": 20,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato",
-          "defense_spending"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics",
-          "public_finances"
-        ],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "public_finances",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "16d00cf16b733a8c8e98522560e7529c51e15c8e",
-      "fingerprint": "a1c5ee095a5648e4e311b2ee31a19c01fcbdd990",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajinci-ukazali-jak-znicili-krymsky-most-40615044",
-      "published_utc": "2026-12-22T04:22:00Z",
-      "collected_at_utc": "2026-12-22T05:55:17Z",
-      "title_raw": "Ukrajinci ukázali, jak zničili Krymský most",
-      "lead_raw": "Ukrajinské armádě se minulý týden podařilo kompletně ochromit Krymský most. Za tímto úspěchem stojí mimo jiné ukrajinská firma Fire Point, která teď vysvětlila, jak se podařilo operaci dovést do úspěšného konce. Natočila video, v němž uvedla, že sestrojila kopii klíčových částí mostu, na kterých pak testovala určenou munici. K útoku na most pak použila drony a střely s plochou dráhou letu Flamingo FP-5.",
-      "title_en": "Ukrainians showed how they destroyed the Crimean Bridge",
-      "lead_en": "Last week, the Ukrainian army managed to completely paralyze the Crimean Bridge. Among others, the Ukrainian company Fire Point is behind this success, and it has now explained how the operation was successfully completed. It recorded a video in which it stated that it had built a replica of key parts of the bridge, on which it then tested the designated ammunition. For the attack on the bridge, it then used drones and Flamingo FP-5 cruise missiles.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "weapons",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "0579fc13c41038e2f4e0731876967351dd875af6",
-      "fingerprint": "c69c4c93e04ea92980a60b7a89e325157e953c9a",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/cesti-specialove-prevazeli-drony-na-ukrajinu-ministerstvo-taji-zda-za_2612220500_hrk",
-      "published_utc": "2026-12-22T04:00:00Z",
-      "collected_at_utc": "2026-12-22T05:55:14Z",
-      "title_raw": "Čeští speciálové převáželi drony na Ukrajinu. Ministerstvo tají, zda za kontroverzní operaci trestalo",
-      "lead_raw": "Veřejnost se oficiálně nedozví, jestli převoz dronů Nemesis, ze sbírky pořádané spolkem Skupina D, příslušníky speciálních sil proběhl podle pravidel. Nebo naopak při něm došlo ke kázeňskému provinění. Ministerstvo obrany navzdory žádosti redakce iROZHLAS.cz podle zákona o svobodném přístupu k informacím odmítá popsat, jak kauzu uzavřelo. Odvolává se na utajovaný režim případu. Původně vše prověřovala Vojenská policie, ale nakonec věc odložila.",
-      "title_en": "Czech special forces transported drones to Ukraine. The ministry is concealing whether it was punished for the controversial operation",
-      "lead_en": "The public will not officially learn whether the transport of Nemesis drones from a fundraiser organized by the Group D association by special forces members was conducted according to the rules. Or conversely, whether a disciplinary offense occurred during it. Despite the editorial request iROZHLAS.cz under the Freedom of Information Act, the Ministry of Defense refuses to describe how the case was closed. It refers to the confidential nature of the case. Originally, everything was investigated by the Military Police, but the matter was eventually shelved.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "defense_ministry",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "legislation"
-        ],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
-    },
-    {
-      "id": "83d80c9953360afb97a404b7be97f9d6b4b0f799",
-      "fingerprint": "addfc3bd275e91c6855bd2f2568f482384f06c03",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-kongres-odsouhlasil-omezeni-vyvozu-cipu-navrh-miri-k-trumpovi-40615064",
-      "published_utc": "2026-12-22T03:53:04Z",
-      "collected_at_utc": "2026-12-22T05:55:17Z",
-      "title_raw": "Kongres odsouhlasil omezení vývozu čipů, návrh míří k Trumpovi",
-      "lead_raw": "Americký Kongres schválil zákon, který omezuje vývoz čipů. Předloha nyní míří k podpisu prezidenta Donalda Trumpa. Jde o reakci na skandál technologické společnosti Nvidia, jejíž šéf Jensen Huang měl poměr s čínskou podnikatelkou, kterou americké zpravodajské služby podezírají ze špionáže.",
-      "title_en": "Congress approved chip export restrictions, proposal headed to Trump",
-      "lead_en": "The U.S. Congress passed a law restricting chip exports. The draft is now heading for President Donald Trump's signature. This is a reaction to the scandal involving the technology company Nvidia, whose CEO Jensen Huang had an affair with a Chinese businesswoman whom American intelligence agencies suspect of espionage.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "intelligence"
-        ],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "intelligence",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-22T05:55:21Z"
     }
   ],
   "topic": "military"
