@@ -1,21 +1,579 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-25T09:58:54Z",
-  "count": 42,
+  "updated_at_utc": "2026-12-25T18:28:17Z",
+  "count": 44,
   "articles": [
     {
+      "id": "3b3995a0ce55a9797b7754fd3e037b8f4465f506",
+      "fingerprint": "53362a0b2b1170a205673110dd9e0db8588df839",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/primeri-vanoce-rusko-ukrajina-usa-valka.A261225_151225_zahranicni_jhr",
+      "published_utc": "2026-12-25T18:21:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Žádné útoky na dlouhé vzdálenosti, chválí příměří na Ukrajině Američané",
+      "lead_raw": "Poprvé od počátku ruské invaze na Ukrajinu nejsou hlášeny žádné rozsáhlé útoky na dlouhé vzdálenosti, uvedlo k vánočnímu příměří Velitelství ozbrojených sil USA pro Evropu (EUCOM). Klid zbraní skončí v pátek ve 22:01 SEČ, ačkoliv se Rusko i Ukrajina nadále vzájemně obviňují z jeho porušování.",
+      "title_en": "No long-range attacks, Americans praise the ceasefire in Ukraine",
+      "lead_en": "For the first time since the start of the Russian invasion of Ukraine, no large-scale long-range attacks have been reported, the US European Command (EUCOM) said regarding the Christmas ceasefire. The ceasefire will end on Friday at 22:01 CET, although Russia and Ukraine continue to accuse each other of violating it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 19,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "armed_forces",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "d6dd53395c67a4ee8c0702b4f8c59bdebefd64a7",
+      "fingerprint": "640c9bacc84b2a8fb4dc76e35ca4eada9ed31e48",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/byl-to-trik-jak-oklamat-obranu-nato-raketa-nad-finskem-ma-dve-vysvetleni.A261225_185440_zahranicni_remy",
+      "published_utc": "2026-12-25T18:03:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Byl to trik, jak oklamat obranu NATO? Raketa nad Finskem má dvě vysvětlení",
+      "lead_raw": "Ruská řízená střela Ch-101, kterou tento týden sestřelily finské stíhačky nad středním Finskem, urazila před narušením hranice více než 600 kilometrů nad ruským územím mimo plánovaný kurz. To, že ji ruská protivzdušná obrana sama nezničila, ukazuje podle ukrajinského leteckého experta Anatolije Chrapčinského buď na selhání techniky a koordinace, nebo na záměrný test reakcí Severoatlantické aliance.",
+      "title_en": "Was it a trick to deceive NATO's defense? The missile over Finland has two explanations",
+      "lead_en": "The Russian Kh-101 guided missile, which Finnish fighter jets shot down over central Finland this week, traveled more than 600 kilometers over Russian territory beyond its planned course before the border breach. According to Ukrainian aviation expert Anatoly Chrapchinsky, the fact that Russian air defense did not destroy it itself indicates either a failure of technology and coordination or a deliberate test of NATO responses.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato",
+          "air_defense"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "air_defense",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "a90f9866908885194650e8ec8d5235435efe1e64",
+      "fingerprint": "002f3369948ed0fcf9efb4c50916b9991c629c11",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-poprve-od-pocatku-ruske-invaze-na-ukrajinu-nejsou-hlaseny-zadne-rozsahle-utoky-na-dlouhe-vzdalenosti-uvedlo-velitelstvi-sil-usa-v-evrope-40615455",
+      "published_utc": "2026-12-25T14:08:35Z",
+      "collected_at_utc": "2026-12-25T18:28:13Z",
+      "title_raw": "Vánoční příměří na Ukrajině zatím vydrželo, tvrdí velitelství sil USA v Evropě",
+      "lead_raw": "Poprvé od počátku ruské invaze na Ukrajinu nejsou hlášeny žádné rozsáhlé útoky na dlouhé vzdálenosti, uvedlo velitelství sil USA v Evropě.",
+      "title_en": "The Christmas truce in Ukraine has so far endured, claims the US Command Europe",
+      "lead_en": "For the first time since the start of the Russian invasion of Ukraine, no large-scale long-range attacks have been reported, according to the US European Command.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "88a31394b7efdf36d6d246af61446da8a619c82b",
+      "fingerprint": "fed2aee25f51d48ac02b0cc604fedcddde31fc97",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/co-rusko-sleduje-neustalymi-utoky-na-zaporozi-chysta-mu-osud-mariupolu.A261225_133122_zahranicni_jhr",
+      "published_utc": "2026-12-25T13:38:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Co Rusko sleduje neustálými útoky na Záporoží? Chystá mu osud Mariupolu",
+      "lead_raw": "Východoukrajinské město Záporoží a přilehlá oblast jsou stále terčem ruských útoků. Někteří místní uvažují o evakuaci. Ukrajinci se domnívají, že Rusové chtějí zničit všechny mosty přes Dněpr a rozdělit město na dvě poloviny. Zaznamenali i přípravy Rusů na další pokus o ovládnutí města.",
+      "title_en": "What is Russia pursuing with its constant attacks on Zaporizhzhia? Is it preparing the fate of Mariupol?",
+      "lead_en": "The eastern Ukrainian city of Zaporizhzhia and the surrounding area remain targets of Russian attacks. Some locals are considering evacuation. Ukrainians believe the Russians want to destroy all bridges over the Dnipro and divide the city into two halves. They have also noted Russian preparations for another attempt to seize the city.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "aa04da7b105a30f0b12d55e9b72f55031c3cebc0",
+      "fingerprint": "2a40f65de89f29b911ec683c93d296458a5d957e",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/papez-lev-xiv-mestu-a-svetu-urbi-et-orbi-vatikan-cirkev.A261225_105144_zahranicni_jhr",
+      "published_utc": "2026-12-25T12:08:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Papež Lev XIV. vzpomněl v tradičním poselství na děti na Ukrajině a v Gaze",
+      "lead_raw": "Papež Lev XIV. přednesl své pravidelné vánoční požehnání Městu a světu (Urbi et orbi). Vyzval ke znovuobjevení lidství a ukončení temnoty konfliktů na Ukrajině, v palestinském Pásmu Gazy, v Súdánu a na dalších místech světa. Výslovně upozornil na trpící děti, na které doléhají nejen války a boje, ale také humanitární krize, nucené práce či život na ulici.",
+      "title_en": "Pope Leo XIV remembered children in Ukraine and Gaza in his traditional message",
+      "lead_en": "Pope Leo XIV delivered his regular Christmas blessing to the City and the World (Urbi et orbi). He called for the rediscovery of humanity and an end to the darkness of conflicts in Ukraine, the Palestinian Gaza Strip, Sudan, and other parts of the world. He explicitly pointed out the suffering children, who suffer not only from wars and fights but also from humanitarian crises, forced labor, and street life.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 9,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "c14360a60ab36148280f78a6035dd34f11a0dd8a",
+      "fingerprint": "7d4e4a3dfda46244d22b4140336f48e085b2d99d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela-s-nalozi-rekl-prezident-stubb-380745",
+      "published_utc": "2026-12-25T11:10:25Z",
+      "collected_at_utc": "2026-12-25T18:28:12Z",
+      "title_raw": "Objekt sestřelený nad Finskem byl zřejmě ruská střela s náloží, řekl prezident Stubb",
+      "lead_raw": "Objekt, který finské letectvo ve středu sestřelilo ve vzdušném prostoru Finska, byl zřejmě ruská střela s náloží, prohlásil v pátek finský prezident Alexander Stubb. Poznamenal, že není důvod domnívat se, že incident byl úmyslným činem proti severské zemi. Finsko je podle Stubba v kontaktu se spojenci a také s šéfem Severoatlantické aliance Markem Ruttem. Ten na síti X vyjádřil solidaritu s Finskem a slíbil další podporu Ruskem napadené Ukrajině a posílení východního křídla NATO.",
+      "title_en": "The object shot down over Finland was likely a Russian missile with an explosive device, President Stubb said",
+      "lead_en": "The object that the Finnish Air Force shot down in Finnish airspace on Wednesday was likely a Russian missile with a bomb, Finnish President Alexander Stubb said on Friday. He noted that there is no reason to believe the incident was an intentional act against the Nordic country. According to Stubb, Finland is in contact with allies and also with NATO chief Mark Rutte. On the X network, Rutte expressed solidarity with Finland and promised further support for Russia-invaded Ukraine and strengthening NATO's eastern flank.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "eef1a49bbd1d56269ba9afe327da1d3b98ab6617",
+      "fingerprint": "55a6f766b6395602a4465dbc29a23933713f03ec",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/papez-lev-xiv-prednasi-tradicni-poselstvi-urbi-et-orbi-380742",
+      "published_utc": "2026-12-25T10:55:29Z",
+      "collected_at_utc": "2026-12-25T18:28:12Z",
+      "title_raw": "Papež ve vánočním poselství vyzval k ukončení konfliktů ve světě",
+      "lead_raw": "Papež Lev XIV. ve svém tradičním poselství Městu a světu (Urbi et orbi) vyzval k probuzení svědomí. Vyzval k ukončení konfliktů ve světě, přičemž připomněl trpící děti v místech sužovaných válkami. Zmínil třeba Ukrajinu, Pásmo Gazy a Súdán. Ve svém pátečním vánočním kázání opět varoval před riziky umělé inteligence (AI) a odsoudil hospodářské zájmy, které se podle něj snaží ovládat lidstvo. Už ve čtvrtek odsloužil štědrovečerní mši, v níž vyjádřil přání, aby se ve světě rozšířil vánoční pokoj.",
+      "title_en": "The Pope called for an end to conflicts worldwide in his Christmas message",
+      "lead_en": "Pope Leo XIV, in his traditional message to the City and the World (Urbi et orbi), called for an awakening of conscience. He called for an end to conflicts worldwide, recalling the suffering children in war-torn places. He mentioned, for example, Ukraine, the Gaza Strip, and Sudan. In his Friday Christmas sermon, he again warned about the risks of artificial intelligence (AI) and condemned the economic interests that, in his view, humanity is trying to control. Already on Thursday, he celebrated Christmas Eve Mass, in which he expressed the wish that Christmas peace would spread throughout the world.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
       "id": "013ed0a0096eca6c43e52c7d6e54206ee64d877e",
-      "fingerprint": "c13c66c1bd91403d214994cbb3d391038ffbea50",
+      "fingerprint": "34c32824850a8dbe3055c8287ac31f93e5a187b9",
       "source": "iDNES.cz",
       "source_language": "cs",
       "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-automobilovy-provoz-krymsky-most-valka-ukrajina-krym.A261225_081156_zahranicni_jhr",
-      "published_utc": "2026-12-25T08:23:00Z",
-      "collected_at_utc": "2026-12-25T09:58:51Z",
-      "title_raw": "Auta místo části vlaků. Rusko obnovilo na Krymském mostě silniční provoz",
-      "lead_raw": "Rusko oznámilo, že v pátek ráno v dočasném režimu obnovilo automobilový provoz na Krymském mostě, který v uplynulých dnech poškodila série ukrajinských útoků. V pondělí o tom informoval místopředseda ruské vlády Marat Chusnullin. Už v pondělí ruské zdroje ohlásily částečné zprovoznění železničního provozu po mostě.",
-      "title_en": "Cars instead of some trains. Russia has restored road traffic on the Crimean Bridge",
-      "lead_en": "Russia announced that on Friday morning it temporarily resumed car traffic on the Crimean Bridge, which had been damaged in recent days by a series of Ukrainian attacks. This was reported on Monday by Russian Deputy Prime Minister Marat Khusnullin. Already on Monday, Russian sources announced the partial reopening of railway traffic on the bridge.",
+      "published_utc": "2026-12-25T10:23:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Auta místo kolejí. Rusko obnovilo na Krymském mostě silniční provoz",
+      "lead_raw": "Rusko oznámilo, že v pátek ráno v dočasném režimu obnovilo automobilový provoz po Krymském mostě, který v uplynulých dnech poškodila série ukrajinských útoků. Na internetu o tom informoval místopředseda ruské vlády Marat Chusnullin. Auta využívají část dosud stojícího železničního mostu. Podle agentury TASS je provoz plynulý a netvoří se kolony.",
+      "title_en": "Cars instead of rails. Russia has restored road traffic on the Crimean Bridge",
+      "lead_en": "Russia announced that on Friday morning it temporarily resumed car traffic on the Crimean Bridge, which had been damaged in recent days by a series of Ukrainian attacks. This was reported online by Russian Deputy Prime Minister Marat Khusnullin. Cars are using part of the still-standing railway bridge. According to TASS, traffic is smooth and no traffic jams are forming.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -75,7 +633,153 @@
       "relevant": true,
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-25T09:58:54Z"
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "65362c2aadde15756aa348c6df603fbe0420a3c0",
+      "fingerprint": "bf00e8ef8c2e710811d5ec27c9f2d0692a58480c",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-moskva-oznamila-obnoveni-automobiloveho-provozu-na-krymskem-moste-323718",
+      "published_utc": "2026-12-25T10:11:28Z",
+      "collected_at_utc": "2026-12-25T18:28:14Z",
+      "title_raw": "Moskva oznámila obnovení automobilového provozu na Krymském mostě",
+      "lead_raw": "Po sérii ukrajinských útoků obnovilo Rusko provizorní automobilový provoz na Krymském mostě. Řidiči poškozený úsek objíždějí po kolejích. Na vjezdu úřady zároveň zpřísnily bezpečnostní kontroly.",
+      "title_en": "Moscow announced the resumption of car traffic on the Crimean Bridge",
+      "lead_en": "After a series of Ukrainian attacks, Russia has resumed provisional car traffic on the Crimean Bridge. Drivers are detouring the damaged section on the tracks. At the entrance, authorities have also tightened security checks.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "a69b84c9db3f3cb7623e99d25620e91337cdb699",
+      "fingerprint": "4b86931f8b49093ab62e515f1a49a7ee9b0a294d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-rusko-valka-ukrajina-podnikatele.A261225_100302_zahranicni_jhr",
+      "published_utc": "2026-12-25T10:02:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Vítězství na Ukrajině je jasné, řekl Putin podnikatelům. Odhalil plány pro Rusko",
+      "lead_raw": "Ruský prezident Vladimir Putin si je jist vítězstvím ve válce na Ukrajině. Řekl to podle účastníků svého pravidelného setkání s ruskými podnikateli. Šéf Kremlu podle nich zdůraznil, že Rusko musí zůstat na mapě světa a existovat po další tisíce let.",
+      "title_en": "Victory in Ukraine is clear, Putin told businessmen. He revealed plans for Russia",
+      "lead_en": "Russian President Vladimir Putin is confident of victory in the war in Ukraine. He said this according to participants of his regular meetings with Russian businessmen. The Kremlin chief, according to them, emphasized that Russia must remain on the world map and exist for thousands of years to come.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
     },
     {
       "id": "b3a4c838fb9cd1dbf2e55d91c8e8e1f610052afe",
@@ -247,16 +951,16 @@
     },
     {
       "id": "f04f3665f57dcdb4be05c2e13e5305b2f5b1749a",
-      "fingerprint": "bff391c82467aa386e3fce73c4195b6504c22fb9",
+      "fingerprint": "b7e8d5377e916771f8ef88afc654fb4170aa7e33",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/prvni-svatecni-primeri-na-ukrajine-vstoupilo-do-druhe-poloviny-urady-v-zaporozi-hlasi-zranene-380741",
       "published_utc": "2026-12-25T06:43:40Z",
-      "collected_at_utc": "2026-12-25T09:58:47Z",
-      "title_raw": "První sváteční příměří na Ukrajině vstoupilo do druhé poloviny. Úřady v Záporoží hlásí zraněné",
-      "lead_raw": "První ze svátečních příměří na Ukrajině vstoupilo do své druhé poloviny. Rozsáhlé útoky nebo vzdušné údery hlášeny nejsou, přesto se obě strany navzájem obviňují z částečného porušování klidu zbraní. Ruské útoky na Záporoží zranily podle tamních úřadů za posledních 24 hodin čtyři lidi. I tak ale obyvatelé města, stejně jako vojáci na frontě, mluví o klidnějším období.",
-      "title_en": "The first holiday ceasefire in Ukraine has entered its second half. Authorities in Zaporizhzhia report injuries",
-      "lead_en": "The first of the holiday ceasefires in Ukraine has entered its second half. No extensive attacks or airstrikes have been reported, yet both sides accuse each other of partially violating the ceasefire. According to local authorities, Russian attacks on Zaporizhzhia have injured four people in the last 24 hours. Still, the city's residents, as well as soldiers on the front, speak of a calmer period.",
+      "collected_at_utc": "2026-12-25T18:28:12Z",
+      "title_raw": "Poprvé od začátku ruské invaze na Ukrajinu nejsou podle USA hlášeny útoky na dlouhé vzdálenosti",
+      "lead_raw": "Až do pátečního večera platí první ze svátečních příměří na Ukrajině. Rozsáhlé útoky nebo vzdušné údery hlášeny nejsou, přesto se obě strany navzájem obviňují z částečného porušování klidu zbraní. Podle Velitelství ozbrojených sil USA pro Evropu je to ovšem poprvé od počátku plnohodnotné ruské invaze na Ukrajinu v únoru 2022, kdy žádná ze stran konfliktu nehlásí rozsáhlé útoky na dlouhé vzdálenosti.",
+      "title_en": "For the first time since the start of the Russian invasion of Ukraine, no long-range attacks have been reported, according to the US",
+      "lead_en": "The first of the holiday ceasefires in Ukraine remain in effect until Friday evening. No large-scale attacks or airstrikes have been reported, yet both sides accuse each other of partially violating the ceasefire. According to the US European Command, this is the first time since the start of the full-scale Russian invasion of Ukraine in February 2022 that neither side of the conflict has reported large-scale long-range attacks.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -266,12 +970,12 @@
       "translation_error": null,
       "translation_warnings": [],
       "topic_scores": {
-        "diplomacy": 9,
-        "military": 4,
+        "diplomacy": 6,
+        "military": 10,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 9,
+        "foreign_affairs": 18,
         "local_events": 0
       },
       "matched_keywords": {
@@ -279,13 +983,15 @@
           "ceasefire"
         ],
         "military": [
+          "armed_forces",
           "weapons"
         ],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
         "foreign_affairs": [
-          "ukraine"
+          "ukraine",
+          "international_conflict"
         ],
         "local_events": []
       },
@@ -294,12 +1000,19 @@
           {
             "concept": "ceasefire",
             "strength": 3,
-            "headline": true,
+            "headline": false,
             "lead": true,
-            "points": 9
+            "points": 6
           }
         ],
         "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
           {
             "concept": "weapons",
             "strength": 2,
@@ -318,18 +1031,26 @@
             "headline": true,
             "lead": true,
             "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
           }
         ],
         "local_events": []
       },
       "topics": [
         "diplomacy",
+        "military",
         "foreign_affairs"
       ],
       "relevant": true,
-      "primary_topic": "diplomacy",
+      "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-25T09:58:54Z"
+      "translated_at_utc": "2026-12-25T18:28:17Z"
     },
     {
       "id": "b9ee8c77b092d693300f7b5d5419498d0689d03b",
@@ -2838,622 +3559,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-23T18:47:32Z"
-    },
-    {
-      "id": "14f3f1c11a977ce009ab97aaec508d340b299df8",
-      "fingerprint": "7fe03203451c078c9d74bd26403ec4d07dfd99a9",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kanada-ukrajina-rusko-utoky-diplomacie-vanocni-primeri.A261223_184141_zahranicni_aya",
-      "published_utc": "2026-12-23T18:06:00Z",
-      "collected_at_utc": "2026-12-23T18:47:31Z",
-      "title_raw": "Ruský dron poškodil v Kyjevě kanadskou budovu. Ottawa si předvolá velvyslance",
-      "lead_raw": "Ruský dron zasáhl budovu, která v Kyjevě slouží kanadské diplomacii. Ottawa v prohlášení odsoudila pokračující ruské útoky na Ukrajině, které zasahují civilisty i civilní infrastrukturu, a označila je za hanebné. Podle veřejnoprávní stanice CBC zároveň není z prohlášení jasné, zda zasažená budova sloužila kanadským občanům, nebo Ukrajincům pracujícím pro kanadskou vládu. Ottawa si předvolá ruského velvyslance.",
-      "title_en": "A Russian drone damaged a Canadian building in Kyiv. Ottawa will summon its ambassador",
-      "lead_en": "A Russian drone struck a building in Kyiv serving Canadian diplomacy. Ottawa condemned the ongoing Russian attacks in Ukraine, which affect civilians and civilian infrastructure, calling them disgraceful. According to the public broadcaster CBC, it is also unclear from the statement whether the hit building served Canadian citizens or Ukrainians working for the Canadian government. Ottawa will summon the Russian ambassador.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations",
-          "ambassadors"
-        ],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:32Z"
-    },
-    {
-      "id": "abe087de38d3e01de42b5063b82527efb6721a14",
-      "fingerprint": "121fdab44f2492ef27b94ef6252c7d67ccf01b41",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusky-dronovy-utok-poskodil-v-kyjeve-ubytovaci-zarizeni-kanadske-vlady-323676",
-      "published_utc": "2026-12-23T17:56:24Z",
-      "collected_at_utc": "2026-12-23T18:47:30Z",
-      "title_raw": "Ruský dronový útok poškodil v Kyjevě ubytovací zařízení kanadské vlády",
-      "lead_raw": "Ruský útok na Kyjev poškodil kanadskou diplomatickou budovu. Všichni zaměstnanci jsou v pořádku. Noční údery před vánočním příměřím si na Ukrajině vyžádaly nejméně 19 obětí.",
-      "title_en": "A Russian drone attack damaged Canadian government accommodation facilities in Kyiv",
-      "lead_en": "A Russian attack on Kyiv damaged a Canadian diplomatic building. All staff are safe. Nighttime strikes before the Christmas truce have claimed at least 19 lives in Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:32Z"
-    },
-    {
-      "id": "2a9c1673b18a293813d61dfd10339c7108dfc0bd",
-      "fingerprint": "4f8f931b4e7dba9007ff2e051704a5ac642bcc31",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-valka-ukrajina-nabor-rekruti-brovdi.A261223_145755_zahranicni_jhr",
-      "published_utc": "2026-12-23T16:00:00Z",
-      "collected_at_utc": "2026-12-23T18:47:31Z",
-      "title_raw": "Rusko chce příští rok nasadit až 100 tisíc vojáků měsíčně. Ztráty zatím ustojí",
-      "lead_raw": "Rusko by mohlo od příštího roku měsíčně nasazovat až 100 tisíc vojáků. Předvídá to velitel ukrajinských dronových sil Robert „Maďar“ Brovdi, podle něhož Ukrajinci už od září zaznamenávají výrazný nárůst počtu nových příslušníků ruské armády. Podle pozorovatelů Rusko dokáže vysoké ztráty ustát, protože zatím výrazně nezasahují pracovní sílu a Moskva má stále dost peněz na nábor nových vojáků.",
-      "title_en": "Russia plans to deploy up to 100,000 soldiers per month next year. It will withstand losses for now",
-      "lead_en": "Russia could deploy up to 100,000 soldiers per month starting next year. This is predicted by the commander of Ukrainian drone forces, Robert \"Hungarian\" Brovdi, who says that Ukrainians have been recording a significant increase in the number of new Russian army members since September. Observers say Russia can withstand the high losses because they have not yet significantly affected the workforce, and Moscow still has enough money to recruit new soldiers.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 17,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity",
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:32Z"
-    },
-    {
-      "id": "cbd88e5860294aa5fa2bf3dd4389fe3206eb388e",
-      "fingerprint": "ffe2fbb17bb2b84f2b24bdcc75a317fea01a8bc2",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusky-valecny-zajatec-chce-do-lotysskeho-vezeni-tam-ho-odmitaji-380717",
-      "published_utc": "2026-12-23T12:59:34Z",
-      "collected_at_utc": "2026-12-23T18:47:28Z",
-      "title_raw": "Ruský válečný zajatec chce do lotyšského vězení, tam ho odmítají",
-      "lead_raw": "Aleksandrs Petuško je voják ruské armády, který bojoval na Ukrajině v řadách invazních sil a padl do zajetí. Nyní by se chtěl vrátit do rodného Lotyšska a je připraven si zde odpykat trest za boj v řadách ruské armády. Lotyšské úřady však naznačují, že takový scénář není možný.",
-      "title_en": "A Russian prisoner of war wants to go to a Latvian prison, but they refuse him there",
-      "lead_en": "Aleksandrs Petushko is a soldier in the Russian army who fought in Ukraine as part of the invasion forces and was captured. He now wants to return to his native Latvia and is ready to serve his sentence there for fighting in the Russian army. However, Latvian authorities suggest that such a scenario is not possible.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 12,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "international_conflict"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "international_conflict",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:33Z"
-    },
-    {
-      "id": "0d8ced53180ad8ac256ebb28b3e087ea460c08b0",
-      "fingerprint": "685fac0efcf5074008436d7e33ad036d5ab302b5",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-v-roce-2027-si-priplatime-zdrazi-energie-potraviny-i-bydleni-40615097",
-      "published_utc": "2026-12-23T12:35:15Z",
-      "collected_at_utc": "2026-12-23T18:47:29Z",
-      "title_raw": "V novém roce si připlatíme. Zdraží energie, jídlo i bydlení",
-      "lead_raw": "Dražší elektřina a plyn, rostoucí nájmy, vyšší ceny služeb i potravin. Zdražení energií na světových trzích, k němuž přispěly války v Íránu a na Ukrajině, se v příštím roce výrazněji promítne do výdajů českých domácností i firem. Dopady zdražování mnohým pomohou zmírnit rostoucí mzdy, vyšší důchody či obnovené daňové úlevy. Ne všichni si ale reálně polepší.",
-      "title_en": "In the new year, we will pay more. Energy, food, and housing will become more expensive",
-      "lead_en": "More expensive electricity and gas, rising rents, higher prices for services and food. The rising energy prices on world markets, contributed to by the wars in Iran and Ukraine, will have a more significant impact next year on the expenses of Czech households and companies. The impacts of price increases will help many to be mitigated by rising wages, higher pensions, or renewed tax reliefs. However, not everyone will actually benefit.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 18,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [
-          "taxation",
-          "wages",
-          "housing_market"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "taxation",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "wages",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "housing_market",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "energy",
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:33Z"
-    },
-    {
-      "id": "63c058ff564e4afbe88c432710cdf6dd8f3864f8",
-      "fingerprint": "d8cc11d1b1e209e5af965a4e81802dfe93632769",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-kvuli-zakonu-o-vyvozu-cipu-do-ciny-varuje-pred-obchodni-valkou-380716",
-      "published_utc": "2026-12-23T11:26:41Z",
-      "collected_at_utc": "2026-12-23T18:47:28Z",
-      "title_raw": "Trump varuje před obchodní válkou s Čínou",
-      "lead_raw": "Americký prezident Donald Trump zpochybnil zákon omezující vývoz pokročilých čipů pro umělou inteligenci do Číny. Mohl by podle něj vyvolat rozsáhlou obchodní válku a poškodit americkou ekonomiku. Uvedl to v rozhovoru s deníkem The Wall Street Journal. Zda normu, kterou tento týden jednomyslně schválil Kongres, vetuje, ale zatím neřekl.",
-      "title_en": "Trump warns of a trade war with China",
-      "lead_en": "U.S. President Donald Trump challenged the law restricting the export of advanced AI chips to China. According to him, it could trigger a large-scale trade war and harm the American economy. He stated this in an interview with The Wall Street Journal. Whether he will veto the regulation, which Congress unanimously approved this week, has not yet said.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "international_trade"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "international_trade",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:33Z"
-    },
-    {
-      "id": "0563fae0e431e99a5d2283b52a6c898abbc5228d",
-      "fingerprint": "ed55b78b8e88895598bf6496f14fa11479affb0d",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/mmf-varuje-ze-dluh-ukrajiny-je-neudrzitelny-i-kdyz-zemi-schvalil-dalsi-pomoc/2919218",
-      "published_utc": "2026-12-23T10:06:00Z",
-      "collected_at_utc": "2026-12-23T18:47:27Z",
-      "title_raw": "MMF varuje, že dluh Ukrajiny je neudržitelný, i když zemi schválil další pomoc",
-      "lead_raw": "Washington/Kyjev - Dluh Ukrajiny je i nadále neudržitelný a bez další restrukturalizace jej nelze považovat za dlouhodobě zvládnutelný. Uvedl to Mezinárodní měnový fond (MMF), a to jen krátce poté, co...",
-      "title_en": "IMF warns that Ukraine's debt is unsustainable, even though it has approved further aid for the country",
-      "lead_en": "Washington/Kyiv - Ukraine's debt remains unsustainable and cannot be considered sustainable in the long term without further restructuring. This was stated by the International Monetary Fund (IMF), shortly after...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:33Z"
     }
   ],
   "topic": "foreign_affairs"

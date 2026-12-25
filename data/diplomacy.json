@@ -1,9 +1,355 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-25T09:58:54Z",
-  "count": 22,
+  "updated_at_utc": "2026-12-25T18:28:17Z",
+  "count": 24,
   "articles": [
+    {
+      "id": "3b3995a0ce55a9797b7754fd3e037b8f4465f506",
+      "fingerprint": "53362a0b2b1170a205673110dd9e0db8588df839",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/primeri-vanoce-rusko-ukrajina-usa-valka.A261225_151225_zahranicni_jhr",
+      "published_utc": "2026-12-25T18:21:00Z",
+      "collected_at_utc": "2026-12-25T18:28:15Z",
+      "title_raw": "Žádné útoky na dlouhé vzdálenosti, chválí příměří na Ukrajině Američané",
+      "lead_raw": "Poprvé od počátku ruské invaze na Ukrajinu nejsou hlášeny žádné rozsáhlé útoky na dlouhé vzdálenosti, uvedlo k vánočnímu příměří Velitelství ozbrojených sil USA pro Evropu (EUCOM). Klid zbraní skončí v pátek ve 22:01 SEČ, ačkoliv se Rusko i Ukrajina nadále vzájemně obviňují z jeho porušování.",
+      "title_en": "No long-range attacks, Americans praise the ceasefire in Ukraine",
+      "lead_en": "For the first time since the start of the Russian invasion of Ukraine, no large-scale long-range attacks have been reported, the US European Command (EUCOM) said regarding the Christmas ceasefire. The ceasefire will end on Friday at 22:01 CET, although Russia and Ukraine continue to accuse each other of violating it.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 10,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 19,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "armed_forces",
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "230d1de5d9c0a8b5a20d2be529fd4f4c47e2705b",
+      "fingerprint": "3fbd8c8d0e3ddf5f84a1fcad9160d51fe630774d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-vypnuli-mi-kameru-putin-promluvil-o-incidentu-na-summitu-g20-40615459",
+      "published_utc": "2026-12-25T15:54:31Z",
+      "collected_at_utc": "2026-12-25T18:28:13Z",
+      "title_raw": "Vypnuli mi kameru. Putin promluvil o incidentu na summitu G20",
+      "lead_raw": "Ruský prezident Vladimir Putin odmítl nařčení německého kancléře Friedricha Merze, že by se předčasně odpojil z videohovoru ze summitu G20 v Miami. Kremelský vládce tvrdí, že mu pořadatelé vypnuli kameru.",
+      "title_en": "They turned off my camera. Putin spoke about the incident at the G20 summit",
+      "lead_en": "Russian President Vladimir Putin rejected accusations from German Chancellor Friedrich Merz that he disconnected prematurely from the video call at the G20 summit in Miami. The Kremlin ruler claims that the organizers turned off his camera.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "a90f9866908885194650e8ec8d5235435efe1e64",
+      "fingerprint": "002f3369948ed0fcf9efb4c50916b9991c629c11",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-poprve-od-pocatku-ruske-invaze-na-ukrajinu-nejsou-hlaseny-zadne-rozsahle-utoky-na-dlouhe-vzdalenosti-uvedlo-velitelstvi-sil-usa-v-evrope-40615455",
+      "published_utc": "2026-12-25T14:08:35Z",
+      "collected_at_utc": "2026-12-25T18:28:13Z",
+      "title_raw": "Vánoční příměří na Ukrajině zatím vydrželo, tvrdí velitelství sil USA v Evropě",
+      "lead_raw": "Poprvé od počátku ruské invaze na Ukrajinu nejsou hlášeny žádné rozsáhlé útoky na dlouhé vzdálenosti, uvedlo velitelství sil USA v Evropě.",
+      "title_en": "The Christmas truce in Ukraine has so far endured, claims the US Command Europe",
+      "lead_en": "For the first time since the start of the Russian invasion of Ukraine, no large-scale long-range attacks have been reported, according to the US European Command.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "international_conflict"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
+    {
+      "id": "2422c0a7eef83ecda9bfd41d341626c4ea394c66",
+      "fingerprint": "c442963c8cb07e87fb7ac2df5bbf42fed637598d",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-finska-stihacka-sestrelila-zrejme-ruskou-raketu-prohlasil-prezident-stubb-323720",
+      "published_utc": "2026-12-25T11:17:16Z",
+      "collected_at_utc": "2026-12-25T18:28:14Z",
+      "title_raw": "Finové zřejmě sestřelili ruskou raketu, předvolávají si velvyslance",
+      "lead_raw": "Finský prezident Alexander Stubb prohlásil, že letectvo jeho země tento týden sestřelilo zřejmě ruskou raketu s náloží. Šéf NATO Mark Rutte vyjádřil solidaritu a slíbil posílení východního křídla NATO.",
+      "title_en": "The Finns apparently shot down a Russian missile, summoning ambassadors",
+      "lead_en": "Finnish President Alexander Stubb stated that his country's air force likely shot down a Russian missile with a bomb this week. NATO chief Mark Rutte expressed solidarity and promised to strengthen NATO's eastern flank.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors"
+        ],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T18:28:17Z"
+    },
     {
       "id": "287eab7c3ea8e304ee2d9e3fd38020b839d43175",
       "fingerprint": "f11ddfafe5ba841f31364f1041898e70a6c12944",
@@ -93,16 +439,16 @@
     },
     {
       "id": "f04f3665f57dcdb4be05c2e13e5305b2f5b1749a",
-      "fingerprint": "bff391c82467aa386e3fce73c4195b6504c22fb9",
+      "fingerprint": "b7e8d5377e916771f8ef88afc654fb4170aa7e33",
       "source": "ČT24",
       "source_language": "cs",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/prvni-svatecni-primeri-na-ukrajine-vstoupilo-do-druhe-poloviny-urady-v-zaporozi-hlasi-zranene-380741",
       "published_utc": "2026-12-25T06:43:40Z",
-      "collected_at_utc": "2026-12-25T09:58:47Z",
-      "title_raw": "První sváteční příměří na Ukrajině vstoupilo do druhé poloviny. Úřady v Záporoží hlásí zraněné",
-      "lead_raw": "První ze svátečních příměří na Ukrajině vstoupilo do své druhé poloviny. Rozsáhlé útoky nebo vzdušné údery hlášeny nejsou, přesto se obě strany navzájem obviňují z částečného porušování klidu zbraní. Ruské útoky na Záporoží zranily podle tamních úřadů za posledních 24 hodin čtyři lidi. I tak ale obyvatelé města, stejně jako vojáci na frontě, mluví o klidnějším období.",
-      "title_en": "The first holiday ceasefire in Ukraine has entered its second half. Authorities in Zaporizhzhia report injuries",
-      "lead_en": "The first of the holiday ceasefires in Ukraine has entered its second half. No extensive attacks or airstrikes have been reported, yet both sides accuse each other of partially violating the ceasefire. According to local authorities, Russian attacks on Zaporizhzhia have injured four people in the last 24 hours. Still, the city's residents, as well as soldiers on the front, speak of a calmer period.",
+      "collected_at_utc": "2026-12-25T18:28:12Z",
+      "title_raw": "Poprvé od začátku ruské invaze na Ukrajinu nejsou podle USA hlášeny útoky na dlouhé vzdálenosti",
+      "lead_raw": "Až do pátečního večera platí první ze svátečních příměří na Ukrajině. Rozsáhlé útoky nebo vzdušné údery hlášeny nejsou, přesto se obě strany navzájem obviňují z částečného porušování klidu zbraní. Podle Velitelství ozbrojených sil USA pro Evropu je to ovšem poprvé od počátku plnohodnotné ruské invaze na Ukrajinu v únoru 2022, kdy žádná ze stran konfliktu nehlásí rozsáhlé útoky na dlouhé vzdálenosti.",
+      "title_en": "For the first time since the start of the Russian invasion of Ukraine, no long-range attacks have been reported, according to the US",
+      "lead_en": "The first of the holiday ceasefires in Ukraine remain in effect until Friday evening. No large-scale attacks or airstrikes have been reported, yet both sides accuse each other of partially violating the ceasefire. According to the US European Command, this is the first time since the start of the full-scale Russian invasion of Ukraine in February 2022 that neither side of the conflict has reported large-scale long-range attacks.",
       "translation_status": "completed",
       "translation_version": 5,
       "validation_version": 5,
@@ -112,12 +458,12 @@
       "translation_error": null,
       "translation_warnings": [],
       "topic_scores": {
-        "diplomacy": 9,
-        "military": 4,
+        "diplomacy": 6,
+        "military": 10,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 9,
+        "foreign_affairs": 18,
         "local_events": 0
       },
       "matched_keywords": {
@@ -125,13 +471,15 @@
           "ceasefire"
         ],
         "military": [
+          "armed_forces",
           "weapons"
         ],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
         "foreign_affairs": [
-          "ukraine"
+          "ukraine",
+          "international_conflict"
         ],
         "local_events": []
       },
@@ -140,12 +488,19 @@
           {
             "concept": "ceasefire",
             "strength": 3,
-            "headline": true,
+            "headline": false,
             "lead": true,
-            "points": 9
+            "points": 6
           }
         ],
         "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
           {
             "concept": "weapons",
             "strength": 2,
@@ -164,18 +519,26 @@
             "headline": true,
             "lead": true,
             "points": 9
+          },
+          {
+            "concept": "international_conflict",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
           }
         ],
         "local_events": []
       },
       "topics": [
         "diplomacy",
+        "military",
         "foreign_affairs"
       ],
       "relevant": true,
-      "primary_topic": "diplomacy",
+      "primary_topic": "foreign_affairs",
       "classification_version": 5,
-      "translated_at_utc": "2026-12-25T09:58:54Z"
+      "translated_at_utc": "2026-12-25T18:28:17Z"
     },
     {
       "id": "e2f1b043eb4eef78f7f5e6ff5ef90ac6f8bc41cf",
@@ -1677,186 +2040,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-24T01:14:04Z"
-    },
-    {
-      "id": "14f3f1c11a977ce009ab97aaec508d340b299df8",
-      "fingerprint": "7fe03203451c078c9d74bd26403ec4d07dfd99a9",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kanada-ukrajina-rusko-utoky-diplomacie-vanocni-primeri.A261223_184141_zahranicni_aya",
-      "published_utc": "2026-12-23T18:06:00Z",
-      "collected_at_utc": "2026-12-23T18:47:31Z",
-      "title_raw": "Ruský dron poškodil v Kyjevě kanadskou budovu. Ottawa si předvolá velvyslance",
-      "lead_raw": "Ruský dron zasáhl budovu, která v Kyjevě slouží kanadské diplomacii. Ottawa v prohlášení odsoudila pokračující ruské útoky na Ukrajině, které zasahují civilisty i civilní infrastrukturu, a označila je za hanebné. Podle veřejnoprávní stanice CBC zároveň není z prohlášení jasné, zda zasažená budova sloužila kanadským občanům, nebo Ukrajincům pracujícím pro kanadskou vládu. Ottawa si předvolá ruského velvyslance.",
-      "title_en": "A Russian drone damaged a Canadian building in Kyiv. Ottawa will summon its ambassador",
-      "lead_en": "A Russian drone struck a building in Kyiv serving Canadian diplomacy. Ottawa condemned the ongoing Russian attacks in Ukraine, which affect civilians and civilian infrastructure, calling them disgraceful. According to the public broadcaster CBC, it is also unclear from the statement whether the hit building served Canadian citizens or Ukrainians working for the Canadian government. Ottawa will summon the Russian ambassador.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 15,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "diplomatic_relations",
-          "ambassadors"
-        ],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "diplomatic_relations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:32Z"
-    },
-    {
-      "id": "abe087de38d3e01de42b5063b82527efb6721a14",
-      "fingerprint": "121fdab44f2492ef27b94ef6252c7d67ccf01b41",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusky-dronovy-utok-poskodil-v-kyjeve-ubytovaci-zarizeni-kanadske-vlady-323676",
-      "published_utc": "2026-12-23T17:56:24Z",
-      "collected_at_utc": "2026-12-23T18:47:30Z",
-      "title_raw": "Ruský dronový útok poškodil v Kyjevě ubytovací zařízení kanadské vlády",
-      "lead_raw": "Ruský útok na Kyjev poškodil kanadskou diplomatickou budovu. Všichni zaměstnanci jsou v pořádku. Noční údery před vánočním příměřím si na Ukrajině vyžádaly nejméně 19 obětí.",
-      "title_en": "A Russian drone attack damaged Canadian government accommodation facilities in Kyiv",
-      "lead_en": "A Russian attack on Kyiv damaged a Canadian diplomatic building. All staff are safe. Nighttime strikes before the Christmas truce have claimed at least 19 lives in Ukraine.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 3,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "generic_drones"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "generic_drones",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:32Z"
     }
   ],
   "topic": "diplomacy"
