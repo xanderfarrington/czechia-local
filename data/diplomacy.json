@@ -1,9 +1,93 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-24T18:26:42Z",
+  "updated_at_utc": "2026-12-25T01:08:02Z",
   "count": 22,
   "articles": [
+    {
+      "id": "e2f1b043eb4eef78f7f5e6ff5ef90ac6f8bc41cf",
+      "fingerprint": "39a425d53185eb7f2cb2f182b3c6adbadd89f49d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-trump-podepise-zakon-zprisnujici-vyvoz-cipu-40615429",
+      "published_utc": "2026-12-24T20:16:27Z",
+      "collected_at_utc": "2026-12-25T01:07:58Z",
+      "title_raw": "Trump podepíše zákon zpřísňující vývoz čipů do Číny",
+      "lead_raw": "Americký prezident Donald Trump ve čtvrtek večer řekl stanici NBC News, že podepíše návrh zákona, který zpřísňuje pravidla pro export čipů. Návrh v prosinci schválil Kongres a nyní čeká jen na prezidentův podpis, píše agentura AFP. Pokud by začal platit, tak by se zákon dotkl především vývozu do Číny. Čínské velvyslanectví ve Washingtonu vyzvalo Spojené státy, aby nepolitizovaly obchodní a technologické záležitosti.",
+      "title_en": "Trump will sign a law tightening chip exports to China",
+      "lead_en": "U.S. President Donald Trump told NBC News on Thursday evening that he will sign a bill tightening rules for chip exports. The bill was approved by Congress in December and is now only awaiting the president's signature, AFP reports. If it came into effect, the law would primarily affect exports to China. The Chinese embassy in Washington has urged the United States not to politicize trade and technology matters.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 12,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ambassadors",
+          "embassies"
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ambassadors",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "embassies",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "diplomacy",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T01:08:02Z"
+    },
     {
       "id": "65579444e44c37679e70ea662578e30a6c8a5866",
       "fingerprint": "f155b0f0f06a9849a42d2388047182264b98851b",
@@ -1781,101 +1865,6 @@
       "primary_topic": "foreign_affairs",
       "classification_version": 5,
       "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "9be15a032cd424e4fb2b414ce5349820e7701137",
-      "fingerprint": "cabd78aed005b1bb886d26f3b9662a2eacc1ecc8",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-v-kyjeve-a-zaporozi-urady-informuji-o-obetech-380706",
-      "published_utc": "2026-12-22T23:20:37Z",
-      "collected_at_utc": "2026-12-23T18:47:28Z",
-      "title_raw": "Rusové zabíjeli v Záporoží a Kyjevě. Tam se statisíce domácností ocitly bez proudu",
-      "lead_raw": "Více než 360 tisíc domácností se v Kyjevě ocitlo bez elektřiny poté, co ruské útoky v noci z úterý na středu poškodily klíčovou infrastrukturu. V ukrajinském hlavním městě od úterního večera zemřelo nejméně osm lidí a další utrpěli zranění. Rusko udeřilo také v Záporoží, místní úřady informují o jedenácti obětech a několika raněných. Celkem rozsáhlé ruské útoky na Ukrajinu v předvečer vánočního příměří připravily o život podle dostupných údajů téměř dvě desítky lidí. Na okupované území i samotné Rusko útočili také Ukrajinci.",
-      "title_en": "Russians were killing in Zaporizhzhia and Kyiv. There, hundreds of thousands of households were left without power",
-      "lead_en": "More than 360,000 households in Kyiv were left without electricity after Russian attacks damaged key infrastructure overnight from Tuesday to Wednesday. At least eight people have died and others were injured since Tuesday evening in the Ukrainian capital. Russia also struck in Zaporizhzhia, with local authorities reporting eleven casualties and several wounded. Extensive Russian attacks on Ukraine on the eve of the Christmas ceasefire have claimed nearly twenty lives, according to available data. Ukrainians also attacked the occupied territory and Russia itself.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 10,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "energy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:33Z"
     }
   ],
   "topic": "diplomacy"
