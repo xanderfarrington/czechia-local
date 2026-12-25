@@ -1,9 +1,169 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-25T01:08:02Z",
-  "count": 40,
+  "updated_at_utc": "2026-12-25T09:58:54Z",
+  "count": 26,
   "articles": [
+    {
+      "id": "b3a4c838fb9cd1dbf2e55d91c8e8e1f610052afe",
+      "fingerprint": "af47168f3512a6b85f1f715c77799c19c9eec960",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-dane-zdanit-darky-pro-putina-od-ledna-klesame-na-dalsi-dno-323525",
+      "published_utc": "2026-12-25T07:37:36Z",
+      "collected_at_utc": "2026-12-25T09:58:50Z",
+      "title_raw": "Zdanit dárky pro Putina? Od ledna klesáme na další dno",
+      "lead_raw": "Na Silvestra končí daňové zvýhodnění darů pro ukrajinskou armádu. Češi naštěstí pomáhají bez ohledu na odpočty. Jejich rušení je ale ostudné.",
+      "title_en": "Taxing gifts for Putin? From January, we are sinking to another bottom",
+      "lead_en": "On New Year's Eve, tax incentives for donations to the Ukrainian army end. Fortunately, Czechs help regardless of deductions. But their abolition is shameful.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T09:58:54Z"
+    },
+    {
+      "id": "b50092eba106f8aeed060db67987611bed747f8d",
+      "fingerprint": "c71aec8a5fd3b47f2f91f17c6c137b34b44de6ad",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/washington-rozhodne-o-zasahu-na-kube-v-pristich-tydnech-rekl-trump-380740",
+      "published_utc": "2026-12-25T06:14:35Z",
+      "collected_at_utc": "2026-12-25T09:58:47Z",
+      "title_raw": "Washington rozhodne o zásahu na Kubě v příštích týdnech, řekl Trump",
+      "lead_raw": "O možném vojenském zásahu na Kubě rozhodne americká vláda v příštích týdnech, řekl ve čtvrtek prezident USA Donald Trump v rozhovoru, který poskytl stanici NBC News. O možném americkém zásahu či nabídkách kubánským špičkám, aby odešly do exilu, píší média v uplynulých týdnech. Podle Havany není pro americký vojenský zásah na ostrově žádný důvod. Kubánský prezident Miguel Díaz-Canel prohlásil, že Spojené státy vedou proti Kubě psychologickou válku.",
+      "title_en": "Washington will decide on intervention in Cuba in the coming weeks, Trump said",
+      "lead_en": "The US government will decide on a possible military intervention in Cuba in the coming weeks, US President Donald Trump said on Thursday in an interview with NBC News. Media have been writing in recent weeks about a possible American intervention or offers to Cuban elites to go into exile. According to Havana, there is no reason for American military intervention on the island. Cuban President Miguel Díaz-Canel stated that the United States is waging a psychological war against Cuba.",
+      "translation_status": "completed",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T09:58:54Z"
+    },
     {
       "id": "7437f56e8311644d477990899894cc8577125f23",
       "fingerprint": "7a7fac6a162a5273e816a8ae4764d8db584f690b",
@@ -1939,1456 +2099,6 @@
       "primary_topic": "military",
       "classification_version": 5,
       "translated_at_utc": "2026-12-23T18:47:33Z"
-    },
-    {
-      "id": "57a1f21c0245e21c76759571027e38a85a832c76",
-      "fingerprint": "a55971dc4579846adf848dfa7d7a42abf9707d80",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/armadu-cekaji-od-noveho-roku-personalni-zmeny-novym-velitelem-kybernetickych-sil_2612231020_kvr",
-      "published_utc": "2026-12-23T09:20:00Z",
-      "collected_at_utc": "2026-12-23T18:47:26Z",
-      "title_raw": "Armádu čekají od nového roku personální změny. Novým velitelem kybernetických sil bude Mahr",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr. Ministr obrany Jaromír Zůna (za SPD) v pondělí podepsal rozkaz o jeho ustanovení, potvrdil. Náčelník generálního štábu Miroslav Hlaváč ještě musí nového velitele oficiálně uvést do funkce. Mahr ve funkci nahrazuje Radka Haratka. Ve středu to také potvrdila armáda na webu.",
-      "title_en": "The army faces personnel changes starting from the new year. Mahr will be the new commander of the cyber forces",
-      "lead_en": "The Command of the Information and Cyber Forces of the Czech Army will have a new commander starting January 1, Ivan Mahr. Defense Minister Jaromír Zůna (SPD) signed the order for his appointment on Monday, confirmed. Chief of the General Staff Miroslav Hlaváč still has to officially inaugurate the new commander. Mahr replaces Radek Haratek in the position. The army also confirmed this on its website on Wednesday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T18:47:33Z"
-    },
-    {
-      "id": "b938fd49108f78355c60ec0bd77d3bacd1d50ce5",
-      "fingerprint": "092bdc35a4e79ff0bed202e5a10f817b8d22bff3",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/nato/munice-granaty-delostrelec-smart-tanky-bundeswehr-nemecko-ukrajina.A261223_091726_zpr_nato_inc",
-      "published_utc": "2026-12-23T09:05:00Z",
-      "collected_at_utc": "2026-12-23T09:40:13Z",
-      "title_raw": "Německo „oprášilo“ munici proti valícím se tankům Varšavské smlouvy",
-      "lead_raw": "Německá armáda zadala sériovou výrobu přesně naváděné dělostřelecké munice SMArt155. Ta byla původně vyvinuta na sklonku studené války k ničení „valícího se železa“ v podobě tankových svazků Varšavské smlouvy. Vystřelený granát nad cílovou oblastí vypustí dvě samostatné hlavice na padácích, jež si samy najdou a zničí nepřátelskou techniku. Německo z dosavadních zásob dodává munici také ukrajinským obráncům.",
-      "title_en": "Germany \"dusted off\" ammunition against the rolling Warsaw Pact tanks",
-      "lead_en": "The German army ordered serial production of the precision-guided SMArt155 artillery ammunition. It was originally developed at the end of the Cold War to destroy the \"rolling iron\" in the form of Warsaw Pact tank clusters. A shell fired over the target area releases two separate warheads on parachutes, which independently locate and destroy enemy equipment. Germany also supplies ammunition to Ukrainian defenders from its existing stockpiles.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "5f50237db01d9e2e5a8ce700d6d542867fe55037",
-      "fingerprint": "ad0059f27f383406b982be584a8ffcf1e1b9f867",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-novym-velitelem-armadnich-kybernetickych-sil-bude-od-noveho-roku-ivan-mahr-323656",
-      "published_utc": "2026-12-23T09:00:39Z",
-      "collected_at_utc": "2026-12-23T09:40:12Z",
-      "title_raw": "Novým velitelem armádních kybernetických sil bude od nového roku Ivan Mahr",
-      "lead_raw": "Ivan Mahr nahradí ve funkci velitele armádních kybernetických sil Radka Haratka, kterému dříve dělal zástupce.",
-      "title_en": "The new commander of the Army Cyber Forces will be Ivan Mahr starting from the new year",
-      "lead_en": "Ivan Mahr will replace Radek Haratek as commander of the Army Cyber Forces, whom he previously deputized.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 9,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "ff6d668f64d2f3e4ee362a5114509041d888c0c0",
-      "fingerprint": "4ad798b44dc17dea9ff16a11c07a263369048c90",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/novym-velitelem-armadnich-kybernetickych-sil-bude-od-noveho-roku-ivan-mahr.A261223_092626_domaci_aoc",
-      "published_utc": "2026-12-23T08:41:00Z",
-      "collected_at_utc": "2026-12-23T09:40:13Z",
-      "title_raw": "Zůna vybral nového velitele kybersil, předchozího odvolal",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr. Ministr obrany Jaromír Zůna (za SPD) v pondělí podepsal rozkaz o jeho ustanovení, řekl v rozhovoru s ČTK. Náčelník generálního štábu Miroslav Hlaváč ještě musí nového velitele oficiálně uvést do funkce. Mahr ve funkci nahrazuje Radka Haratka. Ve středu to také potvrdila armáda na webu.",
-      "title_en": "Zůna chose a new cyberforce commander, dismissed the previous one",
-      "lead_en": "The Command of the Information and Cyber Forces of the Czech Army will have a new commander starting January 1, Ivan Mahr. Defense Minister Jaromír Zůna (SPD) signed the order for his appointment on Monday, he said in an interview with Czech News Agency. Chief of the General Staff Miroslav Hlaváč still has to officially inaugurate the new commander. Mahr replaces Radek Haratek in the position. The army also confirmed this on its website on Wednesday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "d75d9398d7492b5885e17b9b669715bc0899b515",
-      "fingerprint": "284f0f36f3142f83439d41911bdefa006559d78e",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/haratka-ve-veleni-kybernetickych-sil-nahradi-ivan-mahr-380710",
-      "published_utc": "2026-12-23T08:30:40Z",
-      "collected_at_utc": "2026-12-23T09:40:10Z",
-      "title_raw": "Haratka ve velení kybernetických sil nahradí Ivan Mahr",
-      "lead_raw": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr. Ministr obrany Jaromír Zůna (za SPD) v pondělí podepsal rozkaz o jeho ustanovení, řekl v rozhovoru s ČTK. Náčelník generálního štábu Miroslav Hlaváč ještě musí nového velitele oficiálně uvést do funkce. Mahr ve funkci nahrazuje Radka Haratka. Ve středu to také potvrdila armáda na webu.",
-      "title_en": "Ivan Mahr will replace Haratka as commander of the cyber forces",
-      "lead_en": "The Command of the Information and Cyber Forces of the Czech Army will have a new commander starting January 1, Ivan Mahr. Defense Minister Jaromír Zůna (SPD) signed the order for his appointment on Monday, he said in an interview with Czech News Agency. Chief of the General Staff Miroslav Hlaváč still has to officially inaugurate the new commander. Mahr replaces Radek Haratek in the position. The army also confirmed this on its website on Wednesday.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "dce355ccf6db5277c9427e3def68d11ce2c47d0e",
-      "fingerprint": "aff9939eb45652db4e821b7207cebe0039a1d271",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/novym-velitelem-armadnich-kybernetickych-sil-bude-ivan-mahr/2919158",
-      "published_utc": "2026-12-23T08:24:00Z",
-      "collected_at_utc": "2026-12-23T09:40:09Z",
-      "title_raw": "Novým velitelem armádních kybernetických sil bude Ivan Mahr",
-      "lead_raw": "Praha - Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr. Ministr obrany Jaromír Zůna (za SPD) v pondělí podepsal rozkaz o jeho...",
-      "title_en": "Ivan Mahr will be the new commander of the Army Cyber Forces",
-      "lead_en": "Prague - The Information and Cyber Forces Command of the Czech Army will have a new commander starting January 1, Ivan Mahr. Defense Minister Jaromír Zůna (SPD) signed the order on Monday regarding his...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "b9976ec035d318854d806c5aff3bd7195f1b6e16",
-      "fingerprint": "60e4cee8669ac4f279275863381fe9757f65c65a",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-velitelstvi-kybernetickych-a-informacnich-sil-povede-mahr-40615290",
-      "published_utc": "2026-12-23T08:19:40Z",
-      "collected_at_utc": "2026-12-23T09:40:11Z",
-      "title_raw": "Velitelství kybernetických a informačních sil povede Mahr",
-      "lead_raw": "V čele Velitelství kybernetických a informačních sil Armády ČR bude od ledna Ivan Mahr. Nahradí Radka Haratka, který od prosince 2026 působí jako poradce náčelníka Generálního štábu. Spolu s dalšími personálními změnami to ve středu oznámilo ministerstvo obrany. Ministr Jaromír Zůna (za SPD) již příslušný rozkaz podepsal.",
-      "title_en": "The Cyber and Information Forces Command will be led by Mahr",
-      "lead_en": "Ivan Mahr will head the Cyber and Information Forces Command of the Czech Army starting in January. He will replace Radek Haratek, who has served as an advisor to the Chief of the General Staff since December 2026. Along with other personnel changes, the Ministry of Defense announced this on Wednesday. Minister Jaromír Zůna (SPD) has already signed the relevant order.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "9540808a9761d40390d476634c3139792cda9c83",
-      "fingerprint": "58b483d6b4388d307abb186cc15991b584050da9",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zaluznyj-se-vraci-na-ukrajinu-podle-zelenskeho-ma-politicke-ambice-380707",
-      "published_utc": "2026-12-23T07:44:40Z",
-      "collected_at_utc": "2026-12-23T09:40:10Z",
-      "title_raw": "Zalužnyj se vrací na Ukrajinu, podle Zelenského má politické ambice",
-      "lead_raw": "Ukrajinský generál Valerij Zalužnyj se vrací zpět do Kyjeva. Populární bývalý šéf generálního štábu tamní armády v minulém týdnu rezignoval na funkci velvyslance ve Spojeném království. Ukrajinský prezident Volodymyr Zelenskyj tvrdí, že má Zalužnyj politické ambice. V nejnovějších průzkumech současnou hlavu státu předstihl.",
-      "title_en": "Zaluzhny returns to Ukraine, according to Zelensky he has political ambitions",
-      "lead_en": "Ukrainian General Valeriy Zaluzhny is returning to Kyiv. The popular former chief of the general staff of the local army resigned last week from his position as ambassador to the United Kingdom. Ukrainian President Volodymyr Zelensky claims that Zaluzhny has political ambitions. In the latest polls, he has surpassed the current head of state.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ambassadors"
-        ],
-        "military": [
-          "armed_forces"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ambassadors",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "66b20ced04e2a2e0f190dc4be1b0d7223338aa97",
-      "fingerprint": "aa54dd853813b13f7bec1abc641a06f0da3fcf8c",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/cesko-ministerstvo-obrany-andrej-babis-mark-rutte-jaromir-zuna.A261223_071853_domaci_pluh",
-      "published_utc": "2026-12-23T07:41:00Z",
-      "collected_at_utc": "2026-12-23T09:40:13Z",
-      "title_raw": "Obrana připravila návrh odpovědi na dopis od Rutteho. Babiš ho už obdržel, řekl Zůna",
-      "lead_raw": "Ministerstvo obrany připravilo pro premiéra Andreje Babiše návrh odpovědi na dopis generálního tajemníka Severoatlantické aliance (NATO) Marka Rutteho. Premiér návrh již obdržel, řekl ministr obrany Jaromír Zůna. Obsah dopisu ani připravené odpovědi nechtěl komentovat. Zda již premiér odpověď odeslal, ministr neuvedl s tím, že to závisí na předsedovi vlády. Jeho reakci redakce iDNES.cz shání.",
-      "title_en": "The defense prepared a draft response to Rutte's letter. Babiš has already received it, said Zůna",
-      "lead_en": "The Ministry of Defense has prepared a draft response for Prime Minister Andrej Babiš to the letter from NATO Secretary General Mark Rutte. The Prime Minister has already received the draft, said Defense Minister Jaromír Zůna. He did not want to comment on the content of the letter or the prepared response. Whether the Prime Minister has already sent a response, the minister did not say, saying it depends on the Prime Minister. The editorial team is iDNES.cz seeking his response.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 12,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "63908ed661446a19b32250e455a9e787aa9f3669",
-      "fingerprint": "5c49903a750a21cd921f239bbf95edcf454de610",
-      "source": "Radio Prague International (EN)",
-      "source_language": "en",
-      "url": "https://english.radio.cz/defence-minister-rejects-presidents-claims-over-czech-armys-combat-readiness-8906017",
-      "published_utc": "2026-12-23T07:39:00Z",
-      "collected_at_utc": "2026-12-23T09:40:14Z",
-      "title_raw": "Defence minister rejects president’s claims over Czech army’s combat readiness",
-      "lead_raw": "Defence minister rejects president’s claims over Czech army’s combat readiness",
-      "title_en": "Defence minister rejects president’s claims over Czech army’s combat readiness",
-      "lead_en": "Defence minister rejects president’s claims over Czech army’s combat readiness",
-      "translation_status": "not_required",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 18,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 3,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5
-    },
-    {
-      "id": "e58c96f8a7bb9836d14e32b6c704f2b23ec6ea05",
-      "fingerprint": "3829a989899b39aa1db15229e6f1660c0d63e770",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-zuna-kazda-armada-je-bojeschopna-je-jenom-otazka-jakou-bojovou-hodnotou-disponuje-40615275",
-      "published_utc": "2026-12-23T07:07:36Z",
-      "collected_at_utc": "2026-12-23T09:40:11Z",
-      "title_raw": "Zůna: Každá armáda je bojeschopná. Je jenom otázka, jakou bojovou hodnotou disponuje",
-      "lead_raw": "Ministr obrany Jaromír Zůna (za SPD) prohlásil, že jeho ministerstvo připravilo pro premiéra Andreje Babiše (ANO) návrh odpovědi na dopis šéfa NATO Marka Rutteho, v němž Rutte uvedl, že je Česko nejhorší zemí v NATO co se týče výdajů na obranu. Zůna to řekl v rozhovoru pro ČTK s tím, že premiér návrh již obdržel. Nespecifikoval však, co se v něm píše, ani zda Babiš odpověď odeslal. Ministr obrany v rozhovoru hovořil také o nových zakázkách nebo o tom, že česká armáda je schopna nasazení i se současnými kapacitami.",
-      "title_en": "Zůna: Every army is combat-ready. It's just a question of what combat value it has",
-      "lead_en": "Defense Minister Jaromír Zůna (SPD) stated that his ministry has prepared a draft response for Prime Minister Andrej Babiš (ANO) to a letter from NATO chief Mark Rutte, in which Rutte stated that the Czech Republic is the worst country in NATO in terms of defense spending. Zůna said this in an interview with Czech News Agency, adding that the prime minister has already received the proposal. However, he did not specify what it contains or whether Babiš sent a response. In the interview, the defense minister also spoke about new contracts and that the Czech army is capable of deployment even with current capabilities.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 27,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 18,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "nato",
-          "defense_spending",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "0fa670e88b945dd6ae27047ec9cf4f887fea9842",
-      "fingerprint": "f2ff1ac503ab65cda886d60ebb9bbe71a2c7d352",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-letiste-v-moskve-prerusila-provoz-kvuli-dronum-40615276",
-      "published_utc": "2026-12-23T06:54:39Z",
-      "collected_at_utc": "2026-12-23T09:40:11Z",
-      "title_raw": "Letiště v Moskvě přerušila provoz kvůli dronům",
-      "lead_raw": "Starosta Moskvy Sergej Sobjanin uvedl, že ruská protivzdušná obrana od úterního večera sestřelila přes 60 dronů, které směřovaly na Moskvu. Informoval o tom na Telegramu. Podle ruské státní agentury TASS byla v noci uzavřena moskevská letiště, některá z nich již omezeně obnovila provoz.",
-      "title_en": "Moscow airport suspended operations due to drones",
-      "lead_en": "Moscow Mayor Sergei Sobyanin stated that Russian air defense has shot down over 60 drones heading toward Moscow since Tuesday evening. He reported this on Telegram. According to the Russian state agency TASS, Moscow airports were closed overnight, and some have already resumed operations with limited limits.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "air_defense"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "air_defense",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "de6a0336b4b53e7c11de6aaa308d09e0287a99ac",
-      "fingerprint": "b152ce42e2e9a049497025938ac80f2b7408eca2",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/babis-dostal-od-zuny-odpoved-pro-sefa-nato-jsme-nejhorsi-a-neni-zadne-prekvapeni_2612230748_kvr",
-      "published_utc": "2026-12-23T06:48:00Z",
-      "collected_at_utc": "2026-12-23T09:40:08Z",
-      "title_raw": "Babiš dostal od Zůny odpověď pro šéfa NATO. ‚Jsme nejhorší a není to žádné překvapení,’ řekl nedávno",
-      "lead_raw": "Ministerstvo obrany připravilo pro premiéra Andreje Babiše (ANO) návrh odpovědi na dopis generálního tajemníka Severoatlantické aliance (NATO) Marka Rutteho. Ten v něm podle časopisu Respekt kritizoval nízké výdaje Česka na obranu. Premiér návrh již obdržel, potvrdil ministr obrany Jaromír Zůna (za SPD). Obsah dopisu ani připravené odpovědi nekomentoval. Zda již premiér odpověď odeslal, ministr neuvedl s tím, že to závisí na předsedovi vlády.",
-      "title_en": "Babiš received a response from Zůna for the NATO chief. 'We are the worst, and it's no surprise,' he said recently",
-      "lead_en": "The Ministry of Defense has prepared a draft response for Prime Minister Andrej Babiš (ANO) to a letter from NATO Secretary General Mark Rutte. According to Respekt magazine, Rutte criticized the low Czech defense spending in it. The Prime Minister has already received the proposal, confirmed Defense Minister Jaromír Zůna (SPD). He did not comment on the content of the letter or the prepared response. Whether the Prime Minister has already sent a response, the minister did not say, saying it depends on the Prime Minister.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 21,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "f59217eddaaa3e4071395fc6280237621272c8f6",
-      "fingerprint": "7186be30087e3bb29ab243bd501e30ae3d32a386",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunovo-ministerstvo-pripravilo-pro-babise-navrh-odpovedi-na-dopis-sefa-nato-323650",
-      "published_utc": "2026-12-23T06:29:17Z",
-      "collected_at_utc": "2026-12-23T09:40:12Z",
-      "title_raw": "Zůnovo ministerstvo připravilo pro Babiše návrh odpovědi na dopis šéfa NATO",
-      "lead_raw": "Mark Rutte v původním dopise upozornil českého premiéra na nedostatečné výdaje na obranu, které nečiní smluvená dvě procenta HDP. Česko se tak ocitá na chvostu mezi spojenci.",
-      "title_en": "Zůna's ministry prepared a draft response for Babiš to the NATO chief's letter",
-      "lead_en": "In his original letter, Mark Rutte warned the Czech Prime Minister about insufficient defense spending, which does not amount to the agreed two percent of GDP. Thus, the Czech Republic finds itself at the bottom among allies.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 6,
-        "domestic_politics": 17,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "nato",
-          "defense_spending"
-        ],
-        "energy": [],
-        "economy": [
-          "macroeconomics"
-        ],
-        "domestic_politics": [
-          "government",
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "nato",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "defense_spending",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "macroeconomics",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military",
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "03aca5b2b1a4ac2b77e73cc5dca2ba9394e26e24",
-      "fingerprint": "158246ab34c6fcdac8ccfb9076568b927e385d01",
-      "source": "České noviny / ČTK - Czech Republic",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/zuna-ceska-armada-je-schopna-nasazeni-i-se-soucasnymi-kapacitami/2919110",
-      "published_utc": "2026-12-23T05:15:00Z",
-      "collected_at_utc": "2026-12-23T09:40:09Z",
-      "title_raw": "Zůna: Česká armáda je schopna nasazení i se současnými kapacitami",
-      "lead_raw": "Praha - Česká armáda je bojeschopná a v případě závažné bezpečnostní krize by byla nasazena s takovou úrovní schopností, jakou by v danou chvíli disponovala. V rozhovoru s ČTK to řekl ministr obrany Jaromír...",
-      "title_en": "Zůna: The Czech army is capable of deployment even with current capabilities",
-      "lead_en": "Prague - The Czech army is combat-ready and, in the event of a serious security crisis, would be deployed with the level of capability it would have at that moment. This was stated in an interview with Czech News Agency by Defense Minister Jaromír...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 2,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "armed_forces",
-          "defense_ministry"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "armed_forces",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "defense_ministry",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
-    },
-    {
-      "id": "1d0bf35ffff5a53079cf0ec42fc92f074ef984dc",
-      "fingerprint": "a7375dcc532663ddf0b9f08126f93bfe00fb5d6f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-lidova-mobilizace-na-kube-ctyri-scenare-mozneho-utoku-usa-323595",
-      "published_utc": "2026-12-23T05:00:00Z",
-      "collected_at_utc": "2026-12-23T09:40:12Z",
-      "title_raw": "„Lidová mobilizace na Kubě.“ Čtyři scénáře možného útoku USA",
-      "lead_raw": "Na Kubě se má brzy stát něco „pozitivního“ a „dramatického“. Tato slova vyřkl Donald Trump, který se netají plánem vojenského útoku na ostrov. Některá americká média píší, že k úderu dá svolení ještě před koncem roku.",
-      "title_en": "\"Popular mobilization in Cuba.\" Four scenarios of a possible US attack",
-      "lead_en": "Something \"positive\" and \"dramatic\" is about to happen soon in Cuba. These words were spoken by Donald Trump, who does not hide his plan for a military attack on the island. Some American media report that he will give permission for the strike before the end of the year.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 15,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity",
-          "mobilization"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "mobilization",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-23T09:40:15Z"
     }
   ],
   "topic": "military"

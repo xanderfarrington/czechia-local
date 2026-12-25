@@ -1,9 +1,185 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-25T01:08:02Z",
-  "count": 3,
+  "updated_at_utc": "2026-12-25T09:58:54Z",
+  "count": 5,
   "articles": [
+    {
+      "id": "e1acddafde7d09c90675af87433dec5a102f68d3",
+      "fingerprint": "cc578dbc3df54cb1a79c01a5e5bfe23460e3314e",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ukrajina-za-poslednich-24-hodin-porusila-vanocni-primeri-3210krat-tvrdi-rusko-40615440",
+      "published_utc": "2026-12-25T09:27:51Z",
+      "collected_at_utc": "2026-12-25T09:58:49Z",
+      "title_raw": "Ukrajina za posledních 24 hodin porušila vánoční příměří 3210krát, tvrdí Rusko. Ukrajinci hlásí dva mrtvé a 10 zraněných",
+      "lead_raw": "Ukrajina za posledních 24 hodin porušila vánoční příměří 3210krát, zatímco ruské síly ho přísně dodržovaly. V pátek to podle agentury Interfax oznámilo ruské ministerstvo obrany.",
+      "title_en": "Ukraine violated the Christmas truce 3,210 times in the last 24 hours, Russia claims. Ukrainians report two dead and 10 injured",
+      "lead_en": "Ukraine violated the Christmas truce 3,210 times in the last 24 hours, while Russian forces strictly adhered to it. This was announced on Friday by the Russian Ministry of Defense, according to the Interfax agency.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "title:unexpected_numeric_values",
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "defense_ministry"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "defense_ministry",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T09:58:54Z"
+    },
+    {
+      "id": "4f1e34f6b922ff9e69aef7c3985fc78c94de5af2",
+      "fingerprint": "4c405dc8e307f6a4bb272b3522bcf93acc74e95c",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-dcera-dostala-miliony-rublu-po-padlem-ruskem-vojakovi-matka-je-prohrala-v-kasinu-40615372",
+      "published_utc": "2026-12-25T04:56:00Z",
+      "collected_at_utc": "2026-12-25T09:58:49Z",
+      "title_raw": "Dcera dostala miliony rublů po padlém ruském vojákovi, matka je prohrála v kasinu",
+      "lead_raw": "Obyvatelka ruského města Sterlitamak prohrála v online kasinu miliony rublů z odškodného, které dostala její 18letá dcera po smrti otce ve válce na Ukrajině. Ve středu o tom informovala ruská média.",
+      "title_en": "Daughter received millions of rubles from a fallen Russian soldier, mother lost them in a casino",
+      "lead_en": "A resident of the Russian city of Sterlitamak lost millions of rubles in compensation at an online casino, which her 18-year-old daughter received after her father's death in the war in Ukraine. Russian media reported this on Wednesday.",
+      "translation_status": "review_required",
+      "translation_version": 5,
+      "validation_version": 5,
+      "translation_attempts": 1,
+      "translation_provider": "Microsoft Azure Translator",
+      "translation_method": "whole_headline_and_lead",
+      "translation_error": null,
+      "translation_warnings": [
+        "lead:unexpected_numeric_values"
+      ],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5,
+      "translated_at_utc": "2026-12-25T09:58:54Z"
+    },
     {
       "id": "600b64aabf8b18dbf21b055e782e50dc1d367c40",
       "fingerprint": "a7d56898a3bef54782744dabe70f89bd7174e3fa",
