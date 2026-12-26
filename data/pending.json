@@ -1,19 +1,855 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-26T00:58:15Z",
-  "count": 15,
+  "updated_at_utc": "2026-12-26T09:31:53Z",
+  "count": 31,
   "articles": [
     {
-      "id": "d3f9cc5bcf78757ce8a88648b6b2d35d7b3c9554",
-      "fingerprint": "c188dd867512ba4b688c4ae8ea423cb150a37e2d",
+      "id": "a94de4b77a4404f2da49989528772575f5de7ed1",
+      "fingerprint": "3511f59815cf35d54203d2d3654fe33856bbe879",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/boko-haram-cad-armada-mrtvi-vojaci-zraneni-cadske-jezero.A261226_091621_zahranicni_dtt",
+      "published_utc": "2026-12-26T08:51:00Z",
+      "collected_at_utc": "2026-12-26T09:31:52Z",
+      "title_raw": "Masakr u Čadského jezera. Armáda ztratila 56 mužů, hlásí 200 zabitých džihádistů",
+      "lead_raw": "Při čtvrtečním útoku džihádistické skupiny Boko Haram na hlídku v oblasti Čadského jezera a při následných bojích přišlo o život 56 čadských vojáků a dalších 145 utrpělo zranění. V pátek to oznámila čadská armáda.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 15,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces",
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "f8ab5274eb64f977303f8a3aa13882a39f9d88d9",
+      "fingerprint": "c8da9fc42d20a204d0f24b4ad47499038a3255cf",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-analyza-rusko-chce-nalety-pretnout-spojeni-mezi-levobrezni-a-pravobrezni-ukrajinou-40615312",
+      "published_utc": "2026-12-26T08:35:44Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "ANALÝZA: Rusko chce nálety přetnout spojení mezi levobřežní a pravobřežní Ukrajinou",
+      "lead_raw": "Hlavním terčem ruských vzdušných útoků jsou v posledních týdnech mosty přes Dněpr. Ukazuje to, že Kreml chce přerušit dopravní spojení mezi východní Ukrajinou na levém břehu Dněpru a zbytkem země. Používá k tomu malé a levné obdoby střel s plochou dráhou letu Banderol S8000, DanT, Filin a Geraň-5K.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 15,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "1a2ddba7375278dc5153fb2de71465ea27497208",
+      "fingerprint": "d25aa5fb9ba686349490d124009c95777afff21f",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-kyjev-valka-vanocni-primeri-utok-obytny-dum-zraneni.A261226_070026_zahranicni_svm",
+      "published_utc": "2026-12-26T08:16:00Z",
+      "collected_at_utc": "2026-12-26T09:31:52Z",
+      "title_raw": "Rusko po konci příměří hned udeřilo na Kyjev. Zasáhlo obytný dům i infrastrukturu",
+      "lead_raw": "Jeden člověk v noci na sobotu zahynul a nejméně 13 dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního příměří mezi Ruskem a Ukrajinou. Na většině levého a části pravého břehu Dněpru v ukrajinské metropoli bylo přerušeno zásobování vodou.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": false,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "ebc9aeff35e8c56ad55da465d0c457dd2da9e3dc",
+      "fingerprint": "899c6ea10e36bde142d38f5e01a00464d9b942f2",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/nejlepsi-fotografie-2026-zasadni-momenty-ze-sveta-sportu-politiky-i-kultury.A261221_140744_domaci_jira/foto",
+      "published_utc": "2026-12-26T08:02:00Z",
+      "collected_at_utc": "2026-12-26T09:31:52Z",
+      "title_raw": "Vyprahlé přehrady, zázrak Jílek i burcující Letná. Rok 2026 očima fotografů",
+      "lead_raw": "Ničivé sucho, které odhalilo dna českých přehrad, napjaté chvíle kolem sudetoněmeckého sjezdu v Brně nebo dlažební kostka hozená na demonstraci u Poslanecké sněmovny. Vedle toho úspěchy českých sportovců, působivé zatmění Slunce nebo velkolepé hudební akce. I takový byl rok 2026. Připomeňte si jeho nejvýraznější okamžiky prostřednictvím snímků fotografů iDNES.cz.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          "demonstrations"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "demonstrations",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "domestic_politics",
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "0ec5a8cadb30c8c5d0c71d0614be95c1cd372763",
+      "fingerprint": "eaf2600f8daaa58d6fe55d98a5a488f32d8eabfe",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-stat-se-vzdava-kontroly-nad-trhem-hodnoti-odbornici-zakaz-kratomu-40614508",
+      "published_utc": "2026-12-26T07:53:17Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "Stát se vzdává kontroly nad trhem, hodnotí odborníci zákaz kratomu",
+      "lead_raw": "Úplný zákaz prodeje kratomu začne platit v polovině příštího roku. Premiér Andrej Babiš (ANO) a ministr zdravotnictví Adam Vojtěch (za ANO) si od tohoto kroku slibují větší ochranu dětí, odborníci však varují, že uživatelé nezmizí a stát nad trhem s kratomem ztratí veškerou kontrolu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 14,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "26673483be4757400c4fa3955eb1d65fa71288ad",
+      "fingerprint": "9fa8775f39c5408e1b35d2565eec6cab11810cab",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/hospodarsky-rust-cr-pristi-rok-zrychli-zvysi-se-i-inflace-ocekavaji-odbornici/2919725",
+      "published_utc": "2026-12-26T07:40:00Z",
+      "collected_at_utc": "2026-12-26T09:31:47Z",
+      "title_raw": "Hospodářský růst ČR příští rok zrychlí, zvýší se i inflace, očekávají odborníci",
+      "lead_raw": "Praha - Hospodářský růst Česka v příštím roce zrychlí z letošních 1,7 procenta na 2,2 až 2,4 procenta. Zrychlí i růst spotřebitelských cen a inflace zřejmě poprvé od roku 2023 v celoročním průměru přesáhne...",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "inflation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "inflation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
+    {
+      "id": "414f007d68281a9a623a0bb8f6d39d4d2571a5c0",
+      "fingerprint": "1bd86e28adecc479a74ca4d4ad965f9a3cda4d0d",
       "source": "ČT24",
       "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-skonceni-vanocniho-primeri-se-v-kyjeve-ozvaly-vybuchy-380754",
-      "published_utc": "2026-12-25T23:21:24Z",
-      "collected_at_utc": "2026-12-26T00:58:10Z",
-      "title_raw": "Po skončení vánočního příměří se v Kyjevě ozvaly výbuchy",
-      "lead_raw": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou. Zhruba hodinu poté se v Kyjevě ozvalo několik výbuchů, zatímco ukrajinské úřady varovaly před ruským balistickým útokem. Informovali o tom zpravodajové agentury AFP a serveru BBC. Během příměří žádná ze stran nehlásila rozsáhlé útoky na dlouhé vzdálenosti. I přes porušení, která hlásily obě strany, vedlo příměří k výraznému zmírnění bojových akcí, informovala agentura AFP.",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/u-pobrezi-kuby-se-objevila-americka-valecna-lod-380755",
+      "published_utc": "2026-12-26T07:21:56Z",
+      "collected_at_utc": "2026-12-26T09:31:48Z",
+      "title_raw": "U pobřeží Kuby se objevila americká válečná loď",
+      "lead_raw": "U pobřeží Kuby se o vánočních svátcích objevila americká válečná loď Hershel „Woody“ Williams. Plavidlo spatřili cestující na výletní lodi a jeho záběry zveřejnili na sociálních sítích, informovala agentura Reuters. Mezi Washingtonem a Havanou přitom v poslední době roste napětí kvůli obavám z možného amerického vojenského zásahu na komunisty ovládaném ostrově, napsala agentura Reuters.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "9eae4beafa049741eb0d82f2168a17d4914c1783",
+      "fingerprint": "6dadb876fb7e26910fc9ea1e8003cd72b4f3be86",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/krimi-ridic-v-brne-chtel-ztrestat-cyklistu-srazil-ho-na-chodniku-pak-si-stezoval-na-poruseni-prav-ustavnimu-soudu-40614423",
+      "published_utc": "2026-12-26T07:08:13Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "Řidič v Brně chtěl ztrestat cyklistu, srazil ho na chodníku. Pak si stěžoval na porušení práv Ústavnímu soudu",
+      "lead_raw": "Jen počkej, já ti ukážu! Tak nějak přemýšlel řidič osobního auta v Brně, když se dostal do sporu s cyklistou. Místo toho, aby vztek vydýchal, šlápl na plyn, přejel přes protisměr až na chodník, kde cyklistu svým vozem srazil. Když za to dostal podmínku a zákaz řízení, hnal případ až k Ústavnímu soudu a stěžoval si na pošlapání svých práv.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "constitutional_affairs"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "constitutional_affairs",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "81dd787c4f2ea9999d5fcbdee6914407a5638389",
+      "fingerprint": "49843b117fa748a39328f268c0796920261960a4",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-amerika-u-pobrezi-kuby-byla-spatrena-americka-valecna-lod-40615477",
+      "published_utc": "2026-12-26T06:54:48Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "U pobřeží Kuby byla spatřena americká válečná loď",
+      "lead_raw": "U pobřeží Kuby byla během vánočních svátků spatřena válečná loď amerického námořnictva Hershel „Woody“ Williams. Vyvolalo to obavy z možného vojenského úderu USA na ostrov, informovala agentura Reuters.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "dcba0527ae0b3790534675385de790732e29b8c0",
+      "fingerprint": "e20041ab959ad4d81d992428a92fddf8d87d9673",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/premier-a-predseda-ano-babis-vystoupi-s-vanocnim-projevem.A261226_070149_domaci_kop",
+      "published_utc": "2026-12-26T06:31:00Z",
+      "collected_at_utc": "2026-12-26T09:31:52Z",
+      "title_raw": "Premiér a předseda ANO Babiš vystoupí se svým vánočním projevem",
+      "lead_raw": "Předseda vlády a hnutí ANO Andrej Babiš vystoupí po roce ve funkci premiéra se svým vánočním projevem. Je druhým ze čtyř nejvyšších ústavních činitelů, kteří se obrátí na občany. Babišův projev natočila Česká televize a odvysílá ho iDNES.cz i další televizní a rozhlasové stanice ve 20 hodin.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 25,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "political_parties",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "187c7baaf90f6f2ad224c63bef66bcb1fa92e2fe",
+      "fingerprint": "9d83a3b33833f01692dc62f8c1efccaaed05c069",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/reforma-platu-ve-verejne-sfere-nabrala-zpozdeni-380748",
+      "published_utc": "2026-12-26T06:30:00Z",
+      "collected_at_utc": "2026-12-26T09:31:48Z",
+      "title_raw": "Reforma platů ve veřejné sféře nabrala zpoždění",
+      "lead_raw": "Senát dosud neprojednal nová pravidla ohledně platů ve veřejné sféře, u nichž vláda chtěla, aby platila od ledna. Změny tak vstoupí v účinnost nejdřív v únoru. Podle zástupců samospráv tím kabinet nechává úřady v nejistotě. Ministr práce Aleš Juchelka (ANO) však oponuje, že s možným zdržením počítal, a sněmovna proto schválila pružnější termín nástupu novinek. Ty zahrnují třeba upravené stupnice platových tarifů. Ten nejnižší se má nově odvíjet od výše minimální mzdy.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 6,
+        "domestic_politics": 18,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "wages"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "government",
+          "political_parties",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "wages",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "3d7cbc2353b375eb1b7b71aed746ccc5aae94764",
+      "fingerprint": "e8374fa2396ac1968cfb113b0297782a3666a5de",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-dve-vlny-uderu-rusko-zautocilo-na-kyjev-balistickymi-raketami-temer-hned-po-skonceni-primeri-40615476",
+      "published_utc": "2026-12-26T06:28:07Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "Dvě vlny úderů. Rusko zaútočilo na Kyjev balistickými raketami téměř hned po skončení příměří",
+      "lead_raw": "Krátce po skončení první fáze vánočního příměří zahájilo Rusko útok balistickými raketami na hlavní ukrajinské město Kyjev. Při dvou vlnách úderů v noci na sobotu zemřel jeden člověk a nejméně 13 dalších utrpělo zranění.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "pending",
@@ -30,7 +866,7 @@
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 6,
+        "foreign_affairs": 12,
         "local_events": 0
       },
       "matched_keywords": {
@@ -42,7 +878,8 @@
         "economy": [],
         "domestic_politics": [],
         "foreign_affairs": [
-          "ukraine"
+          "ukraine",
+          "russia"
         ],
         "local_events": []
       },
@@ -67,12 +904,369 @@
             "headline": false,
             "lead": true,
             "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
           }
         ],
         "local_events": []
       },
       "topics": [
         "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "b8119ce75ad68298f82865148a2b1fccb5128803",
+      "fingerprint": "28b24576e41295a549f389ace57bd389e64c895b",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/valecna-lod-kuba-usa-hershel-woody-williams-usa-donald-trump-turiste-video.A261226_071548_zahranicni_svm",
+      "published_utc": "2026-12-26T06:15:00Z",
+      "collected_at_utc": "2026-12-26T09:31:52Z",
+      "title_raw": "„Páni, to je neuvěřitelné.“ Turisté natočili americkou válečnou loď u pobřeží Kuby",
+      "lead_raw": "U kubánského pobřeží se o vánočních svátcích objevila americká válečná loď Hershel „Woody“ Williams. Plavidlo spatřili cestující na výletní lodi, kteří jeho záběry zveřejnili na sociálních sítích. Mezi Washingtonem a Havanou v poslední době roste napětí kvůli obavám z možného amerického vojenského zásahu na komunisty ovládaném ostrově.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "170703a98a12942d8576bf4f7264a00aade82e42",
+      "fingerprint": "43769b9b321e8dbd6618f9bd4d9836a9bf3bae50",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-cena-plyn-elektrina-2027-rychla-fixace-pomuze-usetrit-40614648",
+      "published_utc": "2026-12-26T06:01:42Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "ZMĚNY 2027: Zdraží plyn i elektřina, rychlá fixace pomůže ušetřit",
+      "lead_raw": "Část domácností si od ledna připlatí za dodávku energií a zdraží i distribuce. Kdo má smlouvu bez pevné ceny nebo mu končí fixace, může vyšší účet zmírnit výběrem levnější nabídky. Novou cenu si lze u některých dodavatelů sjednat i několik měsíců předem.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    },
+    {
+      "id": "22a37f10a2b72513d43184993bf45751df74af07",
+      "fingerprint": "3e96db2d1686601b3bdc0228ed9e5b5e72932882",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-valka-potrva-jeste-dva-roky-odhaduji-rusti-oligarchove-po-tajne-schuzce-s-putinem-40615463",
+      "published_utc": "2026-12-26T04:50:00Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "Válka potrvá ještě dva roky, odhadují ruští oligarchové po tajné schůzce s Putinem",
+      "lead_raw": "Majitelé největších ruských společností a šéfové státních korporací se po schůzce s ruským prezidentem Vladimirem Putinem shodli, že válka proti Ukrajině zřejmě potrvá ještě dva roky. Ve čtvrtek o tom informovala ruská média.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "3d590be6caedad1d801e926177a557e9550ec9f8",
+      "fingerprint": "5516f4cc935bcb2bb4b1947d4f6816c4fce40dab",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-fialove-tlacitko-poblaznilo-facebook-navody-na-aktivaci-zdarma-jsou-falesne-40615466",
+      "published_utc": "2026-12-26T04:30:00Z",
+      "collected_at_utc": "2026-12-26T09:31:49Z",
+      "title_raw": "Fialové tlačítko pobláznilo Facebook. Návody na aktivaci zdarma jsou falešné",
+      "lead_raw": "Podržte tlačítko To se mi líbí a počkejte, až zfialoví. Podobné návody se šíří Facebookem a slibují zpřístupnění nezvyklé reakce. Fialový palec skutečně existuje, žádným tajným trikem jej ale zdarma neodemknete. Je spojený s placeným předplatným Facebook Plus. Zmatek přitom zašel tak daleko, že někteří uživatelé popírají i samotnou existenci nové reakce.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 9,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "d3f9cc5bcf78757ce8a88648b6b2d35d7b3c9554",
+      "fingerprint": "1a80496ceeabed4a0130e00e14482b6583b2e787",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-skonceni-vanocniho-primeri-se-v-kyjeve-ozvaly-vybuchy-380754",
+      "published_utc": "2026-12-25T23:21:24Z",
+      "collected_at_utc": "2026-12-26T09:31:48Z",
+      "title_raw": "Ruský útok na Kyjev po skončení vánočního příměří má oběť i zraněné",
+      "lead_raw": "Jeden člověk v noci na sobotu zahynul a nejméně třináct dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního příměří, píše agentura Ukrinform s odvoláním na ukrajinské úřady. Ty podle stanice BBC rovněž uvedly, že při dvou vlnách úderů byl poškozen pětipatrový obytný dům a objekt kritické infrastruktury. Na většině levého a části pravého břehu Dněpru v ukrajinské metropoli bylo přerušeno zásobování vodou.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
         "foreign_affairs"
       ],
       "relevant": true,
@@ -253,14 +1447,14 @@
     },
     {
       "id": "f433d5e70812c459ed0e30e362645bf8c0c314f4",
-      "fingerprint": "5f4c823087d173eb3bd354ad11b1b3b88fbab81a",
+      "fingerprint": "3ba6ebc7f9bf08467d00ea30d3b85696b56aab01",
       "source": "iDNES.cz",
       "source_language": "cs",
       "url": "https://www.idnes.cz/zpravy/zahranicni/ceausescu-rumunsko-izrael-zide.A261111_085745_zahranicni_aha",
       "published_utc": "2026-12-25T23:00:00Z",
-      "collected_at_utc": "2026-12-26T00:58:13Z",
+      "collected_at_utc": "2026-12-26T09:31:52Z",
       "title_raw": "Ceaušescu prodal Izraeli tisíce Židů. Vyměnil je za prasata a krávy",
-      "lead_raw": "„Našimi nejlepšími exportním artiklem je ropa a Židé,“ prohlásil údajně při jedné příležitosti Nicolae Ceaušescu. Zní to cynicky, ale je to pravda. Rumunsko za komunismu „prodalo“ asi 325 000 svých občanů židovského vyznání do zahraničí. Téměř neznámou kapitolu historie nyní mapuje nový dokumentární film.",
+      "lead_raw": "„Našimi nejlepšími exportními artikly jsou ropa a Židé,“ prohlásil údajně při jedné příležitosti Nicolae Ceaušescu. Zní to cynicky, ale je to pravda. Rumunsko za komunismu „prodalo“ asi 325 tisíc svých občanů židovského vyznání do zahraničí. Téměř neznámou kapitolu historie nyní mapuje nový dokumentární film.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "pending",
@@ -835,14 +2029,14 @@
     },
     {
       "id": "72facdf41c3095b439b12637f0241b004bb7f7af",
-      "fingerprint": "b956a7b18785a8b1e4604c4e6387bcf16a1c6f14",
+      "fingerprint": "b33355e8a4acac2632beb44f6823ddcf127ce291",
       "source": "Seznam Zprávy",
       "source_language": "cs",
       "url": "https://www.seznamzpravy.cz/clanek/zahranicni-od-zacatku-primeri-ustaly-na-ukrajine-utoky-na-dalku-klid-zbrani-ted-skonci-323728",
       "published_utc": "2026-12-25T19:03:27Z",
-      "collected_at_utc": "2026-12-26T00:58:12Z",
-      "title_raw": "Klid zbraní skončil. Během příměří ustaly na Ukrajině útoky na dálku",
-      "lead_raw": "Obě strany během příměří hlásily menší incidenty, nedošlo však k žádným velkým útokům. Podle amerického velitelství v Evropě bylo vánoční příměří, které skončilo 25. prosince ve 22.01, z obou stran v zásadě dodržováno.",
+      "collected_at_utc": "2026-12-26T09:31:50Z",
+      "title_raw": "Ruský útok na Kyjev po konci vánočního příměří zabil člověka, 13 je zraněných",
+      "lead_raw": "Minimálně 13 lidí bylo zraněno při útoku na Kyjev, který na město cílil bezprostředně po konci vánočního příměří. To skončilo 25. prosince ve 22:01 hodin, z obou stran bylo v zásadě dodržováno.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "pending",
@@ -855,26 +2049,22 @@
       "translation_warnings": [],
       "topic_scores": {
         "diplomacy": 9,
-        "military": 6,
+        "military": 0,
         "energy": 0,
         "economy": 0,
         "domestic_politics": 0,
-        "foreign_affairs": 9,
+        "foreign_affairs": 0,
         "local_events": 0
       },
       "matched_keywords": {
         "diplomacy": [
           "ceasefire"
         ],
-        "military": [
-          "weapons"
-        ],
+        "military": [],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
+        "foreign_affairs": [],
         "local_events": []
       },
       "classification_details": {
@@ -887,32 +2077,15 @@
             "points": 9
           }
         ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": true,
-            "lead": false,
-            "points": 6
-          }
-        ],
+        "military": [],
         "energy": [],
         "economy": [],
         "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
+        "foreign_affairs": [],
         "local_events": []
       },
       "topics": [
-        "diplomacy",
-        "foreign_affairs"
+        "diplomacy"
       ],
       "relevant": true,
       "primary_topic": "diplomacy",
