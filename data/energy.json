@@ -1,9 +1,73 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-27T04:50:02Z",
-  "count": 4,
+  "updated_at_utc": "2026-12-27T12:49:55Z",
+  "count": 2,
   "articles": [
+    {
+      "id": "19b4e0590d9e1135bd5b8ed582df5c9977575bc4",
+      "fingerprint": "8d3726a5187398fc0e1c5daa4b3221dd6f84bb7c",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-households-pay-more-electricity-and-gas-january-8906113",
+      "published_utc": "2026-12-27T11:57:00Z",
+      "collected_at_utc": "2026-12-27T12:49:55Z",
+      "title_raw": "Czech households to pay more for electricity and gas from January",
+      "lead_raw": "Czech households to pay more for electricity and gas from January",
+      "title_en": "Czech households to pay more for electricity and gas from January",
+      "lead_en": "Czech households to pay more for electricity and gas from January",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "electricity"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "electricity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    },
     {
       "id": "4e1021eb01f4b0c0ab0146ff8ad84f55722e02fe",
       "fingerprint": "0d13fdde42fe2166bfe47dbd5b0fae300f6feda3",
@@ -68,231 +132,6 @@
       "primary_topic": "energy",
       "classification_version": 5,
       "translated_at_utc": "2026-12-25T18:28:17Z"
-    },
-    {
-      "id": "4e8272d2417b8d3e3fdda86f512d8e2cea4dba74",
-      "fingerprint": "57af46387ae8945a854c4244c1e9cfad5e19637d",
-      "source": "České noviny / ČTK - Economy",
-      "source_language": "cs",
-      "url": "https://www.ceskenoviny.cz/zpravy/prodejci-lide-nyni-vice-kupuji-veci-pro-samostatnost-domacnosti-v-krizi/2919631",
-      "published_utc": "2026-12-25T11:25:00Z",
-      "collected_at_utc": "2026-12-25T18:28:11Z",
-      "title_raw": "Prodejci: Lidé nyní více kupují věci pro samostatnost domácnosti v krizi",
-      "lead_raw": "Praha - Lidé nyní častěji kupují produkty, které zajistí samostatnost jejich domácností v případě výpadků elektřiny nebo jiných krizových situací. Rostou například prodeje přenosných nabíjecích stanic,...",
-      "title_en": "Sellers: People are now buying more items for home independence during a crisis",
-      "lead_en": "Prague - People are now more often buying products that ensure the independence of their households in case of power outages or other crisis situations. For example, sales of portable charging stations are increasing,...",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 6,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-25T18:28:17Z"
-    },
-    {
-      "id": "48a43e8ffdd3c37f803a6bb2fa289da29aaca13c",
-      "fingerprint": "2908007646e28dba1866d4db5119e7a3569ebf1d",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/porady-ve-stinu-vetrniky-omezily-provoz-lidem-ale-doma-porad-vibruji-sklenicky-a-utikaji-pryc-322834",
-      "published_utc": "2026-12-25T09:42:23Z",
-      "collected_at_utc": "2026-12-25T09:58:50Z",
-      "title_raw": "Větrníky omezily provoz. Lidem ale doma pořád vibrují skleničky a utíkají pryč",
-      "lead_raw": "Tři větrné elektrárny u Maletína v noci překračovaly hlukové limity. Provozovatel sice upravil jejich režim, ale pro část obyvatel je to nedostačující. Někteří dům prodali a odstěhovali se jinam.",
-      "title_en": "Wind turbines have limited their operation. But people's glasses still vibrate at home and they run away",
-      "lead_en": "Three wind turbines near Maletín exceeded noise limits overnight. Although the operator adjusted their regime, it is insufficient for some residents. Some sold their houses and moved elsewhere.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 12,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          "electricity",
-          "wind_energy"
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [
-          {
-            "concept": "electricity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "wind_energy",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "energy"
-      ],
-      "relevant": true,
-      "primary_topic": "energy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-25T09:58:54Z"
-    },
-    {
-      "id": "287eab7c3ea8e304ee2d9e3fd38020b839d43175",
-      "fingerprint": "f11ddfafe5ba841f31364f1041898e70a6c12944",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/ekonomika-cina-hrozi-tvrdou-odvetou-kvuli-cipum-40615409",
-      "published_utc": "2026-12-25T07:50:06Z",
-      "collected_at_utc": "2026-12-25T09:58:49Z",
-      "title_raw": "Čína hrozí tvrdou odvetou kvůli čipům",
-      "lead_raw": "Čína zvažuje rozsáhlá omezení vývozu prvků vzácných zemin, včetně možného úplného zákazu, v reakci na americký návrh zákona omezující její přístup k pokročilým čipům. Agentuře Reuters to sdělily dva zdroje obeznámené se situací. Hrozba dalšího obchodního sporu přichází navzdory dohodě Washingtonu a Pekingu o prodloužení obchodního příměří o šest měsíců.",
-      "title_en": "China threatens harsh retaliation over chips",
-      "lead_en": "China is considering extensive export restrictions on rare earth elements, including a possible complete ban, in response to a U.S. bill limiting its access to advanced chips. Two sources familiar with the situation told Reuters. The threat of another trade dispute comes despite the agreement between Washington and Beijing to extend the trade ceasefire for six months.",
-      "translation_status": "completed",
-      "translation_version": 5,
-      "validation_version": 5,
-      "translation_attempts": 1,
-      "translation_provider": "Microsoft Azure Translator",
-      "translation_method": "whole_headline_and_lead",
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 6,
-        "economy": 6,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [],
-        "energy": [
-          "critical_minerals"
-        ],
-        "economy": [
-          "imports_exports"
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [
-          {
-            "concept": "critical_minerals",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "economy": [
-          {
-            "concept": "imports_exports",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "energy",
-        "economy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5,
-      "translated_at_utc": "2026-12-25T09:58:54Z"
     }
   ],
   "topic": "energy"
