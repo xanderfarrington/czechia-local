@@ -1,8 +1,81 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-31T05:29:46Z",
-  "count": 0,
-  "articles": [],
+  "updated_at_utc": "2026-12-31T14:01:49Z",
+  "count": 1,
+  "articles": [
+    {
+      "id": "b014cf6127c80306bf46d47553c10073ce2e7852",
+      "fingerprint": "e689b60ca6eddc99da1d238d50bf6910a627a018",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/president-pavel-and-pm-babis-meet-traditional-new-year-lunch-next-week-8906451",
+      "published_utc": "2026-12-31T05:54:00Z",
+      "collected_at_utc": "2026-12-31T14:01:49Z",
+      "title_raw": "President Pavel and PM Babiš to meet for traditional New Year lunch next week",
+      "lead_raw": "President Pavel and PM Babiš to meet for traditional New Year lunch next week",
+      "title_en": "President Pavel and PM Babiš to meet for traditional New Year lunch next week",
+      "lead_en": "President Pavel and PM Babiš to meet for traditional New Year lunch next week",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    }
+  ],
   "topic": "domestic_politics"
 }
