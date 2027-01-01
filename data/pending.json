@@ -1,9 +1,1241 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2026-12-31T21:14:47Z",
-  "count": 182,
+  "updated_at_utc": "2027-01-01T05:50:49Z",
+  "count": 185,
   "articles": [
+    {
+      "id": "d2e9ffb5ff6200dbeb17b32fee477f40ae0d2258",
+      "fingerprint": "d62f754c909137a74e7e3c1b3963bf789dc532fa",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kviz-kdyz-moskva-zkousi-co-cesi-vydrzi-jak-obstala-vlada-323538",
+      "published_utc": "2027-01-01T05:30:00Z",
+      "collected_at_utc": "2027-01-01T05:50:47Z",
+      "title_raw": "Kvíz: Když Moskva zkouší, co Češi vydrží. Jak obstála vláda?",
+      "lead_raw": "Západní tajné služby letos varovaly, že Rusko může zaútočit na státy NATO, ale vláda Andreje Babiše se chová, jako by hrozbu nebrala vážně. Víte, jak se postavila k největším kauzám Putinova vlivu? Zkuste si kvíz Seznam Zpráv.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 4,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "60d4421283e999e0290a550e5c7ce6cce3a551ed",
+      "fingerprint": "eb8f7d9abc6a5b665f96d37003bd945c130e197e",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/prelomovy-rok-petra-pavla-nejmenoval-turka-dostal-se-na-summit-nato-a-u_2701010600_mst",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:42Z",
+      "title_raw": "‚Přelomový rok‘ Petra Pavla. Nejmenoval Turka, dostal se na summit NATO a u veřejnosti dál boduje",
+      "lead_raw": "Rok 2026 přinesl Petru Pavlovi dosud nejvyhrocenější střety s vládou. Prezident si navzdory sporům o Filipa Turka či účast na summitu NATO udržel vysokou důvěru veřejnosti i pozici možného favorita příštích prezidentských voleb. „Musel prokázat daleko víc energie a manévrování. Byl to pro něj zlomový rok,“ hodnotí politolog Josef Mlejnek.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 21,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "international_summits"
+        ],
+        "military": [
+          "nato"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "elections",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "international_summits",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "nato",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "elections",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "military",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "797961c174066ce1b2c8d3609cc24f16be7a1f56",
+      "fingerprint": "a53e75f34d4b348edd1faf345ac3598aac0369f3",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zacala-platit-eet-20-oproti-predchozi-verzi-prinasi-radu-zmen-380841",
+      "published_utc": "2027-01-01T05:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:44Z",
+      "title_raw": "Začala platit EET 2.0. Oproti předchozí verzi přináší řadu změn",
+      "lead_raw": "V pátek začala platit nová elektronická evidence tržeb (EET). Navazuje na předchozí verzi, jejíž první vlna vstoupila v platnost už na konci roku 2016. Kabinet Petra Fialy (ODS) ale evidenci ke konci roku 2022 zrušil. Nová EET ovšem oproti té předchozí přináší řadu novinek. Na rozdíl od původní elektronické evidence například není nutné tisknout účtenky. V prvním měsíci nový systém funguje v pilotním režimu. S kontrolami a udělováním případných sankcí začne Finanční správa později.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "political_parties",
+          "czech_leaders"
+        ],
+        "foreign_affairs": [
+          "sanctions"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "political_parties",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [
+          {
+            "concept": "sanctions",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "5007ff82e288089604221171c09b0d36f5015e9a",
+      "fingerprint": "8e7c3ef70a9597ea4f9bd0736dc47b09983c8fc1",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/domaci/prezident-petr-pavel-novorocni-projev-2027.A270101_023236_domaci_kop",
+      "published_utc": "2027-01-01T04:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:49Z",
+      "title_raw": "Prezident Pavel přednese novoroční projev, čtvrtý ve funkci hlavy státu",
+      "lead_raw": "Prezident Petr Pavel přednese svůj novoroční projev. Bude už jeho čtvrtý ve funkci hlavy státu. Portál iDNES.cz ho odvysílá od 13:00, vysílat ho budou i Česká televize, Nova i Prima. Loni přál Pavel vládě, aby v opatřeních, která budou v zájmu všech občanů, byla úspěšná. Zároveň slíbil, že bude počínání kabinetu Andreje Babiše hlídat.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 13,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "government",
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          },
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "12233c48e1248109a77d2eb9f14b6d2a8c3f4a49",
+      "fingerprint": "d89549a35a8cff89f5922ed3dbda7ca7a37b51d8",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/zelenskyj-v-novorocnim-projevu-burcoval-krajany-k-hrdosti-a-k-odporu.A270101_000813_zahranicni_remy",
+      "published_utc": "2027-01-01T01:06:00Z",
+      "collected_at_utc": "2027-01-01T05:50:49Z",
+      "title_raw": "Řezník z Leningradu a zrádci, kteří přišli o rozum. Zelenskyj nešetřil kritikou",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj dnes v novoročním projevu burcoval krajany k dalšímu odporu v pokračující válce s Ruskem a vyzval je, aby byli hrdí na úspěchy, kterých země dosáhla, včetně vývoje technologií pro drony a balistické rakety či úderů na ruskou infrastrukturu v hloubi území nepřítele. Ukrajinu, která se pátým rokem brání ruské agresi, přirovnal k raněné lvici, zatímco Rusko ke slepici, která předstírá, že je orlicí.\"Lvice je zraněná; trpí, ale bojuje, kouše a zvítězí.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 2,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "eb4e51f6134020d728135f4b66e49861bfe9c02b",
+      "fingerprint": "5a7aba64333a4949f9aabb9dd43145e8e748c573",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/konci-danove-zvyhodneni-daru-na-vojenskou-pomoc-ukrajine/2921468",
+      "published_utc": "2027-01-01T00:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:43Z",
+      "title_raw": "Končí daňové zvýhodnění darů na vojenskou pomoc Ukrajině",
+      "lead_raw": "Praha - Lidé a firmy v Česku si ode dneška nemohou odečíst od základu daně dary na vojenskou pomoc Ukrajině. S koncem loňského roku vypršela platnost mimořádných daňových opatření, která Česko zavedlo...",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 18,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [
+          "taxation"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "foreign_aid"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "foreign_aid",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "military",
+        "economy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "39858a93d1b1523e14235f838d155a56219bce4c",
+      "fingerprint": "4751bca714e6f073b602fe1bbc6dc151462db9d2",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-kdyz-se-zda-ze-nekteri-definitivne-zesileli-zelenskyj-se-v-novorocnim-projevu-oprel-do-trumpa-40616329",
+      "published_utc": "2026-12-31T23:29:52Z",
+      "collected_at_utc": "2027-01-01T05:50:46Z",
+      "title_raw": "Když se zdá, že někteří definitivně zešíleli. Zelenskyj se v novoročním projevu opřel do Trumpa",
+      "lead_raw": "Ukrajinský prezident Volodymyr Zelenskyj v novoročním projevu prohlásil, že Ukrajina touží po míru, ale k jeho dosažení musí být ještě silnější, protože síla přináší klid. Ukrajinu, která se pátým rokem brání ruské agresi, přirovnal k raněné lvici, zatímco Rusko ke slepici. Aniž by ho přímo jmenoval, opřel se také do amerického prezidenta Donalda Trumpa.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 10,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "6fbd074e2654c21b92c4552e168598f40060feeb",
+      "fingerprint": "1efb013b730960ccef8a01d17e1c9ef2181145b6",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/zive-novorocni-projev-prezidenta-petra-pavla/2921366",
+      "published_utc": "2026-12-31T23:03:00Z",
+      "collected_at_utc": "2027-01-01T05:50:43Z",
+      "title_raw": "ŽIVĚ: Novoroční projev prezidenta Petra Pavla",
+      "lead_raw": "Praha - ČTK bude v pátek 1.1. od 13:00 vysílat novoroční projev prezidenta Petra Pavla....",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 12,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "czech_leaders",
+          "leadership"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "czech_leaders",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "leadership",
+            "strength": 1,
+            "headline": true,
+            "lead": true,
+            "points": 3
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "619baf002cc64f70d1433b5375ec8711dd662152",
+      "fingerprint": "ed88689a10fb92ad9a23eb8f8903d8286c0923c1",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/evropa-ma-bizarni-dane-staty-vybiraji-penize-za-bazeny-bankomaty-i-sladke.A261216_152030_eko-zahranicni_jla",
+      "published_utc": "2026-12-31T23:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:49Z",
+      "title_raw": "Evropa má bizarní daně. Státy vybírají peníze za bazény, bankomaty i sladké",
+      "lead_raw": "Za soukromý bazén na zahradě odvádějí Řekové daň z luxusu, v Belgii zase úřady zdaňují bankomaty. Netradiční daňové povinnosti mají i obyvatelé Francie či Dánska. Za některé z nich si připlácejí i tisíce korun ročně. Podle ekonomů oslovených redakcí iDNES.cz jde nicméně u podobných daní v podstatě vždy jen o snahu naplnit státní kasu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 11,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation",
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
+    {
+      "id": "10ff6fd9dfe7db588bc70377d505ea741c06d356",
+      "fingerprint": "c7fbd76039ecbd8dfeb46a8b42130fac1de59f3d",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rozeznat-hrozbu-sledujte-ruce-rika-zvlastni-agentka-chranila-prezidenty-usa.A261215_985100_ona-vztahy_tvrk",
+      "published_utc": "2026-12-31T23:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:49Z",
+      "title_raw": "Rozeznat hrozbu? Sledujte ruce, říká zvláštní agentka. Chránila prezidenty USA",
+      "lead_raw": "„Když chráníte americké prezidenty, musíte předvídat nebezpečí dřív, než si ho ostatní vůbec všimnou,“ říká televizní komentátorka Evy Poumpourasová (49), jež sloužila v Americké tajné službě (USSS) za George Bushe, Baracka Obamy i Billa Clintona. Za svou službu během teroristických útoků z 11. září 2001 dostala medaili za statečnost a ve své knize Staň se nezničitelným teď vysvětluje, jak se nenechat ovládnout strachem.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "terrorism"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "terrorism",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "e9fa6ec95eece12ab585206bf21816a761efae93",
+      "fingerprint": "4d7f018d80263495613e65cb860ed9bd30625a63",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/saudska-arabie-projekt-noem-miliardy-vize-2030-lyzarska-sjezdovka.A261109_150825_zahranicni_rtn",
+      "published_utc": "2026-12-31T23:00:00Z",
+      "collected_at_utc": "2027-01-01T05:50:49Z",
+      "title_raw": "Lyžování na poušti se ruší. Velké dluhy a válka mění saúdský sen na datacentrum",
+      "lead_raw": "Když Saúdská Arábie slibovala světu obří zrcadlový mrakodrap a venkovní lyžování uprostřed pouště, působilo to jako vítězství lidské vůle nad přírodou. Kvůli geopolitice ale museli plánovači vystřízlivět. Futuristický megaprojekt Neom se mění k nepoznání. Místo zasněžených sjezdovek zaplní poušť servery pro umělou inteligenci.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 6,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "international_security"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "international_security",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
+      "id": "c49b6b73e9accfff8ec51f0b7c15a6056398a809",
+      "fingerprint": "f969daadeb70a0288da46ca881ab97db733f4d71",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-trump-se-rozhodl-zvysit-cla-na-dovoz-aut-z-kanady-na-35-procent-324012",
+      "published_utc": "2026-12-31T22:34:17Z",
+      "collected_at_utc": "2027-01-01T05:50:47Z",
+      "title_raw": "Trump se rozhodl zvýšit cla na dovoz aut z Kanady na 35 procent",
+      "lead_raw": "Kanadský premiér Mark Carney minulý měsíc uvedl, že jeho země by mohla spolupracovat s čínskými automobilkami.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 18,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "tariffs",
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "tariffs",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          },
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": false,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
+    {
+      "id": "56e3ce5e26ecb274210b664839c2dbf34cf32320",
+      "fingerprint": "da46fbf7823a94f5b2a84bce037ca669c750c9f5",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-trump-se-rozhodl-zvysit-cla-na-dovoz-aut-z-kanady-na-35-procent-40616327",
+      "published_utc": "2026-12-31T22:30:46Z",
+      "collected_at_utc": "2027-01-01T05:50:46Z",
+      "title_raw": "Trump se rozhodl zvýšit cla na dovoz aut z Kanady na 35 procent",
+      "lead_raw": "Americký prezident Donald Trump ve čtvrtek podepsal dokument, který zvyšuje cla na dovoz osobních automobilů a automobilových součástek z Kanady na 35 procent z dosavadních 25 procent. Oznámil to Bílý dům.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 18,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "tariffs",
+          "imports_exports"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "tariffs",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "imports_exports",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
+    {
+      "id": "6a99c0e52d1885bdeb2c46f5a44cf0e43dc95ad4",
+      "fingerprint": "25ce89d26fc2c75ff01fd1f8be362ed9bab68fbb",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/ekonomika-ceny-ropy-prudce-vzrostly-40616326",
+      "published_utc": "2026-12-31T22:21:01Z",
+      "collected_at_utc": "2027-01-01T05:50:46Z",
+      "title_raw": "Ceny ropy prudce vzrostly",
+      "lead_raw": "Ceny ropy ve čtvrtek prudce vzrostly po zprávách o tom, že americký prezident Donald Trump zvažuje obnovení útoků na Írán. Severomořská ropa Brent zdražila o 7,1 procenta a uzavřela na 90,33 dolaru za barel. Za celý letošní rok si tak připsala zhruba 48 procent. To představuje její nejvýraznější celoroční nárůst od roku 2021, napsala agentura Reuters.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 2,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "oil"
+        ],
+        "economy": [
+          "currency"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "oil",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [
+          {
+            "concept": "currency",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    },
+    {
+      "id": "97e5c172136b08e2f249a761ffb28947245cc01e",
+      "fingerprint": "3885f529718e37808cc9cd505c8a9b9ccdcbba26",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/policie-zadrzela-ve-strasburku-dva-muze-vykrikovali-v-kostelech-allahu-akbar.A261231_231255_zahranicni_remy",
+      "published_utc": "2026-12-31T22:17:00Z",
+      "collected_at_utc": "2027-01-01T05:50:49Z",
+      "title_raw": "Policie zadržela ve Štrasburku dva muže, vykřikovali v kostelech Allahu akbar",
+      "lead_raw": "Francouzská policie dnes zadržela ve Štrasburku na východě Francie dva muže, kteří křičeli Alláhu akbar (arabsky bůh je veliký) v místních katolických chrámech, včetně gotické katedrály, hojně navštěvované turisty, uvedla agentura AFP. Policejní a vojenské hlídky oblast uzavřely. Nikdo nebyl zraněn a policejní prefektura ujistila, že již nehrozí žádné nebezpečí.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "b382fbed816072c818d469843172638eaef50e10",
+      "fingerprint": "e75f8d0f53a5d31766b25ff6d36baf900478352f",
+      "source": "České noviny / ČTK - Economy",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/kanadsky-premier-carney-kritizoval-chystana-americka-cla-na-auta-a-soucastky/2921430",
+      "published_utc": "2026-12-31T22:15:00Z",
+      "collected_at_utc": "2027-01-01T05:50:43Z",
+      "title_raw": "Kanadský premiér Carney kritizoval chystaná americká cla na auta a součástky",
+      "lead_raw": "Ottawa - Kanadský premiér Mark Carney dnes kritizoval rozhodnutí amerického prezidenta Donalda Trumpa zvýšit cla na auta a součástky dovážené z Kanady z 25 na 35 procent jako \"naprosto neopodstatněné\"...",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "tariffs"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "tariffs",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
     {
       "id": "183b0cc1e268673ad85e18e4adb8502629335913",
       "fingerprint": "f002907c17e188f0dd67ddf2201263978457e981",
@@ -12560,1015 +13792,6 @@
       ],
       "relevant": true,
       "primary_topic": "energy",
-      "classification_version": 5
-    },
-    {
-      "id": "4a6f931ba6d8a07b84a966e34485b8d2ad7c506c",
-      "fingerprint": "be20eca383a1c8f2d04ab7c7915ce0f5426bc655",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/brno/zpravy/selmy-brno-volejbal-hracky-fotografie-charita-rockove-drapky.A261229_130943_brno-zpravy_icer/foto",
-      "published_utc": "2026-12-30T05:07:00Z",
-      "collected_at_utc": "2026-12-30T05:28:16Z",
-      "title_raw": "OBRAZEM: Brněnské volejbalové Šelmy pro charitu vytáhly rockové drápky",
-      "lead_raw": "Nahotu, zvířata i módu už volejbalistky Šelem Brno v benefičních kalendářích využily, letošní volba padla na rockové ladění. Upnuté dresy tak úřadující šampionky vyměnily za síťované punčochy a těžkou kůži. Výtěžek z prodeje půjde tradičně na podporu brněnského Fondu ohrožených dětí Klokánek,“ nechala se slyšet koordinátorka projektu a bývalá hráčka Šelem Kristýna Boulová.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "elections"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "88933aa702d9be637df67b743ebc8d0ed5e95b8b",
-      "fingerprint": "eb0857041021d15dac68a9d001cb9cc73d32d0d1",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-kyjevem-pred-nadchazejicim-primerim-s-ruskem-otrasly-vybuchy-40616027",
-      "published_utc": "2026-12-30T05:06:18Z",
-      "collected_at_utc": "2026-12-30T05:28:14Z",
-      "title_raw": "Kyjevem před nadcházejícím příměřím s Ruskem otřásly výbuchy",
-      "lead_raw": "Kyjevem v noci na středu otřásly výbuchy. Starosta ukrajinské metropole Vitalij Kličko informoval o zásahu neupřesněného zařízení a pádu trosek zbraně na jiném místě. Ruský útok jednoho člověka zabil, nejméně další čtyři zranil. Mezi Ukrajinou a Ruskem má ve středu večer začít platit dvoudenní příměří.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 4,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "bdf298d741566854da3857108c2e8e23758e45d7",
-      "fingerprint": "ea65f048fb11c0bb7c30c558245010adea0d3e81",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/nekteri-volici-se-divili-kdyz-jim-prisel-listek-ucast-v-opakovanem-kole-voleb-na_2612300600_brz",
-      "published_utc": "2026-12-30T05:00:00Z",
-      "collected_at_utc": "2026-12-30T05:28:10Z",
-      "title_raw": "Někteří voliči se divili, když jim přišel lístek. Účast v opakovaném kole voleb na Žďársku bude zřejmě nižší",
-      "lead_raw": "Celostátní volby Česko v příštím roce nečekají. Už v pátek osmého a v sobotu devátého ledna se ale k hlasovacím urnám vrátí lidé na Žďársku. Výsledek říjnových senátních voleb totiž kvůli nesrovnalostem ve sčítání a dokumentaci zrušil Nejvyšší správní soud, voliči si proto dají další kolo. Ne všichni ale vědí, že nové hlasování bude.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "elections"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "feb43ff52e6669a9de1a4a7825c4c41800a1698d",
-      "fingerprint": "9290e10a4bbb8ce58062055619289b46b999d481",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pocet-statnich-uredniku-pristi-rok-klesne-na-jejich-platy-ale-pujde-vice-penez-nez-letos-380828",
-      "published_utc": "2026-12-30T05:00:00Z",
-      "collected_at_utc": "2026-12-30T05:28:13Z",
-      "title_raw": "Počet státních úředníků příští rok klesne. Na jejich platy ale půjde více peněz než letos",
-      "lead_raw": "Státní správa přijde o další stovky míst. Od ledna jich bude na ministerstvech, Úřadu vlády a v podřízených institucích meziročně o víc než šest set méně. Podle koalice tak kabinet pokračuje v zeštíhlování státní správy. Opozice ale úspory zpochybňuje. Výdaje na platy úředníků totiž podle Hospodářských novin příští rok vzrostou o pět miliard korun.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 2,
-        "domestic_politics": 16,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "currency"
-        ],
-        "domestic_politics": [
-          "government",
-          "coalition",
-          "public_administration"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "currency",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "public_administration",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "bfb5411f90c387fa4da454e21f553947dca5a043",
-      "fingerprint": "60a313716dbbf5fe99b04f5c6ea735cd6417b3fd",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-americky-uder-na-kubu-jako-kdyz-jde-osmak-zmlatit-prvnacka-rika-novinar-323902",
-      "published_utc": "2026-12-30T04:59:00Z",
-      "collected_at_utc": "2026-12-30T13:50:22Z",
-      "title_raw": "Jsme ve fázi jedna, říká novinář o americkém útoku na Kubu",
-      "lead_raw": "Po měsících setrvalého nátlaku provedly USA vojenský úder na Kubu. Oficiálně kvůli hrozbě pro americkou národní bezpečnost. Podle znalce obou zemí a reportéra Seznam Zpráv Eduarda Freislera je ale třeba hledat důvody jinde.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 6,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [
-          "military_activity"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [
-          {
-            "concept": "military_activity",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "military"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5
-    },
-    {
-      "id": "022251139d62776e067dc3e54ce5f3759708afc3",
-      "fingerprint": "ca18e1b0648a58d15112e7bc1f7117c44ffce3ab",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rubio-podle-trumpa-jednal-s-predstaviteli-kuby-podle-nyt-s-castrovym-vnukem-380832",
-      "published_utc": "2026-12-30T04:37:58Z",
-      "collected_at_utc": "2026-12-30T13:50:20Z",
-      "title_raw": "Trpělivost USA s Kubou není neomezená, řekl Trump",
-      "lead_raw": "Trpělivost USA s režimem na Kubě není podle amerického prezidenta Donalda Trumpa neomezená. Řekl to na jednání se skupinou lídrů zemí Latinské Ameriky a Karibiku v jeho floridském sídle v Mar-a-Lagu. Ti Trumpovy kroky vůči ostrovnímu státu podpořili. Šéf Bílého domu uvedl, že ministr zahraničí Marco Rubio kubánskému režimu předal americké podmínky. Podle BBC Trump naznačil, že Kubě mohl dodávat zbraně Írán. Američtí zpravodajci to ale podle agentury Reuters nepotvrdili.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "ea57aa048da8231d9dc563267e398aac1ab59f5a",
-      "fingerprint": "85d394fa46dbcb532eec764efa5e077d1e2de840",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-isw-kreml-nema-realistickou-predstavu-o-situaci-na-fronte-40615894",
-      "published_utc": "2026-12-30T04:20:00Z",
-      "collected_at_utc": "2026-12-30T05:28:14Z",
-      "title_raw": "ISW: Kreml nemá realistickou představu o situaci na frontě",
-      "lead_raw": "Kreml se mylně domnívá, že má na bojišti převahu a že jeho vojáci postupují. V úterý na to upozornil americký Institut pro studium války, který analyzoval slova ruského ministra zahraničí Sergeje Lavrova. Čím dřív bude ruský vůdce Vladimir Putin nucen čelit skutečné realitě na bojišti, tím dřív by mohl podle ISW kývnout na mírovou dohodu jako pro něj nejlepší volbu.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "fca271810615bc5a9c19512888eae624cf575710",
-      "fingerprint": "c6ff57f1e87e3ed4ee21771e6f9eb5f44fa91797",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/stret-zajmu-andrej-babis-dotace-agrofert-reseni-shrnuti_2612300500_tec",
-      "published_utc": "2026-12-30T04:00:00Z",
-      "collected_at_utc": "2026-12-30T05:28:10Z",
-      "title_raw": "Babišův střet jako nekonečný příběh. Jak ho (ne)vyřešil a jak stát zatěžuje ten šest let starý?",
-      "lead_raw": "Když se Andrej Babiš (ANO) loni ujal vlády, začal se psát příběh jeho „druhého“ střetu zájmů: převod Agrofertu do nového trustu, zájem médií, tlak opozice, komentáře expertů, dohled z Bruselu. Přitom se české úřady stále ještě nevypořádaly se všemi důsledky „prvního“ střetu, do kterého se dostal během své první vlády. Jejich symbolem může být promlčení vymáhání 100milionové dotace pro Penam.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 25,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "coalition",
-          "political_parties",
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "8ced94cf920114920b3dde0b49959d137e6534f8",
-      "fingerprint": "f43e921f13f83ddb9da6600d009baede685a0220",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kyjevem-pred-nadchazejicim-primerim-s-ruskem-otrasly-vybuchy-380830",
-      "published_utc": "2026-12-30T01:20:37Z",
-      "collected_at_utc": "2026-12-30T13:50:20Z",
-      "title_raw": "Kyjevem před nadcházejícím příměřím s Ruskem otřásly výbuchy",
-      "lead_raw": "Kyjevem v noci na středu otřásly výbuchy, napsala agentura AFP. Ukrajinské letectvo podle ní předtím vydalo varování před hrozbou ruských balistických střel. Starosta ukrajinské metropole Vitalij Klyčko informoval o zásahu nespecifikovaného zařízení sociální sféry a pádu trosek zbraně na jiném místě. V Boryspilu v Kyjevské oblasti útok jednoho člověka zabil a dalšího zranil, uvedl náčelník oblastní správy Tymur Tkačenko. V Kyjevě je podle záchranářů pět zraněných.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 10,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "weapons",
-          "missiles"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "missiles",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
-        "military",
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "military",
-      "classification_version": 5
-    },
-    {
-      "id": "905bbee434bab8fb3de78775fb99ac1ff89305ed",
-      "fingerprint": "4dd9a056d9097d43f4e50f0096ff44a4e80a7769",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/novela-stavebniho-zakona-se-schvalila-narychlo-nikdo-nic-nevi-kritizuje_2612300010_jar",
-      "published_utc": "2026-12-29T23:10:00Z",
-      "collected_at_utc": "2026-12-29T23:14:01Z",
-      "title_raw": "Novela stavebního zákona se schválila narychlo. Nikdo nic neví, kritizuje starostka Váňová",
-      "lead_raw": "„Je to v podstatě celý nový zákon, ale systém projednávání vypadal tak, že to bylo podané jako poslanecký návrh a připomínky Sdružení místních samospráv většinou nebyly vypořádány. Vůbec nevíme, jak to bude fungovat,“ říká ve Dvaceti minutách Radiožurnálu starostka obce Nišovice na Strakonicku a druhá místopředsedkyně Sdružení místních samospráv Hana Váňová (STAN).",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 15,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "legislation",
-          "political_parties"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "996b2c92b88d1e8b838f33c95f3cb17cb8c42e8a",
-      "fingerprint": "9433842ca857ec35e1d19ab41ee3e26438c0e208",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/omezeni-marzi-a-podnakupnich-cen-sebestyan-chysta-regulaci-trhu-s-potravinami.A261221_140843_ekonomika_drh",
-      "published_utc": "2026-12-29T23:00:00Z",
-      "collected_at_utc": "2026-12-30T05:28:16Z",
-      "title_raw": "Omezit marže a podnákupní ceny. Ministr Šebestyán o regulaci trhu s potravinami",
-      "lead_raw": "Ministerstvo zemědělství připravuje návrh na regulaci trhu s potravinami. Inspiraci hledá ve Francii, Španělsku či Itálii, kde se omezují prodeje pod nákupními cenami nebo rozsah slev. Konkrétní podobu českých pravidel chce ministr Martin Šebestyán (za SPD) představit na začátku roku, ve hře je i omezení marží, říká v rozhovoru pro iDNES.cz.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 13,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government",
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": true,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "b4c0e9f2980a6a53a196b147750644a4fc6eacde",
-      "fingerprint": "ba7eeeeb57529b0022825a252633197870eb15be",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/analyza-partie-zadanych-strelcu-jak-vystoupaly-komety-roku-macinka-a-grolich.A261229_181532_domaci_kton",
-      "published_utc": "2026-12-29T23:00:00Z",
-      "collected_at_utc": "2026-12-30T05:28:16Z",
-      "title_raw": "ANALÝZA: Partie žádaných střelců. Jak vystoupaly komety roku Macinka a Grolich",
-      "lead_raw": "Podstatou královské hry šachy je dát mat nejsilnější figuře protivníka – králi. K tomu si ovšem pouze s vlastním králem nevystačíte. Klíčovou roli hrají i další silné šachové kameny a obratné manévrování s nimi. Pokud bychom to převedli na českou politiku, zastávají v tuto chvíli z pohledu příštích voleb do Sněmovny pozice králů Andrej Babiš z hnutí ANO na jedné a šéf hnutí STAN Vít Rakušan na druhé straně. Úspěch jejich partie však bude do značné míry záviset na tazích dalších figur.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 24,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "elections",
-          "political_parties",
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "elections",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "8b304b94c536086136073b0bb64902e2ff5fbe83",
-      "fingerprint": "e8538b2c5b1b147a7d73cbe9f86d0fa5dc6540ca",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/ekonomika/domaci/konec-zadrzovani-kauci-u-najmu-ministerstvo-chysta-pokuty.A261229_134758_ekonomika_cfr",
-      "published_utc": "2026-12-29T23:00:00Z",
-      "collected_at_utc": "2026-12-30T05:28:16Z",
-      "title_raw": "Konec zadržování kaucí u nájmů. Ministerstvo připravuje pokuty",
-      "lead_raw": "Nevracení kaucí nebo jejich zadržování do doby vyúčtování plateb za energie a teplo se chystá řešit ministerstvo pro místní rozvoj. Připravuje změnu, která by měla posílit práva nájemníků. Za pozdní vyplacení zadržované sumy, která obvykle činí dva nájmy a kterou má pronajímatel na účtu po celou dobu trvání nájemní smlouvy, by nově měly hrozit pronajímateli bytu sankce. Změny by podle úřadu měly narovnat vztahy mezi majiteli a nájemci bytů.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 6,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "government"
-        ],
-        "foreign_affairs": [
-          "sanctions"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "government",
-            "strength": 2,
-            "headline": true,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [
-          {
-            "concept": "sanctions",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
       "classification_version": 5
     }
   ]
