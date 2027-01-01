@@ -1,8 +1,73 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2027-01-01T05:50:49Z",
-  "count": 0,
-  "articles": [],
+  "updated_at_utc": "2027-01-01T14:40:33Z",
+  "count": 1,
+  "articles": [
+    {
+      "id": "91f3895e667371ddf795f4c2efd054986d38c190",
+      "fingerprint": "68bc2dbb9684c3a143d98de3373f1c4c5f3e696a",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/president-calls-debate-public-debt-and-support-reforms-8906538",
+      "published_utc": "2027-01-01T12:27:00Z",
+      "collected_at_utc": "2027-01-01T14:40:33Z",
+      "title_raw": "President calls for debate on public debt and support for reforms",
+      "lead_raw": "President calls for debate on public debt and support for reforms",
+      "title_en": "President calls for debate on public debt and support for reforms",
+      "lead_en": "President calls for debate on public debt and support for reforms",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "government_debt"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "government_debt",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    }
+  ],
   "topic": "economy"
 }

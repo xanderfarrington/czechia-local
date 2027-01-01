@@ -1,8 +1,73 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2027-01-01T05:50:49Z",
-  "count": 0,
-  "articles": [],
+  "updated_at_utc": "2027-01-01T14:40:33Z",
+  "count": 1,
+  "articles": [
+    {
+      "id": "54c434b5f611a6ac081f9a03d1efac0466a7e185",
+      "fingerprint": "bdf3db2dc01330f377dd1926bbf923ccf7336085",
+      "source": "Radio Prague International (EN)",
+      "source_language": "en",
+      "url": "https://english.radio.cz/czech-nuclear-power-output-falls-41-percent-record-high-8906531",
+      "published_utc": "2027-01-01T09:26:00Z",
+      "collected_at_utc": "2027-01-01T14:40:33Z",
+      "title_raw": "Czech nuclear power output falls by 4.1 percent from record high",
+      "lead_raw": "Czech nuclear power output falls by 4.1 percent from record high",
+      "title_en": "Czech nuclear power output falls by 4.1 percent from record high",
+      "lead_en": "Czech nuclear power output falls by 4.1 percent from record high",
+      "translation_status": "not_required",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          "nuclear_energy"
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [
+          {
+            "concept": "nuclear_energy",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "energy"
+      ],
+      "relevant": true,
+      "primary_topic": "energy",
+      "classification_version": 5
+    }
+  ],
   "topic": "energy"
 }
