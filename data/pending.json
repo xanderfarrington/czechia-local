@@ -1,19 +1,19 @@
 {
   "country": "Czech Republic",
   "country_code": "CZ",
-  "updated_at_utc": "2027-01-01T21:37:34Z",
-  "count": 169,
+  "updated_at_utc": "2027-01-02T05:17:46Z",
+  "count": 172,
   "articles": [
     {
-      "id": "404b0650a64de5334565103ea21dafcbe94e94d9",
-      "fingerprint": "915f1a083d3dbe39658b6dfb291cb8c9b312f566",
-      "source": "iDNES.cz",
+      "id": "6d93674d9826f8aa990cfe1f58efcbce136418f1",
+      "fingerprint": "beb2686cd3ae7d259a3b278b3c47aa65f5dacab0",
+      "source": "ČT24",
       "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/silny-vitr-varovani-meteorologove-hasici-mozne-vypadky-proudu-komplikace-v-doprave.A270101_212748_domaci_jira",
-      "published_utc": "2027-01-01T21:34:00Z",
-      "collected_at_utc": "2027-01-01T21:37:32Z",
-      "title_raw": "V noci na sobotu zasáhne Česko silný vítr. Zejména na horách hrozí výpadky proudu",
-      "lead_raw": "Meteorologové i hasiči zveřejnili výstrahu před velmi silným větrem, který zasáhne Českou republiku zejména z pátku na sobotu. V horských oblastech mohou poryvy větru dosáhnout až rychlosti 110 kilometrů za hodinu. Hasiči proto na občany apelují, aby v rámci prevence zabezpečili vlastní majetek či domácí zvířata. Možné jsou také komplikace v dopravě a výpadky elektřiny.",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zacatek-roku-v-politice-vladu-i-parlament-cekaji-dane-uspory-i-verejnopravni-poplatky-380885",
+      "published_utc": "2027-01-02T05:00:00Z",
+      "collected_at_utc": "2027-01-02T05:17:41Z",
+      "title_raw": "Začátek roku v politice. Vládu i parlament čekají daně, úspory i veřejnoprávní poplatky",
+      "lead_raw": "Hned v první polovině ledna čeká politiky jednání vlády, sněmovny i Senátu. Koalice chce letos předložit desítky zákonů. Soustředit se má na daňové změny, ale i úspory. Ke snižování schodku vyzývá i opozice. Koalice chce už v pondělí představit opozici návrh ohledně financování veřejnoprávních médií. Senát chystá dva dny po jednání vlády zasedání. Horní komora má probrat třeba změny v penzijním spoření nebo snížení podpor v nezaměstnanosti. Na programu má dalších osm bodů. Právě během prvního měsíce letošního roku mají poslanci řešit návrhy z horní komory. Její změny se vláda v obou zmíněných případech chystá přehlasovat.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "pending",
@@ -27,7 +27,570 @@
       "topic_scores": {
         "diplomacy": 0,
         "military": 0,
-        "energy": 6,
+        "energy": 0,
+        "economy": 15,
+        "domestic_politics": 33,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "taxation",
+          "unemployment"
+        ],
+        "domestic_politics": [
+          "parliament",
+          "government",
+          "legislation",
+          "coalition",
+          "public_broadcasting_policy"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "taxation",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "unemployment",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          },
+          {
+            "concept": "government",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "legislation",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "coalition",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "public_broadcasting_policy",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy",
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "34208be3a7e6db6a1237aeb370844d07f9e9fd5e",
+      "fingerprint": "f17aa0b470dba0fbbf75541d56a0a250c7f35e2e",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-to-ti-posila-doktor-soud-resi-uplatky-za-dopravni-prestupky-323283",
+      "published_utc": "2027-01-02T04:30:00Z",
+      "collected_at_utc": "2027-01-02T05:17:43Z",
+      "title_raw": "„To ti posílá doktor.“ Soud řeší úplatky za dopravní přestupky",
+      "lead_raw": "Na úřadu Prahy 12 bujela podle obžaloby „systémová korupce“. Úředníci tam údajně za peníze zahlazovali přestupky. Státní zástupce požaduje až několikaleté tresty vězení.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "corruption"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "corruption",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "d42d84a4da81d36ab8699aa8ef941e901e182cb4",
+      "fingerprint": "7ccef6368672415c300ea92722a3fd5c0a46503d",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iran-spustil-odvetne-udery-v-dubaji-zaznely-exploze-irak-hlasi-pet-mrtvych-40616401",
+      "published_utc": "2027-01-02T04:29:24Z",
+      "collected_at_utc": "2027-01-02T05:17:42Z",
+      "title_raw": "Írán spustil odvetné údery: V Dubaji zazněly exploze, Irák hlásí pět mrtvých",
+      "lead_raw": "V Dubaji ve Spojených arabských emirátech byly v noci na sobotu slyšet exploze poté, co Izrael a Spojené státy zahájily nové útoky proti Íránu. Podle agentury AFP o tom informovali tamní obyvatelé. Irácké úřady oznámily, že v zemi bylo zasaženo několik oblastí. Při úderech zahynulo pět lidí. Sirény se rozezněly i v Kuvajtu. Saúdská Arábie zneškodnila pět balistických střel, oznámilo saúdskoarabské ministerstvo vnitra.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "1814f8fddf4d4b9af78cc613dc244da9cbd1a550",
+      "fingerprint": "9ba952f8211e391d7d291e98a38327b7cef5e20e",
+      "source": "iROZHLAS - Domestic",
+      "source_language": "cs",
+      "url": "https://www.irozhlas.cz/zpravy-domov/vypovedi-politiku-vraceni-kauci-a-zvrat-na-zaver-jak-vypadal-rok-2026-u-soudu-v_2701020500_mst",
+      "published_utc": "2027-01-02T04:00:00Z",
+      "collected_at_utc": "2027-01-02T05:17:39Z",
+      "title_raw": "Výpovědi politiků, vracení kaucí a zvrat na závěr. Jak vypadal rok 2026 u soudu v kauze Dozimetr?",
+      "lead_raw": "Celý rok 2026 se u Obvodního soudu pro Prahu 9 nesl mimo jiné ve znamení projednávání rozsáhlé korupční kauzy zvané Dozimetr. Senát soudce Jakuba Kriebela strávil projednáváním případu celých devět jednacích týdnů a vyslechl desítky svědků. Na jednání pravidelně docházela část obviněných, jejich advokáti a také reportéři webu iROZHLAS.cz. Co se při nich dělo? Přinášíme letošní shrnutí kauzy.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 6,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          "parliament"
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [
+          {
+            "concept": "parliament",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "domestic_politics"
+      ],
+      "relevant": true,
+      "primary_topic": "domestic_politics",
+      "classification_version": 5
+    },
+    {
+      "id": "c47e72ca14f21ff03988f8c0ad02cdc6ee5f1476",
+      "fingerprint": "f13cbc70fa52d84b26297411012b567a87719071",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/exploze-v-dubaji-irak-po-utocich-hlasi-pet-mrtvych.A270102_031535_zahranicni_air",
+      "published_utc": "2027-01-02T03:59:00Z",
+      "collected_at_utc": "2027-01-02T05:17:44Z",
+      "title_raw": "Exploze v Dubaji, Irák po útocích hlásí pět mrtvých",
+      "lead_raw": "V Dubaji a dalších zemích Perského zálivu byly v noci slyšet exploze a rozezněly se sirény poté, co Izrael a USA zahájily nové útoky proti Íránu; Irák hlásí zasažené oblasti a pět obětí a Saúdská Arábie uvedla, že zneškodnila pět balistických střel.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "f8689f7f69ca3fe3384b29ae9fc8c1f11506365c",
+      "fingerprint": "c17b382e11c956f823311454d2c95933f783cf3b",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/americane-shodili-na-iran-matku-vsech-bomb-uvedla-armada-380898",
+      "published_utc": "2027-01-02T03:48:36Z",
+      "collected_at_utc": "2027-01-02T05:17:41Z",
+      "title_raw": "Američané shodili na Írán „matku všech bomb“, uvedla armáda",
+      "lead_raw": "Spojené státy při útocích na Írán použily svou nejsilnější nejadernou bombu GBU-43/B, přezdívanou „matka všech bomb“. Na síti X to v sobotu oznámilo regionální velitelství amerických sil (CENTCOM). Bombový úder americká armáda podnikla na íránský ostrov v Hormuzském průlivu s tvrzením, že cílila na íránské revoluční gardy. Podle stanic CNN a Fox News se jedná o malý ostrov Fársí, který se nachází v severozápadní části Perského zálivu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 9,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "armed_forces"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "armed_forces",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "7cc3a2ade4d888d8641a97d4bda290624292545e",
+      "fingerprint": "9315749f07f84774a8ad15f95c3f05dcbbe2cd56",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/exploze-v-iranu-usa-a-izrael-podle-medii-uderily-na-cile.A270101_235739_zahranicni_air",
+      "published_utc": "2027-01-02T02:22:00Z",
+      "collected_at_utc": "2027-01-02T05:17:44Z",
+      "title_raw": "Izrael a USA udeřily v Íránu, ten poslal rakety na Jeruzalém",
+      "lead_raw": "V Íránu, včetně Teheránu a Mašhadu, byly dnes večer hlášeny exploze. Podle serveru Axios jde o americké a izraelské údery na několik cílů. Izrael se při útocích na Írán pokusil zabít íránského duchovního vůdce Modžtabu Chameneího, uvedl Axios. Írán v odvetě zahájil raketové útoky na Izrael, v Jeruzalémě zněly sirény.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 6,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "missiles"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "missiles",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "9ab9d263bd412c8ed3c9d916b678cf4c1e4c6b62",
+      "fingerprint": "dbfa16d792d10ff64b32d4fbaba7cd367c2e6d04",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/ekonomika/domaci/ceska-ekonomika-nabira-dech-rustem-porazi-i-nemecko-slabiny-ale-trvaji.A261230_133651_ekonomika_ven",
+      "published_utc": "2027-01-01T23:00:00Z",
+      "collected_at_utc": "2027-01-02T05:17:44Z",
+      "title_raw": "Česká ekonomika nabírá dech, růstem porazí i Německo. Slabiny ale trvají",
+      "lead_raw": "Výkon české ekonomiky by letos měl růst až o 2,5 procenta, tedy přibližně dvojnásobným tempem oproti německému hospodářství. Pokračovat bude také růst reálných mezd, byť pomalejším tempem než v uplynulých dvou letech. Ekonomové však upozorňují, že pro budoucí prosperitu bude stále důležitější zvyšování produktivity práce a schopnost tuzemských podniků obstát v zahraniční konkurenci.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 9,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          "gdp_growth"
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [
+          {
+            "concept": "gdp_growth",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "economy"
+      ],
+      "relevant": true,
+      "primary_topic": "economy",
+      "classification_version": 5
+    },
+    {
+      "id": "d4a10ce4e9d18f0acea80a15814d0f6c25fda975",
+      "fingerprint": "921a0237cfd6ccc3111152e35db03578a62651e6",
+      "source": "Novinky",
+      "source_language": "cs",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-zlinsky-kraj-na-zlinsku-a-vizovicku-padaji-pod-naporem-vetru-stromy-na-nekterych-mistech-nejde-elektrina-40616399",
+      "published_utc": "2027-01-01T22:05:28Z",
+      "collected_at_utc": "2027-01-02T05:17:42Z",
+      "title_raw": "Na východě Moravy padají pod náporem větru stromy, na některých místech nejde elektřina",
+      "lead_raw": "Zejména padající či polámané stromy na silnicích a výpadky dodávek elektrického proudu hlásí o novoročním večeru minimálně stovky domácností na Zlínsku a Vizovicku. Důvodem je silný vítr, před nímž varovali meteorologové. Během pouhých čtyř hodin zasahovali hasiči v souvislosti s počasím u zhruba osmi desítek zásahů. Stromy uzavřely několik silnic na východě Moravy, v Luhačovicích jeden vývrat ohrožoval obyvatele bytového domu.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 9,
         "economy": 0,
         "domestic_politics": 0,
         "foreign_affairs": 0,
@@ -51,9 +614,9 @@
           {
             "concept": "electricity",
             "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
+            "headline": true,
+            "lead": false,
+            "points": 9
           }
         ],
         "economy": [],
@@ -69,15 +632,324 @@
       "classification_version": 5
     },
     {
+      "id": "97a6b4ff06fff8757aa5d776b4c5f69a86c437cc",
+      "fingerprint": "64c5b5239e7a07965a8f2d9574efefd94643ad9d",
+      "source": "ČT24",
+      "source_language": "cs",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-se-pripravuji-na-moznou-druhou-vlnu-utoku-proti-kube-pise-wsj-380895",
+      "published_utc": "2027-01-01T22:05:24Z",
+      "collected_at_utc": "2027-01-02T05:17:41Z",
+      "title_raw": "USA se připravují na možnou druhou vlnu útoků proti Kubě, píše WSJ",
+      "lead_raw": "USA se připravují na možnou druhou vlnu útoků proti Kubě a znovu vůči ostrovu vznesly rozsáhlé požadavky, napsal v pátek večer list The Wall Street Journal (WSJ). Spojené státy v pondělí před úsvitem podnikly letecké údery na vojenské loděnice v kubánské metropoli. Podle Washingtonu byl cílem raketový a dronový program.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "b31868a092633e14ae94895bb5ad3b09b672a1f4",
+      "fingerprint": "f8dc450ad29a627519c40f344840d783fe4a58c1",
+      "source": "iDNES.cz",
+      "source_language": "cs",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/usa-kuba-rozsahle-pozadavky-mozna-eskalace-konfliktu.A270101_225611_zahranicni_jira",
+      "published_utc": "2027-01-01T22:01:00Z",
+      "collected_at_utc": "2027-01-02T05:17:44Z",
+      "title_raw": "Další možný útok na Kubu. Američané na ostrov tlačí, diktují si podmínky",
+      "lead_raw": "USA se připravují na možnou druhou vlnu útoků proti Kubě a znovu vůči ostrovu vznesly rozsáhlé požadavky, uvedl v pátek pozdě večer list The Wall Street Journal. Spojené státy v pondělí před úsvitem podnikly letecké údery na vojenské loděnice v kubánské metropoli. Sdělily, že jejich cílem byl raketový a dronový program.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "61579dcc71fd6e3fba487c91303d37f4bba087db",
+      "fingerprint": "2f2956f8e743f7a3e83da677b15b8f967bd0cbd3",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-wsj-usa-zvazuji-dalsi-vlnu-utoku-proti-kube-324038",
+      "published_utc": "2027-01-01T21:55:23Z",
+      "collected_at_utc": "2027-01-02T05:17:43Z",
+      "title_raw": "WSJ: USA zvažují další vlnu útoků proti Kubě",
+      "lead_raw": "Pentagon údajně do oblasti Kuby přesouvá útočné vojenské vybavení. Amerika tak může navázat na letecké údery ve vojenských loděnicích, které měly zničit kubánský dronový program.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 8,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [
+          "military_activity",
+          "generic_drones"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [
+          {
+            "concept": "military_activity",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "generic_drones",
+            "strength": 1,
+            "headline": false,
+            "lead": true,
+            "points": 2
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": []
+      },
+      "topics": [
+        "military"
+      ],
+      "relevant": true,
+      "primary_topic": "military",
+      "classification_version": 5
+    },
+    {
+      "id": "342639051ff16a17b9ff2b314841fc3717a9a994",
+      "fingerprint": "f93ceda0f07424c2acf994bf90d0e7657936c1e1",
+      "source": "Seznam Zprávy",
+      "source_language": "cs",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusko-okamzite-po-skonceni-novorocniho-primeri-zautocilo-324037",
+      "published_utc": "2027-01-01T21:39:11Z",
+      "collected_at_utc": "2027-01-02T05:17:43Z",
+      "title_raw": "Rusko okamžitě po skončení novoročního příměří zaútočilo",
+      "lead_raw": "Porušování novoročního příměří hlásily obě země, ihned po jeho skončení Rusko poslalo na Ukrajinu vzdušné zbraně, v Kyjevě platí červený stupeň nebezpečí. Třetí dohodnuté příměří nastane na Tři krále.",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 9,
+        "military": 4,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 12,
+        "local_events": 0
+      },
+      "matched_keywords": {
+        "diplomacy": [
+          "ceasefire"
+        ],
+        "military": [
+          "weapons"
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          "ukraine",
+          "russia"
+        ],
+        "local_events": []
+      },
+      "classification_details": {
+        "diplomacy": [
+          {
+            "concept": "ceasefire",
+            "strength": 3,
+            "headline": true,
+            "lead": true,
+            "points": 9
+          }
+        ],
+        "military": [
+          {
+            "concept": "weapons",
+            "strength": 2,
+            "headline": false,
+            "lead": true,
+            "points": 4
+          }
+        ],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [
+          {
+            "concept": "ukraine",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          },
+          {
+            "concept": "russia",
+            "strength": 2,
+            "headline": true,
+            "lead": true,
+            "points": 6
+          }
+        ],
+        "local_events": []
+      },
+      "topics": [
+        "diplomacy",
+        "foreign_affairs"
+      ],
+      "relevant": true,
+      "primary_topic": "foreign_affairs",
+      "classification_version": 5
+    },
+    {
       "id": "6605935a91ad6445481c3df7a4fa7cbc1a3bff2f",
-      "fingerprint": "636d0a6754ba8babee9508319eaeaf71c2fa607e",
+      "fingerprint": "61bc0eef29f40492bf3de0409dd8334f39e447d6",
       "source": "Novinky",
       "source_language": "cs",
       "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-novorocni-primeri-mezi-ukrajinou-a-ruskem-skoncilo-40616397",
       "published_utc": "2027-01-01T21:16:48Z",
-      "collected_at_utc": "2027-01-01T21:37:30Z",
-      "title_raw": "Novoroční příměří mezi Ukrajinou a Ruskem skončilo",
-      "lead_raw": "Ve 22:01 SEČ v pátek skončilo druhé ze tří svátečních příměří dohodnutých mezi Ukrajinou a Ruskem. Obě strany hlásily jeho porušování, zřekly se však vzdušných úderů na vzdálené cíle. Ukrajina se pátým rokem brání rozsáhlé ruské invazi.",
+      "collected_at_utc": "2027-01-02T05:17:42Z",
+      "title_raw": "Novoroční příměří mezi Ukrajinou a Ruskem skončilo. Rusové hned zaútočili",
+      "lead_raw": "Ve 22:01 SEČ v pátek skončilo druhé ze tří svátečních příměří dohodnutých mezi Ukrajinou a Ruskem. Obě strany hlásily jeho porušování, zřekly se však vzdušných úderů na vzdálené cíle. Už krátce po skončení novoročního příměří však řada ukrajinských regionů včetně Kyjeva vyhlásila letecký poplach kvůli hrozbě útoku balistickými raketami, uvedla agentura Ukrinform. Ukrajina se pátým rokem brání rozsáhlé ruské invazi.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "pending",
@@ -848,6 +1720,70 @@
       "published_utc": "2027-01-01T18:00:00Z",
       "collected_at_utc": "2027-01-01T21:37:28Z",
       "title_raw": "Silničáři pro nákladní dopravu uzavřou o půlnoci silnici 10 na Harrachov",
+      "lead_raw": "Harrachov (Jablonecko) - Pro nákladní dopravu silničáři o půlnoci na sobotu preventivně uzavřou silnici I/10 na Jablonecku - z Tanvaldu na Harrachov a dál do Polska. Důvodem je očekávané silné sněžení....",
+      "title_en": null,
+      "lead_en": null,
+      "translation_status": "pending",
+      "translation_version": 0,
+      "validation_version": 0,
+      "translation_attempts": 0,
+      "translation_provider": null,
+      "translation_method": null,
+      "translation_error": null,
+      "translation_warnings": [],
+      "topic_scores": {
+        "diplomacy": 0,
+        "military": 0,
+        "energy": 0,
+        "economy": 0,
+        "domestic_politics": 0,
+        "foreign_affairs": 0,
+        "local_events": 6
+      },
+      "matched_keywords": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          "severe_weather"
+        ]
+      },
+      "classification_details": {
+        "diplomacy": [],
+        "military": [],
+        "energy": [],
+        "economy": [],
+        "domestic_politics": [],
+        "foreign_affairs": [],
+        "local_events": [
+          {
+            "concept": "severe_weather",
+            "strength": 3,
+            "headline": false,
+            "lead": true,
+            "points": 6
+          }
+        ]
+      },
+      "topics": [
+        "local_events"
+      ],
+      "relevant": true,
+      "primary_topic": "local_events",
+      "classification_version": 5
+    },
+    {
+      "id": "5df8d7a36d8c1aaf2f0eacfa057833c593c48eca",
+      "fingerprint": "6da23864b3c651d4d9c14be36696be73db17427a",
+      "source": "České noviny / ČTK - Czech Republic",
+      "source_language": "cs",
+      "url": "https://www.ceskenoviny.cz/zpravy/silnicari-pro-nakladni-dopravu-uzavrou-silnici-10-na-harrachov/2921679",
+      "published_utc": "2027-01-01T18:00:00Z",
+      "collected_at_utc": "2027-01-02T05:17:40Z",
+      "title_raw": "Silničáři pro nákladní dopravu uzavřou silnici 10 na Harrachov",
       "lead_raw": "Harrachov (Jablonecko) - Pro nákladní dopravu silničáři o půlnoci na sobotu preventivně uzavřou silnici I/10 na Jablonecku - z Tanvaldu na Harrachov a dál do Polska. Důvodem je očekávané silné sněžení....",
       "title_en": null,
       "lead_en": null,
@@ -10484,14 +11420,14 @@
     },
     {
       "id": "8955ad766b6b89b394ace248ba6caa57fd320db3",
-      "fingerprint": "33e60178907aed7262b9b00fdd9174c9d8ece462",
+      "fingerprint": "271d945837362a0bcad634474022901ece745a1f",
       "source": "Seznam Zprávy",
       "source_language": "cs",
       "url": "https://www.seznamzpravy.cz/clanek/ekonomika-finance-byznys-komodity-dluhopisy-trump-a-spol-vybicovali-ceny-ropy-323993",
       "published_utc": "2026-12-31T10:28:01Z",
-      "collected_at_utc": "2026-12-31T14:01:47Z",
+      "collected_at_utc": "2027-01-02T05:17:43Z",
       "title_raw": "Trump a spol. vybičovali ceny ropy",
-      "lead_raw": "Ceny ropy na světových trzích vzrostly o více než pět procent. V Česku přitom s koncem roku končí cenové stropy na benzin a naftu i daňová úleva pro naftu.",
+      "lead_raw": "Cena ropy v poslední obchodní den loňského roku vzrostla o více než sedm procent. Jak trhy zareagují na obnovení útoků na Írán, se ukáže až v pondělí. V Česku mezitím skončila regulace cen i daňová úleva pro naftu.",
       "title_en": null,
       "lead_en": null,
       "translation_status": "pending",
@@ -12042,734 +12978,6 @@
         "local_events": []
       },
       "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5
-    },
-    {
-      "id": "ee6f92086219548a770eabd3b97b8995bb86c308",
-      "fingerprint": "797a05c5d52fce21c43ae680ab9ea82485979896",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/nova-naplavka-i-opravy-dulezitych-silnic-zmeny-v-pristim-roce-cekaji-obyvatele_2612310600_aru",
-      "published_utc": "2026-12-31T05:15:00Z",
-      "collected_at_utc": "2026-12-31T05:29:41Z",
-      "title_raw": "Nová náplavka i opravy důležitých silnic. Změny v příštím roce čekají obyvatele Českých Budějovic",
-      "lead_raw": "S další etapou oprav Rudolfovské ulice musejí v příštím roce počítat obyvatelé Českých Budějovic. Vedení města chce zároveň zapracovat na zklidnění dopravy v centru města. A noví radní budou dál pokračovat s přípravami na projekt Evropského hlavního města kultury. Příští rok přinese i méně příjemné věci spojené se zdražováním základních služeb.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 6,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "0f561561f958b799fc8535111a1f4b4e40641fa0",
-      "fingerprint": "9c55b5c8072a6ad99c24bbea4eed16334fc77c14",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/rok-2027-prinese-novy-stavebni-zakon-detsky-certifikat-i-vyssi-minimalni-mzdu-380831",
-      "published_utc": "2026-12-31T05:00:00Z",
-      "collected_at_utc": "2026-12-31T05:29:43Z",
-      "title_raw": "Rok 2027 přinese nový stavební zákon, dětský certifikát i vyšší minimální mzdu",
-      "lead_raw": "ČT přináší přehled nejdůležitějších změn, které začnou platit v roce 2027. Mění se například pravidla pro povolování staveb. Kdo pracuje s dětmi, bude muset doložit, že nespáchal čin, kvůli kterému by k nim nesměl. Podnikatelé budou od ledna znovu posílat údaje o tržbách Finanční správě, už ale bez povinných účtenek.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 9,
-        "domestic_politics": 9,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          "wages"
-        ],
-        "domestic_politics": [
-          "legislation"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [
-          {
-            "concept": "wages",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "domestic_politics": [
-          {
-            "concept": "legislation",
-            "strength": 3,
-            "headline": true,
-            "lead": false,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "economy",
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "economy",
-      "classification_version": 5
-    },
-    {
-      "id": "3b31a1be8942d076b6a1920109556e040e4a7eb7",
-      "fingerprint": "59638816dcc55985a774497ac84aef72898cf05f",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-babis-obalamutil-prezidenta-i-verejnost-rika-reporter-ke-kauze-stretu-zajmu-323836",
-      "published_utc": "2026-12-31T04:59:00Z",
-      "collected_at_utc": "2026-12-31T05:29:45Z",
-      "title_raw": "Babiš obalamutil prezidenta i veřejnost, říká reportér ke kauze střetu zájmů",
-      "lead_raw": "Kauza střetu zájmů Andreje Babiše navzdory jeho prohlášením a příslibům nepominula ani v roce 2026. Právě naopak - jak upozorňuje reportér SZ Lukáš Valášek, teprve v nadcházejících letech hrozí, že na Česko dopadnou následky.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "czech_leaders",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": true,
-            "lead": false,
-            "points": 3
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "e18cc6ef5d0b13858ac7b9b95e6932ba9bbfec1c",
-      "fingerprint": "c174f45c2dffd31caa24542e2bdd48b091f6f5e7",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-prehledne-mesta-se-vzdavaji-silvestrovskych-ohnostroju-kde-budou-40615757",
-      "published_utc": "2026-12-31T04:25:00Z",
-      "collected_at_utc": "2026-12-31T05:29:43Z",
-      "title_raw": "PŘEHLEDNĚ: Města se vzdávají silvestrovských ohňostrojů. Kde budou?",
-      "lead_raw": "Radnice v Česku upouštějí od pořádání silvestrovských a novoročních ohňostrojů. Vliv na to má vyhláška z loňského prosince, která vymezuje pásma, kde se smí a nesmí pyrotechnika použít. Navíc některá města a obce zavedly vlastní vyhlášky a ohňostroje ze svých území vyhnaly. Někde se přece jen ale rachejtle odpálí, jinde sázejí třeba na dronovou show. Novinky přinášejí přehled větších měst v kraji, kde se vítání nového roku pyrotechnikou uskuteční.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 12,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "regulations",
-          "municipal_government"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "regulations",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "municipal_government",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "93b49f1223643fa517b87f1ebe69201cf2a7af54",
-      "fingerprint": "41607e5b3fc8f4c1ab977ac9f395546c7f610edc",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/pruzkum-jako-nejvetsi-hrozbu-vnimaji-cesi-valku-na-ukrajine-dezinformace-nebo_2612310500_jar",
-      "published_utc": "2026-12-31T04:00:00Z",
-      "collected_at_utc": "2026-12-31T05:29:41Z",
-      "title_raw": "PRŮZKUM: Jako největší hrozbu vnímají Češi válku na Ukrajině, dezinformace nebo umělou inteligenci",
-      "lead_raw": "Šíření dezinformací a válka na Ukrajině – to jsou dvě oblasti, ze kterých má česká veřejnost aktuálně největší obavy. Vyplývá to z bleskového průzkumu Medianu pro Radiožurnál. Šetření se začátkem prosince zúčastnila tisícovka dospělých.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 9,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "foreign_affairs"
-      ],
-      "relevant": true,
-      "primary_topic": "foreign_affairs",
-      "classification_version": 5
-    },
-    {
-      "id": "336d2d9fe5de8c3b6e7ca5b00259e9d9bc6b2c14",
-      "fingerprint": "d0658eee04149b698eef4746411969216778662c",
-      "source": "Novinky",
-      "source_language": "cs",
-      "url": "https://www.novinky.cz/clanek/domaci-politicke-perly-2026-dominuji-ministri-a-filip-turek-40616153",
-      "published_utc": "2026-12-31T04:00:00Z",
-      "collected_at_utc": "2026-12-31T05:29:43Z",
-      "title_raw": "Politické perly 2026: Dominují ministři a Filip Turek",
-      "lead_raw": "Ke konci roku už tradičně patří bilancování, k němuž patří i přehled těch nejzajímavějších, nejvtipnějších či nejbizarnějších výroků na české politické scéně. Letos v této disciplíně dominovali premiér, ministři či motoristický poslanec Filip Turek, stranou však nezůstali ani představitelé opozice nebo Pražského hradu. Vybrané výroky jsme seřadili chronologicky.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "coalition",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "acd6b051cdf546394a51bfdd917b5d06e1299677",
-      "fingerprint": "aaefcc4e2afa9e7ed512f8abd920aff8c0cad3eb",
-      "source": "ČT24",
-      "source_language": "cs",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-resi-s-poradci-dalsi-postup-vuci-iranu-vcetne-moznych-uderu-380854",
-      "published_utc": "2026-12-30T23:34:35Z",
-      "collected_at_utc": "2026-12-31T21:14:43Z",
-      "title_raw": "Trump řešil s poradci další postup vůči Íránu včetně možných úderů",
-      "lead_raw": "Americký prezident Donald Trump ve středu večer (v noci na čtvrtek SEČ) jednal podle médií se svými poradci a členy vlády o dalším postupu vůči Íránu. Podle zdrojů médií Trump zvažuje obnovení úderů na Írán, k čemuž se část jeho okolí staví zdrženlivě. Podle agentury Reuters se jednání v Trumpově klubu Mar-a-Lago mělo týkat i Kuby, na kterou USA zaútočily na začátku týdne. Íránský ministr zahraničí Abbás Arakčí ve čtvrtek v reakci vyzval USA, aby Íránu nevyhrožovaly.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 6,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "foreign_ministers"
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "foreign_ministers",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          }
-        ],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy"
-      ],
-      "relevant": true,
-      "primary_topic": "diplomacy",
-      "classification_version": 5
-    },
-    {
-      "id": "09315986c2ae6421685ef6ddf140df400cca23de",
-      "fingerprint": "8315d1b1769ab4e9a1024f8c0e24ab03bfb11d94",
-      "source": "iDNES.cz",
-      "source_language": "cs",
-      "url": "https://www.idnes.cz/zpravy/domaci/tomio-okamura-poslanecka-snemovna-politolog-koncesionarske-poplatky.A261230_183426_domaci_jans",
-      "published_utc": "2026-12-30T23:00:00Z",
-      "collected_at_utc": "2026-12-30T23:16:31Z",
-      "title_raw": "„Jako hladový vlčák v masně.“ Experti hodnotí Okamurův rok v čele Sněmovny",
-      "lead_raw": "Od loňského listopadu stojí v čele Poslanecké sněmovny Tomio Okamura. Jeho působení provázejí konflikty s opozicí, kontroverzní kroky i odklon od dosavadních parlamentních zvyklostí. Podle politologů tím dolní komora přichází o prestiž a důvěru veřejnosti.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 24,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "parliament",
-          "coalition",
-          "czech_leaders"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "parliament",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "coalition",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "czech_leaders",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "1e3b91a2938eff61d6472a23354b77c9f4df420f",
-      "fingerprint": "23c5436ba34517b952997f21d9b135c6a2fcdf5e",
-      "source": "iROZHLAS - Domestic",
-      "source_language": "cs",
-      "url": "https://www.irozhlas.cz/zpravy-domov/zakaz-nocniho-prodeje-alkoholu-stastny-vytvori-napeti-ve-spolecnosti-mala-a_2612302333_brz",
-      "published_utc": "2026-12-30T22:33:00Z",
-      "collected_at_utc": "2026-12-30T23:16:24Z",
-      "title_raw": "Zákaz nočního prodeje alkoholu. Šťastný: Vytvoří to napětí ve společnosti. Malá: A zatíží to obchody",
-      "lead_raw": "Ministr zdravotnictví Adam Vojtěch (ANO) prosazuje, aby měly obce pravomoc zakazovat prodej alkoholu v obchodech po 22. hodině. „Volila bych komplexnější řešení,“ říká v Pro a proti šéfka poslaneckého klubu ANO Taťána Malá „Není možné, aby si dítě mohlo objednat alkohol do boxu,“ dodává. Se zákazem pak nesouhlasí ani ministr pro prevenci Boris Šťastný (Motoristé): „V zahraničí vznikají neuvěřitelné věci, v Polsku třeba zákaz interrupcí.“",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 0,
-        "military": 0,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 8,
-        "foreign_affairs": 0,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          "political_parties",
-          "leadership"
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [],
-        "military": [],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [
-          {
-            "concept": "political_parties",
-            "strength": 3,
-            "headline": false,
-            "lead": true,
-            "points": 6
-          },
-          {
-            "concept": "leadership",
-            "strength": 1,
-            "headline": false,
-            "lead": true,
-            "points": 2
-          }
-        ],
-        "foreign_affairs": [],
-        "local_events": []
-      },
-      "topics": [
-        "domestic_politics"
-      ],
-      "relevant": true,
-      "primary_topic": "domestic_politics",
-      "classification_version": 5
-    },
-    {
-      "id": "607c5cbebc27aa1e85cf2e99fd6e5061ec39465f",
-      "fingerprint": "26ea4e203c5dcd85f9870ddb43b7f4460f26c398",
-      "source": "Seznam Zprávy",
-      "source_language": "cs",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-mezi-ruskem-a-ukrajinou-zacalo-novorocni-primeri-ma-trvat-dva-dny-323981",
-      "published_utc": "2026-12-30T21:56:52Z",
-      "collected_at_utc": "2026-12-30T23:16:29Z",
-      "title_raw": "Mezi Ruskem a Ukrajinou začalo novoroční příměří, má trvat dva dny",
-      "lead_raw": "Rusko a Ukrajina zahájily druhé ze tří plánovaných svátečních příměří. Novoroční klid zbraní má trvat dva dny. Předchozí vánoční příměří se obešlo bez rozsáhlých útoků, obě strany však hlásily řadu menších případů jeho porušování.",
-      "title_en": null,
-      "lead_en": null,
-      "translation_status": "pending",
-      "translation_version": 0,
-      "validation_version": 0,
-      "translation_attempts": 0,
-      "translation_provider": null,
-      "translation_method": null,
-      "translation_error": null,
-      "translation_warnings": [],
-      "topic_scores": {
-        "diplomacy": 9,
-        "military": 4,
-        "energy": 0,
-        "economy": 0,
-        "domestic_politics": 0,
-        "foreign_affairs": 13,
-        "local_events": 0
-      },
-      "matched_keywords": {
-        "diplomacy": [
-          "ceasefire"
-        ],
-        "military": [
-          "weapons"
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          "ukraine",
-          "russia"
-        ],
-        "local_events": []
-      },
-      "classification_details": {
-        "diplomacy": [
-          {
-            "concept": "ceasefire",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          }
-        ],
-        "military": [
-          {
-            "concept": "weapons",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "energy": [],
-        "economy": [],
-        "domestic_politics": [],
-        "foreign_affairs": [
-          {
-            "concept": "ukraine",
-            "strength": 3,
-            "headline": true,
-            "lead": true,
-            "points": 9
-          },
-          {
-            "concept": "russia",
-            "strength": 2,
-            "headline": false,
-            "lead": true,
-            "points": 4
-          }
-        ],
-        "local_events": []
-      },
-      "topics": [
-        "diplomacy",
         "foreign_affairs"
       ],
       "relevant": true,
